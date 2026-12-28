@@ -1,0 +1,57 @@
+{
+ "name": "Catalog 2.0 shard-00 PILOT registry (first 100 of 5,000)",
+ "by": "Anonymous of Peace",
+ "free_to_use": true,
+ "state": "live-pilot",
+ "note": "Phase 2 pilot published 2026-12-28 with Justin merge approval: first 100 of shard-00's 5,000 homes serving in this repo; remaining 4,900 shard-00 homes + 83,336 further catalog homes remain package/staged, not claimed live. Classics and jah-databases slim shell untouched.",
+ "planned_repo": "jah-catalog-2-0-shard-00",
+ "planned_url_pattern": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/<slug>/",
+ "catalog_total_databases": 88336,
+ "catalog_websites_claimed": 92247,
+ "shard": "shard-00",
+ "offset": 0,
+ "count": 100,
+ "records_catalog_sum": 8233794,
+ "first_slug": "equations",
+ "last_slug": "tsmc",
+ "ai_databases_in_shard": 2,
+ "complete_set_per_home": [
+  "index.html",
+  "accessible.html",
+  "generator.html",
+  "spec-draft.txt",
+  "config.json",
+  "api.json",
+  "ai.json",
+  "files.json",
+  "compartment.json",
+  "llms.txt"
+ ],
+ "gap_fill": {
+  "missing_ai_name_fallback_brain": 13,
+  "missing_tagline_blank_honest": 12,
+  "missing_index_labeled_pending": 1705,
+  "missing_id_prefix_fallback_JAH": 12,
+  "rule": "every category gets the same complete set; missing catalog fields get labeled fallbacks, never invented records"
+ },
+ "shard_plan": {
+  "per_shard": 5000,
+  "catalog_db_shards": 18,
+  "catalog_math": "17 x 5,000 + 3,336 = 88,336",
+  "all_websites_shards": 19,
+  "all_websites_math": "18 x 5,000 + 2,247 = 92,247"
+ },
+ "pilot_of_shard_count": 5000,
+ "categories": {
+  "by_status": {
+   "live": 100
+  },
+  "distinct_record_kinds": 76
+ },
+ "registry": "registry.json",
+ "llms": "llms.txt",
+ "accessible": "accessible.html",
+ "login_required": false,
+ "api_key_required": false,
+ "catalog": "https://justinahiggins614-cmyk.github.io/jah-databases/api.json"
+}

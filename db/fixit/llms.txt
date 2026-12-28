@@ -1,0 +1,19 @@
+# The Signature Mr Fix-It Database (2.0)
+
+> Fixes for anything, step by step.
+
+- Slug: fixit
+- Records (catalog): 178
+- Record kind: fix
+- AI: JAH Fix-It Librarian — Only Mr Fix-It: its fix, how to search them, and building new Mr Fix-It entries on request.
+- Index: https://justinahiggins614-cmyk.github.io/jah-databases/data/index/fixes.idx.json.gz
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-fixit (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

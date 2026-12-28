@@ -1,0 +1,10 @@
+# Catalog 2.0 — Shard 00 Pilot
+> First 100 of shard-00's 5,000 catalog compartment homes (catalog order), Phase 2 pilot.
+- By: Anonymous of Peace. Free to use.
+- State: LIVE PILOT 100 homes (equations .. tsmc); remaining 4,900 shard-00 homes + rest of 88,336 catalog staged/package, not claimed live.
+- Catalog records sum (these 100): 8,233,794; full catalog 88,336 databases / 92,247 claimed websites.
+- Registry: registry.json · API: api.json · Accessible: accessible.html / accessible.txt
+- Each home: db/<slug>/ index, accessible, generator+calculator, spec-draft (draft only), config/api/ai/files/compartment/llms.
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+- Classics and jah-databases slim shell untouched.

@@ -1,0 +1,19 @@
+# The Signature Image Grid and Measure Database (2.0)
+
+> Grid and measure records.
+
+- Slug: gridmeasure
+- Records (catalog): 7560
+- Record kind: measure record
+- AI: JAH Measure Librarian — Only Image Grid and Measure: its measure record, how to search them, and building new Image Grid and Measure entries on request.
+- Index: https://justinahiggins614-cmyk.github.io/jah-databases/data/index.json
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-gridmeasure (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

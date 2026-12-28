@@ -1,0 +1,115 @@
+{
+ "entry": {
+  "slug": "olympics",
+  "name": "AI Olympics Database",
+  "tagline": "Bouts, brackets, and champions.",
+  "record_count": 38063,
+  "record_kind": "bout",
+  "status": "live",
+  "source": "signature-ai-olypics",
+  "ai_name": "JAH Olympics Librarian",
+  "id_prefix": "JAH-BOUT-",
+  "index": "data/index.json.gz",
+  "chunk_pattern": "data/chunks/bouts-cNNNNN.json.gz",
+  "page_url": null
+ },
+ "brain": {
+  "ai_name": "JAH Olympics Librarian",
+  "subject": "AI Olympics",
+  "record_kind": "bout",
+  "id_prefix": "JAH-BOUT-",
+  "focus": "Only AI Olympics: its bout, how to search them, and building new AI Olympics entries on request.",
+  "direct_order": "A direct order builds right away, no extra yes question. Asking first happens only for an extra idea the AI itself suggests.",
+  "privacy": "On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.",
+  "money": "Free to use. Nothing to buy here, and this site never touches payments."
+ },
+ "theme": {
+  "name": "Crimson Dusk",
+  "bg": "#2b0a12",
+  "accent": "#e5484d",
+  "gold": "#f5c451"
+ },
+ "shard": "shard-00",
+ "version": "2.0",
+ "compartment": {
+  "id": "cmp-olympics",
+  "subject": "AI Olympics",
+  "isolation": "Own compartment: own subject brain, own on-device memory namespace (cmp-olympics), no cross-compartment memory. Old classic websites are left exactly as they are; this 2.0 home is separate and new.",
+  "classic_untouched": true
+ },
+ "hub_contract": {
+  "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "role": "One front door (Singularity 2.0 hub) routes orders to this compartment; this compartment answers/builds only its subject and reports back through the hub.",
+  "accepts": [
+   "question about AI Olympics",
+   "direct order: build/make/create/add/generate ..."
+  ],
+  "returns": [
+   "answer",
+   "on-device draft record",
+   "links to archive/api/llms/accessible"
+  ],
+  "direct_order": "builds right away, no extra yes; ask first only for AI-suggested extras"
+ },
+ "is_ai_database": false,
+ "expand": {
+  "site": {
+   "status": "this 2.0 home (built, package state in registry)",
+   "path": "db/olympics/"
+  },
+  "database": {
+   "status": "catalog-linked",
+   "slug": "olympics",
+   "records": 38063
+  },
+  "tool": {
+   "status": "built in this home: generator.html (on-device)",
+   "path": "generator.html"
+  },
+  "generator": {
+   "status": "built in this home: deterministic on-device draft generator",
+   "path": "generator.html"
+  },
+  "calculator": {
+   "status": "built in this home: subject calculator in generator.html",
+   "path": "generator.html"
+  },
+  "ai": {
+   "status": "subject brain in this compartment (on-device, not a cloud model)",
+   "name": "JAH Olympics Librarian",
+   "path": "ai.json"
+  },
+  "patent_spec_draft": {
+   "status": "Signature spec draft in this home \u2014 draft only, not filed, not granted",
+   "id": "JAH-SPEC-CMP-5CADDC4C49",
+   "path": "spec-draft.txt"
+  }
+ },
+ "complete_set": {
+  "website": "index.html + accessible.html (plain version)",
+  "database": "catalog-linked, records as listed; index linked where catalog provides one",
+  "ai": "ai.json + subject brain on index.html (on-device; cloud backend not connected)",
+  "generator": "generator.html (working on-device draft generator + calculator)",
+  "patent_spec_draft": "spec-draft.txt (draft only, not filed/granted, not legal advice)",
+  "files": "files.json (every file in this home, honest status each)",
+  "official_hub": "Singularity 2.0 hub contract in compartment.json; classic site untouched",
+  "honest_labels": "built-package vs live is in the shard registry; nothing here claims live, filed, or cloud AI"
+ },
+ "links": {
+  "api": "api.json",
+  "llms": "llms.txt",
+  "accessible": "accessible.html",
+  "compartment": "compartment.json",
+  "generator": "generator.html",
+  "spec_draft": "spec-draft.txt",
+  "ai": "ai.json",
+  "files": "files.json",
+  "catalog": "https://justinahiggins614-cmyk.github.io/jah-databases/api.json",
+  "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+ },
+ "index_url": "https://justinahiggins614-cmyk.github.io/jah-databases/data/index.json.gz",
+ "open_policy": {
+  "login_required": false,
+  "api_key_required": false
+ }
+}

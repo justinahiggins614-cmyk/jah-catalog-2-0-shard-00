@@ -1,0 +1,19 @@
+# Signature Website Creator Database (2.0)
+
+> Website builds and options.
+
+- Slug: websites
+- Records (catalog): 1000000
+- Record kind: website
+- AI: JAH Web Librarian — Only Website Creator: its website, how to search them, and building new Website Creator entries on request.
+- Index: https://justinahiggins614-cmyk.github.io/jah-databases/virtual: deterministic 1M website-option archive computed live (same as source site)
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-websites (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

@@ -1,0 +1,37 @@
+SIGNATURE PATENT / SPEC DRAFT — JAH-SPEC-CMP-CBC6279491
+JAH Amazon Signature Archive Database
+By Anonymous of Peace. Free to use.
+
+HONEST LABEL: Draft only. This is an original Signature spec draft for this compartment.
+It is NOT filed with any patent office, NOT granted, NOT a government document, and not
+legal advice. Filing, if ever, is a separate step by the owner through official channels.
+
+1. FIELD
+JAH Amazon Signature Archive — signature product archive records, catalog slug amazon,
+10,000 records as listed in the catalog.
+
+2. SUMMARY
+A compartmentalized 2.0 home for JAH Amazon Signature Archive: its own website and accessible plain
+version, a catalog-linked database, a subject-focused AI (JAH Amazon Creator), a working
+on-device generator and calculator, and this spec draft — isolated in compartment
+cmp-amazon under one Singularity 2.0 front door, classic websites untouched.
+
+3. HOW IT WORKS
+- Website answers and builds on direct order, on-device first, no account or key.
+- Generator creates deterministic draft signature product archive records with ID prefix
+  JAH-AMZ-, saved only in this browser unless the owner publishes them.
+- Database stays catalog-linked (index linked where the catalog provides one);
+  record counts are catalog counts, never invented.
+- AI is a local subject brain, honestly labeled; a cloud backend is a separate step.
+
+4. DRAFT CLAIMS (for owner review, not filed)
+1. A subject compartment comprising website, database link, subject AI, generator,
+   calculator, and spec draft for JAH Amazon Signature Archive, isolated by its own memory namespace.
+2. The compartment of claim 1, routed through a single hub front door that sends
+   orders in and receives answers and draft records back.
+3. The compartment of claim 1, where a direct order builds a draft record right away
+   on-device, and asking first happens only for AI-suggested extras.
+
+5. STATUS
+Draft — ready for owner review. Source catalog status: live.
+Tagline as cataloged: Signature-original archive of cloud computing, smart devices, and retail services in the Amazon tradition.

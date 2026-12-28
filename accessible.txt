@@ -1,0 +1,103 @@
+Catalog 2.0 Shard 00 Pilot — first 100 of 5,000 homes. By Anonymous of Peace. Free to use.
+Honest state: live pilot 100; remaining 4,900 shard-00 + rest of 88,336 catalog staged, not claimed live.
+
+Signature Universal Paradox Immune Calculator Database — db/equations/ — 132,300 catalog records — solved equation
+Globally Rejustered Patent Catalog Database — db/patents/ — 77,275 catalog records — patent record
+Signature Spec Catalog Pending Patents Database — db/specs/ — 908,995 catalog records — specification
+The Signature Dictionary Database — db/words/ — 1,127,335 catalog records — dictionary entry
+JAH Wiki Database — db/wiki/ — 1,470,175 catalog records — article
+JAH-N Wiki Leaks Database — db/leaks/ — 121,020 catalog records — dossier
+The Signature AI Phone Book Database — db/ai-models/ — 1,402 catalog records — AI profile
+Signature Llama Database — db/llama/ — 125 catalog records — llama build
+Signature Math Database — db/math/ — 3,858 catalog records — math record
+The Signature PC System Depository Database — db/computers/ — 23,044 catalog records — computer system
+The Signature Book Depository Database — db/books/ — 48,120 catalog records — book
+The Signature Comic Store Database — db/comics/ — 18,549 catalog records — comic
+The Signature Global Newspaper Archive Database — db/news/ — 98 catalog records — article
+The Signature AI Mix and Match Generator Database — db/mixmatch/ — 2,497 catalog records — mix
+The Signature Boundless Generator Archive Database — db/generators/ — 137,025 catalog records — generated output
+The Signature AI Mix Lab Database — db/aimix/ — 38,000 catalog records — AI mix
+AI Olympics Database — db/olympics/ — 38,063 catalog records — bout
+The Signature Computer Chip Maker and Archive Database — db/chips/ — 35,601 catalog records — chip design
+The Signature App Archive Database — db/apps/ — 1,155,716 catalog records — app
+The Signature AI to Robot Matcher Database — db/robots/ — 37,010 catalog records — robot design
+The Signature Experiment Solver Database — db/experiments/ — 35,925 catalog records — experiment
+Signature AI Pixel Database — db/pixel/ — 87,000 catalog records — creative
+Signature Music Studio Database — db/music/ — 108,050 catalog records — song
+The Signature Mr Fix-It Database — db/fixit/ — 178 catalog records — fix
+The Signature University Database — db/university/ — 3,850 catalog records — course
+Signature Earth Database — db/earth/ — 17,300 catalog records — address
+The Signature Flight School Database — db/flight/ — 55 catalog records — flight record
+The Signature Game Store Database — db/games/ — 13 catalog records — game
+Signature Website Creator Database — db/websites/ — 1,000,000 catalog records — website
+The Signature Antivirus Database — db/antivirus/ — 29,032 catalog records — virus solution
+The Signature OS Updater Database — db/osupdater/ — 14,200 catalog records — upgrade pack
+Signature Space Mapping Database — db/space/ — 13,700 catalog records — space map
+The Signature Cookbook Database — db/cookbook/ — 17,700 catalog records — recipe
+The Signature Spell Check Database — db/spelling/ — 99,227 catalog records — spelling record
+The Signature Image Grid and Measure Database — db/gridmeasure/ — 7,560 catalog records — measure record
+The Signature Cyber Mega-Mall Database — db/mall/ — 8,821 catalog records — product
+The Signature 3D Print Mega Mall Database — db/print3d/ — 784,662 catalog records — 3D model
+JAH API Reference Database — db/api-docs/ — 10,000 catalog records — API reference
+JAH Business Directory Database — db/business-directory/ — 10,000 catalog records — business record
+JAH Classification Database — db/classification-rows/ — 10,000 catalog records — classification row
+JAH Code Solution Database — db/code-problems/ — 10,000 catalog records — code solution
+JAH Crypto Market Database — db/crypto-market/ — 10,000 catalog records — token record
+JAH Product Catalog Database — db/ecommerce-products/ — 10,001 catalog records — product
+JAH Text Chunk Database — db/embedding-chunks/ — 10,000 catalog records — text chunk
+JAH Error Fix Database — db/error-fix-pairs/ — 10,000 catalog records — error fix
+JAH Benchmark Database — db/eval-benchmarks/ — 10,000 catalog records — benchmark task
+JAH Government Contract Database — db/gov-contracts/ — 10,048 catalog records — contract record
+JAH Grounding Judgment Database — db/grounding-judgments/ — 10,000 catalog records — grounding judgment
+JAH Hospital Directory Database — db/hospital-directory/ — 10,025 catalog records — facility record
+JAH Instruction Pair Database — db/instruction-pairs/ — 10,000 catalog records — instruction pair
+JAH Job Market Database — db/job-postings/ — 10,000 catalog records — job posting
+JAH Knowledge Graph Database — db/knowledge-triples/ — 10,000 catalog records — knowledge triple
+JAH Case Law Database — db/legal-cases/ — 10,024 catalog records — case record
+JAH Math Solution Database — db/math-word-problems/ — 10,000 catalog records — math solution
+JAH Dialogue Database — db/multi-turn-dialogues/ — 10,000 catalog records — dialogue
+JAH Multilingual Pair Database — db/multilingual-pairs/ — 10,000 catalog records — translation pair
+JAH Persona Database — db/persona-profiles/ — 10,050 catalog records — persona profile
+JAH Drug Database — db/pharma-drugs/ — 10,001 catalog records — drug record
+JAH Preference Database — db/preference-pairs/ — 10,000 catalog records — preference pair
+JAH Prompt Database — db/prompt-collection/ — 10,045 catalog records — prompt
+JAH Grounded Q&A Database — db/rag-qa/ — 10,000 catalog records — grounded Q&A
+JAH Property Database — db/real-estate/ — 10,029 catalog records — property record
+JAH Reasoning Trace Database — db/reasoning-traces/ — 10,000 catalog records — reasoning trace
+JAH Red-Team Probe Database — db/redteam-probes/ — 10,000 catalog records — red-team probe
+JAH Pattern Database — db/regex-patterns/ — 10,000 catalog records — pattern
+JAH Recovery Database — db/repair-recovery/ — 10,000 catalog records — recovery path
+JAH Research Paper Database — db/research-papers/ — 10,000 catalog records — paper record
+JAH Safety Example Database — db/safety-refusals/ — 10,000 catalog records — safety example
+JAH Sports Stats Database — db/sports-stats/ — 10,000 catalog records — match record
+JAH Funding Deal Database — db/startup-funding/ — 10,000 catalog records — funding record
+JAH Stock History Database — db/stock-timeseries/ — 10,030 catalog records — price record
+JAH Summarization Database — db/summarization-pairs/ — 10,000 catalog records — summary pair
+JAH Threat Intel Database — db/threat-intel/ — 10,000 catalog records — threat record
+JAH Tool-Use Trajectory Database — db/tool-trajectories/ — 10,000 catalog records — tool-use trajectory
+JAH Test Case Database — db/unit-tests/ — 10,020 catalog records — test case
+JAH Weather Database — db/weather-climate/ — 10,040 catalog records — weather observation
+JAH Web Task Database — db/web-browsing-tasks/ — 10,000 catalog records — web task
+JAH Apple Signature Archive Database — db/apple/ — 10,000 catalog records — signature product archive
+JAH IBM Signature Archive Database — db/ibm/ — 10,000 catalog records — signature product archive
+JAH Sprint Signature Archive Database — db/sprint/ — 10,000 catalog records — signature product archive
+JAH Northrop Grumman Signature Archive Database — db/northrop/ — 10,000 catalog records — signature product archive
+JAH Boeing Signature Archive Database — db/boeing/ — 10,000 catalog records — signature product archive
+JAH Lockheed Martin Signature Archive Database — db/lockheed/ — 10,000 catalog records — signature product archive
+JAH Walmart Signature Archive Database — db/walmart/ — 10,000 catalog records — signature product archive
+JAH NASA Signature Archive Database — db/nasa/ — 10,000 catalog records — signature product archive
+JAH McKesson Signature Archive Database — db/mckesson/ — 10,000 catalog records — signature product archive
+JAH Microsoft Signature Archive Database — db/microsoft/ — 10,000 catalog records — signature product archive
+JAH Google Signature Archive Database — db/google/ — 10,000 catalog records — signature product archive
+JAH NVIDIA Signature Archive Database — db/nvidia/ — 10,000 catalog records — signature product archive
+JAH OpenAI Signature Archive Database — db/openai/ — 10,000 catalog records — signature product archive
+JAH Anthropic Signature Archive Database — db/anthropic/ — 10,000 catalog records — signature product archive
+JAH Adobe Signature Archive Database — db/adobe/ — 10,000 catalog records — signature product archive
+JAH Oracle Signature Archive Database — db/oracle/ — 10,000 catalog records — signature product archive
+JAH Salesforce Signature Archive Database — db/salesforce/ — 10,000 catalog records — signature product archive
+JAH CVS Health Signature Archive Database — db/cvs/ — 10,000 catalog records — signature product archive
+JAH Amazon Signature Archive Database — db/amazon/ — 10,000 catalog records — signature product archive
+JAH Samsung Signature Archive Database — db/samsung/ — 10,000 catalog records — signature product archive
+JAH Intel Signature Archive Database — db/intel/ — 10,000 catalog records — signature product archive
+JAH AMD Signature Archive Database — db/amd/ — 10,000 catalog records — signature product archive
+JAH TSMC Signature Archive Database — db/tsmc/ — 10,000 catalog records — signature product archive

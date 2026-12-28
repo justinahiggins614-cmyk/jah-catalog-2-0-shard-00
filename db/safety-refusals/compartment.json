@@ -1,0 +1,67 @@
+{
+ "compartment": {
+  "id": "cmp-safety-refusals",
+  "subject": "JAH Safety Example",
+  "isolation": "Own compartment: own subject brain, own on-device memory namespace (cmp-safety-refusals), no cross-compartment memory. Old classic websites are left exactly as they are; this 2.0 home is separate and new.",
+  "classic_untouched": true
+ },
+ "hub_contract": {
+  "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "role": "One front door (Singularity 2.0 hub) routes orders to this compartment; this compartment answers/builds only its subject and reports back through the hub.",
+  "accepts": [
+   "question about JAH Safety Example",
+   "direct order: build/make/create/add/generate ..."
+  ],
+  "returns": [
+   "answer",
+   "on-device draft record",
+   "links to archive/api/llms/accessible"
+  ],
+  "direct_order": "builds right away, no extra yes; ask first only for AI-suggested extras"
+ },
+ "expand": {
+  "site": {
+   "status": "this 2.0 home (built, package state in registry)",
+   "path": "db/safety-refusals/"
+  },
+  "database": {
+   "status": "catalog-linked",
+   "slug": "safety-refusals",
+   "records": 10000
+  },
+  "tool": {
+   "status": "built in this home: generator.html (on-device)",
+   "path": "generator.html"
+  },
+  "generator": {
+   "status": "built in this home: deterministic on-device draft generator",
+   "path": "generator.html"
+  },
+  "calculator": {
+   "status": "built in this home: subject calculator in generator.html",
+   "path": "generator.html"
+  },
+  "ai": {
+   "status": "subject brain in this compartment (on-device, not a cloud model)",
+   "name": "JAH Safety Librarian",
+   "path": "ai.json"
+  },
+  "patent_spec_draft": {
+   "status": "Signature spec draft in this home \u2014 draft only, not filed, not granted",
+   "id": "JAH-SPEC-CMP-2274B23C6C",
+   "path": "spec-draft.txt"
+  }
+ },
+ "complete_set": {
+  "website": "index.html + accessible.html (plain version)",
+  "database": "catalog-linked, records as listed; index linked where catalog provides one",
+  "ai": "ai.json + subject brain on index.html (on-device; cloud backend not connected)",
+  "generator": "generator.html (working on-device draft generator + calculator)",
+  "patent_spec_draft": "spec-draft.txt (draft only, not filed/granted, not legal advice)",
+  "files": "files.json (every file in this home, honest status each)",
+  "official_hub": "Singularity 2.0 hub contract in compartment.json; classic site untouched",
+  "honest_labels": "built-package vs live is in the shard registry; nothing here claims live, filed, or cloud AI"
+ },
+ "slug": "safety-refusals",
+ "is_ai_database": false
+}

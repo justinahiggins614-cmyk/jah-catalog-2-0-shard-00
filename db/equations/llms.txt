@@ -1,0 +1,19 @@
+# Signature Universal Paradox Immune Calculator Database (2.0)
+
+> Every solved equation, generated boundlessly in archive style.
+
+- Slug: equations
+- Records (catalog): 132300
+- Record kind: solved equation
+- AI: JAH Equations Librarian — Only Universal Paradox Immune Calculator: its solved equation, how to search them, and building new Universal Paradox Immune Calculator entries on request.
+- Index: https://justinahiggins614-cmyk.github.io/jah-databases/data/index/eq.idx.json.gz
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-equations (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

@@ -1,0 +1,115 @@
+{
+ "entry": {
+  "slug": "api-docs",
+  "name": "JAH API Reference Database",
+  "tagline": "Tool and API specs: parameters, examples, errors.",
+  "record_count": 10000,
+  "record_kind": "API reference",
+  "status": "live",
+  "source": null,
+  "ai_name": "JAH API Librarian",
+  "id_prefix": "JAH-API-",
+  "index": null,
+  "chunk_pattern": null,
+  "page_url": null
+ },
+ "brain": {
+  "ai_name": "JAH API Librarian",
+  "subject": "JAH API Reference",
+  "record_kind": "API reference",
+  "id_prefix": "JAH-API-",
+  "focus": "Only JAH API Reference: its API reference, how to search them, and building new JAH API Reference entries on request.",
+  "direct_order": "A direct order builds right away, no extra yes question. Asking first happens only for an extra idea the AI itself suggests.",
+  "privacy": "On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.",
+  "money": "Free to use. Nothing to buy here, and this site never touches payments."
+ },
+ "theme": {
+  "name": "Boundless Navy",
+  "bg": "#071633",
+  "accent": "#2f7bff",
+  "gold": "#d8a93c"
+ },
+ "shard": "shard-00",
+ "version": "2.0",
+ "compartment": {
+  "id": "cmp-api-docs",
+  "subject": "JAH API Reference",
+  "isolation": "Own compartment: own subject brain, own on-device memory namespace (cmp-api-docs), no cross-compartment memory. Old classic websites are left exactly as they are; this 2.0 home is separate and new.",
+  "classic_untouched": true
+ },
+ "hub_contract": {
+  "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "role": "One front door (Singularity 2.0 hub) routes orders to this compartment; this compartment answers/builds only its subject and reports back through the hub.",
+  "accepts": [
+   "question about JAH API Reference",
+   "direct order: build/make/create/add/generate ..."
+  ],
+  "returns": [
+   "answer",
+   "on-device draft record",
+   "links to archive/api/llms/accessible"
+  ],
+  "direct_order": "builds right away, no extra yes; ask first only for AI-suggested extras"
+ },
+ "is_ai_database": false,
+ "expand": {
+  "site": {
+   "status": "this 2.0 home (built, package state in registry)",
+   "path": "db/api-docs/"
+  },
+  "database": {
+   "status": "catalog-linked",
+   "slug": "api-docs",
+   "records": 10000
+  },
+  "tool": {
+   "status": "built in this home: generator.html (on-device)",
+   "path": "generator.html"
+  },
+  "generator": {
+   "status": "built in this home: deterministic on-device draft generator",
+   "path": "generator.html"
+  },
+  "calculator": {
+   "status": "built in this home: subject calculator in generator.html",
+   "path": "generator.html"
+  },
+  "ai": {
+   "status": "subject brain in this compartment (on-device, not a cloud model)",
+   "name": "JAH API Librarian",
+   "path": "ai.json"
+  },
+  "patent_spec_draft": {
+   "status": "Signature spec draft in this home \u2014 draft only, not filed, not granted",
+   "id": "JAH-SPEC-CMP-340A332048",
+   "path": "spec-draft.txt"
+  }
+ },
+ "complete_set": {
+  "website": "index.html + accessible.html (plain version)",
+  "database": "catalog-linked, records as listed; index linked where catalog provides one",
+  "ai": "ai.json + subject brain on index.html (on-device; cloud backend not connected)",
+  "generator": "generator.html (working on-device draft generator + calculator)",
+  "patent_spec_draft": "spec-draft.txt (draft only, not filed/granted, not legal advice)",
+  "files": "files.json (every file in this home, honest status each)",
+  "official_hub": "Singularity 2.0 hub contract in compartment.json; classic site untouched",
+  "honest_labels": "built-package vs live is in the shard registry; nothing here claims live, filed, or cloud AI"
+ },
+ "links": {
+  "api": "api.json",
+  "llms": "llms.txt",
+  "accessible": "accessible.html",
+  "compartment": "compartment.json",
+  "generator": "generator.html",
+  "spec_draft": "spec-draft.txt",
+  "ai": "ai.json",
+  "files": "files.json",
+  "catalog": "https://justinahiggins614-cmyk.github.io/jah-databases/api.json",
+  "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+ },
+ "index_url": "",
+ "open_policy": {
+  "login_required": false,
+  "api_key_required": false
+ }
+}

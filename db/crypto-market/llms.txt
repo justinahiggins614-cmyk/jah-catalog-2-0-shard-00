@@ -1,0 +1,19 @@
+# JAH Crypto Market Database (2.0)
+
+> Token records with market data.
+
+- Slug: crypto-market
+- Records (catalog): 10000
+- Record kind: token record
+- AI: JAH Crypto Librarian — Only JAH Crypto Market: its token record, how to search them, and building new JAH Crypto Market entries on request.
+- Index: pending
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-crypto-market (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

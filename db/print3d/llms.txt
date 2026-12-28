@@ -1,0 +1,19 @@
+# The Signature 3D Print Mega Mall Database (2.0)
+
+> 3D print models and records.
+
+- Slug: print3d
+- Records (catalog): 784662
+- Record kind: 3D model
+- AI: JAH Print Librarian — Only 3D Print Mega Mall: its 3D model, how to search them, and building new 3D Print Mega Mall entries on request.
+- Index: https://justinahiggins614-cmyk.github.io/jah-databases/data/az/az-<L>.json.gz
+- API: api.json
+- Accessible: accessible.html
+- Catalog: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+- On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.
+- Free to use. Nothing to buy here, and this site never touches payments.
+- Compartment: cmp-print3d (isolated, own brain/memory; classics untouched, this 2.0 home is separate)
+- Hub contract: one front door https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ routes orders here; expands to site/database/tool/generator/calculator/AI on direct order
+- Contract file: compartment.json
+- Complete set: generator.html (generator+calculator), spec-draft.txt (draft only, not filed/granted), ai.json, files.json
+- AI database (slug heuristic): False

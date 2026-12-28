@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAH Instruction Pair Generator + Calculator — 2.0</title>
+<link rel="stylesheet" href="../../shared/style.css">
+<style>:root{--bg:#2b0a12;--accent:#e5484d;--gold:#f5c451}</style></head><body>
+<header class="hero"><span class="badge">Generator · Calculator · 2.0</span>
+<h1>JAH Instruction Pair Generator</h1>
+<p class="tag">Working on-device generator for instruction pair drafts. Honest label:
+deterministic local generator — drafts are built in your browser, not published, not cloud AI.</p>
+<p>By Anonymous of Peace · AI: <b>JAH Instruction Librarian</b> · Free to use. Nothing to buy here, and this site never touches payments.</p></header>
+<main>
+<section class="card"><h2>Generate a draft</h2>
+<p><input id="seed" placeholder="Seed / title for the new instruction pair" aria-label="Seed"></p>
+<button id="gen">Generate</button> <button id="dl">Download JSON</button>
+<div id="log" aria-live="polite">Catalog lists 10,000 instruction pairs for JAH Instruction Pair.</div></section>
+<section class="card"><h2>JAH Instruction Pair calculator</h2>
+<p><input id="a" type="number" placeholder="First number" aria-label="First number">
+<input id="bnum" type="number" placeholder="Second number" aria-label="Second number"></p>
+<button data-op="+">Add</button> <button data-op="-">Subtract</button>
+<button data-op="*">Multiply</button> <button data-op="/">Divide</button>
+<div id="cout" aria-live="polite"></div>
+<p>Catalog math: 10,000 records; adding 1,000 generated drafts would make
+11,000 — arithmetic on the catalog count, not a claim they exist.</p></section>
+<section class="card"><h2>Complete set</h2>
+<p><a href="index.html">Website home</a> · <a href="accessible.html">accessible</a> ·
+<a href="spec-draft.txt">patent/spec draft</a> (draft only, not filed) ·
+<a href="ai.json">ai.json</a> · <a href="files.json">files.json</a> · <a href="api.json">api.json</a></p></section>
+</main><footer>THE JAH NETWORK · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity 2.0 hub</a></footer>
+<script>
+const B={"ai_name": "JAH Instruction Librarian", "subject": "JAH Instruction Pair", "record_kind": "instruction pair", "id_prefix": "JAH-INST-", "focus": "Only JAH Instruction Pair: its instruction pair, how to search them, and building new JAH Instruction Pair entries on request.", "direct_order": "A direct order builds right away, no extra yes question. Asking first happens only for an extra idea the AI itself suggests.", "privacy": "On-device first: chat, drafts and builds stay in this browser unless you choose to share or publish them. No account, no key to enter.", "money": "Free to use. Nothing to buy here, and this site never touches payments."},E={"slug": "instruction-pairs", "name": "JAH Instruction Pair Database", "tagline": "Single instructions with high-quality reference responses.", "record_count": 10000, "record_kind": "instruction pair", "status": "live", "source": null, "ai_name": "JAH Instruction Librarian", "id_prefix": "JAH-INST-", "index": null, "chunk_pattern": null, "page_url": null};let last=null;
+function hash(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+document.getElementById('gen').onclick=()=>{
+ const seed=document.getElementById('seed').value.trim()||B.subject;
+ last={id:B.id_prefix+(100000+hash(seed)%900000),subject:B.subject,kind:B.record_kind,
+  title:seed,status:'draft — generated on this device, not published',by:'Anonymous of Peace',
+  compartment:'cmp-'+E.slug,spec_draft:'JAH-SPEC-CMP-572B97242B'};
+ document.getElementById('log').textContent=JSON.stringify(last,null,2);};
+document.getElementById('dl').onclick=()=>{if(!last)document.getElementById('gen').click();
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(last,null,2)],{type:'application/json'}));
+ a.download=last.id+'.json';a.click();};
+document.querySelectorAll('[data-op]').forEach(btn=>btn.onclick=()=>{
+ const x=parseFloat(document.getElementById('a').value),y=parseFloat(document.getElementById('bnum').value),op=btn.dataset.op;
+ const out=document.getElementById('cout');
+ if(isNaN(x)||isNaN(y)){out.textContent='Enter both numbers.';return}
+ if(op==='/'&&y===0){out.textContent='Divide by zero: undefined — no made-up answer.';return}
+ out.textContent=x+' '+op+' '+y+' = '+({"+":x+y,"-":x-y,"*":x*y,"/":x/y}[op]);});
+</script></body></html>

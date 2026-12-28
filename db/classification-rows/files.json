@@ -1,0 +1,65 @@
+{
+ "slug": "classification-rows",
+ "compartment": "cmp-classification-rows",
+ "by": "Anonymous of Peace",
+ "honest_label": "Files in this compartment home. Built-package vs live is stated in the shard registry; spec is a draft, AI/generator are on-device.",
+ "is_ai_database": false,
+ "spec_draft_id": "JAH-SPEC-CMP-642FA8DE79",
+ "files": [
+  {
+   "path": "index.html",
+   "what": "customized 2.0 website home + subject AI chat",
+   "status": "built"
+  },
+  {
+   "path": "accessible.html",
+   "what": "accessible plain website version, no JavaScript",
+   "status": "built"
+  },
+  {
+   "path": "generator.html",
+   "what": "working on-device generator + subject calculator",
+   "status": "built (local, deterministic)"
+  },
+  {
+   "path": "spec-draft.txt",
+   "what": "Signature patent/spec draft JAH-SPEC-CMP-642FA8DE79",
+   "status": "draft only \u2014 not filed, not granted"
+  },
+  {
+   "path": "ai.json",
+   "what": "AI identity/brain contract for JAH Classifier Librarian",
+   "status": "on-device brain; cloud not connected"
+  },
+  {
+   "path": "config.json",
+   "what": "home config incl. complete_set + hub contract",
+   "status": "built"
+  },
+  {
+   "path": "api.json",
+   "what": "machine-readable API for any public AI",
+   "status": "built"
+  },
+  {
+   "path": "compartment.json",
+   "what": "compartment isolation + hub contract",
+   "status": "built"
+  },
+  {
+   "path": "llms.txt",
+   "what": "plain-text guide for any public AI",
+   "status": "built"
+  },
+  {
+   "path": "files.json",
+   "what": "this file manifest",
+   "status": "built"
+  }
+ ],
+ "database": {
+  "status": "catalog-linked",
+  "records_catalog": 10000,
+  "index": null
+ }
+}
