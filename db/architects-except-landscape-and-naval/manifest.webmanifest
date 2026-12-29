@@ -1,0 +1,8 @@
+{
+ "name": "Architects, Except Landscape and Naval Database",
+ "short_name": "architects-except-landscape-and-naval",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

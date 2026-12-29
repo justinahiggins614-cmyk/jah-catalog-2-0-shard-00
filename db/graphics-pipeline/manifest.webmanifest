@@ -1,0 +1,8 @@
+{
+ "name": "The Graphics Pipeline Database",
+ "short_name": "graphics-pipeline",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

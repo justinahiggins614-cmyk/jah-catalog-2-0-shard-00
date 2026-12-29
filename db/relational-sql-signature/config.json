@@ -1,0 +1,15 @@
+{
+ "slug": "relational-sql-signature",
+ "name": "The Relational SQL Signature Database",
+ "tagline": "PostgreSQL, MySQL, MariaDB, Aurora, PlanetScale, Neon, Citus, AlloyDB and kin \u2014 the classic table-and-SQL engines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

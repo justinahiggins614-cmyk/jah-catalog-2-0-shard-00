@@ -1,0 +1,3 @@
+Spec draft — Public Comics Database
+Draft only, not filed. Slug public-comics; 40 catalog comic records (referenced). AI JAH Public Comics Librarian. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

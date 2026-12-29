@@ -1,0 +1,6 @@
+Public Insurance Appraisers, Auto Damage Database
+Appraise automobile or other vehicle damage to determine repair costs for insurance claim settlement. Prepare insurance forms to indicate repair cost 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-insurance-appraisers-auto-damage/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-insurance-appraisers-auto-damage/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

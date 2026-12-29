@@ -1,0 +1,15 @@
+{
+ "slug": "healthcare-databases",
+ "name": "The Healthcare and Clinical Informatics Databases Database",
+ "tagline": "Database types for clinical care: records, imaging, genomics, trials, and device data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-environmental-economists",
+ "name": "Public Environmental Economists Database",
+ "tagline": "Conduct economic analysis related to environmental protection and use of the natural environment, such as water, air, land, and renewable energy resou",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Graph Signature Database
+Neo4j, Neptune, TigerGraph, ArangoDB, Dgraph, JanusGraph, Memgraph, Kuzu, FalkorDB, HugeGraph — relationships as first-class data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graph-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graph-databases-signature/api.json
+Catalog records referenced: 13 graph engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

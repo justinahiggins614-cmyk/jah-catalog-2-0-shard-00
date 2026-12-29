@@ -1,0 +1,14 @@
+{
+ "slug": "dynamics-models",
+ "name": "Dynamics Models Database",
+ "ai_name": "JAH Dynamics Modeler",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "dynamics model record",
+ "id_prefix": "JAH-DM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

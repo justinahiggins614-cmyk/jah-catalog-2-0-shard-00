@@ -1,0 +1,15 @@
+{
+ "slug": "time-series-signature",
+ "name": "The Time-Series Signature Database",
+ "tagline": "TimescaleDB, InfluxDB, QuestDB, Prometheus, VictoriaMetrics, IoTDB, TDengine, GridDB, kdb+, OpenTSDB \u2014 every second, recorded.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

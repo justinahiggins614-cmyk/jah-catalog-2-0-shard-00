@@ -1,0 +1,15 @@
+{
+ "slug": "entertainment-and-recreation-managers-except-gambling",
+ "name": "Entertainment and Recreation Managers, Except Gambling Database",
+ "tagline": "Plan, direct, or coordinate entertainment and recreational activities and operations of a recreational facility, including cruise ships and parks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

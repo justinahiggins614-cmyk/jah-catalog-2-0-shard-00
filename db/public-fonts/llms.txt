@@ -1,0 +1,6 @@
+Public Fonts Database
+Every verified open font — 50 open-licensed families spanning sans, serif, monospace, display and handwriting, previewable live and free to download.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fonts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fonts/api.json
+Catalog records referenced: 55 public font.
+Works by Anonymous of Peace. Free to use, no payment needed.

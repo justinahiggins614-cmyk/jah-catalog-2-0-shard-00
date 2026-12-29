@@ -1,0 +1,8 @@
+{
+ "name": "Public Personal Service Managers, All Other Database",
+ "short_name": "public-personal-service-managers-all-oth",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

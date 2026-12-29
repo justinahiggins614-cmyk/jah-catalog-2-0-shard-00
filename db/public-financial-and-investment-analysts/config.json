@@ -1,0 +1,15 @@
+{
+ "slug": "public-financial-and-investment-analysts",
+ "name": "Public Financial and Investment Analysts Database",
+ "tagline": "Conduct quantitative analyses of information involving investment programs or financial data of public or private institutions, including valuation of",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

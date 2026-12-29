@@ -1,0 +1,15 @@
+{
+ "slug": "public-documents",
+ "name": "Public Documents Database",
+ "tagline": "Every verified public document \u2014 founding charters, laws, treaties, great books and official reports, all free to read.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

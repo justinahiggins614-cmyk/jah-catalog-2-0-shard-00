@@ -1,0 +1,6 @@
+Computer Network Architects Database
+Design and implement computer and information networks, such as local area networks (LAN), wide area networks (WAN), intranets, extranets, and other d
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-network-architects/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-network-architects/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

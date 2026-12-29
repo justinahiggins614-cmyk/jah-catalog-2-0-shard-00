@@ -1,0 +1,15 @@
+{
+ "slug": "food-service-managers",
+ "name": "Food Service Managers Database",
+ "tagline": "Plan, direct, or coordinate activities of an organization or department that serves food and beverages.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

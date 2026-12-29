@@ -1,0 +1,15 @@
+{
+ "slug": "public-spa-managers",
+ "name": "Public Spa Managers Database",
+ "tagline": "Plan, direct, or coordinate activities of a spa facility. Coordinate programs, schedule and direct staff, and oversee financial activities.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

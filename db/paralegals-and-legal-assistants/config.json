@@ -1,0 +1,15 @@
+{
+ "slug": "paralegals-and-legal-assistants",
+ "name": "Paralegals and Legal Assistants Database",
+ "tagline": "Assist lawyers by investigating facts, preparing legal documents, or researching legal precedent. Conduct research to support a legal proceeding, to f",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

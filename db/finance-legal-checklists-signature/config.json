@@ -1,0 +1,15 @@
+{
+ "slug": "finance-legal-checklists-signature",
+ "name": "The Finance and Legal Checklists Database (Signature)",
+ "tagline": "Budgets, debt, insurance, wills, and tax filing \u2014 money and law, checklist by checklist.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

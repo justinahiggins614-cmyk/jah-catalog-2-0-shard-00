@@ -1,0 +1,15 @@
+{
+ "slug": "vector-ai-search",
+ "name": "The Vector and AI Search Database",
+ "tagline": "Pinecone, Weaviate, Milvus, Qdrant, Chroma, pgvector, Vespa, Zilliz, Vald, Marqo, Faiss, Annoy, ScaNN, HNSWlib, NMSLIB, DiskANN, USearch, Turbopuffer, Superlinked, JVector \u2014 search by meaning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

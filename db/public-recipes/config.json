@@ -1,0 +1,15 @@
+{
+ "slug": "public-recipes",
+ "name": "Public Recipes Database",
+ "tagline": "Complete public-domain recipes from historic cookbooks \u2014 every ingredient and step in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

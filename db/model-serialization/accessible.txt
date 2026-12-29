@@ -1,0 +1,6 @@
+The Model Serialization Database
+Weight formats: GGUF, SafeTensors, ONNX, AWQ/GPTQ/EXL2, LoRA adapters, and shards.
+64 catalog model format record records (referenced, not copied here).
+AI: JAH Model Format Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/
+Works by Anonymous of Peace. Free to use, no payment needed.

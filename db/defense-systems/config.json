@@ -1,0 +1,15 @@
+{
+ "slug": "defense-systems",
+ "name": "Defense Systems Database",
+ "tagline": "Public defense systems archive: platforms, sensors, doctrine.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

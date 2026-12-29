@@ -1,0 +1,6 @@
+Public Logistics Analysts Database
+Analyze product delivery or supply chain processes to identify or recommend changes. May manage route activity including invoicing, electronic bills, 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-logistics-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-logistics-analysts/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-photo-archive",
+ "name": "Signature Photo Archive Database",
+ "tagline": "787 documented Signature photos \u2014 diagrams, products, chapters, and screenshots, each with description.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

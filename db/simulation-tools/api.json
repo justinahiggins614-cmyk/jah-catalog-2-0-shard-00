@@ -1,0 +1,14 @@
+{
+ "slug": "simulation-tools",
+ "name": "The Simulation Tools Database",
+ "ai_name": "JAH Simulation Archivist",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "simulation tool record",
+ "id_prefix": "JAH-SIM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

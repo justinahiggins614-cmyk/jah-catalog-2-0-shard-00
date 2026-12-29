@@ -1,0 +1,6 @@
+Surveying and Mapping Technicians Database
+Perform surveying and mapping duties, usually under the direction of an engineer, surveyor, cartographer, or photogrammetrist, to obtain data used for
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/surveying-and-mapping-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/surveying-and-mapping-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

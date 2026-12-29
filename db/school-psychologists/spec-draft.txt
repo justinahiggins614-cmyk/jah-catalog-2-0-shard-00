@@ -1,0 +1,3 @@
+Spec draft — School Psychologists Database
+Draft only, not filed. Slug school-psychologists; 4 catalog database record records (referenced). AI JAH School Psychologists Data Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

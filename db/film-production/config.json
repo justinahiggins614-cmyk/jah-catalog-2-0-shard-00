@@ -1,0 +1,15 @@
+{
+ "slug": "film-production",
+ "name": "Film Production Database",
+ "tagline": "Public film production archive: cinema crafts and the business.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

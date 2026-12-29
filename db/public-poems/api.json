@@ -1,0 +1,14 @@
+{
+ "slug": "public-poems",
+ "name": "Public Poems Database",
+ "ai_name": "JAH Poetry Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "poem",
+ "id_prefix": "JAH-POEM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-poems/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-poems/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-poems/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-poems/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-poems/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

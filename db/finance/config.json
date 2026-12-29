@@ -1,0 +1,15 @@
+{
+ "slug": "finance",
+ "name": "Finance Database",
+ "tagline": "Public finance archive: money, investing, and markets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

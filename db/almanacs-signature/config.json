@@ -1,0 +1,15 @@
+{
+ "slug": "almanacs-signature",
+ "name": "Signature Almanacs Database",
+ "tagline": "The Signature yearly reference \u2014 original essays, complete computed calendars, and reference features.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

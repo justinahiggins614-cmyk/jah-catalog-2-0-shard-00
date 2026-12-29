@@ -1,0 +1,6 @@
+The Wide-Column Signature Database
+Cassandra, HBase, ScyllaDB, Bigtable, Azure Tables, Keyspaces, Accumulo, Astra, Phoenix, Hypertable — sparse tables at scale.
+13 catalog wide-column engine record records (referenced, not copied here).
+AI: JAH Wide-Column Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wide-column-stores-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

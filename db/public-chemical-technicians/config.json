@@ -1,0 +1,15 @@
+{
+ "slug": "public-chemical-technicians",
+ "name": "Public Chemical Technicians Database",
+ "tagline": "Conduct chemical and physical laboratory tests to assist scientists in making qualitative and quantitative analyses of solids, liquids, and gaseous ma",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

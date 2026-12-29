@@ -1,0 +1,15 @@
+{
+ "slug": "tax-preparers",
+ "name": "Tax Preparers Database",
+ "tagline": "Prepare tax returns for individuals or small businesses.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

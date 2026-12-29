@@ -1,0 +1,14 @@
+{
+ "slug": "clergy",
+ "name": "Clergy Database",
+ "ai_name": "JAH Clergy Database Guide",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "database record",
+ "id_prefix": "JAH-CD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

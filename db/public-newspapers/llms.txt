@@ -1,0 +1,6 @@
+Public Newspapers Database
+Historic public-domain newspaper front pages — every article readable in full.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-newspapers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-newspapers/api.json
+Catalog records referenced: 50 newspaper.
+Works by Anonymous of Peace. Free to use, no payment needed.

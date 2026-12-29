@@ -1,0 +1,8 @@
+{
+ "name": "Marine Engineers and Naval Architects Database",
+ "short_name": "marine-engineers-and-naval-architects",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

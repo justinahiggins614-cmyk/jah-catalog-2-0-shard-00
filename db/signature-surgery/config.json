@@ -1,0 +1,15 @@
+{
+ "slug": "signature-surgery",
+ "name": "Signature Surgery Database",
+ "tagline": "Manon's Signature version \u2014 original surgical techniques, projections, and improvements on current practice.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

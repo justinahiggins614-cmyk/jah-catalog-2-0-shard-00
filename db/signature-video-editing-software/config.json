@@ -1,0 +1,15 @@
+{
+ "slug": "signature-video-editing-software",
+ "name": "Signature Video Editing Software Database",
+ "tagline": "Original Signature video editing concepts \u2014 Prime Cut Engine, Mosaic Render Farm, Junction Cut, and 57 more. New editors from the Signature lab.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

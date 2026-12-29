@@ -1,0 +1,6 @@
+The Advanced Electronics Diagnostics Database
+JTAG, bus analyzers, OBD-II, power quality, and component testers.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advanced-electronics-diagnostics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advanced-electronics-diagnostics/api.json
+Catalog records referenced: 24 electronics diagnostic record.
+Works by Anonymous of Peace. Free to use, no payment needed.

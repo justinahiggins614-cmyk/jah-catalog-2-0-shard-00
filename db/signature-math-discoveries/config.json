@@ -1,0 +1,15 @@
+{
+ "slug": "signature-math-discoveries",
+ "name": "Signature Math Discoveries Database",
+ "tagline": "Discoveries expressed through Signature mathematics \u2014 formal equations, theorems, and proofs for how discovery works. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

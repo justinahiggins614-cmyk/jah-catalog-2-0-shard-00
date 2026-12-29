@@ -1,0 +1,6 @@
+Farm Labor Contractors Database
+Recruit and hire seasonal or temporary agricultural laborers. May transport, house, and provide meals for workers.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/farm-labor-contractors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/farm-labor-contractors/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

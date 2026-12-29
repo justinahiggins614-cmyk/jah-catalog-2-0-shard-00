@@ -1,0 +1,6 @@
+Contracts Database
+Public contracts archive: agreements, legal forms, and deal structures explained.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/contracts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/contracts/api.json
+Catalog records referenced: 295 contracts record.
+Works by Anonymous of Peace. Free to use, no payment needed.

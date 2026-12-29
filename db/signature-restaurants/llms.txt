@@ -1,0 +1,6 @@
+Signature Restaurants Database
+Original Signature restaurant concepts — geometric cuisine, boundless buffets, quantum cantinas, and 54 more. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/api.json
+Catalog records referenced: 85 restaurant concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

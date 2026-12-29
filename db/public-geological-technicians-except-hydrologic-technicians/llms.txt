@@ -1,0 +1,6 @@
+Public Geological Technicians, Except Hydrologic Technicians Database
+Assist scientists or engineers in the use of electronic, sonic, or nuclear measuring instruments in laboratory, exploration, and production activities
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geological-technicians-except-hydrologic-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geological-technicians-except-hydrologic-technicians/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

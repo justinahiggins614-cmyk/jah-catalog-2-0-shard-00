@@ -1,0 +1,15 @@
+{
+ "slug": "calculators",
+ "name": "Calculators Database",
+ "tagline": "Public calculator culture archive: famous models, restoration, programming, competitions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

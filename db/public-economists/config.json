@@ -1,0 +1,15 @@
+{
+ "slug": "public-economists",
+ "name": "Public Economists Database",
+ "tagline": "Conduct research, prepare reports, or formulate plans to address economic problems related to the production and distribution of goods and services or",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

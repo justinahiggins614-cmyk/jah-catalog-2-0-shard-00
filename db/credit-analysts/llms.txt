@@ -1,0 +1,6 @@
+Credit Analysts Database
+Analyze credit data and financial statements of individuals or firms to determine the degree of risk involved in extending credit or lending money. Pr
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/credit-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/credit-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

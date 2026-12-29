@@ -1,0 +1,15 @@
+{
+ "slug": "distributed-sql-newsql-signature",
+ "name": "The Distributed SQL Signature Database",
+ "tagline": "CockroachDB, YugabyteDB, TiDB, Spanner, SingleStore, NuoDB, VoltDB, Datomic, Vitess, HarperDB \u2014 SQL at planetary scale.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

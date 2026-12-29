@@ -1,0 +1,6 @@
+Construction Materials Database
+Public construction materials archive: structure, envelope, and finishes.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-materials/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-materials/api.json
+Catalog records referenced: 294 construction material record.
+Works by Anonymous of Peace. Free to use, no payment needed.

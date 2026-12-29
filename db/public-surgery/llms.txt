@@ -1,0 +1,6 @@
+Public Surgery Database
+Public info on all types of surgery — full explanations and complete step-by-step procedure data for every operation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/api.json
+Catalog records referenced: 24 surgery.
+Works by Anonymous of Peace. Free to use, no payment needed.

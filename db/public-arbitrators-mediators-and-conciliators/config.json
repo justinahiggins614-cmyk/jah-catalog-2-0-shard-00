@@ -1,0 +1,15 @@
+{
+ "slug": "public-arbitrators-mediators-and-conciliators",
+ "name": "Public Arbitrators, Mediators, and Conciliators Database",
+ "tagline": "Facilitate negotiation and conflict resolution through dialogue. Resolve conflicts outside of the court system by mutual consent of parties involved.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

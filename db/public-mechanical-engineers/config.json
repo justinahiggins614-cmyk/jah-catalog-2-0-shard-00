@@ -1,0 +1,15 @@
+{
+ "slug": "public-mechanical-engineers",
+ "name": "Public Mechanical Engineers Database",
+ "tagline": "Perform engineering duties in planning and designing tools, engines, machines, and other mechanically functioning equipment. Oversee installation, ope",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-web-and-digital-interface-designers",
+ "name": "Public Web and Digital Interface Designers Database",
+ "tagline": "Design digital user interfaces or websites. Develop and test layouts, interfaces, functionality, and navigation menus to ensure compatibility and usab",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

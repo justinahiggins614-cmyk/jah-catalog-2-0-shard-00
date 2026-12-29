@@ -1,0 +1,15 @@
+{
+ "slug": "public-information-security-analysts",
+ "name": "Public Information Security Analysts Database",
+ "tagline": "Plan, implement, upgrade, or monitor security measures for the protection of computer networks and information. Assess system vulnerabilities for secu",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

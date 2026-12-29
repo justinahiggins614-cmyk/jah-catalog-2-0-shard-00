@@ -1,0 +1,6 @@
+Psychologists, All Other Database
+All psychologists not listed separately.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychologists-all-other/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychologists-all-other/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

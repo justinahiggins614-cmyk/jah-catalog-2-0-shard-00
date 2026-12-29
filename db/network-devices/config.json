@@ -1,0 +1,15 @@
+{
+ "slug": "network-devices",
+ "name": "The Network Devices Database",
+ "tagline": "Bridges, gateways, routers, proxies, load balancers, and middleboxes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

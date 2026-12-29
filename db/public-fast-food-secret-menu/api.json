@@ -1,0 +1,14 @@
+{
+ "slug": "public-fast-food-secret-menu",
+ "name": "Public Fast Food Secret Menu Database",
+ "ai_name": "JAH Secret Menu Guide",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "secret menu item",
+ "id_prefix": "JAH-FFS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

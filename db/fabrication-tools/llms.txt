@@ -1,0 +1,6 @@
+The Fabrication Tools Database
+CAD, CAM, toolpaths, metrology, and digital manufacturing tooling.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fabrication-tools/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fabrication-tools/api.json
+Catalog records referenced: 57 fabrication tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

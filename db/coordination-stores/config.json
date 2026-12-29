@@ -1,0 +1,15 @@
+{
+ "slug": "coordination-stores",
+ "name": "The Coordination Store Database",
+ "tagline": "etcd, ZooKeeper, Consul, Dragonboat, braft, SOFAJRaft, NuRaft, LogCabin, Chubby, Helix \u2014 agreement, kept safe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

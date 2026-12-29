@@ -1,0 +1,15 @@
+{
+ "slug": "signature-restaurants",
+ "name": "Signature Restaurants Database",
+ "tagline": "Original Signature restaurant concepts \u2014 geometric cuisine, boundless buffets, quantum cantinas, and 54 more. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

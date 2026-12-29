@@ -1,0 +1,14 @@
+{
+ "slug": "scientific-instruments-public",
+ "name": "Scientific Instruments Database",
+ "ai_name": "JAH Scientific Instruments Archivist",
+ "record_count_catalog_referenced": 13,
+ "record_kind": "museum collection record",
+ "id_prefix": "JAH-SCI-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

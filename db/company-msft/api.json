@@ -1,0 +1,14 @@
+{
+ "slug": "company-msft",
+ "name": "Public Microsoft Corporation Database",
+ "ai_name": "JAH Microsoft Archivist",
+ "record_count_catalog_referenced": 22,
+ "record_kind": "company record",
+ "id_prefix": "JAH-CMSF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-msft/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-msft/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-msft/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-msft/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-msft/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

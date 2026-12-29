@@ -1,0 +1,14 @@
+{
+ "slug": "public-3d-models",
+ "name": "Public 3D Models Database",
+ "ai_name": "JAH Public 3D Model Curator",
+ "record_count_catalog_referenced": 104,
+ "record_kind": "public 3D model",
+ "id_prefix": "JAH-P3D-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "outdoor-checklists",
+ "name": "The Outdoor Checklists Database",
+ "ai_name": "JAH Outdoor Checklist Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "scenario checklist record",
+ "id_prefix": "JAH-ODCL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

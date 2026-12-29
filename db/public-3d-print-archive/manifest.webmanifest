@@ -1,0 +1,8 @@
+{
+ "name": "Public 3D Print Archive Database",
+ "short_name": "public-3d-print-archive",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

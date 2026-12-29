@@ -1,0 +1,6 @@
+Energy Systems Database
+Public energy systems archive: generation, grid, and storage.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/api.json
+Catalog records referenced: 275 energy system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

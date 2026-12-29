@@ -1,0 +1,6 @@
+Forecast Database
+Public forecast archive: predictions and outlooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/api.json
+Catalog records referenced: 300 forecast record.
+Works by Anonymous of Peace. Free to use, no payment needed.

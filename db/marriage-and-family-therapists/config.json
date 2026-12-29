@@ -1,0 +1,15 @@
+{
+ "slug": "marriage-and-family-therapists",
+ "name": "Marriage and Family Therapists Database",
+ "tagline": "Diagnose and treat mental and emotional disorders, whether cognitive, affective, or behavioral, within the context of marriage and family systems. App",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

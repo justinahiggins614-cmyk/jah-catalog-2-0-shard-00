@@ -1,0 +1,6 @@
+The Abstract Machines Database
+Models of computation: Turing machines, automata, lambda calculus, Petri nets.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/abstract-machines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/abstract-machines/api.json
+Catalog records referenced: 58 computational model record.
+Works by Anonymous of Peace. Free to use, no payment needed.

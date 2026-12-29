@@ -1,0 +1,15 @@
+{
+ "slug": "data-engineering",
+ "name": "The Data Engineering Database",
+ "tagline": "Importers, cleaners, validators, search engines, and data platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

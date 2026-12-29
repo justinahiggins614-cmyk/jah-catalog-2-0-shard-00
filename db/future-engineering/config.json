@@ -1,0 +1,15 @@
+{
+ "slug": "future-engineering",
+ "name": "Future Engineering Database",
+ "tagline": "Signature visions of tomorrow's engineering \u2014 feats and tech.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

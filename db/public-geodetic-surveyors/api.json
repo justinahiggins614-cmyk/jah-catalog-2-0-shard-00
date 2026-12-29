@@ -1,0 +1,14 @@
+{
+ "slug": "public-geodetic-surveyors",
+ "name": "Public Geodetic Surveyors Database",
+ "ai_name": "JAH Public Geodetic Surveyors Guide",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geodetic-surveyors/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geodetic-surveyors/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geodetic-surveyors/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geodetic-surveyors/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geodetic-surveyors/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

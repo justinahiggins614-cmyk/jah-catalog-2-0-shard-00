@@ -1,0 +1,15 @@
+{
+ "slug": "public-biomass-power-plant-managers",
+ "name": "Public Biomass Power Plant Managers Database",
+ "tagline": "Manage operations at biomass power generation facilities. Direct work activities at plant, including supervision of operations and maintenance staff.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

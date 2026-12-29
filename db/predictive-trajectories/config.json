@@ -1,0 +1,15 @@
+{
+ "slug": "predictive-trajectories",
+ "name": "Predictive Trajectories Database",
+ "tagline": "Predicted robot paths and motion forecasts \u2014 waypoints, velocity profiles, horizons, and uncertainty for ground, aerial, arm, marine, humanoid, and space robots. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

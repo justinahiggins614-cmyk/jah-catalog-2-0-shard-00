@@ -1,0 +1,15 @@
+{
+ "slug": "software-components",
+ "name": "The Software Components Database",
+ "tagline": "Extensions, plugins, libraries, drivers, and scripts \u2014 the reusable parts software is built from.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

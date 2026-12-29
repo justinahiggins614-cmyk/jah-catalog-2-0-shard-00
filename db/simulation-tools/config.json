@@ -1,0 +1,15 @@
+{
+ "slug": "simulation-tools",
+ "name": "The Simulation Tools Database",
+ "tagline": "Emulators, simulators, sandboxes, hypervisors, and virtual machines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

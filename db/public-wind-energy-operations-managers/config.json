@@ -1,0 +1,15 @@
+{
+ "slug": "public-wind-energy-operations-managers",
+ "name": "Public Wind Energy Operations Managers Database",
+ "tagline": "Manage wind field operations, including personnel, maintenance activities, financial activities, and planning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

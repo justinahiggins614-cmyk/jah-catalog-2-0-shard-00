@@ -1,0 +1,15 @@
+{
+ "slug": "public-statisticians",
+ "name": "Public Statisticians Database",
+ "tagline": "Develop or apply mathematical or statistical theory and methods to collect, organize, interpret, and summarize numerical data to provide usable inform",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

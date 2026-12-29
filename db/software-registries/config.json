@@ -1,0 +1,15 @@
+{
+ "slug": "software-registries",
+ "name": "The Software Registries Database",
+ "tagline": "Package registries, artifact repositories, vaults, and catalogs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

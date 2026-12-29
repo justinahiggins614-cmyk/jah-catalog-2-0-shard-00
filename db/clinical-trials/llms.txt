@@ -1,0 +1,6 @@
+Clinical Trials Database
+Public clinical trials archive: phases, design, ethics, statistics, and regulation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/api.json
+Catalog records referenced: 294 clinical trials record.
+Works by Anonymous of Peace. Free to use, no payment needed.

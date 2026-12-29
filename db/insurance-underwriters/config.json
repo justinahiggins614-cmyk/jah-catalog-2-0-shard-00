@@ -1,0 +1,15 @@
+{
+ "slug": "insurance-underwriters",
+ "name": "Insurance Underwriters Database",
+ "tagline": "Review individual applications for insurance to evaluate degree of risk involved and determine acceptance of applications.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

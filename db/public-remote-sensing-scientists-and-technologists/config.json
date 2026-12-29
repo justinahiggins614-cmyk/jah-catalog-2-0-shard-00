@@ -1,0 +1,15 @@
+{
+ "slug": "public-remote-sensing-scientists-and-technologists",
+ "name": "Public Remote Sensing Scientists and Technologists Database",
+ "tagline": "Apply remote sensing principles and methods to analyze data and solve problems in areas such as natural resource management, urban planning, or homela",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

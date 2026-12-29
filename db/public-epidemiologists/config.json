@@ -1,0 +1,15 @@
+{
+ "slug": "public-epidemiologists",
+ "name": "Public Epidemiologists Database",
+ "tagline": "Investigate and describe the determinants and distribution of disease, disability, or health outcomes. May develop the means for prevention and contro",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

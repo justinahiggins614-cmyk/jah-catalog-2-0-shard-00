@@ -1,0 +1,6 @@
+Cost Function Database
+Optimal-control cost functions — quadratic, time-optimal, energy, obstacle and safety, terminal, and multi-objective costs with math, tuning guidance, and code. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cost-functions/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cost-functions/api.json
+Catalog records referenced: 60 cost function record.
+Works by Anonymous of Peace. Free to use, no payment needed.

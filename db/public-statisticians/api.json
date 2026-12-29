@@ -1,0 +1,14 @@
+{
+ "slug": "public-statisticians",
+ "name": "Public Statisticians Database",
+ "ai_name": "JAH Public Statisticians Data Guide",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PSD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

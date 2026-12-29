@@ -1,0 +1,15 @@
+{
+ "slug": "public-photonics-engineers",
+ "name": "Public Photonics Engineers Database",
+ "tagline": "Design technologies specializing in light information or light energy, such as laser or fiber optics technology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

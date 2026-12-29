@@ -1,0 +1,6 @@
+The Embedded Storage Engine Signature Database
+RocksDB, LevelDB, LMDB, Pebble, WiredTiger, BadgerDB, FASTER, Sophia, ForestDB, Berkeley DB — the machinery under the databases.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-storage-engines-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-storage-engines-signature/api.json
+Catalog records referenced: 26 storage engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

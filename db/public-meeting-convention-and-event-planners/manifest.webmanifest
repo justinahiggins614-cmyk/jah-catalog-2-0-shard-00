@@ -1,0 +1,8 @@
+{
+ "name": "Public Meeting, Convention, and Event Planners Database",
+ "short_name": "public-meeting-convention-and-event-plan",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

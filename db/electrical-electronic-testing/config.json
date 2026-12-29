@@ -1,0 +1,15 @@
+{
+ "slug": "electrical-electronic-testing",
+ "name": "The Electrical and Electronic Testing Database",
+ "tagline": "Multimeters, USB testers, logic analyzers, scopes, and supplies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

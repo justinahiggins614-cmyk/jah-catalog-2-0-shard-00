@@ -1,0 +1,8 @@
+{
+ "name": "Public Environmental Restoration Planners Database",
+ "short_name": "public-environmental-restoration-planner",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

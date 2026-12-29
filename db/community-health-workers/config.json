@@ -1,0 +1,15 @@
+{
+ "slug": "community-health-workers",
+ "name": "Community Health Workers Database",
+ "tagline": "Promote health within a community by assisting individuals to adopt healthy behaviors. Serve as an advocate for the health needs of individuals by ass",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

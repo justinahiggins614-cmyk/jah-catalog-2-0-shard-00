@@ -1,0 +1,8 @@
+{
+ "name": "The Health and Medical Checklists Database (Signature)",
+ "short_name": "health-medical-checklists-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

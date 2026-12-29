@@ -1,0 +1,8 @@
+{
+ "name": "Fire-Prevention and Protection Engineers Database",
+ "short_name": "fire-prevention-and-protection-engineers",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Family Checklists Database
+Babies, school, pets, elder care, and family emergency plans — the household's shared runbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/family-checklists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/family-checklists/api.json
+Catalog records referenced: 10 scenario checklist record.
+Works by Anonymous of Peace. Free to use, no payment needed.

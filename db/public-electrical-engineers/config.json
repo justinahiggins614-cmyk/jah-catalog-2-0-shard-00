@@ -1,0 +1,15 @@
+{
+ "slug": "public-electrical-engineers",
+ "name": "Public Electrical Engineers Database",
+ "tagline": "Research, design, develop, test, or supervise the manufacturing and installation of electrical equipment, components, or systems for commercial, indus",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

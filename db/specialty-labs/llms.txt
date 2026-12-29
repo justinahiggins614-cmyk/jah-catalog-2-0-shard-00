@@ -1,0 +1,6 @@
+The Specialty Labs Database
+Specialized laboratories: fab labs, wet/dry labs, optics, forensics, and field sites.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/api.json
+Catalog records referenced: 55 specialty lab record.
+Works by Anonymous of Peace. Free to use, no payment needed.

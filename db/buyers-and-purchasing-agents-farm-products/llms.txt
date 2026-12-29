@@ -1,0 +1,6 @@
+Buyers and Purchasing Agents, Farm Products Database
+Purchase farm products either for further processing or resale. Includes tree farm contractors, grain brokers and market operators, grain buyers, and 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/buyers-and-purchasing-agents-farm-products/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/buyers-and-purchasing-agents-farm-products/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

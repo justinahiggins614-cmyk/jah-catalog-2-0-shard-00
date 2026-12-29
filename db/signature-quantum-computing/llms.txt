@@ -1,0 +1,6 @@
+Signature Quantum Computing Database
+Signature quantum computing concepts — the COMBO-Quanta Computer patent and quantum architectures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-quantum-computing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-quantum-computing/api.json
+Catalog records referenced: 19 concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

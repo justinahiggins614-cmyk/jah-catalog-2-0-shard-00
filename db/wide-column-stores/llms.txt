@@ -1,0 +1,6 @@
+The Wide-Column Database
+Cassandra, HBase, ScyllaDB, Bigtable, Azure Tables, Keyspaces, Accumulo, Astra, Phoenix, Hypertable — sparse tables at scale.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wide-column-stores/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wide-column-stores/api.json
+Catalog records referenced: 14 wide-column engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

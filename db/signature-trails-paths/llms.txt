@@ -1,0 +1,6 @@
+Signature Trails and Paths Database
+Original Signature trail systems, path designs, and map theories — wayfinding grammars, trail mathematics, and navigation concepts. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-trails-paths/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-trails-paths/api.json
+Catalog records referenced: 60 trail concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

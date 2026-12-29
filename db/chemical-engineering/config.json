@@ -1,0 +1,15 @@
+{
+ "slug": "chemical-engineering",
+ "name": "Chemical Engineering Database",
+ "tagline": "Public chemical engineering archive: unit operations, reactors, safety, process industries.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

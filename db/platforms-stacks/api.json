@@ -1,0 +1,14 @@
+{
+ "slug": "platforms-stacks",
+ "name": "The Platforms and Stacks Database",
+ "ai_name": "JAH Platform Archivist",
+ "record_count_catalog_referenced": 57,
+ "record_kind": "platform record",
+ "id_prefix": "JAH-PLT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/platforms-stacks/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/platforms-stacks/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/platforms-stacks/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/platforms-stacks/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/platforms-stacks/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

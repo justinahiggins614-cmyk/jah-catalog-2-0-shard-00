@@ -1,0 +1,6 @@
+Biochemists and Biophysicists Database
+Study the chemical composition or physical principles of living cells and organisms, their electrical and mechanical energy, and related phenomena. Ma
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biochemists-and-biophysicists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biochemists-and-biophysicists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

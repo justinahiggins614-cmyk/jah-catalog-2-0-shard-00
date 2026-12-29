@@ -1,0 +1,15 @@
+{
+ "slug": "robot-positions",
+ "name": "Robot Position Database",
+ "tagline": "Compiled robot positions \u2014 fused pose records integrating trajectory predictions, dynamics models, cost functions, optimal plans, and MPC states into one authoritative pose. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

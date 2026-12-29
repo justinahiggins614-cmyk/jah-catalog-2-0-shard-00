@@ -1,0 +1,15 @@
+{
+ "slug": "environment-solver-detection",
+ "name": "Environment Solver Detection Database",
+ "tagline": "Public environment solver detection archive: monitoring, sensing, and remediation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

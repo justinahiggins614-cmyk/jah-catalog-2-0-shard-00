@@ -1,0 +1,15 @@
+{
+ "slug": "public-healthcare-social-workers",
+ "name": "Public Healthcare Social Workers Database",
+ "tagline": "Provide individuals, families, and groups with the psychosocial support needed to cope with chronic, acute, or terminal illnesses. Services include ad",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

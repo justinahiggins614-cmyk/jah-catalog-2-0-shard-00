@@ -1,0 +1,6 @@
+Public Oral Histories Database
+The public library of oral histories: public-domain speeches, testimonies, and interviews — complete transcripts with audio.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oral-histories-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oral-histories-public/api.json
+Catalog records referenced: 61 public oral history.
+Works by Anonymous of Peace. Free to use, no payment needed.

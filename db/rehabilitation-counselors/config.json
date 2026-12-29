@@ -1,0 +1,15 @@
+{
+ "slug": "rehabilitation-counselors",
+ "name": "Rehabilitation Counselors Database",
+ "tagline": "Counsel individuals to maximize the independence and employability of persons coping with personal, social, and vocational difficulties that result fr",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

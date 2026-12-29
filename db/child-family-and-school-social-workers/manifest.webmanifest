@@ -1,0 +1,8 @@
+{
+ "name": "Child, Family, and School Social Workers Database",
+ "short_name": "child-family-and-school-social-workers",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

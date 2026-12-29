@@ -1,0 +1,15 @@
+{
+ "slug": "yearbooks-signature",
+ "name": "Signature Yearbooks Database",
+ "tagline": "Signature original yearbook works: original school songs, club guides, essays, and archetype profiles \u2014 clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

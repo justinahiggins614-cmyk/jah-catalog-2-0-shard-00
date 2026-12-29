@@ -1,0 +1,6 @@
+Fraud Examiners, Investigators and Analysts Database
+Obtain evidence, take statements, produce reports, and testify to findings regarding resolution of fraud allegations. May coordinate fraud detection a
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraud-examiners-investigators-and-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraud-examiners-investigators-and-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "cyber-defense",
+ "name": "Cyber Defense Database",
+ "tagline": "Public cyber defense archive: tools, operations, and practices that stop attacks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

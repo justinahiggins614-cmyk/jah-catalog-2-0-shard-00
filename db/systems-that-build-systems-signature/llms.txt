@@ -1,0 +1,6 @@
+The Systems-That-Build-Systems Signature Database
+Factories and pipelines that generate applications, databases, and docs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-that-build-systems-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-that-build-systems-signature/api.json
+Catalog records referenced: 209 meta-system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

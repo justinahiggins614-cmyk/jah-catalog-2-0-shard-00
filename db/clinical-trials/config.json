@@ -1,0 +1,15 @@
+{
+ "slug": "clinical-trials",
+ "name": "Clinical Trials Database",
+ "tagline": "Public clinical trials archive: phases, design, ethics, statistics, and regulation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

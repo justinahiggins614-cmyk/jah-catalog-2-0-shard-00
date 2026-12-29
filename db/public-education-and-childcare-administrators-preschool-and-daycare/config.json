@@ -1,0 +1,15 @@
+{
+ "slug": "public-education-and-childcare-administrators-preschool-and-daycare",
+ "name": "Public Education and Childcare Administrators, Preschool and Daycare Database",
+ "tagline": "Plan, direct, or coordinate academic or nonacademic activities of preschools or childcare centers and programs, including before- and after-school car",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

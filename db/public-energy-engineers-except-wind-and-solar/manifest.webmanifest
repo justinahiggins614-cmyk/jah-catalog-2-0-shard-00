@@ -1,0 +1,8 @@
+{
+ "name": "Public Energy Engineers, Except Wind and Solar Database",
+ "short_name": "public-energy-engineers-except-wind-and-",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-surgery",
+ "name": "Public Surgery Database",
+ "tagline": "Public info on all types of surgery \u2014 full explanations and complete step-by-step procedure data for every operation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

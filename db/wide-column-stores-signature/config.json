@@ -1,0 +1,15 @@
+{
+ "slug": "wide-column-stores-signature",
+ "name": "The Wide-Column Signature Database",
+ "tagline": "Cassandra, HBase, ScyllaDB, Bigtable, Azure Tables, Keyspaces, Accumulo, Astra, Phoenix, Hypertable \u2014 sparse tables at scale.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

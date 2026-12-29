@@ -1,0 +1,15 @@
+{
+ "slug": "chip-builder",
+ "name": "Chip Builder Database",
+ "tagline": "Public chip-design archive: transistors to tapeout, HDL to fab.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

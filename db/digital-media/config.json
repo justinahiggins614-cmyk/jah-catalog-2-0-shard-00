@@ -1,0 +1,15 @@
+{
+ "slug": "digital-media",
+ "name": "Digital Media Database",
+ "tagline": "Public digital media archive: create, stream, preserve.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

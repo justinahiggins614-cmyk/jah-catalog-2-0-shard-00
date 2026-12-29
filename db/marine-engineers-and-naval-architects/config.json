@@ -1,0 +1,15 @@
+{
+ "slug": "marine-engineers-and-naval-architects",
+ "name": "Marine Engineers and Naval Architects Database",
+ "tagline": "Design, develop, and evaluate the operation of marine vessels, ship machinery, and related equipment, such as power supply and propulsion systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

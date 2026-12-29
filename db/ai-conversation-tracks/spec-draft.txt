@@ -1,0 +1,3 @@
+Spec draft — AI Conversation Tracks Database
+Draft only, not filed. Slug ai-conversation-tracks; 300 catalog conversation track records (referenced). AI JAH Conversation Track Curator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

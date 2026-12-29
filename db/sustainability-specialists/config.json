@@ -1,0 +1,15 @@
+{
+ "slug": "sustainability-specialists",
+ "name": "Sustainability Specialists Database",
+ "tagline": "Address organizational sustainability issues, such as waste stream management, green building practices, and green procurement plans.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

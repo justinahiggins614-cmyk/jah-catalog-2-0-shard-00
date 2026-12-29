@@ -1,0 +1,14 @@
+{
+ "slug": "time-series",
+ "name": "The Time-Series Database",
+ "ai_name": "JAH Time-Series Archivist",
+ "record_count_catalog_referenced": 17,
+ "record_kind": "time-series engine record",
+ "id_prefix": "JAH-TSER-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

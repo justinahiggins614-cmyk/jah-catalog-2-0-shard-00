@@ -1,0 +1,6 @@
+Public Automotive Engineers Database
+Develop new or improved designs for vehicle structural members, engines, transmissions, or other vehicle systems, using computer-assisted design techn
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-automotive-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-automotive-engineers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

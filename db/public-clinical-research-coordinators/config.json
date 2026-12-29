@@ -1,0 +1,15 @@
+{
+ "slug": "public-clinical-research-coordinators",
+ "name": "Public Clinical Research Coordinators Database",
+ "tagline": "Plan, direct, or coordinate clinical research projects. Direct the activities of workers engaged in clinical research projects to ensure compliance wi",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

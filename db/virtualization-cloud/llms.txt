@@ -1,0 +1,6 @@
+The Virtualization and Cloud Database
+VMs, containers, clusters, GPU compute, and distributed systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virtualization-cloud/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virtualization-cloud/api.json
+Catalog records referenced: 88 virtualization record.
+Works by Anonymous of Peace. Free to use, no payment needed.

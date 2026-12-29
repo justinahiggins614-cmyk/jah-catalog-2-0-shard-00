@@ -1,0 +1,15 @@
+{
+ "slug": "travel-checklists",
+ "name": "The Travel Checklists Database",
+ "tagline": "Packing, documents, flights, road trips, cruises, and pet travel \u2014 leave nothing behind.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

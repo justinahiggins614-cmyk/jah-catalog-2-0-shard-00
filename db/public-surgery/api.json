@@ -1,0 +1,14 @@
+{
+ "slug": "public-surgery",
+ "name": "Public Surgery Database",
+ "ai_name": "JAH Surgery Archivist",
+ "record_count_catalog_referenced": 24,
+ "record_kind": "surgery",
+ "id_prefix": "JAH-SURG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-surgery/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "embedded-storage-engines",
+ "name": "The Embedded Storage Engine Database",
+ "tagline": "RocksDB, LevelDB, LMDB, Pebble, WiredTiger, BadgerDB, FASTER, Sophia, ForestDB, Berkeley DB \u2014 the machinery under the databases.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

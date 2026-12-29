@@ -1,0 +1,6 @@
+Astronomy Database
+Public astronomy knowledge archive: solar system, stars, galaxies, cosmology.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/api.json
+Catalog records referenced: 150 astronomy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

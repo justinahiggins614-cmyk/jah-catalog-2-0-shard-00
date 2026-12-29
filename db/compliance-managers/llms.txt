@@ -1,0 +1,6 @@
+Compliance Managers Database
+Plan, direct, or coordinate activities of an organization to ensure compliance with ethical or regulatory standards.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

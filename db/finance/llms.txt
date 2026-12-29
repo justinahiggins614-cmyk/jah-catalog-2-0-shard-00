@@ -1,0 +1,6 @@
+Finance Database
+Public finance archive: money, investing, and markets.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance/api.json
+Catalog records referenced: 179 finance record.
+Works by Anonymous of Peace. Free to use, no payment needed.

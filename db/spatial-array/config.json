@@ -1,0 +1,15 @@
+{
+ "slug": "spatial-array",
+ "name": "The Spatial and Array Database",
+ "tagline": "TileDB, PostGIS, Rasdaman, SciDB, Sedona, GeoMesa, MobilityDB, DuckDB Spatial, Zarr, GeoWave \u2014 maps and matrices, stored right.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

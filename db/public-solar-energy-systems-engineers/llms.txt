@@ -1,0 +1,6 @@
+Public Solar Energy Systems Engineers Database
+Perform site-specific engineering analysis or evaluation of energy efficiency and solar projects involving residential, commercial, or industrial cust
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-solar-energy-systems-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-solar-energy-systems-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

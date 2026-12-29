@@ -1,0 +1,6 @@
+Public Educational, Guidance, and Career Counselors and Advisors Database
+Advise and assist students and provide educational and vocational guidance services.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-educational-guidance-and-career-counselors-and-advisors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-educational-guidance-and-career-counselors-and-advisors/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

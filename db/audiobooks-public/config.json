@@ -1,0 +1,15 @@
+{
+ "slug": "audiobooks-public",
+ "name": "Public Audiobooks Database",
+ "tagline": "Real public-domain audiobooks \u2014 full volunteer audio plus the complete texts they read.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

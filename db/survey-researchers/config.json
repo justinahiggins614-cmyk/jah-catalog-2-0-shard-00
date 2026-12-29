@@ -1,0 +1,15 @@
+{
+ "slug": "survey-researchers",
+ "name": "Survey Researchers Database",
+ "tagline": "Plan, develop, or conduct surveys. May analyze and interpret the meaning of survey data, determine survey objectives, or suggest or test question word",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

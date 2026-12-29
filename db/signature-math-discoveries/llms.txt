@@ -1,0 +1,6 @@
+Signature Math Discoveries Database
+Discoveries expressed through Signature mathematics — formal equations, theorems, and proofs for how discovery works. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-math-discoveries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-math-discoveries/api.json
+Catalog records referenced: 61 math discovery.
+Works by Anonymous of Peace. Free to use, no payment needed.

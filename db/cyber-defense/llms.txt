@@ -1,0 +1,6 @@
+Cyber Defense Database
+Public cyber defense archive: tools, operations, and practices that stop attacks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-defense/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-defense/api.json
+Catalog records referenced: 174 cyber defense record.
+Works by Anonymous of Peace. Free to use, no payment needed.

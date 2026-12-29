@@ -1,0 +1,15 @@
+{
+ "slug": "signature-medicine-mixing",
+ "name": "Signature Medicine Mixing Database",
+ "tagline": "Signature projections of medicine mixing \u2014 exotic environments and novel combinations with projected bodily impact.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

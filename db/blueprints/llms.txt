@@ -1,0 +1,6 @@
+Blueprints Database
+Public blueprint knowledge archive: technical drawing reading, drafting standards, CAD, BIM, and construction documents.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/blueprints/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/blueprints/api.json
+Catalog records referenced: 300 blueprint record.
+Works by Anonymous of Peace. Free to use, no payment needed.

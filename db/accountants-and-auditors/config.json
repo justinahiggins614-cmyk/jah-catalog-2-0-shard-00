@@ -1,0 +1,15 @@
+{
+ "slug": "accountants-and-auditors",
+ "name": "Accountants and Auditors Database",
+ "tagline": "Examine, analyze, and interpret accounting records to prepare financial statements, give advice, or audit and evaluate statements prepared by others. ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

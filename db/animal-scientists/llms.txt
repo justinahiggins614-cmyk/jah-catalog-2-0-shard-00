@@ -1,0 +1,6 @@
+Animal Scientists Database
+Conduct research in the genetics, nutrition, reproduction, growth, and development of domestic farm animals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animal-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animal-scientists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

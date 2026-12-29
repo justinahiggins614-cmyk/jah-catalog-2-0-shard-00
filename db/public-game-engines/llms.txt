@@ -1,0 +1,6 @@
+Public Game Engines Database
+Real game engines — Unity, Unreal Engine, Godot, CryEngine, GameMaker, Source 2, and 54 more. Features, pricing, platforms, history.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-game-engines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-game-engines/api.json
+Catalog records referenced: 60 game engine.
+Works by Anonymous of Peace. Free to use, no payment needed.

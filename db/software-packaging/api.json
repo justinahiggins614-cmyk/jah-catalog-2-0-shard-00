@@ -1,0 +1,14 @@
+{
+ "slug": "software-packaging",
+ "name": "The Software Packaging Database",
+ "ai_name": "JAH Packaging Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "packaging format record",
+ "id_prefix": "JAH-PKG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Public Statisticians Database
+Develop or apply mathematical or statistical theory and methods to collect, organize, interpret, and summarize numerical data to provide usable inform
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-statisticians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

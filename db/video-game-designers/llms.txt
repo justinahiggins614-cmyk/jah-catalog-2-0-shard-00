@@ -1,0 +1,6 @@
+Video Game Designers Database
+Design core features of video games. Specify innovative game and role-play mechanics, story lines, and character biographies. Create and maintain desi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/video-game-designers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/video-game-designers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

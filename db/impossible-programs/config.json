@@ -1,0 +1,15 @@
+{
+ "slug": "impossible-programs",
+ "name": "Impossible Programs Database",
+ "tagline": "Complete programs normal AI can't write but the Signature AI can \u2014 full working source, explanation, and executed self-tests. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

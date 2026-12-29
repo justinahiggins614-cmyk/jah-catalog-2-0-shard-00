@@ -1,0 +1,6 @@
+Geothermal Production Managers Database
+Manage operations at geothermal power generation facilities. Maintain and monitor geothermal plant equipment for efficient and safe plant operations.
+4 catalog database record records (referenced, not copied here).
+AI: JAH Geothermal Production Man Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geothermal-production-managers/
+Works by Anonymous of Peace. Free to use, no payment needed.

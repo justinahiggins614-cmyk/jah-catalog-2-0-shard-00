@@ -1,0 +1,15 @@
+{
+ "slug": "public-historical-archive",
+ "name": "Public Historical Archive Database",
+ "tagline": "Real historical records and documents from past history \u2014 public domain and legally clear, every record complete with full text, context, and citations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

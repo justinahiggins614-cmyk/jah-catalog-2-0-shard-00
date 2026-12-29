@@ -1,0 +1,6 @@
+Child, Family, and School Social Workers Database
+Provide social services and assistance to improve the social and psychological functioning of children and their families and to maximize the family w
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/child-family-and-school-social-workers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/child-family-and-school-social-workers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

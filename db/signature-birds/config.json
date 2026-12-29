@@ -1,0 +1,15 @@
+{
+ "slug": "signature-birds",
+ "name": "Signature Birds Database",
+ "tagline": "30 original Signature bird concepts \u2014 theoretical species as boundless ornithology studies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

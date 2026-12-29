@@ -1,0 +1,15 @@
+{
+ "slug": "title-examiners-abstractors-and-searchers",
+ "name": "Title Examiners, Abstractors, and Searchers Database",
+ "tagline": "Search real estate records, examine titles, or summarize pertinent legal or insurance documents or details for a variety of purposes. May compile list",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

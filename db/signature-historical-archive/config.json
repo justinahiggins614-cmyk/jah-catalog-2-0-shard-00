@@ -1,0 +1,15 @@
+{
+ "slug": "signature-historical-archive",
+ "name": "Signature Historical Archive Database",
+ "tagline": "Manon's original Signature historical records \u2014 the system's own history: laws, engineering, chronicles, and projections, each complete.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

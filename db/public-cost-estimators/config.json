@@ -1,0 +1,15 @@
+{
+ "slug": "public-cost-estimators",
+ "name": "Public Cost Estimators Database",
+ "tagline": "Prepare cost estimates for product manufacturing, construction projects, or services to aid management in bidding on or determining price of product o",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

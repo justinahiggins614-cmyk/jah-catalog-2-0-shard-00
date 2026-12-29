@@ -1,0 +1,15 @@
+{
+ "slug": "public-cnc-cutting-archive",
+ "name": "Public CNC Cutting Archive Database",
+ "tagline": "CNC routing, milling, laser, and plasma knowledge \u2014 real feeds, speeds, machines, and step-by-step projects with a working calculator.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

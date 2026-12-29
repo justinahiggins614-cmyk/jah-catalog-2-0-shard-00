@@ -1,0 +1,15 @@
+{
+ "slug": "company-nvda",
+ "name": "Public NVIDIA Corporation Database",
+ "tagline": "Products, company info, and patents for NVIDIA Corporation \u2014 full public archive.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

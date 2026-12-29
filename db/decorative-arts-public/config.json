@@ -1,0 +1,15 @@
+{
+ "slug": "decorative-arts-public",
+ "name": "Decorative Arts Database",
+ "tagline": "Public knowledge archive for decorative arts in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "astronomy",
+ "name": "Astronomy Database",
+ "ai_name": "JAH Astronomy Archivist",
+ "record_count_catalog_referenced": 150,
+ "record_kind": "astronomy record",
+ "id_prefix": "JAH-ASTRO",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

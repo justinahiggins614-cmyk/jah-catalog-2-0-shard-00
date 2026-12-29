@@ -1,0 +1,6 @@
+Internal Demo Rankings Database
+Internal quality rankings for every simulation, program, and demo. Hidden from the public grid.
+1,724 catalog demo ranking records (referenced, not copied here).
+AI: JAH Rank Auditor
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/
+Works by Anonymous of Peace. Free to use, no payment needed.

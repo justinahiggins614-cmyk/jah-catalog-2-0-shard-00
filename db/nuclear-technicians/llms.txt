@@ -1,0 +1,6 @@
+Nuclear Technicians Database
+Assist nuclear physicists, nuclear engineers, or other scientists in laboratory, power generation, or electricity production activities. May operate, 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

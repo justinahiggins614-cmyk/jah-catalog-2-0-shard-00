@@ -1,0 +1,15 @@
+{
+ "slug": "public-microsystems-engineers",
+ "name": "Public Microsystems Engineers Database",
+ "tagline": "Research, design, develop, or test microelectromechanical systems (MEMS) devices.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

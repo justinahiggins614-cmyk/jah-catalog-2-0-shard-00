@@ -1,0 +1,15 @@
+{
+ "slug": "childrens-literature-signature",
+ "name": "Signature Children's Literature Database",
+ "tagline": "Signature original children's stories: 60 complete original bedtime tales, adventures, animal tales, and rhymes \u2014 with illustrations and audio.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

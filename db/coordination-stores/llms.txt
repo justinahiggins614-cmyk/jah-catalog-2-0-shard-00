@@ -1,0 +1,6 @@
+The Coordination Store Database
+etcd, ZooKeeper, Consul, Dragonboat, braft, SOFAJRaft, NuRaft, LogCabin, Chubby, Helix — agreement, kept safe.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/coordination-stores/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/coordination-stores/api.json
+Catalog records referenced: 16 coordination engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Forensic Science Technicians Database
+Collect, identify, classify, and analyze physical evidence related to criminal investigations. Perform tests on weapons or substances, such as fiber, 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forensic-science-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forensic-science-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

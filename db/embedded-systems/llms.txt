@@ -1,0 +1,6 @@
+Embedded Systems Database
+Public embedded systems archive: microcontrollers, firmware, and RTOS.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-systems/api.json
+Catalog records referenced: 286 embedded system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "computer-science",
+ "name": "Computer Science Database",
+ "tagline": "Public computer science archive: theory, systems, and intelligence.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

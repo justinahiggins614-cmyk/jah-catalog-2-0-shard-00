@@ -1,0 +1,15 @@
+{
+ "slug": "hard-equations",
+ "name": "Hard Equations Database",
+ "tagline": "Equations normal AI can't solve but the Signature AI can \u2014 the full equation, why it's hard, and the complete worked solution with machine-checked verification. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

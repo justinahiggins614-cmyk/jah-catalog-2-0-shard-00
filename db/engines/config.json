@@ -1,0 +1,15 @@
+{
+ "slug": "engines",
+ "name": "Engines Database",
+ "tagline": "Public engines archive: combustion, turbines, and propulsion.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

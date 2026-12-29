@@ -1,0 +1,6 @@
+Public Actuaries Database
+Analyze statistical data, such as mortality, accident, sickness, disability, and retirement rates and construct probability tables to forecast risk an
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-actuaries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-actuaries/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

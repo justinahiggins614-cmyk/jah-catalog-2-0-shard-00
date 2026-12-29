@@ -1,0 +1,15 @@
+{
+ "slug": "biology",
+ "name": "Biology Database",
+ "tagline": "Public biology knowledge archive: cells, genetics, evolution, biodiversity.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

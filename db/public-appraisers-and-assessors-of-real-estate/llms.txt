@@ -1,0 +1,6 @@
+Public Appraisers and Assessors of Real Estate Database
+Appraise real estate, exclusively, and estimate its fair value. May assess taxes in accordance with prescribed schedules.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-appraisers-and-assessors-of-real-estate/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-appraisers-and-assessors-of-real-estate/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

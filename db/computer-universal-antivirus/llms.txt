@@ -1,0 +1,6 @@
+Computer Universal Antivirus Database
+Public universal antivirus archive: threats, detection, and defense.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-universal-antivirus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-universal-antivirus/api.json
+Catalog records referenced: 258 antivirus record.
+Works by Anonymous of Peace. Free to use, no payment needed.

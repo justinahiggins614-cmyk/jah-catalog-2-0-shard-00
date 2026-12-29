@@ -1,0 +1,6 @@
+The Tech and Data Checklists Database
+Backups, setups, migrations, security audits, and recovery — the technologist's runbooks.
+10 catalog scenario checklist record records (referenced, not copied here).
+AI: JAH Tech Data Checklist Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tech-data-checklists/
+Works by Anonymous of Peace. Free to use, no payment needed.

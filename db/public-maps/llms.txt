@@ -1,0 +1,6 @@
+Public Maps Database
+Every verified public-domain map — Natural Earth vector data, historic map portals and relief rasters, all free to download and view.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-maps/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-maps/api.json
+Catalog records referenced: 55 public map.
+Works by Anonymous of Peace. Free to use, no payment needed.

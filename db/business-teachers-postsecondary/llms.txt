@@ -1,0 +1,6 @@
+Business Teachers, Postsecondary Database
+Teach courses in business administration and management, such as accounting, finance, human resources, labor and industrial relations, marketing, and 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-teachers-postsecondary/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-teachers-postsecondary/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-textures",
+ "name": "Public Textures Database",
+ "tagline": "Every verified public and freely-licensed texture \u2014 seamless tiles, PBR surfaces, paper, fabric and planetary maps, all free to download.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

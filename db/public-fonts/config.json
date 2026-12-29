@@ -1,0 +1,15 @@
+{
+ "slug": "public-fonts",
+ "name": "Public Fonts Database",
+ "tagline": "Every verified open font \u2014 50 open-licensed families spanning sans, serif, monospace, display and handwriting, previewable live and free to download.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

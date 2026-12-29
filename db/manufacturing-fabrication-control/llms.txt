@@ -1,0 +1,6 @@
+The Manufacturing and Fabrication Control Database
+3D printers, CNC, lasers, reflow, motors, and test fixtures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-fabrication-control/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-fabrication-control/api.json
+Catalog records referenced: 21 fabrication control record.
+Works by Anonymous of Peace. Free to use, no payment needed.

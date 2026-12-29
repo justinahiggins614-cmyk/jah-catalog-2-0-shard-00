@@ -1,0 +1,15 @@
+{
+ "slug": "home-life-checklists-signature",
+ "name": "The Home and Life Checklists Database (Signature)",
+ "tagline": "Moving house, inspections, maintenance, cleaning, and buying or renting \u2014 the household runbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "browser-emerging",
+ "name": "The Browser and Emerging Database",
+ "tagline": "PouchDB-class sync, Filebase, Dexie, ElectricSQL, Turso, chDB, DuckDB-WASM, TinyBase, Automerge, PGlite \u2014 the new frontier.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

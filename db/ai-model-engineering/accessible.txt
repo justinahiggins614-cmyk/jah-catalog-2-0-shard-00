@@ -1,0 +1,6 @@
+The AI Model Engineering Database
+Local runtimes, quantization, RAG, agents, and model evaluation.
+70 catalog AI engineering record records (referenced, not copied here).
+AI: JAH AI Engineering Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-model-engineering/
+Works by Anonymous of Peace. Free to use, no payment needed.

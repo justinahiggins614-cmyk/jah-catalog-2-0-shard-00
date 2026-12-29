@@ -1,0 +1,15 @@
+{
+ "slug": "railway-museum-public",
+ "name": "Railway Museum Collections Database",
+ "tagline": "Public knowledge archive for railway museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

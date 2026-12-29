@@ -1,0 +1,15 @@
+{
+ "slug": "historical-costumes-public",
+ "name": "Historical Costumes Database",
+ "tagline": "Public knowledge archive for historical costumes in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

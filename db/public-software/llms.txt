@@ -1,0 +1,6 @@
+Public Software Database
+Every verified public-domain and open-source software release — system tools, servers, databases, office suites, media apps and games, all free to download.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software/api.json
+Catalog records referenced: 55 public software.
+Works by Anonymous of Peace. Free to use, no payment needed.

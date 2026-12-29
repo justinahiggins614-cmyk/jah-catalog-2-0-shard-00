@@ -1,0 +1,15 @@
+{
+ "slug": "cost-functions",
+ "name": "Cost Function Database",
+ "tagline": "Optimal-control cost functions \u2014 quadratic, time-optimal, energy, obstacle and safety, terminal, and multi-objective costs with math, tuning guidance, and code. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

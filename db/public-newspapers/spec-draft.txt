@@ -1,0 +1,3 @@
+Spec draft — Public Newspapers Database
+Draft only, not filed. Slug public-newspapers; 50 catalog newspaper records (referenced). AI JAH News Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

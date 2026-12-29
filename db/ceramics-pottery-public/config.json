@@ -1,0 +1,15 @@
+{
+ "slug": "ceramics-pottery-public",
+ "name": "Ceramics & Pottery Database",
+ "tagline": "Public knowledge archive for ceramics and pottery in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

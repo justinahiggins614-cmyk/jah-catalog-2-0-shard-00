@@ -1,0 +1,15 @@
+{
+ "slug": "curriculums",
+ "name": "Curriculums Database",
+ "tagline": "Public curriculums archive: K-12, higher ed, trades, and training programs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

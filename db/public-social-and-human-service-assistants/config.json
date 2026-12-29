@@ -1,0 +1,15 @@
+{
+ "slug": "public-social-and-human-service-assistants",
+ "name": "Public Social and Human Service Assistants Database",
+ "tagline": "Assist other social and human service providers in providing client services in a wide variety of fields, such as psychology, rehabilitation, or socia",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Outdoor Checklists Database
+Camping, hiking, fishing, boating, and gardening — pack right, stay safe.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outdoor-checklists/api.json
+Catalog records referenced: 10 scenario checklist record.
+Works by Anonymous of Peace. Free to use, no payment needed.

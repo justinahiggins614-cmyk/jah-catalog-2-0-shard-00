@@ -1,0 +1,15 @@
+{
+ "slug": "security-access-physical-diagnostics",
+ "name": "The Security, Access, and Physical Diagnostics Database",
+ "tagline": "Cable testers, taps, token readers, forensic stations, and destruction verification.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

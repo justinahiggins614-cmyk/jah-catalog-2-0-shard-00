@@ -1,0 +1,15 @@
+{
+ "slug": "signature-chapters",
+ "name": "Signature Chapters Database",
+ "tagline": "The 150-chapter Signature manuscript \u2014 identity, math, physics, AI, and inventions, each chapter complete.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

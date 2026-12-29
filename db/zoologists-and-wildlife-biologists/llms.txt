@@ -1,0 +1,6 @@
+Zoologists and Wildlife Biologists Database
+Study the origins, behavior, diseases, genetics, and life processes of animals and wildlife. May specialize in wildlife research and management. May c
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zoologists-and-wildlife-biologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zoologists-and-wildlife-biologists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

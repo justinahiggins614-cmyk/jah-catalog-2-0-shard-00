@@ -1,0 +1,6 @@
+Public Materials Scientists Database
+Research and study the structures and chemical properties of various natural and synthetic or composite materials, including metals, alloys, rubber, c
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-materials-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-materials-scientists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

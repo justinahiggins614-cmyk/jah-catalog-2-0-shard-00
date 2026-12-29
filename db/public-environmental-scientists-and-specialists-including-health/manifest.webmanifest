@@ -1,0 +1,8 @@
+{
+ "name": "Public Environmental Scientists and Specialists, Including Health Database",
+ "short_name": "public-environmental-scientists-and-spec",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

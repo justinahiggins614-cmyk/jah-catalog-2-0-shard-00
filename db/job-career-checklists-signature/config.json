@@ -1,0 +1,15 @@
+{
+ "slug": "job-career-checklists-signature",
+ "name": "The Job and Career Checklists Database (Signature)",
+ "tagline": "Job search, resumes, interviews, onboarding, and retirement \u2014 career moves, ordered.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-fast-food",
+ "name": "Signature Fast Food Database",
+ "tagline": "Original Signature fast food concepts \u2014 new chains and items with full ingredients and cooking methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

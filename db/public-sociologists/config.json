@@ -1,0 +1,15 @@
+{
+ "slug": "public-sociologists",
+ "name": "Public Sociologists Database",
+ "tagline": "Study human society and social behavior by examining the groups and social institutions that people form, as well as various social, religious, politi",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "public-bioinformatics-technicians",
+ "name": "Public Bioinformatics Technicians Database",
+ "ai_name": "JAH Public Bioinformatics Tec Guide",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PBT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

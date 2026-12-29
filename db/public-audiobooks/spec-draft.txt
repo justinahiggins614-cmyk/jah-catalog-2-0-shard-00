@@ -1,0 +1,3 @@
+Spec draft — Public Audiobooks Database
+Draft only, not filed. Slug public-audiobooks; 60 catalog audiobook records (referenced). AI JAH Audiobook Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

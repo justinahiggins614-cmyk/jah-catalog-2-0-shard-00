@@ -1,0 +1,8 @@
+{
+ "name": "The Database Engines Database",
+ "short_name": "database-engines",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "audiobooks-public",
+ "name": "Public Audiobooks Database",
+ "ai_name": "JAH Audiobook Librarian",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "audiobook",
+ "id_prefix": "JAH-AUD-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

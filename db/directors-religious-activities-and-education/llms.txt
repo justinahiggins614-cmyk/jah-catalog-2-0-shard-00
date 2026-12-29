@@ -1,0 +1,6 @@
+Directors, Religious Activities and Education Database
+Coordinate or design programs and conduct outreach to promote the religious education or activities of a denominational group. May provide counseling,
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/directors-religious-activities-and-education/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/directors-religious-activities-and-education/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Software Components Database
+Extensions, plugins, libraries, drivers, and scripts — the reusable parts software is built from.
+60 catalog software component record records (referenced, not copied here).
+AI: JAH Component Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-components/
+Works by Anonymous of Peace. Free to use, no payment needed.

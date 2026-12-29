@@ -1,0 +1,15 @@
+{
+ "slug": "phone-wireless-network-signature",
+ "name": "The Smartphone Wireless and Network Engineering Signature Database",
+ "tagline": "Radio and network instruments: coverage mapping, roaming analysis, security auditing, and defensive network diagnostics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

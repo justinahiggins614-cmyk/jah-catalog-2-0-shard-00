@@ -1,0 +1,15 @@
+{
+ "slug": "park-naturalists",
+ "name": "Park Naturalists Database",
+ "tagline": "Plan, develop, and conduct programs to inform public of historical, natural, and scientific features of national, state, or local park.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

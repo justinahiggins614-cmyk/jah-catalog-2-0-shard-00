@@ -1,0 +1,14 @@
+{
+ "slug": "electronics",
+ "name": "Electronics Database",
+ "ai_name": "JAH Electronics Archivist",
+ "record_count_catalog_referenced": 223,
+ "record_kind": "electronics record",
+ "id_prefix": "JAH-ELECTRONICS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

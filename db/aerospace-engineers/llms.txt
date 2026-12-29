@@ -1,0 +1,6 @@
+Aerospace Engineers Database
+Perform engineering duties in designing, constructing, and testing aircraft, missiles, and spacecraft. May conduct basic and applied research to evalu
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

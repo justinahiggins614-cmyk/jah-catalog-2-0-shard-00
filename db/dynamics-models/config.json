@@ -1,0 +1,15 @@
+{
+ "slug": "dynamics-models",
+ "name": "Dynamics Models Database",
+ "tagline": "Equations of motion for robot systems \u2014 rigid-body dynamics, state-space models, Lagrangian formulations, linearizations, parameter sets, and contact dynamics. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

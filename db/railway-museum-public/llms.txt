@@ -1,0 +1,6 @@
+Railway Museum Collections Database
+Public knowledge archive for railway museum collections worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/railway-museum-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/railway-museum-public/api.json
+Catalog records referenced: 12 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public Software Quality Assurance Analysts and Testers Database
+Develop and execute software tests to identify software problems and their causes. Test system modifications to prepare for implementation. Document s
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software-quality-assurance-analysts-and-testers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software-quality-assurance-analysts-and-testers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

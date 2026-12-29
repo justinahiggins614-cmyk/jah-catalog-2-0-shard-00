@@ -1,0 +1,15 @@
+{
+ "slug": "public-goat-milk-soap",
+ "name": "Public Goat Milk Soap Formulas Database",
+ "tagline": "Real goat milk soap formulas of every type \u2014 cold process, hot process, melt-and-pour, liquid, rebatch, whipped, salt bars, and specialty bars. Full measured recipes with step-by-step methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

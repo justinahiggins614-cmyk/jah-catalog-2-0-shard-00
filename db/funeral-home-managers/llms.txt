@@ -1,0 +1,6 @@
+Funeral Home Managers Database
+Plan, direct, or coordinate the services or resources of funeral homes. Includes activities such as determining prices for services or merchandise and
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/funeral-home-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/funeral-home-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

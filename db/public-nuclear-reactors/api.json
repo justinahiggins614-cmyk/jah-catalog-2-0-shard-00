@@ -1,0 +1,14 @@
+{
+ "slug": "public-nuclear-reactors",
+ "name": "Public Nuclear Reactors Database",
+ "ai_name": "JAH Reactor Archivist",
+ "record_count_catalog_referenced": 65,
+ "record_kind": "reactor type",
+ "id_prefix": "JAH-NRE-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signature Restaurants Database — generator</title><link rel="stylesheet" href="../../shared/style.css"></head><body><main>
+<h1>Signature Restaurants Database — Generator + Calculator</h1><p>Independent generator, linked to this database home and its AI. Output generated on this page, labeled generated; not catalog records.</p>
+<label>Seed <input id="seed" value="wave6"></label> <label>Count <input id="n" type="number" value="10" min="1" max="100"></label> <button id="go">Generate</button><pre id="out"></pre>
+<p>Calculator: catalog records 85; generated examples are not added to that count.</p><p><a href="./">Database home</a> · <a href="accessible.html">Accessible</a></p>
+<script>document.getElementById('go').onclick=()=>{let h=0;const s=document.getElementById('seed').value+'signature-restaurants';for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;const n=Math.min(100,Math.max(1,+document.getElementById('n').value||10));let o=[];for(let i=0;i<n;i++){h=(h*1103515245+12345)>>>0;o.push({id:'JAH-SREST-GEN-'+(i+1),value:h%100000,label:'generated on this page, labeled generated'})}document.getElementById('out').textContent=JSON.stringify(o,null,1)};</script>
+</main></body></html>

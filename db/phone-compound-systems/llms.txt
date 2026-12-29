@@ -1,0 +1,6 @@
+The Smartphone Compound Systems Database
+Compound instruments: digital twins, engineering labs, maintenance stations, and multi-phone sensor networks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-compound-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-compound-systems/api.json
+Catalog records referenced: 15 compound system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

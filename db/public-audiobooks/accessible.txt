@@ -1,0 +1,6 @@
+Public Audiobooks Database
+Public-domain audiobooks (LibriVox and friends) — real playable recordings, plus Signature sample audiobooks carrying the complete text.
+60 catalog audiobook records (referenced, not copied here).
+AI: JAH Audiobook Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-audiobooks/
+Works by Anonymous of Peace. Free to use, no payment needed.

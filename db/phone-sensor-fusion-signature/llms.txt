@@ -1,0 +1,6 @@
+The Smartphone Sensor Fusion Instruments Signature Database
+Multi-sensor instruments: fusion engines, oscilloscopes, calibration, anomaly detection, and measurement dashboards.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion-signature/api.json
+Catalog records referenced: 15 sensor fusion instrument record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "scientific-computing",
+ "name": "The Scientific Computing Database",
+ "tagline": "Math engines, solvers, simulations, and reproducibility tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

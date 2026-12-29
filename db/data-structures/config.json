@@ -1,0 +1,15 @@
+{
+ "slug": "data-structures",
+ "name": "The Data Structures Database",
+ "tagline": "Serializers, B-trees, LSM trees, bloom filters, and persistent structures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

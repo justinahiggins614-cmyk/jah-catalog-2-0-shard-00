@@ -1,0 +1,15 @@
+{
+ "slug": "business-checklists",
+ "name": "The Business Checklists Database",
+ "tagline": "Formation, hiring, launches, bookkeeping, and taxes \u2014 the business operator's runbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

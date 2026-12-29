@@ -1,0 +1,15 @@
+{
+ "slug": "surveying-and-mapping-technicians",
+ "name": "Surveying and Mapping Technicians Database",
+ "tagline": "Perform surveying and mapping duties, usually under the direction of an engineer, surveyor, cartographer, or photogrammetrist, to obtain data used for",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

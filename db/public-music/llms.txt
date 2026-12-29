@@ -1,0 +1,6 @@
+Public Music Database
+All public music in one archive — classical masterpieces, folk songs, spirituals, early blues and jazz, ready to listen.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-music/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-music/api.json
+Catalog records referenced: 300 music record.
+Works by Anonymous of Peace. Free to use, no payment needed.

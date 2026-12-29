@@ -1,0 +1,15 @@
+{
+ "slug": "streaming-event-sourcing-signature",
+ "name": "The Streaming and Event Sourcing Signature Database",
+ "tagline": "Kafka, EventStoreDB, Pulsar, Redpanda, NATS JetStream, ksqlDB, Axon, Flink, Pravega, WarpStream \u2014 the log is the database.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

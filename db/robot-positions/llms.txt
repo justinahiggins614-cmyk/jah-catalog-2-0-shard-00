@@ -1,0 +1,6 @@
+Robot Position Database
+Compiled robot positions — fused pose records integrating trajectory predictions, dynamics models, cost functions, optimal plans, and MPC states into one authoritative pose. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robot-positions/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robot-positions/api.json
+Catalog records referenced: 60 compiled robot position record.
+Works by Anonymous of Peace. Free to use, no payment needed.

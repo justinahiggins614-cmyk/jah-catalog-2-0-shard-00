@@ -1,0 +1,14 @@
+{
+ "slug": "defense-systems",
+ "name": "Defense Systems Database",
+ "ai_name": "JAH Defense Systems Archivist",
+ "record_count_catalog_referenced": 288,
+ "record_kind": "defense system record",
+ "id_prefix": "JAH-DEFENSE",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defense-systems/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defense-systems/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defense-systems/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defense-systems/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defense-systems/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Project Management Specialists Database
+Analyze and coordinate the schedule, timeline, procurement, staffing, and budget of a product or service on a per project basis. Lead and guide the wo
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-management-specialists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-management-specialists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

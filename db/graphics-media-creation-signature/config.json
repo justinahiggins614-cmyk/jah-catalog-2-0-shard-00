@@ -1,0 +1,15 @@
+{
+ "slug": "graphics-media-creation-signature",
+ "name": "The Graphics and Media Creation Signature Database",
+ "tagline": "Image, video, 3D, CAD, and audio production tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

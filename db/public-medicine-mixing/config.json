@@ -1,0 +1,15 @@
+{
+ "slug": "public-medicine-mixing",
+ "name": "Public Medicine Mixing Database",
+ "tagline": "How medicines are mixed \u2014 ingredients, ratios, methods, results, and bodily impact. Educational compounding reference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

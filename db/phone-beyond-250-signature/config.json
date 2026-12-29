@@ -1,0 +1,15 @@
+{
+ "slug": "phone-beyond-250-signature",
+ "name": "The Beyond-250 Compound Applications Signature Database",
+ "tagline": "The beyond-250 compound applications: visual repair guides, orchestration engines, live digital twins, and knowledge stations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "spec-families",
+ "name": "Spec Families Database",
+ "ai_name": "JAH Spec Family Architect",
+ "record_count_catalog_referenced": 48,
+ "record_kind": "spec family",
+ "id_prefix": "JAH-SFAM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

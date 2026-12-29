@@ -1,0 +1,6 @@
+The Graph Database
+Neo4j, Neptune, TigerGraph, ArangoDB, Dgraph, JanusGraph, Memgraph, Kuzu, FalkorDB, HugeGraph — relationships as first-class data.
+14 catalog graph engine record records (referenced, not copied here).
+AI: JAH Graph Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graph-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

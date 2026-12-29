@@ -1,0 +1,6 @@
+Data Scientists Database
+Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming 
+4 catalog database record records (referenced, not copied here).
+AI: JAH Data Scientists Database Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-scientists/
+Works by Anonymous of Peace. Free to use, no payment needed.

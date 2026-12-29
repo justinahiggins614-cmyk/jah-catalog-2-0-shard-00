@@ -1,0 +1,15 @@
+{
+ "slug": "business-tools",
+ "name": "Business Tools Database",
+ "tagline": "Public business software archive: productivity, CRM, accounting, marketing, e-commerce, operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

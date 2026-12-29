@@ -1,0 +1,15 @@
+{
+ "slug": "public-books",
+ "name": "Public Books Database",
+ "tagline": "Complete public-domain books, stories, poems, speeches and documents \u2014 every work in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

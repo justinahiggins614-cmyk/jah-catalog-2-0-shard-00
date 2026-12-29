@@ -1,0 +1,15 @@
+{
+ "slug": "signature-company-apple",
+ "name": "Signature Apple Inc. Database",
+ "tagline": "Manon's Signature version of Apple Inc. \u2014 reimagined products, concepts, and projections.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

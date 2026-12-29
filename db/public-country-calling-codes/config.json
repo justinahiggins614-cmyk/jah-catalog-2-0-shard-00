@@ -1,0 +1,15 @@
+{
+ "slug": "public-country-calling-codes",
+ "name": "Country Calling Code Database",
+ "tagline": "Every international country calling code \u2014 code, country, region, trunk prefix, and dialing notes. Full records, fact-checked. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

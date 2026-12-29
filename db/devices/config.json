@@ -1,0 +1,15 @@
+{
+ "slug": "devices",
+ "name": "Devices Database",
+ "tagline": "Public devices archive: gadgets, smart home, how-tos.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

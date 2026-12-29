@@ -1,0 +1,8 @@
+{
+ "name": "Public Agents and Business Managers of Artists, Performers, and Athletes Database",
+ "short_name": "public-agents-and-business-managers-of-a",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

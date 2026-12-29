@@ -1,0 +1,8 @@
+{
+ "name": "The Hardware Interfaces and Laboratory Database",
+ "short_name": "hardware-interfaces-lab",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-quantum-computing",
+ "name": "Signature Quantum Computing Database",
+ "tagline": "Signature quantum computing concepts \u2014 the COMBO-Quanta Computer patent and quantum architectures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

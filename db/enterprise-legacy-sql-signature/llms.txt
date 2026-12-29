@@ -1,0 +1,6 @@
+The Enterprise Legacy SQL Signature Database
+Oracle, SQL Server, Db2, Teradata, Informix, SAP HANA, SAP ASE, Vertica, Greenplum, Firebird — the systems that run the world.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql-signature/api.json
+Catalog records referenced: 28 enterprise engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

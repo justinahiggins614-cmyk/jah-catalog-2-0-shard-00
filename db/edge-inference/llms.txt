@@ -1,0 +1,6 @@
+The Edge Inference Database
+Local AI: on-device runners, RAG, KV cache, constrained decoding, and agents.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/api.json
+Catalog records referenced: 61 edge inference record.
+Works by Anonymous of Peace. Free to use, no payment needed.

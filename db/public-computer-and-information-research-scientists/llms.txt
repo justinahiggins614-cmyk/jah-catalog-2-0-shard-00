@@ -1,0 +1,6 @@
+Public Computer and Information Research Scientists Database
+Conduct research into fundamental computer and information science as theorists, designers, or inventors. Develop solutions to problems in the field o
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-computer-and-information-research-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-computer-and-information-research-scientists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

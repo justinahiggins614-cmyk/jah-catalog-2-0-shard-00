@@ -1,0 +1,6 @@
+Public Local History Database
+The public library of local history: real city foundings, historic sites, landmarks, documents, and photographs — worldwide.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-public/api.json
+Catalog records referenced: 60 public local history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

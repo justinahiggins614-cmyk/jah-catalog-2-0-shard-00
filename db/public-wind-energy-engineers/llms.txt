@@ -1,0 +1,6 @@
+Public Wind Energy Engineers Database
+Design underground or overhead wind farm collector systems and prepare and develop site specifications.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wind-energy-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wind-energy-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

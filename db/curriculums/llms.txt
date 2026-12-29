@@ -1,0 +1,6 @@
+Curriculums Database
+Public curriculums archive: K-12, higher ed, trades, and training programs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curriculums/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curriculums/api.json
+Catalog records referenced: 295 curriculums record.
+Works by Anonymous of Peace. Free to use, no payment needed.

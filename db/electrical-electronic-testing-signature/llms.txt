@@ -1,0 +1,6 @@
+The Electrical and Electronic Testing Signature Database
+Multimeters, USB testers, logic analyzers, scopes, and supplies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-electronic-testing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-electronic-testing-signature/api.json
+Catalog records referenced: 25 electronic test record.
+Works by Anonymous of Peace. Free to use, no payment needed.

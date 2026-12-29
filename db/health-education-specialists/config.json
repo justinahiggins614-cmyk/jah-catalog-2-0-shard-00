@@ -1,0 +1,15 @@
+{
+ "slug": "health-education-specialists",
+ "name": "Health Education Specialists Database",
+ "tagline": "Provide and manage health education programs that help individuals, families, and their communities maximize and maintain healthy lifestyles. Use data",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "energy-systems",
+ "name": "Energy Systems Database",
+ "ai_name": "JAH Energy Systems Archivist",
+ "record_count_catalog_referenced": 275,
+ "record_kind": "energy system record",
+ "id_prefix": "JAH-ENERSYS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-systems/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

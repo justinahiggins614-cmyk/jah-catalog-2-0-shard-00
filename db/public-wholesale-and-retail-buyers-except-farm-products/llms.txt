@@ -1,0 +1,6 @@
+Public Wholesale and Retail Buyers, Except Farm Products Database
+Buy merchandise or commodities, other than farm products, for resale to consumers at the wholesale or retail level, including both durable and nondura
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wholesale-and-retail-buyers-except-farm-products/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wholesale-and-retail-buyers-except-farm-products/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

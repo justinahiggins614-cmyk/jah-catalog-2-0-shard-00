@@ -1,0 +1,6 @@
+Signature Numbering Plan Database
+The original Signature numbering plan — Signature region codes, service codes, exchange codes, toll & info codes, and offsite relay codes. Original Signature creations in the Signature system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-numbering-plan/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-numbering-plan/api.json
+Catalog records referenced: 60 Signature numbering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

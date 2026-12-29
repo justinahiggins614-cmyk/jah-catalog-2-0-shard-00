@@ -1,0 +1,15 @@
+{
+ "slug": "travel-checklists-signature",
+ "name": "The Travel Checklists Database (Signature)",
+ "tagline": "Packing, documents, flights, road trips, cruises, and pet travel \u2014 leave nothing behind.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

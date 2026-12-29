@@ -1,0 +1,15 @@
+{
+ "slug": "public-molecular-and-cellular-biologists",
+ "name": "Public Molecular and Cellular Biologists Database",
+ "tagline": "Research and study cellular molecules and organelles to understand cell function and organization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

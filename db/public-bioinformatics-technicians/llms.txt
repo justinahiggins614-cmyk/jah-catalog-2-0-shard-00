@@ -1,0 +1,6 @@
+Public Bioinformatics Technicians Database
+Apply principles and methods of bioinformatics to assist scientists in areas such as pharmaceuticals, medical technology, biotechnology, computational
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-bioinformatics-technicians/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

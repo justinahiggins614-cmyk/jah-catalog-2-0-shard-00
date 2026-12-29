@@ -1,0 +1,6 @@
+The Graphics and Media Creation Signature Database
+Image, video, 3D, CAD, and audio production tools.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graphics-media-creation-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graphics-media-creation-signature/api.json
+Catalog records referenced: 86 media creation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

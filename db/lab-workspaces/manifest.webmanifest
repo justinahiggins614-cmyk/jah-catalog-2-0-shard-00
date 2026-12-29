@@ -1,0 +1,8 @@
+{
+ "name": "The Lab Workspaces Database",
+ "short_name": "lab-workspaces",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "logistics-engineers",
+ "name": "Logistics Engineers Database",
+ "tagline": "Design or analyze operational solutions for projects such as transportation optimization, network modeling, process and methods analysis, cost contain",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

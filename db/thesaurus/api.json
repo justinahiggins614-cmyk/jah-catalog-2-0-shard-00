@@ -1,0 +1,14 @@
+{
+ "slug": "thesaurus",
+ "name": "Thesaurus Database",
+ "ai_name": "JAH Thesaurus Keeper",
+ "record_count_catalog_referenced": 319,
+ "record_kind": "thesaurus entry",
+ "id_prefix": "JAH-THES",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thesaurus/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thesaurus/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thesaurus/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thesaurus/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thesaurus/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

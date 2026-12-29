@@ -1,0 +1,15 @@
+{
+ "slug": "emergency-safety-checklists",
+ "name": "The Emergency and Safety Checklists Database",
+ "tagline": "Fire escape, disaster kits, evacuation, blackout, first aid, and incident response \u2014 ready-to-run checklists.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

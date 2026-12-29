@@ -1,0 +1,14 @@
+{
+ "slug": "public-remote-sensing-technicians",
+ "name": "Public Remote Sensing Technicians Database",
+ "ai_name": "JAH Public Remote Sensing Tec Guide",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PRS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

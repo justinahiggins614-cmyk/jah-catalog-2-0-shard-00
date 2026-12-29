@@ -1,0 +1,6 @@
+Health Education Specialists Database
+Provide and manage health education programs that help individuals, families, and their communities maximize and maintain healthy lifestyles. Use data
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-education-specialists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-education-specialists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

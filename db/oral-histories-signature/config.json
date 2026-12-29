@@ -1,0 +1,15 @@
+{
+ "slug": "oral-histories-signature",
+ "name": "Signature Oral Histories Database",
+ "tagline": "Signature original oral histories: 60 dramatized speeches, testimonies, and interviews \u2014 clearly-labeled original fiction with audio.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

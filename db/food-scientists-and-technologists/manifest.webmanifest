@@ -1,0 +1,8 @@
+{
+ "name": "Food Scientists and Technologists Database",
+ "short_name": "food-scientists-and-technologists",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

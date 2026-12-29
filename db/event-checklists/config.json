@@ -1,0 +1,15 @@
+{
+ "slug": "event-checklists",
+ "name": "The Event Checklists Database",
+ "tagline": "Weddings, parties, corporate events, and gatherings \u2014 every detail covered.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

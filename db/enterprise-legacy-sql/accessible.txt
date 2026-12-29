@@ -1,0 +1,6 @@
+The Enterprise Legacy SQL Database
+Oracle, SQL Server, Db2, Teradata, Informix, SAP HANA, SAP ASE, Vertica, Greenplum, Firebird — the systems that run the world.
+28 catalog enterprise engine record records (referenced, not copied here).
+AI: JAH Enterprise SQL Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/
+Works by Anonymous of Peace. Free to use, no payment needed.

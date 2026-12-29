@@ -1,0 +1,14 @@
+{
+ "slug": "public-photoshop",
+ "name": "Public Photoshop Database",
+ "ai_name": "JAH Photoshop Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "photoshop record",
+ "id_prefix": "JAH-PHT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

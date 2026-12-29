@@ -1,0 +1,15 @@
+{
+ "slug": "databases",
+ "name": "Databases Database",
+ "tagline": "Public databases archive: engines, design, and operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

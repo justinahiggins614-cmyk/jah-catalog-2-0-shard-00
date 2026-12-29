@@ -1,0 +1,15 @@
+{
+ "slug": "non-destructive-testing-specialists",
+ "name": "Non-Destructive Testing Specialists Database",
+ "tagline": "Test the safety of structures, vehicles, or vessels using x-ray, ultrasound, fiber optic or related equipment.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

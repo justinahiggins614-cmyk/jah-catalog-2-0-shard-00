@@ -1,0 +1,15 @@
+{
+ "slug": "education-administrators-postsecondary",
+ "name": "Education Administrators, Postsecondary Database",
+ "tagline": "Plan, direct, or coordinate student instruction, administration, and services, as well as other research and educational activities, at postsecondary ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

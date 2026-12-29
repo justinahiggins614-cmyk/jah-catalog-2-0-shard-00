@@ -1,0 +1,6 @@
+Predictive Trajectories Database
+Predicted robot paths and motion forecasts — waypoints, velocity profiles, horizons, and uncertainty for ground, aerial, arm, marine, humanoid, and space robots. Full records, Signature originals.
+60 catalog trajectory prediction record records (referenced, not copied here).
+AI: JAH Trajectory Predictor
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/predictive-trajectories/
+Works by Anonymous of Peace. Free to use, no payment needed.

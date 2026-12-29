@@ -1,0 +1,6 @@
+Public Yearbooks Database
+The public library of school history: historic schools, notable alumni, songs, clubs, and architecture — historical and public only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-public/api.json
+Catalog records referenced: 60 public yearbook record.
+Works by Anonymous of Peace. Free to use, no payment needed.

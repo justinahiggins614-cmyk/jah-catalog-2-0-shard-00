@@ -1,0 +1,6 @@
+The Productivity Tools Signature Database
+Text extraction, transcription, automation, and knowledge tools.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/productivity-tools-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/productivity-tools-signature/api.json
+Catalog records referenced: 36 productivity tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "productivity-tools-signature",
+ "name": "The Productivity Tools Signature Database",
+ "tagline": "Text extraction, transcription, automation, and knowledge tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

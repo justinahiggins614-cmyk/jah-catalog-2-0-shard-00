@@ -1,0 +1,14 @@
+{
+ "slug": "emergency-safety-checklists",
+ "name": "The Emergency and Safety Checklists Database",
+ "ai_name": "JAH Emergency Safety Checklist Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "scenario checklist record",
+ "id_prefix": "JAH-ESCL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

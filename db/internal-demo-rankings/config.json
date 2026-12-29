@@ -1,0 +1,15 @@
+{
+ "slug": "internal-demo-rankings",
+ "name": "Internal Demo Rankings Database",
+ "tagline": "Internal quality rankings for every simulation, program, and demo. Hidden from the public grid.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

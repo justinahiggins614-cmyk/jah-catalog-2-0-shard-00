@@ -1,0 +1,15 @@
+{
+ "slug": "water-resource-specialists",
+ "name": "Water Resource Specialists Database",
+ "tagline": "Design or implement programs and strategies related to water resource issues such as supply, quality, and regulatory compliance issues.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

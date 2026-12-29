@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Wireless and Network Engineering Database",
+ "short_name": "phone-wireless-network",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "pcb-design",
+ "name": "The PCB Design Database",
+ "tagline": "Schematic capture, layout, autorouting, DRC, Gerber, and signal integrity.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

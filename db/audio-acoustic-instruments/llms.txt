@@ -1,0 +1,6 @@
+The Audio and Acoustic Instruments Database
+Oscilloscopes, spectrum analyzers, and acoustic measurement stations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/api.json
+Catalog records referenced: 28 acoustic instrument record.
+Works by Anonymous of Peace. Free to use, no payment needed.

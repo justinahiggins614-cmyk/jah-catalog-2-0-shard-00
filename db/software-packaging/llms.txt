@@ -1,0 +1,6 @@
+The Software Packaging Database
+Distribution and packaging formats: installers, containers, registries, and release artifacts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-packaging/api.json
+Catalog records referenced: 61 packaging format record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-hydroelectric-production-managers",
+ "name": "Public Hydroelectric Production Managers Database",
+ "tagline": "Manage operations at hydroelectric power generation facilities. Maintain and monitor hydroelectric plant equipment for efficient and safe plant operat",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

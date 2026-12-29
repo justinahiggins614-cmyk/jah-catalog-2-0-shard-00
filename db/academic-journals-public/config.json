@@ -1,0 +1,15 @@
+{
+ "slug": "academic-journals-public",
+ "name": "Public Academic Journals Database",
+ "tagline": "Landmark papers of science \u2014 complete dossiers on the publications that changed the world, with real citation data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

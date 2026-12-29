@@ -1,0 +1,15 @@
+{
+ "slug": "public-gambling-managers",
+ "name": "Public Gambling Managers Database",
+ "tagline": "Plan, direct, or coordinate gambling operations in a casino. May formulate house rules.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

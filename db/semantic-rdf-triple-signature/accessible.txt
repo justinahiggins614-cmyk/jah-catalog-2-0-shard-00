@@ -1,0 +1,6 @@
+The Semantic RDF and Triple Signature Database
+Stardog, Jena, RDF4J, Virtuoso, GraphDB, Blazegraph, AllegroGraph, Neptune RDF, TerminusDB, Oxigraph — knowledge as triples.
+15 catalog semantic engine record records (referenced, not copied here).
+AI: JAH Semantic Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-rdf-triple-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

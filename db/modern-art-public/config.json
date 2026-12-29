@@ -1,0 +1,15 @@
+{
+ "slug": "modern-art-public",
+ "name": "Modern & Contemporary Art Database",
+ "tagline": "Public knowledge archive for modern and contemporary art in museums worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

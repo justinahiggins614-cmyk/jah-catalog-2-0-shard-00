@@ -1,0 +1,8 @@
+{
+ "name": "Public Universal Genome Database",
+ "short_name": "public-universal-genome",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

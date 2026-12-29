@@ -1,0 +1,15 @@
+{
+ "slug": "data-infrastructure",
+ "name": "The Data Infrastructure Database",
+ "tagline": "Caches, lakes, warehouses, archives, and storage infrastructure.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

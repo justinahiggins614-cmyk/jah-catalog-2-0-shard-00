@@ -1,0 +1,15 @@
+{
+ "slug": "public-clinical-and-counseling-psychologists",
+ "name": "Public Clinical and Counseling Psychologists Database",
+ "tagline": "Assess, diagnose, and treat mental and emotional disorders of individuals through observation, interview, and psychological tests. Help individuals wi",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

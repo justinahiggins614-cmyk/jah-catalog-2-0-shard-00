@@ -1,0 +1,6 @@
+The Relational SQL Database
+PostgreSQL, MySQL, MariaDB, Aurora, PlanetScale, Neon, Citus, AlloyDB and kin — the classic table-and-SQL engines.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relational-sql/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relational-sql/api.json
+Catalog records referenced: 13 relational SQL engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-blogs",
+ "name": "Public Blogs Database",
+ "tagline": "Notable public blogs \u2014 real blog profiles with archived post records you can read, plus complete Signature sample blogs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

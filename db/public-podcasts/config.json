@@ -1,0 +1,15 @@
+{
+ "slug": "public-podcasts",
+ "name": "Public Podcasts Database",
+ "tagline": "Public-domain and Creative-Commons podcasts \u2014 real episodes you can play, plus clearly-labeled Signature sample episodes with full transcripts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

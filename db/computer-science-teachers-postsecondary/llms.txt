@@ -1,0 +1,6 @@
+Computer Science Teachers, Postsecondary Database
+Teach courses in computer science. May specialize in a field of computer science, such as the design and function of computers or operations and resea
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-science-teachers-postsecondary/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-science-teachers-postsecondary/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

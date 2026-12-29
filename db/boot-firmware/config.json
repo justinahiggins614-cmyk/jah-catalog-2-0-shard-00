@@ -1,0 +1,15 @@
+{
+ "slug": "boot-firmware",
+ "name": "The Boot and Firmware Database",
+ "tagline": "UEFI, bootloaders, kernel images, ACPI, and device firmware.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Physical Scientists, All Other Database",
+ "short_name": "physical-scientists-all-other",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

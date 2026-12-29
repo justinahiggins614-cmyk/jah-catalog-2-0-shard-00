@@ -1,0 +1,15 @@
+{
+ "slug": "clinical-neuropsychologists",
+ "name": "Clinical Neuropsychologists Database",
+ "tagline": "Assess and diagnose patients with neurobehavioral problems related to acquired or developmental disorders of the nervous system, such as neurodegenera",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

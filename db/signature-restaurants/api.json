@@ -1,0 +1,14 @@
+{
+ "slug": "signature-restaurants",
+ "name": "Signature Restaurants Database",
+ "ai_name": "JAH Signature Restaurateur",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "restaurant concept",
+ "id_prefix": "JAH-SREST-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-restaurants/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "phone-acoustic-vibration",
+ "name": "The Smartphone Acoustic and Vibration Intelligence Database",
+ "tagline": "Audio instruments: sound classification, machine-fault detection, room acoustics, and multi-phone acoustic surveys.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

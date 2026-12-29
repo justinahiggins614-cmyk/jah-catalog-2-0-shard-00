@@ -1,0 +1,15 @@
+{
+ "slug": "future-hardware",
+ "name": "Future Hardware Database",
+ "tagline": "Signature visions of tomorrow's hardware \u2014 chips to robots.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

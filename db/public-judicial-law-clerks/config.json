@@ -1,0 +1,15 @@
+{
+ "slug": "public-judicial-law-clerks",
+ "name": "Public Judicial Law Clerks Database",
+ "tagline": "Assist judges in court or by conducting research or preparing legal documents.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

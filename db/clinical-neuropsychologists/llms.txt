@@ -1,0 +1,6 @@
+Clinical Neuropsychologists Database
+Assess and diagnose patients with neurobehavioral problems related to acquired or developmental disorders of the nervous system, such as neurodegenera
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-neuropsychologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-neuropsychologists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

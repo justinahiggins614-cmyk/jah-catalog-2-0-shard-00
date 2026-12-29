@@ -1,0 +1,14 @@
+{
+ "slug": "public-fast-food-menus",
+ "name": "Public Fast Food Menus Database",
+ "ai_name": "JAH Fast Food Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "fast food menu item",
+ "id_prefix": "JAH-FFM",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-menus/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-menus/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-menus/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-menus/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-menus/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

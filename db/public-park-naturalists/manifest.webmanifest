@@ -1,0 +1,8 @@
+{
+ "name": "Public Park Naturalists Database",
+ "short_name": "public-park-naturalists",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

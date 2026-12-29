@@ -1,0 +1,15 @@
+{
+ "slug": "public-validation-engineers",
+ "name": "Public Validation Engineers Database",
+ "tagline": "Design or plan protocols for equipment or processes to produce products meeting internal and external purity, safety, and quality requirements.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

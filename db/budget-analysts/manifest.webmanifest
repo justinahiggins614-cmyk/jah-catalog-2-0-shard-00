@@ -1,0 +1,8 @@
+{
+ "name": "Budget Analysts Database",
+ "short_name": "budget-analysts",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

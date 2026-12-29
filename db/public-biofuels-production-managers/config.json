@@ -1,0 +1,15 @@
+{
+ "slug": "public-biofuels-production-managers",
+ "name": "Public Biofuels Production Managers Database",
+ "tagline": "Manage biofuels production and plant operations. Collect and process information on plant production and performance, diagnose problems, and design co",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

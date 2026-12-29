@@ -1,0 +1,6 @@
+The Travel Checklists Database (Signature)
+Packing, documents, flights, road trips, cruises, and pet travel — leave nothing behind.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/travel-checklists-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/travel-checklists-signature/api.json
+Catalog records referenced: 10 scenario checklist record (Signature original).
+Works by Anonymous of Peace. Free to use, no payment needed.

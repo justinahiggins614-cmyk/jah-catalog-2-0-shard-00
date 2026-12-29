@@ -1,0 +1,14 @@
+{
+ "slug": "binary-tools",
+ "name": "The Binary Tools Database",
+ "ai_name": "JAH Binary Archivist",
+ "record_count_catalog_referenced": 55,
+ "record_kind": "binary tool record",
+ "id_prefix": "JAH-BIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-tools/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-tools/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-tools/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-tools/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-tools/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

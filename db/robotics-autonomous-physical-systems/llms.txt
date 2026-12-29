@@ -1,0 +1,6 @@
+The Robotics and Autonomous Physical Systems Database
+Robot consoles, lidar, drones, haptics, and test laboratories.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robotics-autonomous-physical-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robotics-autonomous-physical-systems/api.json
+Catalog records referenced: 32 robotics system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

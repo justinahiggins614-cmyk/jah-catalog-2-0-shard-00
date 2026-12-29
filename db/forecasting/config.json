@@ -1,0 +1,15 @@
+{
+ "slug": "forecasting",
+ "name": "Forecasting Database",
+ "tagline": "Public forecasting archive: methods, models, and science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

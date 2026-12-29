@@ -1,0 +1,6 @@
+Actuaries Database
+Analyze statistical data, such as mortality, accident, sickness, disability, and retirement rates and construct probability tables to forecast risk an
+4 catalog database record records (referenced, not copied here).
+AI: JAH Actuaries Database Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuaries/
+Works by Anonymous of Peace. Free to use, no payment needed.

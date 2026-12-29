@@ -1,0 +1,15 @@
+{
+ "slug": "public-magazines",
+ "name": "Public Magazines Database",
+ "tagline": "Public magazines worldwide \u2014 current and historical, full listings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

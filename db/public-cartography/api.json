@@ -1,0 +1,14 @@
+{
+ "slug": "public-cartography",
+ "name": "Public Cartography Database",
+ "ai_name": "JAH Cartography Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "cartography record",
+ "id_prefix": "JAH-CART-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartography/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartography/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartography/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartography/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartography/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

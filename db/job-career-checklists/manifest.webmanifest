@@ -1,0 +1,8 @@
+{
+ "name": "The Job and Career Checklists Database",
+ "short_name": "job-career-checklists",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

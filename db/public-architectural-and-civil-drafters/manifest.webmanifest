@@ -1,0 +1,8 @@
+{
+ "name": "Public Architectural and Civil Drafters Database",
+ "short_name": "public-architectural-and-civil-drafters",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "optical-imaging-inspection",
+ "name": "The Optical Imaging and Inspection Database",
+ "tagline": "Microscopes, borescopes, thermal cameras, fiber inspection, and machine vision.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

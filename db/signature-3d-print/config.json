@@ -1,0 +1,15 @@
+{
+ "slug": "signature-3d-print",
+ "name": "Signature 3D Print Database",
+ "tagline": "Manon's original 3D print designs \u2014 full settings, instructions, and working estimator demos.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

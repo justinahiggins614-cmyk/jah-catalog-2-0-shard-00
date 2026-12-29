@@ -1,0 +1,15 @@
+{
+ "slug": "family-checklists",
+ "name": "The Family Checklists Database",
+ "tagline": "Babies, school, pets, elder care, and family emergency plans \u2014 the household's shared runbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

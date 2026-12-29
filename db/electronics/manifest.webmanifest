@@ -1,0 +1,8 @@
+{
+ "name": "Electronics Database",
+ "short_name": "electronics",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "landscape-architects",
+ "name": "Landscape Architects Database",
+ "tagline": "Plan and design land areas for projects such as parks and other recreational facilities, airports, highways, hospitals, schools, land subdivisions, an",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

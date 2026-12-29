@@ -1,0 +1,8 @@
+{
+ "name": "Public Famous Quotes Database",
+ "short_name": "public-famous-quotes",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

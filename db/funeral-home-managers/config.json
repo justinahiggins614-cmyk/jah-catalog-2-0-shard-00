@@ -1,0 +1,15 @@
+{
+ "slug": "funeral-home-managers",
+ "name": "Funeral Home Managers Database",
+ "tagline": "Plan, direct, or coordinate the services or resources of funeral homes. Includes activities such as determining prices for services or merchandise and",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

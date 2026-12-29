@@ -1,0 +1,15 @@
+{
+ "slug": "certification",
+ "name": "Certification Database",
+ "tagline": "Public certification archive: every major credential, the path, the cost, the payoff.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

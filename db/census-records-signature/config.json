@@ -1,0 +1,15 @@
+{
+ "slug": "census-records-signature",
+ "name": "Signature Census Records Database",
+ "tagline": "Signature original demographic studies: original essays, analyses, and methodology guides on population and censuses.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Embedded Storage Engine Database",
+ "short_name": "embedded-storage-engines",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

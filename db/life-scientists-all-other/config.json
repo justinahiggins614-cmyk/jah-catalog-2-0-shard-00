@@ -1,0 +1,15 @@
+{
+ "slug": "life-scientists-all-other",
+ "name": "Life Scientists, All Other Database",
+ "tagline": "All life scientists not listed separately.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

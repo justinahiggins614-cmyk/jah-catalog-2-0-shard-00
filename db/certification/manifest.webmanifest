@@ -1,0 +1,8 @@
+{
+ "name": "Certification Database",
+ "short_name": "certification",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

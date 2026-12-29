@@ -1,0 +1,6 @@
+The Runtimes and Kernels Database
+Language runtimes, OS kernels, HALs, and the substrates software runs on.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/api.json
+Catalog records referenced: 55 runtime/kernel record.
+Works by Anonymous of Peace. Free to use, no payment needed.

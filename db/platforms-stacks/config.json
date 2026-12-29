@@ -1,0 +1,15 @@
+{
+ "slug": "platforms-stacks",
+ "name": "The Platforms and Stacks Database",
+ "tagline": "Technology stacks, cloud platforms, service meshes, and control/data planes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "financial-examiners",
+ "name": "Financial Examiners Database",
+ "tagline": "Enforce or ensure compliance with laws and regulations governing financial and securities institutions and financial and real estate transactions. May",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

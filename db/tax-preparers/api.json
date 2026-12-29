@@ -1,0 +1,14 @@
+{
+ "slug": "tax-preparers",
+ "name": "Tax Preparers Database",
+ "ai_name": "JAH Tax Preparers Database Guide",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "database record",
+ "id_prefix": "JAH-TPD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "advanced-cybersecurity-signature",
+ "name": "The Advanced Cybersecurity Signature Database",
+ "tagline": "Detection, forensics, reverse engineering, and compliance platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

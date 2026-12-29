@@ -1,0 +1,15 @@
+{
+ "slug": "public-social-workers-all-other",
+ "name": "Public Social Workers, All Other Database",
+ "tagline": "All social workers not listed separately.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-loan-officers",
+ "name": "Public Loan Officers Database",
+ "tagline": "Evaluate, authorize, or recommend approval of commercial, real estate, or credit loans. Advise borrowers on financial status and payment methods. Incl",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "programming-tools-signature",
+ "name": "The Programming Tools Signature Database",
+ "tagline": "Editors, compilers, debuggers, testers, and the full development loop.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

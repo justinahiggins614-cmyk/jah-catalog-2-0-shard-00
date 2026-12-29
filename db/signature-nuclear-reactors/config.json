@@ -1,0 +1,15 @@
+{
+ "slug": "signature-nuclear-reactors",
+ "name": "Signature Nuclear Reactors Database",
+ "tagline": "Manon's original theoretical reactor concepts \u2014 boundless variations as design studies. Conceptual only, clearly labeled theoretical.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

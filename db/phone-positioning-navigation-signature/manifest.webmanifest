@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Positioning and Navigation Intelligence Signature Database",
+ "short_name": "phone-positioning-navigation-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

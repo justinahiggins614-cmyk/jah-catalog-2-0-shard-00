@@ -1,0 +1,6 @@
+The Embedded and Mobile Signature Database
+SQLite, Realm, ObjectBox, Couchbase Lite, WatermelonDB, RxDB, LokiJS, NeDB, lowdb, SQL.js — databases that live inside the app.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-mobile-local-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-mobile-local-signature/api.json
+Catalog records referenced: 16 embedded engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

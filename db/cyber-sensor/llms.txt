@@ -1,0 +1,6 @@
+Cyber Sensor Database
+Public cyber sensor archive: security sensors and cyber-physical sensing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/api.json
+Catalog records referenced: 298 cyber sensor record.
+Works by Anonymous of Peace. Free to use, no payment needed.

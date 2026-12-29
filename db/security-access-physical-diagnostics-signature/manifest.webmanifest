@@ -1,0 +1,8 @@
+{
+ "name": "The Security, Access, and Physical Diagnostics Signature Database",
+ "short_name": "security-access-physical-diagnostics-sig",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

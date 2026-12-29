@@ -1,0 +1,15 @@
+{
+ "slug": "yearbooks-public",
+ "name": "Public Yearbooks Database",
+ "tagline": "The public library of school history: historic schools, notable alumni, songs, clubs, and architecture \u2014 historical and public only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

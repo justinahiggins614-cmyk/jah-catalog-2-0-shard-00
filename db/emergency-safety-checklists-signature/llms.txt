@@ -1,0 +1,6 @@
+The Emergency and Safety Checklists Database (Signature)
+Fire escape, disaster kits, evacuation, blackout, first aid, and incident response — ready-to-run checklists.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-safety-checklists-signature/api.json
+Catalog records referenced: 10 scenario checklist record (Signature original).
+Works by Anonymous of Peace. Free to use, no payment needed.

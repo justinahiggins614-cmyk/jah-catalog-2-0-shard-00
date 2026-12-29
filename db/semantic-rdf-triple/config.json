@@ -1,0 +1,15 @@
+{
+ "slug": "semantic-rdf-triple",
+ "name": "The Semantic RDF and Triple Database",
+ "tagline": "Stardog, Jena, RDF4J, Virtuoso, GraphDB, Blazegraph, AllegroGraph, Neptune RDF, TerminusDB, Oxigraph \u2014 knowledge as triples.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

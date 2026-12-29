@@ -1,0 +1,8 @@
+{
+ "name": "The Enterprise Legacy SQL Signature Database",
+ "short_name": "enterprise-legacy-sql-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

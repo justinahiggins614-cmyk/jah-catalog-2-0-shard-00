@@ -1,0 +1,15 @@
+{
+ "slug": "educational-tools",
+ "name": "Educational Tools Database",
+ "tagline": "Public educational tools archive: teaching, learning, and edtech.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

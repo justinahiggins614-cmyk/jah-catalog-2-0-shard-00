@@ -1,0 +1,15 @@
+{
+ "slug": "public-art",
+ "name": "Public Art Database",
+ "tagline": "Public-domain masterworks from the world's museums \u2014 high-resolution images and full curatorial essays.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

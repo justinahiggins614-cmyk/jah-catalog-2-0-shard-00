@@ -1,0 +1,8 @@
+{
+ "name": "The Wireless, Radio, and EM Instruments Database",
+ "short_name": "wireless-radio-em-instruments",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Finance and Legal Checklists Database
+Budgets, debt, insurance, wills, and tax filing — money and law, checklist by checklist.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-legal-checklists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-legal-checklists/api.json
+Catalog records referenced: 10 scenario checklist record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "financial-managers",
+ "name": "Financial Managers Database",
+ "tagline": "Plan, direct, or coordinate accounting, investing, banking, insurance, securities, and other financial activities of a branch, office, or department o",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

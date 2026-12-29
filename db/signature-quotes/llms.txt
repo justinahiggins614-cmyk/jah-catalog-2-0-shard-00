@@ -1,0 +1,6 @@
+Signature Quotes Database
+30 original Signature quotes by Justin Addam Higgins — on archives, generation, and the boundless mission.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-quotes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-quotes/api.json
+Catalog records referenced: 30 quote.
+Works by Anonymous of Peace. Free to use, no payment needed.

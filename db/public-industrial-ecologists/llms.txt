@@ -1,0 +1,6 @@
+Public Industrial Ecologists Database
+Apply principles and processes of natural ecosystems to develop models for efficient industrial systems. Use knowledge from the physical and social sc
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-industrial-ecologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-industrial-ecologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

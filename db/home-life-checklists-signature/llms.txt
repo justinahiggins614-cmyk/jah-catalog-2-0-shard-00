@@ -1,0 +1,6 @@
+The Home and Life Checklists Database (Signature)
+Moving house, inspections, maintenance, cleaning, and buying or renting — the household runbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-life-checklists-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-life-checklists-signature/api.json
+Catalog records referenced: 10 scenario checklist record (Signature original).
+Works by Anonymous of Peace. Free to use, no payment needed.

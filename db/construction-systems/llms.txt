@@ -1,0 +1,6 @@
+Construction Systems Database
+Public construction systems archive: structure, envelope, and MEP.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/api.json
+Catalog records referenced: 281 construction system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

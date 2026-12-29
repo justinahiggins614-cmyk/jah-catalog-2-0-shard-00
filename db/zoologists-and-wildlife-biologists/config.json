@@ -1,0 +1,15 @@
+{
+ "slug": "zoologists-and-wildlife-biologists",
+ "name": "Zoologists and Wildlife Biologists Database",
+ "tagline": "Study the origins, behavior, diseases, genetics, and life processes of animals and wildlife. May specialize in wildlife research and management. May c",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

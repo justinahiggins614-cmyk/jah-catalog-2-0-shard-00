@@ -1,0 +1,15 @@
+{
+ "slug": "multi-model-edge-signature",
+ "name": "The Multi-Model and Edge Signature Database",
+ "tagline": "SurrealDB, Fauna, EdgeDB, Cosmos DB, IRIS, FoundationDB, OrientDB, Tarantool, CrateDB, MarkLogic \u2014 one engine, many shapes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

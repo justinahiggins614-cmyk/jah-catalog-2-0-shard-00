@@ -1,0 +1,15 @@
+{
+ "slug": "compliance",
+ "name": "Compliance Database",
+ "tagline": "Public compliance archive: regulations, standards, and governance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

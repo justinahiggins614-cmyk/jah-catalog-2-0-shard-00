@@ -1,0 +1,15 @@
+{
+ "slug": "signature-logic",
+ "name": "Signature Logic Database",
+ "tagline": "Logical frameworks, theories, and systems from the 150-chapter manuscript",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

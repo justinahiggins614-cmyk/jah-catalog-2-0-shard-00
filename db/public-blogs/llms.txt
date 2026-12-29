@@ -1,0 +1,6 @@
+Public Blogs Database
+Notable public blogs — real blog profiles with archived post records you can read, plus complete Signature sample blogs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-blogs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-blogs/api.json
+Catalog records referenced: 60 blog.
+Works by Anonymous of Peace. Free to use, no payment needed.

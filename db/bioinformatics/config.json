@@ -1,0 +1,15 @@
+{
+ "slug": "bioinformatics",
+ "name": "Bioinformatics Database",
+ "tagline": "Public bioinformatics knowledge archive: sequencing, omics, structures, drug discovery.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

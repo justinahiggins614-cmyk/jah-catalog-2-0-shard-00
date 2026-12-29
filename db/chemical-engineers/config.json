@@ -1,0 +1,15 @@
+{
+ "slug": "chemical-engineers",
+ "name": "Chemical Engineers Database",
+ "tagline": "Design chemical plant equipment and devise processes for manufacturing chemicals and products, such as gasoline, synthetic rubber, plastics, detergent",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

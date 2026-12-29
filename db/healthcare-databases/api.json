@@ -1,0 +1,14 @@
+{
+ "slug": "healthcare-databases",
+ "name": "The Healthcare and Clinical Informatics Databases Database",
+ "ai_name": "JAH Healthcare Databases Archivist",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "healthcare database type record",
+ "id_prefix": "JAH-HCD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Public Magazines Database
+The public magazine archive — complete public-domain stories, poems, and articles with their publication histories.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-public/api.json
+Catalog records referenced: 32 magazine piece.
+Works by Anonymous of Peace. Free to use, no payment needed.

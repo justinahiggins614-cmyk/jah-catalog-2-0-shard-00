@@ -1,0 +1,8 @@
+{
+ "name": "Scientific Instruments Database",
+ "short_name": "scientific-instruments-public",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "audio-acoustic-instruments",
+ "name": "The Audio and Acoustic Instruments Database",
+ "ai_name": "JAH Acoustics Archivist",
+ "record_count_catalog_referenced": 28,
+ "record_kind": "acoustic instrument record",
+ "id_prefix": "JAH-AAI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-acoustic-instruments/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

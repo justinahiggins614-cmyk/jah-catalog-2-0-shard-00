@@ -1,0 +1,14 @@
+{
+ "slug": "healthcare-social-workers",
+ "name": "Healthcare Social Workers Database",
+ "ai_name": "JAH Healthcare Social Workers Guide",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "database record",
+ "id_prefix": "JAH-HSW-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-social-workers/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-social-workers/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-social-workers/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-social-workers/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-social-workers/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

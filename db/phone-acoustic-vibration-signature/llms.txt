@@ -1,0 +1,6 @@
+The Smartphone Acoustic and Vibration Intelligence Signature Database
+Audio instruments: sound classification, machine-fault detection, room acoustics, and multi-phone acoustic surveys.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-acoustic-vibration-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-acoustic-vibration-signature/api.json
+Catalog records referenced: 20 acoustic intelligence record.
+Works by Anonymous of Peace. Free to use, no payment needed.

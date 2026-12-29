@@ -1,0 +1,15 @@
+{
+ "slug": "audio-dsp",
+ "name": "The Audio DSP Database",
+ "tagline": "DAWs, synthesizers, plugins, filters, and digital audio processing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

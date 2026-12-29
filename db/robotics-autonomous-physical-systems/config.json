@@ -1,0 +1,15 @@
+{
+ "slug": "robotics-autonomous-physical-systems",
+ "name": "The Robotics and Autonomous Physical Systems Database",
+ "tagline": "Robot consoles, lidar, drones, haptics, and test laboratories.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

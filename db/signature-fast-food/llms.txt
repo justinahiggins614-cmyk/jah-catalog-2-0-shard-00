@@ -1,0 +1,6 @@
+Signature Fast Food Database
+Original Signature fast food concepts — new chains and items with full ingredients and cooking methods.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-fast-food/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-fast-food/api.json
+Catalog records referenced: 60 fast food concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

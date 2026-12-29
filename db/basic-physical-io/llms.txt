@@ -1,0 +1,6 @@
+The Basic Physical I/O Tools Database
+Stopwatches, input testers, cameras, scanners, and audio I/O testers.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/basic-physical-io/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/basic-physical-io/api.json
+Catalog records referenced: 21 physical I/O tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

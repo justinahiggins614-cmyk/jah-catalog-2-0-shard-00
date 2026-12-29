@@ -1,0 +1,6 @@
+Scientific Instruments Database
+Public knowledge archive for scientific instruments in museum collections worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instruments-public/api.json
+Catalog records referenced: 13 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

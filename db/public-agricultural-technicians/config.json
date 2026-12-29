@@ -1,0 +1,15 @@
+{
+ "slug": "public-agricultural-technicians",
+ "name": "Public Agricultural Technicians Database",
+ "tagline": "Work with agricultural scientists in plant, fiber, and animal research, or assist with animal breeding and nutrition. Set up or maintain laboratory eq",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "medals-decorations-public",
+ "name": "Medals & Decorations Database",
+ "tagline": "Public knowledge archive for medals and decorations in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

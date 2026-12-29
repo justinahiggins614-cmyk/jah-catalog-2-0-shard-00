@@ -1,0 +1,15 @@
+{
+ "slug": "civil-engineers",
+ "name": "Civil Engineers Database",
+ "tagline": "Perform engineering duties in planning, designing, and overseeing construction and maintenance of building structures and facilities, such as roads, r",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

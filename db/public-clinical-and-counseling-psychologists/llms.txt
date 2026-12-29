@@ -1,0 +1,6 @@
+Public Clinical and Counseling Psychologists Database
+Assess, diagnose, and treat mental and emotional disorders of individuals through observation, interview, and psychological tests. Help individuals wi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-clinical-and-counseling-psychologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-clinical-and-counseling-psychologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

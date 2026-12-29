@@ -1,0 +1,15 @@
+{
+ "slug": "public-lodging-managers",
+ "name": "Public Lodging Managers Database",
+ "tagline": "Plan, direct, or coordinate activities of an organization or department that provides lodging and other accommodations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

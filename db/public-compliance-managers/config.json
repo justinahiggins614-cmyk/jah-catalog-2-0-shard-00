@@ -1,0 +1,15 @@
+{
+ "slug": "public-compliance-managers",
+ "name": "Public Compliance Managers Database",
+ "tagline": "Plan, direct, or coordinate activities of an organization to ensure compliance with ethical or regulatory standards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "local-history-public",
+ "name": "Public Local History Database",
+ "tagline": "The public library of local history: real city foundings, historic sites, landmarks, documents, and photographs \u2014 worldwide.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

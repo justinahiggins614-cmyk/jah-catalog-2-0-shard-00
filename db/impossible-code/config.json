@@ -1,0 +1,15 @@
+{
+ "slug": "impossible-code",
+ "name": "Impossible Code Database",
+ "tagline": "Reusable code normal AI can't write but the Signature AI can \u2014 algorithms, data structures, parsers, and codecs with proofs of correctness in the tests. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

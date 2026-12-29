@@ -1,0 +1,6 @@
+Supply Chain Managers Database
+Direct or coordinate production, purchasing, warehousing, distribution, or financial forecasting services or activities to limit costs and improve acc
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

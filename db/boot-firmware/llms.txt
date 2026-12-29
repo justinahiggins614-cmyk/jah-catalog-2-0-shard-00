@@ -1,0 +1,6 @@
+The Boot and Firmware Database
+UEFI, bootloaders, kernel images, ACPI, and device firmware.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/api.json
+Catalog records referenced: 61 firmware record.
+Works by Anonymous of Peace. Free to use, no payment needed.

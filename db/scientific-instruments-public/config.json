@@ -1,0 +1,15 @@
+{
+ "slug": "scientific-instruments-public",
+ "name": "Scientific Instruments Database",
+ "tagline": "Public knowledge archive for scientific instruments in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

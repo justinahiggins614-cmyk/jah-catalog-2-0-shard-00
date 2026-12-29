@@ -1,0 +1,6 @@
+Signature Video Editing Software Database
+Original Signature video editing concepts — Prime Cut Engine, Mosaic Render Farm, Junction Cut, and 57 more. New editors from the Signature lab.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-video-editing-software/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-video-editing-software/api.json
+Catalog records referenced: 60 video editing concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public Financial Quantitative Analysts Database
+Develop quantitative techniques to inform securities investing, equities investing, pricing, or valuation of financial instruments. Develop mathematic
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-financial-quantitative-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-financial-quantitative-analysts/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

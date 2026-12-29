@@ -1,0 +1,14 @@
+{
+ "slug": "public-medicine-mixing",
+ "name": "Public Medicine Mixing Database",
+ "ai_name": "JAH Medicine Mixing Archivist",
+ "record_count_catalog_referenced": 300,
+ "record_kind": "medicine mixing record",
+ "id_prefix": "JAH-PMM",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

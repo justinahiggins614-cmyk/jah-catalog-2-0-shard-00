@@ -1,0 +1,15 @@
+{
+ "slug": "network-protocols",
+ "name": "The Network Protocols Database",
+ "tagline": "Packet crafters, eBPF, STUN/TURN/ICE, messaging, and protocol tooling.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

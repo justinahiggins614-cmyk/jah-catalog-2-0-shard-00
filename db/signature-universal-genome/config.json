@@ -1,0 +1,15 @@
+{
+ "slug": "signature-universal-genome",
+ "name": "Signature Universal Genome Database",
+ "tagline": "Mapping the full universal genome in the Signature framework.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Code File Database
+Public code file archive: formats, configs, manifests, and project files.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/code-file/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/code-file/api.json
+Catalog records referenced: 288 code file record.
+Works by Anonymous of Peace. Free to use, no payment needed.

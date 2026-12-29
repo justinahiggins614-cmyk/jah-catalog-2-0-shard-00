@@ -1,0 +1,6 @@
+Public Epidemiologists Database
+Investigate and describe the determinants and distribution of disease, disability, or health outcomes. May develop the means for prevention and contro
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-epidemiologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-epidemiologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

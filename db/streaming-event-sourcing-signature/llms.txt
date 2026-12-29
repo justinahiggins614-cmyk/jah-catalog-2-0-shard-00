@@ -1,0 +1,6 @@
+The Streaming and Event Sourcing Signature Database
+Kafka, EventStoreDB, Pulsar, Redpanda, NATS JetStream, ksqlDB, Axon, Flink, Pravega, WarpStream — the log is the database.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/streaming-event-sourcing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/streaming-event-sourcing-signature/api.json
+Catalog records referenced: 25 streaming engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,3 @@
+Spec draft — Public Restaurants Database
+Draft only, not filed. Slug public-restaurants; 60 catalog restaurant entry records (referenced). AI JAH Restaurant Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

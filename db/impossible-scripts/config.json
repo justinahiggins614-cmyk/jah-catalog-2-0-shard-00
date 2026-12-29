@@ -1,0 +1,15 @@
+{
+ "slug": "impossible-scripts",
+ "name": "Impossible Scripts Database",
+ "tagline": "Automation scripts normal AI can't write but the Signature AI can \u2014 file automation, text processing, validation, and integrity scripts that run correctly the first time. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

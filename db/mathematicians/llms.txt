@@ -1,0 +1,6 @@
+Mathematicians Database
+Conduct research in fundamental mathematics or in application of mathematical techniques to science, management, and other fields. Solve problems in v
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

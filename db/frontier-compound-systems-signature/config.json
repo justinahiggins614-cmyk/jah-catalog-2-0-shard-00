@@ -1,0 +1,15 @@
+{
+ "slug": "frontier-compound-systems-signature",
+ "name": "The Frontier Compound Systems Signature Database",
+ "tagline": "Operations centers, multi-agent factories, and the universal tool-building ecosystem.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "public-recipes",
+ "name": "Public Recipes Database",
+ "ai_name": "JAH Recipe Creator",
+ "record_count_catalog_referenced": 531,
+ "record_kind": "recipe",
+ "id_prefix": "JAH-RCP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-recipes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-recipes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-recipes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-recipes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-recipes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

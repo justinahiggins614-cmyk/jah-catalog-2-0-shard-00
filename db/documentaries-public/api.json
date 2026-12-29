@@ -1,0 +1,14 @@
+{
+ "slug": "documentaries-public",
+ "name": "Public Documentaries Database",
+ "ai_name": "JAH Film Archivist",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "documentary",
+ "id_prefix": "JAH-DOC-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

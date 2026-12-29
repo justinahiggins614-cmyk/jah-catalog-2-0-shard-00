@@ -1,0 +1,15 @@
+{
+ "slug": "public-nuclear-reactors",
+ "name": "Public Nuclear Reactors Database",
+ "tagline": "Real reactor types explained conceptually \u2014 PWR, BWR, CANDU, fast reactors, molten salt, SMRs, fusion \u2014 history, principles, and deployments. Educational, not engineering.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

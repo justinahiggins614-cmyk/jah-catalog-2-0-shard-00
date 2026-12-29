@@ -1,0 +1,6 @@
+Public Nuclear Reactors Database
+Real reactor types explained conceptually — PWR, BWR, CANDU, fast reactors, molten salt, SMRs, fusion — history, principles, and deployments. Educational, not engineering.
+65 catalog reactor type records (referenced, not copied here).
+AI: JAH Reactor Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nuclear-reactors/
+Works by Anonymous of Peace. Free to use, no payment needed.

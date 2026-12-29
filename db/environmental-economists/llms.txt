@@ -1,0 +1,6 @@
+Environmental Economists Database
+Conduct economic analysis related to environmental protection and use of the natural environment, such as water, air, land, and renewable energy resou
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-economists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-economists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

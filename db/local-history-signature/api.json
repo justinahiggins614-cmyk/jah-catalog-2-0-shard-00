@@ -1,0 +1,14 @@
+{
+ "slug": "local-history-signature",
+ "name": "Signature Local History Database",
+ "ai_name": "JAH Signature Local Historian",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "signature local history work",
+ "id_prefix": "JAH-LOCHSIG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/local-history-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

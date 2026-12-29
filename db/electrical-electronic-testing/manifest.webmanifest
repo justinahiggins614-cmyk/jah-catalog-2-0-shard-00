@@ -1,0 +1,8 @@
+{
+ "name": "The Electrical and Electronic Testing Database",
+ "short_name": "electrical-electronic-testing",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

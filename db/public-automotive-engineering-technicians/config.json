@@ -1,0 +1,15 @@
+{
+ "slug": "public-automotive-engineering-technicians",
+ "name": "Public Automotive Engineering Technicians Database",
+ "tagline": "Assist engineers in determining the practicality of proposed product design changes and plan and carry out tests on experimental test devices or equip",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

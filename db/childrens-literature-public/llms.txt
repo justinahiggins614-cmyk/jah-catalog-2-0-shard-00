@@ -1,0 +1,6 @@
+Public Children's Literature Database
+The public library of children's literature: complete public-domain stories — Aesop, Grimm, Andersen — full text with illustrations and audio.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/childrens-literature-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/childrens-literature-public/api.json
+Catalog records referenced: 60 public children's story.
+Works by Anonymous of Peace. Free to use, no payment needed.

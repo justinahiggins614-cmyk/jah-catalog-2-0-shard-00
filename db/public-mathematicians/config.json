@@ -1,0 +1,15 @@
+{
+ "slug": "public-mathematicians",
+ "name": "Public Mathematicians Database",
+ "tagline": "Conduct research in fundamental mathematics or in application of mathematical techniques to science, management, and other fields. Solve problems in v",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

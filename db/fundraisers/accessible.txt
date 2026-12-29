@@ -1,0 +1,6 @@
+Fundraisers Database
+Organize activities to raise funds or otherwise solicit and gather monetary donations or other gifts for an organization. May design and produce promo
+4 catalog database record records (referenced, not copied here).
+AI: JAH Fundraisers Database Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fundraisers/
+Works by Anonymous of Peace. Free to use, no payment needed.

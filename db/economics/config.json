@@ -1,0 +1,15 @@
+{
+ "slug": "economics",
+ "name": "Economics Database",
+ "tagline": "Public economics archive: markets, money, and policy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

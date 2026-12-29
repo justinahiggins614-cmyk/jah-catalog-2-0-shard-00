@@ -1,0 +1,8 @@
+{
+ "name": "Calculator Type Signature Math Database",
+ "short_name": "calculator-type-even-signature-math",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

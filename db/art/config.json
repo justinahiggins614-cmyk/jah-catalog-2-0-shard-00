@@ -1,0 +1,15 @@
+{
+ "slug": "art",
+ "name": "Art Database",
+ "tagline": "Public art knowledge archive: media, techniques, movements, conservation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

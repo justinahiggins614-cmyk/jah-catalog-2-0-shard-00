@@ -1,0 +1,6 @@
+Engines Database
+Public engines archive: combustion, turbines, and propulsion.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engines/api.json
+Catalog records referenced: 294 engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

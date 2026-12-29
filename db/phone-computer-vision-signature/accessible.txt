@@ -1,0 +1,6 @@
+The Smartphone Camera and Computer Vision Tools Signature Database
+Camera instruments: photogrammetry, 3D reconstruction, visual inspection, dimensional measurement, and change detection.
+20 catalog computer vision tool record records (referenced, not copied here).
+AI: JAH Computer Vision Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-computer-vision-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

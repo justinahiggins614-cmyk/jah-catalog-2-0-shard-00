@@ -1,0 +1,15 @@
+{
+ "slug": "functions",
+ "name": "Functions Database",
+ "tagline": "Public functions archive: math and code functions explained.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

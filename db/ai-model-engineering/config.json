@@ -1,0 +1,15 @@
+{
+ "slug": "ai-model-engineering",
+ "name": "The AI Model Engineering Database",
+ "tagline": "Local runtimes, quantization, RAG, agents, and model evaluation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

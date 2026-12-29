@@ -1,0 +1,15 @@
+{
+ "slug": "public-purchasing-agents-except-wholesale-retail-and-farm-products",
+ "name": "Public Purchasing Agents, Except Wholesale, Retail, and Farm Products Database",
+ "tagline": "Purchase machinery, equipment, tools, parts, supplies, or services necessary for the operation of an establishment. Purchase raw or semifinished mater",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

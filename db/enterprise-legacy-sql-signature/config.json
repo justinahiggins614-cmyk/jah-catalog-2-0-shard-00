@@ -1,0 +1,15 @@
+{
+ "slug": "enterprise-legacy-sql-signature",
+ "name": "The Enterprise Legacy SQL Signature Database",
+ "tagline": "Oracle, SQL Server, Db2, Teradata, Informix, SAP HANA, SAP ASE, Vertica, Greenplum, Firebird \u2014 the systems that run the world.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

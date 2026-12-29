@@ -1,0 +1,6 @@
+Dynamics Models Database
+Equations of motion for robot systems — rigid-body dynamics, state-space models, Lagrangian formulations, linearizations, parameter sets, and contact dynamics. Full records, Signature originals.
+60 catalog dynamics model record records (referenced, not copied here).
+AI: JAH Dynamics Modeler
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dynamics-models/
+Works by Anonymous of Peace. Free to use, no payment needed.

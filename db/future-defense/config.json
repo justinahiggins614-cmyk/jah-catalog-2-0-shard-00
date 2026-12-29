@@ -1,0 +1,15 @@
+{
+ "slug": "future-defense",
+ "name": "Future Defense Database",
+ "tagline": "Signature visions of tomorrow's defense \u2014 concepts and security.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

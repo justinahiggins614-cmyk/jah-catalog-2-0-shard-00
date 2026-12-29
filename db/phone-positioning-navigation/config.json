@@ -1,0 +1,15 @@
+{
+ "slug": "phone-positioning-navigation",
+ "name": "The Smartphone Positioning and Navigation Intelligence Database",
+ "tagline": "Spatial instruments: indoor navigation, dead reckoning, geofencing, floor-plan reconstruction, and spatial data fusion.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

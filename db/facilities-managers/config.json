@@ -1,0 +1,15 @@
+{
+ "slug": "facilities-managers",
+ "name": "Facilities Managers Database",
+ "tagline": "Plan, direct, or coordinate operations and functionalities of facilities and buildings. May include surrounding grounds or multiple facilities of an o",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

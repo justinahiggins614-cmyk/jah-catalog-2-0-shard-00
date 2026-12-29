@@ -1,0 +1,14 @@
+{
+ "slug": "specialty-labs",
+ "name": "The Specialty Labs Database",
+ "ai_name": "JAH Specialty Lab Archivist",
+ "record_count_catalog_referenced": 55,
+ "record_kind": "specialty lab record",
+ "id_prefix": "JAH-SLAB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specialty-labs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

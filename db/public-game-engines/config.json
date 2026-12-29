@@ -1,0 +1,15 @@
+{
+ "slug": "public-game-engines",
+ "name": "Public Game Engines Database",
+ "tagline": "Real game engines \u2014 Unity, Unreal Engine, Godot, CryEngine, GameMaker, Source 2, and 54 more. Features, pricing, platforms, history.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

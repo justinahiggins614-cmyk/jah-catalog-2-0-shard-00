@@ -1,0 +1,14 @@
+{
+ "slug": "film-production",
+ "name": "Film Production Database",
+ "ai_name": "JAH Film Production Archivist",
+ "record_count_catalog_referenced": 246,
+ "record_kind": "film production record",
+ "id_prefix": "JAH-FILMPROD",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-production/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-production/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-production/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-production/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-production/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

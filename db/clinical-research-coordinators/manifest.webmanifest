@@ -1,0 +1,8 @@
+{
+ "name": "Clinical Research Coordinators Database",
+ "short_name": "clinical-research-coordinators",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+Public Historical Archive Database
+Real historical records and documents from past history — public domain and legally clear, every record complete with full text, context, and citations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/api.json
+Catalog records referenced: 60 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

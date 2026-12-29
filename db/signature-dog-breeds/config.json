@@ -1,0 +1,15 @@
+{
+ "slug": "signature-dog-breeds",
+ "name": "Signature Dog Breeds Database",
+ "tagline": "30 original Signature dog breed concepts \u2014 theoretical breeds as boundless canine studies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

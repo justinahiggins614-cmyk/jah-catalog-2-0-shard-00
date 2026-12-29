@@ -1,0 +1,8 @@
+{
+ "name": "Public Forest and Conservation Technicians Database",
+ "short_name": "public-forest-and-conservation-technicia",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

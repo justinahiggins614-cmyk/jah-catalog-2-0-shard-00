@@ -1,0 +1,15 @@
+{
+ "slug": "public-dream-records",
+ "name": "Public Dream Record Catalog",
+ "tagline": "Notable dreams of history \u2014 scientific breakthroughs, creative births, prophetic visions \u2014 each with date, time, detailed event, reports, and citations. Organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

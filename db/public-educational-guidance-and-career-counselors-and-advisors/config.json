@@ -1,0 +1,15 @@
+{
+ "slug": "public-educational-guidance-and-career-counselors-and-advisors",
+ "name": "Public Educational, Guidance, and Career Counselors and Advisors Database",
+ "tagline": "Advise and assist students and provide educational and vocational guidance services.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

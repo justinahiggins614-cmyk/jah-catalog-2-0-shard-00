@@ -1,0 +1,15 @@
+{
+ "slug": "software-applications",
+ "name": "The Software Applications Database",
+ "tagline": "Applications organized by execution model and architecture, from native apps to serverless functions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The System Diagnostics Database",
+ "short_name": "system-diagnostics",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

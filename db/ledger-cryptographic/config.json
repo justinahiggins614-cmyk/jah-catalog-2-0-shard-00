@@ -1,0 +1,15 @@
+{
+ "slug": "ledger-cryptographic",
+ "name": "The Ledger and Cryptographic Database",
+ "tagline": "immudb, QLDB, BigchainDB, Hyperledger Fabric, Corda, Fluree, ProvenDB, Postchain, Managed Blockchain, Dolt \u2014 history you cannot rewrite.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

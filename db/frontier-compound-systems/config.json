@@ -1,0 +1,15 @@
+{
+ "slug": "frontier-compound-systems",
+ "name": "The Frontier Compound Systems Database",
+ "tagline": "Operations centers, multi-agent factories, and the universal tool-building ecosystem.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

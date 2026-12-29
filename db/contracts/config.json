@@ -1,0 +1,15 @@
+{
+ "slug": "contracts",
+ "name": "Contracts Database",
+ "tagline": "Public contracts archive: agreements, legal forms, and deal structures explained.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

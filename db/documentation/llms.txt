@@ -1,0 +1,6 @@
+Documentation Database
+Public documentation archive: the craft of clear docs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentation/api.json
+Catalog records referenced: 294 documentation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Quality Control Analysts Database
+Conduct tests to determine quality of raw materials, bulk intermediate and finished products. May conduct stability sample tests.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quality-control-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quality-control-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

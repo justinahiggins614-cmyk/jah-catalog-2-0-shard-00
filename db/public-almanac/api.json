@@ -1,0 +1,14 @@
+{
+ "slug": "public-almanac",
+ "name": "Public Almanac Database",
+ "ai_name": "JAH Public Almanac Keeper",
+ "record_count_catalog_referenced": 48,
+ "record_kind": "almanac entry",
+ "id_prefix": "JAH-ALM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-almanac/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-almanac/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-almanac/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-almanac/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-almanac/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-probation-officers-and-correctional-treatment-specialists",
+ "name": "Public Probation Officers and Correctional Treatment Specialists Database",
+ "tagline": "Provide social services to assist in rehabilitation of law offenders in custody or on probation or parole. Make recommendations for actions involving ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

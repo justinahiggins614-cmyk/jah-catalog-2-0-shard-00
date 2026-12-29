@@ -1,0 +1,8 @@
+{
+ "name": "Entertainment and Recreation Managers, Except Gambling Database",
+ "short_name": "entertainment-and-recreation-managers-ex",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "vector-database",
+ "name": "Vector Database",
+ "ai_name": "JAH Vector Librarian",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "vector record",
+ "id_prefix": "JAH-VEC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-database/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-database/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-database/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-database/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-database/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "future-creative",
+ "name": "Future Creative Database",
+ "tagline": "Signature visions of tomorrow's creativity \u2014 art, music, expression.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

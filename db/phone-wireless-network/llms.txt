@@ -1,0 +1,6 @@
+The Smartphone Wireless and Network Engineering Database
+Radio and network instruments: coverage mapping, roaming analysis, security auditing, and defensive network diagnostics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-network/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-network/api.json
+Catalog records referenced: 20 wireless engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

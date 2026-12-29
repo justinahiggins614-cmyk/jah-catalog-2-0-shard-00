@@ -1,0 +1,15 @@
+{
+ "slug": "code",
+ "name": "Code Database",
+ "tagline": "Public code archive: programming concepts, data structures, algorithms, and craft.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

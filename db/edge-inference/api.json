@@ -1,0 +1,14 @@
+{
+ "slug": "edge-inference",
+ "name": "The Edge Inference Database",
+ "ai_name": "JAH Edge AI Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "edge inference record",
+ "id_prefix": "JAH-EI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/edge-inference/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "construction-materials",
+ "name": "Construction Materials Database",
+ "tagline": "Public construction materials archive: structure, envelope, and finishes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

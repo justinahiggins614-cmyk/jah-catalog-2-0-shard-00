@@ -1,0 +1,6 @@
+Public Education Administrators, Postsecondary Database
+Plan, direct, or coordinate student instruction, administration, and services, as well as other research and educational activities, at postsecondary 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-education-administrators-postsecondary/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-education-administrators-postsecondary/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

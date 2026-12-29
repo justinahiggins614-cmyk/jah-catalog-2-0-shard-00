@@ -1,0 +1,14 @@
+{
+ "slug": "magazines-signature",
+ "name": "Signature Magazines Database",
+ "ai_name": "JAH Magazine Editor",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "magazine article",
+ "id_prefix": "JAH-MAG-SIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magazines-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

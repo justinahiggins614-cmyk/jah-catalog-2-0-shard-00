@@ -1,0 +1,15 @@
+{
+ "slug": "architectural-and-civil-drafters",
+ "name": "Architectural and Civil Drafters Database",
+ "tagline": "Prepare detailed drawings of architectural and structural features of buildings or drawings and topographical relief maps used in civil engineering pr",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

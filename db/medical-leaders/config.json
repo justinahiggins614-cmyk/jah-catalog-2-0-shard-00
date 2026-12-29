@@ -1,0 +1,15 @@
+{
+ "slug": "medical-leaders",
+ "name": "Medical Leaders Database",
+ "tagline": "All medical leaders throughout history \u2014 physicians, surgeons, researchers, and pioneers from Imhotep to the present day.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Web and Digital Interface Designers Database
+Design digital user interfaces or websites. Develop and test layouts, interfaces, functionality, and navigation menus to ensure compatibility and usab
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-web-and-digital-interface-designers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-web-and-digital-interface-designers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

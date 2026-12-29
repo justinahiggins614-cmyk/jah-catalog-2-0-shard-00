@@ -1,0 +1,15 @@
+{
+ "slug": "energy-systems",
+ "name": "Energy Systems Database",
+ "tagline": "Public energy systems archive: generation, grid, and storage.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

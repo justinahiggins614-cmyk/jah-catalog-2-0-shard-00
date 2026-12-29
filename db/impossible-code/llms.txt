@@ -1,0 +1,6 @@
+Impossible Code Database
+Reusable code normal AI can't write but the Signature AI can — algorithms, data structures, parsers, and codecs with proofs of correctness in the tests. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/impossible-code/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/impossible-code/api.json
+Catalog records referenced: 60 code module record.
+Works by Anonymous of Peace. Free to use, no payment needed.

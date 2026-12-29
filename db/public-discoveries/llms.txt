@@ -1,0 +1,6 @@
+Public Discoveries Database
+Real historical discoveries — scientific, geographic, medical, technological — who, when, how, and their impact. Organized in the Signature system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/api.json
+Catalog records referenced: 60 discovery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

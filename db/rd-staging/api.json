@@ -1,0 +1,14 @@
+{
+ "slug": "rd-staging",
+ "name": "The R&D and Staging Database",
+ "ai_name": "JAH R&D Archivist",
+ "record_count_catalog_referenced": 58,
+ "record_kind": "R&D environment record",
+ "id_prefix": "JAH-RD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rd-staging/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rd-staging/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rd-staging/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rd-staging/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rd-staging/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

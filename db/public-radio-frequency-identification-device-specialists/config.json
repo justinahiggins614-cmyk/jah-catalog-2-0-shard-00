@@ -1,0 +1,15 @@
+{
+ "slug": "public-radio-frequency-identification-device-specialists",
+ "name": "Public Radio Frequency Identification Device Specialists Database",
+ "tagline": "Design and implement radio frequency identification device (RFID) systems used to track shipments or goods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

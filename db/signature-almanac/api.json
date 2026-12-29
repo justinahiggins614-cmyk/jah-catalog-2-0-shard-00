@@ -1,0 +1,14 @@
+{
+ "slug": "signature-almanac",
+ "name": "Signature Almanac Database",
+ "ai_name": "JAH Signature Almanac Keeper",
+ "record_count_catalog_referenced": 23,
+ "record_kind": "almanac entry",
+ "id_prefix": "JAH-SAL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-almanac/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-almanac/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-almanac/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-almanac/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-almanac/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

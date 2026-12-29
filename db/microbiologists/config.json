@@ -1,0 +1,15 @@
+{
+ "slug": "microbiologists",
+ "name": "Microbiologists Database",
+ "tagline": "Investigate the growth, structure, development, and other characteristics of microscopic organisms, such as bacteria, algae, or fungi. Includes medica",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

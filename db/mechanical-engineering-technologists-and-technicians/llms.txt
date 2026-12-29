@@ -1,0 +1,6 @@
+Mechanical Engineering Technologists and Technicians Database
+Apply theory and principles of mechanical engineering to modify, develop, test, or adjust machinery and equipment under direction of engineering staff
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-engineering-technologists-and-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-engineering-technologists-and-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

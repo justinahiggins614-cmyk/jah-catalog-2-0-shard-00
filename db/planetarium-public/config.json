@@ -1,0 +1,15 @@
+{
+ "slug": "planetarium-public",
+ "name": "Planetarium & Observatory Database",
+ "tagline": "Public knowledge archive for planetariums and observatories worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

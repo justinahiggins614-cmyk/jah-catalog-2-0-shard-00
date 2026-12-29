@@ -1,0 +1,15 @@
+{
+ "slug": "public-credit-analysts",
+ "name": "Public Credit Analysts Database",
+ "tagline": "Analyze credit data and financial statements of individuals or firms to determine the degree of risk involved in extending credit or lending money. Pr",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

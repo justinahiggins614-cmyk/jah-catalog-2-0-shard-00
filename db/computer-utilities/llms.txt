@@ -1,0 +1,6 @@
+The Computer Utilities Database
+Everyday software tools: file managers, converters, search, and document utilities.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-utilities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-utilities/api.json
+Catalog records referenced: 146 computer utility record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-photonics-technicians",
+ "name": "Public Photonics Technicians Database",
+ "tagline": "Build, install, test, or maintain optical or fiber optic equipment, such as lasers, lenses, or mirrors, using spectrometers, interferometers, or relat",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

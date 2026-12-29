@@ -1,0 +1,6 @@
+Public Fast Food Secret Menu Database
+Documented secret menu items — what they are, how to order, what gets combined.
+60 catalog secret menu item records (referenced, not copied here).
+AI: JAH Secret Menu Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-fast-food-secret-menu/
+Works by Anonymous of Peace. Free to use, no payment needed.

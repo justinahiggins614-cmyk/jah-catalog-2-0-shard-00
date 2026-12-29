@@ -1,0 +1,15 @@
+{
+ "slug": "natural-specimens-public",
+ "name": "Natural History Specimens Database",
+ "tagline": "Public knowledge archive for natural history specimens in museums worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Social and Community Service Managers Database
+Plan, direct, or coordinate the activities of a social service program or community outreach organization. Oversee the program or organization's budge
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-social-and-community-service-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-social-and-community-service-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

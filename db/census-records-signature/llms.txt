@@ -1,0 +1,6 @@
+Signature Census Records Database
+Signature original demographic studies: original essays, analyses, and methodology guides on population and censuses.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/census-records-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/census-records-signature/api.json
+Catalog records referenced: 60 signature census study.
+Works by Anonymous of Peace. Free to use, no payment needed.

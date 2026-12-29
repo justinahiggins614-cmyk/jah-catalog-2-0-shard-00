@@ -1,0 +1,6 @@
+Signature Paradox Database
+
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-paradox/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-paradox/api.json
+Catalog records referenced: 34 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

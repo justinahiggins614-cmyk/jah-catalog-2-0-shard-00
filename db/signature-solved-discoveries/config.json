@@ -1,0 +1,15 @@
+{
+ "slug": "signature-solved-discoveries",
+ "name": "Solved Discoveries Database",
+ "tagline": "Own solved discoveries \u2014 problems worked through to solution: the problem, the solution path, the verified result. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

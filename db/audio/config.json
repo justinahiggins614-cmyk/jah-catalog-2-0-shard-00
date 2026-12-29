@@ -1,0 +1,15 @@
+{
+ "slug": "audio",
+ "name": "Audio Database",
+ "tagline": "Public audio knowledge archive: sound, recording, mixing, synthesis, design.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

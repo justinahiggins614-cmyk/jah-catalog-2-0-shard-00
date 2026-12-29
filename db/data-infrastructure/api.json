@@ -1,0 +1,14 @@
+{
+ "slug": "data-infrastructure",
+ "name": "The Data Infrastructure Database",
+ "ai_name": "JAH Data Infrastructure Archivist",
+ "record_count_catalog_referenced": 53,
+ "record_kind": "data infrastructure record",
+ "id_prefix": "JAH-DIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

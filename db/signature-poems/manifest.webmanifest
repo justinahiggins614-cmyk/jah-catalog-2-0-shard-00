@@ -1,0 +1,8 @@
+{
+ "name": "Signature Poems Database",
+ "short_name": "signature-poems",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

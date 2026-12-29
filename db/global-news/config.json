@@ -1,0 +1,15 @@
+{
+ "slug": "global-news",
+ "name": "Global News Database",
+ "tagline": "Real current global news \u2014 full articles across politics, science, technology, health, environment, economy, sports and culture, from every region. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

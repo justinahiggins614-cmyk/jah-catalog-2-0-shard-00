@@ -1,0 +1,6 @@
+Signature Nuclear Reactors Database
+Manon's original theoretical reactor concepts — boundless variations as design studies. Conceptual only, clearly labeled theoretical.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-nuclear-reactors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-nuclear-reactors/api.json
+Catalog records referenced: 30 reactor concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

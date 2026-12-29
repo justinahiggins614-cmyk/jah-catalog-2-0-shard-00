@@ -1,0 +1,6 @@
+Cybersecurity Tools Database
+Public cybersecurity tools archive: defense, detection, and response.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-tools/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-tools/api.json
+Catalog records referenced: 228 cybersecurity tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

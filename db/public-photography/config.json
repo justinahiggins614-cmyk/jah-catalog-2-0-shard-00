@@ -1,0 +1,15 @@
+{
+ "slug": "public-photography",
+ "name": "Public Photography Database",
+ "tagline": "Public-domain historic photographs \u2014 viewable in full with complete analysis.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

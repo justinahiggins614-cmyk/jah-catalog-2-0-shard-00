@@ -1,0 +1,14 @@
+{
+ "slug": "public-nobel-prizes",
+ "name": "Public Nobel Prizes Database",
+ "ai_name": "JAH Nobel Archivist",
+ "record_count_catalog_referenced": 57,
+ "record_kind": "laureate",
+ "id_prefix": "JAH-NOBL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nobel-prizes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nobel-prizes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nobel-prizes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nobel-prizes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-nobel-prizes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "equipment",
+ "name": "Equipment Database",
+ "ai_name": "JAH Equipment Archivist",
+ "record_count_catalog_referenced": 288,
+ "record_kind": "equipment record",
+ "id_prefix": "JAH-EQUIP",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equipment/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equipment/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equipment/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equipment/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equipment/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

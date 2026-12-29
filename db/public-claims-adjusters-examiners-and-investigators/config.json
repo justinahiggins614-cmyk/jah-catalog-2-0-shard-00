@@ -1,0 +1,15 @@
+{
+ "slug": "public-claims-adjusters-examiners-and-investigators",
+ "name": "Public Claims Adjusters, Examiners, and Investigators Database",
+ "tagline": "Review settled claims to determine that payments and settlements are made in accordance with company practices and procedures. Confer with legal couns",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

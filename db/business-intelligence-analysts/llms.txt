@@ -1,0 +1,6 @@
+Business Intelligence Analysts Database
+Produce financial and market intelligence by querying data repositories and generating periodic reports. Devise methods for identifying data patterns 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-intelligence-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-intelligence-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

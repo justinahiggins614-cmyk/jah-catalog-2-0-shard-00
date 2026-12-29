@@ -1,0 +1,6 @@
+Public Neuropsychologists Database
+Apply theories and principles of neuropsychology to evaluate and diagnose disorders of higher cerebral functioning, often in research and medical sett
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-neuropsychologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-neuropsychologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

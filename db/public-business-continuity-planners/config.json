@@ -1,0 +1,15 @@
+{
+ "slug": "public-business-continuity-planners",
+ "name": "Public Business Continuity Planners Database",
+ "tagline": "Develop, maintain, or implement business continuity and disaster recovery strategies and solutions, including risk assessments, business impact analys",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

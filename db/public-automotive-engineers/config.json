@@ -1,0 +1,15 @@
+{
+ "slug": "public-automotive-engineers",
+ "name": "Public Automotive Engineers Database",
+ "tagline": "Develop new or improved designs for vehicle structural members, engines, transmissions, or other vehicle systems, using computer-assisted design techn",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

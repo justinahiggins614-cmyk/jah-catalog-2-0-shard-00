@@ -1,0 +1,15 @@
+{
+ "slug": "analytical-olap",
+ "name": "The Analytical OLAP Database",
+ "tagline": "Snowflake, BigQuery, ClickHouse, DuckDB, Redshift, Druid, Pinot, StarRocks, Trino, Databricks SQL \u2014 thinking over billions of rows.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

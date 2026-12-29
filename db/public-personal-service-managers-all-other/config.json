@@ -1,0 +1,15 @@
+{
+ "slug": "public-personal-service-managers-all-other",
+ "name": "Public Personal Service Managers, All Other Database",
+ "tagline": "All personal service managers not listed separately.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

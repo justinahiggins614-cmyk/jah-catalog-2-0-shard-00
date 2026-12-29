@@ -1,0 +1,15 @@
+{
+ "slug": "phone-compound-systems",
+ "name": "The Smartphone Compound Systems Database",
+ "tagline": "Compound instruments: digital twins, engineering labs, maintenance stations, and multi-phone sensor networks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

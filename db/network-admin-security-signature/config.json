@@ -1,0 +1,15 @@
+{
+ "slug": "network-admin-security-signature",
+ "name": "The Network Administration and Security Signature Database",
+ "tagline": "Network inspection, diagnostics, forensics, and defensive security tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

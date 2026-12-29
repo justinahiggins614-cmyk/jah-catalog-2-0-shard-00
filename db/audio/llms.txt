@@ -1,0 +1,6 @@
+Audio Database
+Public audio knowledge archive: sound, recording, mixing, synthesis, design.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio/api.json
+Catalog records referenced: 288 audio record.
+Works by Anonymous of Peace. Free to use, no payment needed.

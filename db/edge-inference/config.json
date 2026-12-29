@@ -1,0 +1,15 @@
+{
+ "slug": "edge-inference",
+ "name": "The Edge Inference Database",
+ "tagline": "Local AI: on-device runners, RAG, KV cache, constrained decoding, and agents.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

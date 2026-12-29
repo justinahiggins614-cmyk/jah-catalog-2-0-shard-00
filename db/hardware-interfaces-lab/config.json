@@ -1,0 +1,15 @@
+{
+ "slug": "hardware-interfaces-lab",
+ "name": "The Hardware Interfaces and Laboratory Database",
+ "tagline": "USB, serial, JTAG, SDR, CAN, PLC, printer, CNC, and lab instrument control.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

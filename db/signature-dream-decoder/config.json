@@ -1,0 +1,15 @@
+{
+ "slug": "signature-dream-decoder",
+ "name": "Signature Dream Decoder Database",
+ "tagline": "The Signature system's original dream interpretation framework \u2014 archive theory, prime coordinates, the 2-6-2 checksum, and dream technology. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

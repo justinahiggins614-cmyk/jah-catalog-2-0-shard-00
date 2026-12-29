@@ -1,0 +1,6 @@
+Manufacturing Engineers Database
+Design, integrate, or improve manufacturing systems or related processes. May work with commercial or industrial designers to refine product designs t
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

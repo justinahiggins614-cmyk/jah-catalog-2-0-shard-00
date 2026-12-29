@@ -1,0 +1,15 @@
+{
+ "slug": "signature-equation-workability",
+ "name": "The Signature Equation Workability Database",
+ "tagline": "Real equations, worked honestly \u2014 then given the Signature geometry treatment: Signature-One, Signature-Zero, the six measuring tools, infinite geometry able.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

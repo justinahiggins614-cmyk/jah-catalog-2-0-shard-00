@@ -1,0 +1,6 @@
+Signature Almanacs Database
+The Signature yearly reference — original essays, complete computed calendars, and reference features.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/almanacs-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/almanacs-signature/api.json
+Catalog records referenced: 32 almanac volume.
+Works by Anonymous of Peace. Free to use, no payment needed.

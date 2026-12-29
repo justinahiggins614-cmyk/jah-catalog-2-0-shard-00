@@ -1,0 +1,6 @@
+Public Social and Human Service Assistants Database
+Assist other social and human service providers in providing client services in a wide variety of fields, such as psychology, rehabilitation, or socia
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-social-and-human-service-assistants/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-social-and-human-service-assistants/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

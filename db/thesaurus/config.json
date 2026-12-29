@@ -1,0 +1,15 @@
+{
+ "slug": "thesaurus",
+ "name": "Thesaurus Database",
+ "tagline": "Real English synonyms, antonyms, and related terms \u2014 every word fully detailed.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

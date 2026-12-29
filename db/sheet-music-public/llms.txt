@@ -1,0 +1,6 @@
+Public Sheet Music Database
+Real public-domain scores — complete notation, playable in the page, with lyrics and histories.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sheet-music-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sheet-music-public/api.json
+Catalog records referenced: 32 sheet music score.
+Works by Anonymous of Peace. Free to use, no payment needed.

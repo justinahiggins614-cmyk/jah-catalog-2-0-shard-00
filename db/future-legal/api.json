@@ -1,0 +1,14 @@
+{
+ "slug": "future-legal",
+ "name": "Future Legal Database",
+ "ai_name": "JAH Future Legal Archivist",
+ "record_count_catalog_referenced": 276,
+ "record_kind": "future legal record",
+ "id_prefix": "JAH-FUTLEG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

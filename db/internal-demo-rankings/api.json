@@ -1,0 +1,14 @@
+{
+ "slug": "internal-demo-rankings",
+ "name": "Internal Demo Rankings Database",
+ "ai_name": "JAH Rank Auditor",
+ "record_count_catalog_referenced": 1724,
+ "record_kind": "demo ranking",
+ "id_prefix": "JAH-RANK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

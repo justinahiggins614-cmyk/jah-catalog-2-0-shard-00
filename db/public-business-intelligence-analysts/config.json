@@ -1,0 +1,15 @@
+{
+ "slug": "public-business-intelligence-analysts",
+ "name": "Public Business Intelligence Analysts Database",
+ "tagline": "Produce financial and market intelligence by querying data repositories and generating periodic reports. Devise methods for identifying data patterns ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

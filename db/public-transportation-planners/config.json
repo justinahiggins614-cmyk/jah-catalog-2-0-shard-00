@@ -1,0 +1,15 @@
+{
+ "slug": "public-transportation-planners",
+ "name": "Public Transportation Planners Database",
+ "tagline": "Prepare studies for proposed transportation projects. Gather, compile, and analyze data. Study the use and operation of transportation systems. Develo",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

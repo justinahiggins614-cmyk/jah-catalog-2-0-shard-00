@@ -1,0 +1,6 @@
+Electrical Engineering Database
+Public electrical engineering archive: circuits, power, and systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-engineering/api.json
+Catalog records referenced: 208 electrical engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

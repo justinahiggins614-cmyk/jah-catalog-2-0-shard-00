@@ -1,0 +1,6 @@
+Internal Demo Rankings Database
+Internal quality rankings for every simulation, program, and demo. Hidden from the public grid.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/internal-demo-rankings/api.json
+Catalog records referenced: 1,724 demo ranking.
+Works by Anonymous of Peace. Free to use, no payment needed.

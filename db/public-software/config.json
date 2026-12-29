@@ -1,0 +1,15 @@
+{
+ "slug": "public-software",
+ "name": "Public Software Database",
+ "tagline": "Every verified public-domain and open-source software release \u2014 system tools, servers, databases, office suites, media apps and games, all free to download.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

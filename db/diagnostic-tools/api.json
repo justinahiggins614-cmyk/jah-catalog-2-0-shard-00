@@ -1,0 +1,14 @@
+{
+ "slug": "diagnostic-tools",
+ "name": "Diagnostic Tools Database",
+ "ai_name": "JAH Diagnostic Tools Archivist",
+ "record_count_catalog_referenced": 288,
+ "record_kind": "diagnostic tool record",
+ "id_prefix": "JAH-DIAGTOOLS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/diagnostic-tools/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/diagnostic-tools/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/diagnostic-tools/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/diagnostic-tools/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/diagnostic-tools/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Public Restaurants Database
+Real restaurants — major chains and icons — with signature dishes, full ingredient lists, cooking methods, menu history, and locations. Public records organized in the Signature system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-restaurants/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-restaurants/api.json
+Catalog records referenced: 60 restaurant entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

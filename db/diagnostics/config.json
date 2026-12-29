@@ -1,0 +1,15 @@
+{
+ "slug": "diagnostics",
+ "name": "Diagnostics Database",
+ "tagline": "Public diagnostics archive: the science of finding causes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Sociologists Database
+Study human society and social behavior by examining the groups and social institutions that people form, as well as various social, religious, politi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociologists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

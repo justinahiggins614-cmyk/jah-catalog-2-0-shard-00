@@ -1,0 +1,6 @@
+The Software Registries Database
+Package registries, artifact repositories, vaults, and catalogs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-registries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-registries/api.json
+Catalog records referenced: 56 registry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

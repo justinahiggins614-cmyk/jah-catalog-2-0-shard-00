@@ -1,0 +1,15 @@
+{
+ "slug": "embedded-systems",
+ "name": "Embedded Systems Database",
+ "tagline": "Public embedded systems archive: microcontrollers, firmware, and RTOS.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

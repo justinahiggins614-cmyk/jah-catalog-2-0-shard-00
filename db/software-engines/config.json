@@ -1,0 +1,15 @@
+{
+ "slug": "software-engines",
+ "name": "The Software Engines Database",
+ "tagline": "Reusable engines: physics, rendering, inference, rules, workflow, and policy engines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

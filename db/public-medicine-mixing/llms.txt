@@ -1,0 +1,6 @@
+Public Medicine Mixing Database
+How medicines are mixed — ingredients, ratios, methods, results, and bodily impact. Educational compounding reference.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-medicine-mixing/api.json
+Catalog records referenced: 300 medicine mixing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

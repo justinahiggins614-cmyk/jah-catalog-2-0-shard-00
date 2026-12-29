@@ -1,0 +1,8 @@
+{
+ "name": "Public Financial Risk Specialists Database",
+ "short_name": "public-financial-risk-specialists",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

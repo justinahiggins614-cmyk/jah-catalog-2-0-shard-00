@@ -1,0 +1,15 @@
+{
+ "slug": "graph-databases-signature",
+ "name": "The Graph Signature Database",
+ "tagline": "Neo4j, Neptune, TigerGraph, ArangoDB, Dgraph, JanusGraph, Memgraph, Kuzu, FalkorDB, HugeGraph \u2014 relationships as first-class data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

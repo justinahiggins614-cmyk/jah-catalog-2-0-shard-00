@@ -1,0 +1,6 @@
+Public Academic Journals Database
+Landmark papers of science — complete dossiers on the publications that changed the world, with real citation data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-journals-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-journals-public/api.json
+Catalog records referenced: 32 landmark paper.
+Works by Anonymous of Peace. Free to use, no payment needed.

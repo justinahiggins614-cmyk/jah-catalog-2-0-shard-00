@@ -1,0 +1,6 @@
+Ethnographic Objects Database
+Public knowledge archive for ethnographic objects in museum collections worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethnographic-objects-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethnographic-objects-public/api.json
+Catalog records referenced: 12 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

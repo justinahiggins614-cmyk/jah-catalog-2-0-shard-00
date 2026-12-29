@@ -1,0 +1,14 @@
+{
+ "slug": "public-historical-archive",
+ "name": "Public Historical Archive Database",
+ "ai_name": "JAH History Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "record",
+ "id_prefix": "JAH-PHA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-historical-archive/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

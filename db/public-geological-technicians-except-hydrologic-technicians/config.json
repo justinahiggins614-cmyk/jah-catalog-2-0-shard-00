@@ -1,0 +1,15 @@
+{
+ "slug": "public-geological-technicians-except-hydrologic-technicians",
+ "name": "Public Geological Technicians, Except Hydrologic Technicians Database",
+ "tagline": "Assist scientists or engineers in the use of electronic, sonic, or nuclear measuring instruments in laboratory, exploration, and production activities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

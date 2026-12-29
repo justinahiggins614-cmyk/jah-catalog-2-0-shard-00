@@ -1,0 +1,6 @@
+Public Art Database
+Public-domain masterworks from the world's museums — high-resolution images and full curatorial essays.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-art/api.json
+Catalog records referenced: 50 artwork.
+Works by Anonymous of Peace. Free to use, no payment needed.

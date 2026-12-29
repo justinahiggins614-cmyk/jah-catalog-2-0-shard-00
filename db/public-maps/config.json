@@ -1,0 +1,15 @@
+{
+ "slug": "public-maps",
+ "name": "Public Maps Database",
+ "tagline": "Every verified public-domain map \u2014 Natural Earth vector data, historic map portals and relief rasters, all free to download and view.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

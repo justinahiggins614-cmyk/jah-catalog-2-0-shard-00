@@ -1,0 +1,14 @@
+{
+ "slug": "mechanical-industrial-environmental-signature",
+ "name": "The Mechanical, Industrial, and Environmental Signature Database",
+ "ai_name": "JAH Measurement Archivist (Signature)",
+ "record_count_catalog_referenced": 41,
+ "record_kind": "measurement instrument record",
+ "id_prefix": "JAH-MIEG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

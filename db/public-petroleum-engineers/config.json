@@ -1,0 +1,15 @@
+{
+ "slug": "public-petroleum-engineers",
+ "name": "Public Petroleum Engineers Database",
+ "tagline": "Devise methods to improve oil and gas extraction and production and determine the need for new or modified tool designs. Oversee drilling and offer te",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

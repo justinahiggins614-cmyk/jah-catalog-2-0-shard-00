@@ -1,0 +1,15 @@
+{
+ "slug": "public-architectural-and-engineering-managers",
+ "name": "Public Architectural and Engineering Managers Database",
+ "tagline": "Plan, direct, or coordinate activities in such fields as architecture and engineering or research and development in these fields.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

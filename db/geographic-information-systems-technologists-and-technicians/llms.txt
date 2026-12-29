@@ -1,0 +1,6 @@
+Geographic Information Systems Technologists and Technicians Database
+Assist scientists or related professionals in building, maintaining, modifying, or using geographic information systems (GIS) databases. May also perf
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geographic-information-systems-technologists-and-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geographic-information-systems-technologists-and-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

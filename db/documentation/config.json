@@ -1,0 +1,15 @@
+{
+ "slug": "documentation",
+ "name": "Documentation Database",
+ "tagline": "Public documentation archive: the craft of clear docs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

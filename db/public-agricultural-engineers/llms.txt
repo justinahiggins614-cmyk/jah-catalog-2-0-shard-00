@@ -1,0 +1,6 @@
+Public Agricultural Engineers Database
+Apply knowledge of engineering technology and biological science to agricultural problems concerned with power and machinery, electrification, structu
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-agricultural-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-agricultural-engineers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

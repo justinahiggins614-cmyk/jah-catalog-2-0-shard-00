@@ -1,0 +1,15 @@
+{
+ "slug": "public-paradox-solutions",
+ "name": "Public Paradox Solutions Database",
+ "tagline": "",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

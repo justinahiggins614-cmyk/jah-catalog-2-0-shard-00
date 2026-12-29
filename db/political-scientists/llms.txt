@@ -1,0 +1,6 @@
+Political Scientists Database
+Study the origin, development, and operation of political systems. May study topics, such as public opinion, political decisionmaking, and ideology. M
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-scientists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

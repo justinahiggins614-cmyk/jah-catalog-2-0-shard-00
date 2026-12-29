@@ -1,0 +1,15 @@
+{
+ "slug": "vector-database",
+ "name": "Vector Database",
+ "tagline": "Embedding and feature vector records \u2014 pose, trajectory, plan, sensor, semantic, and policy vectors with metrics, indexing, and runnable similarity search. Full records, Signature originals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

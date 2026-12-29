@@ -1,0 +1,6 @@
+Treasurers and Controllers Database
+Direct financial activities, such as planning, procurement, and investments for all or part of an organization.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasurers-and-controllers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasurers-and-controllers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

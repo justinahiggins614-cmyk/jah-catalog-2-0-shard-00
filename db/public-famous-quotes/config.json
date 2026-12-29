@@ -1,0 +1,15 @@
+{
+ "slug": "public-famous-quotes",
+ "name": "Public Famous Quotes Database",
+ "tagline": "60 famous quotes \u2014 the words that shaped history, with authors, sources, and context.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Acoustic and Vibration Intelligence Database",
+ "short_name": "phone-acoustic-vibration",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

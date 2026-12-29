@@ -1,0 +1,15 @@
+{
+ "slug": "public-human-resources-managers",
+ "name": "Public Human Resources Managers Database",
+ "tagline": "Plan, direct, or coordinate human resources activities and staff of an organization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

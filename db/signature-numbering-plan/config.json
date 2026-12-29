@@ -1,0 +1,15 @@
+{
+ "slug": "signature-numbering-plan",
+ "name": "Signature Numbering Plan Database",
+ "tagline": "The original Signature numbering plan \u2014 Signature region codes, service codes, exchange codes, toll & info codes, and offsite relay codes. Original Signature creations in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

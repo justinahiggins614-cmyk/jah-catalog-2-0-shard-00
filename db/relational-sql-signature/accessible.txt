@@ -1,0 +1,6 @@
+The Relational SQL Signature Database
+PostgreSQL, MySQL, MariaDB, Aurora, PlanetScale, Neon, Citus, AlloyDB and kin — the classic table-and-SQL engines.
+12 catalog relational SQL engine record records (referenced, not copied here).
+AI: JAH Relational SQL Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relational-sql-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

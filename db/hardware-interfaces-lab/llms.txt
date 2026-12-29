@@ -1,0 +1,6 @@
+The Hardware Interfaces and Laboratory Database
+USB, serial, JTAG, SDR, CAN, PLC, printer, CNC, and lab instrument control.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-interfaces-lab/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-interfaces-lab/api.json
+Catalog records referenced: 118 hardware interface record.
+Works by Anonymous of Peace. Free to use, no payment needed.

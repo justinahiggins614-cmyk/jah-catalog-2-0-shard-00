@@ -1,0 +1,15 @@
+{
+ "slug": "components",
+ "name": "Components Database",
+ "tagline": "Public components archive: electronic, mechanical, and software components.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

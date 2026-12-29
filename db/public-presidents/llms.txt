@@ -1,0 +1,6 @@
+Public Presidents Database
+All 47 US Presidents — terms, parties, achievements, and history. The complete reference.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-presidents/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-presidents/api.json
+Catalog records referenced: 47 president.
+Works by Anonymous of Peace. Free to use, no payment needed.

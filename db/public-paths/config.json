@@ -1,0 +1,15 @@
+{
+ "slug": "public-paths",
+ "name": "Public Paths Database",
+ "tagline": "Notable walking paths, pilgrimage routes, and historic roads \u2014 Silk Road, Roman roads, Route 66, Camino routes. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

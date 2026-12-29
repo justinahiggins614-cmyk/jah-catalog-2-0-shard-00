@@ -1,0 +1,6 @@
+Public Investment Fund Managers Database
+Plan, direct, or coordinate investment strategy or operations for a large pool of liquid assets supplied by institutional investors or individual inve
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-investment-fund-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-investment-fund-managers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

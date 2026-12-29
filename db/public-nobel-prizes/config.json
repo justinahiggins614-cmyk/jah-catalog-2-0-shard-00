@@ -1,0 +1,15 @@
+{
+ "slug": "public-nobel-prizes",
+ "name": "Public Nobel Prizes Database",
+ "tagline": "Notable Nobel laureates across Physics, Chemistry, Medicine, Literature, Peace, and Economics \u2014 what they won and why.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

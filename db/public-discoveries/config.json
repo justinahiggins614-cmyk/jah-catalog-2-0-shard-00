@@ -1,0 +1,15 @@
+{
+ "slug": "public-discoveries",
+ "name": "Public Discoveries Database",
+ "tagline": "Real historical discoveries \u2014 scientific, geographic, medical, technological \u2014 who, when, how, and their impact. Organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "runtimes-kernels",
+ "name": "The Runtimes and Kernels Database",
+ "tagline": "Language runtimes, OS kernels, HALs, and the substrates software runs on.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

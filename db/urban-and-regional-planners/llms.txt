@@ -1,0 +1,6 @@
+Urban and Regional Planners Database
+Develop comprehensive plans and programs for use of land and physical facilities of jurisdictions, such as towns, cities, counties, and metropolitan a
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/urban-and-regional-planners/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/urban-and-regional-planners/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

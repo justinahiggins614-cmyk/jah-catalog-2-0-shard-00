@@ -1,0 +1,14 @@
+{
+ "slug": "business-checklists",
+ "name": "The Business Checklists Database",
+ "ai_name": "JAH Business Checklist Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "scenario checklist record",
+ "id_prefix": "JAH-BZCL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-checklists/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-checklists/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-checklists/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-checklists/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-checklists/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

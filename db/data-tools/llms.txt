@@ -1,0 +1,6 @@
+The Data Tools Database
+Parsers, scrapers, ETL, monitors, fuzzers, and analyzers — tools that process data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-tools/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-tools/api.json
+Catalog records referenced: 84 data tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

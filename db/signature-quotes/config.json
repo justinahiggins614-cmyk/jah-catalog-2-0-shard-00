@@ -1,0 +1,15 @@
+{
+ "slug": "signature-quotes",
+ "name": "Signature Quotes Database",
+ "tagline": "30 original Signature quotes by Justin Addam Higgins \u2014 on archives, generation, and the boundless mission.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

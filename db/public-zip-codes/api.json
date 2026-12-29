@@ -1,0 +1,14 @@
+{
+ "slug": "public-zip-codes",
+ "name": "US ZIP Code Database",
+ "ai_name": "JAH ZIP Code Archivist",
+ "record_count_catalog_referenced": 950,
+ "record_kind": "ZIP code record",
+ "id_prefix": "JAH-ZIP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-zip-codes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-zip-codes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-zip-codes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-zip-codes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-zip-codes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

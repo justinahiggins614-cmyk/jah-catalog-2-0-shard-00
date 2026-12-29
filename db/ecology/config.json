@@ -1,0 +1,15 @@
+{
+ "slug": "ecology",
+ "name": "Ecology Database",
+ "tagline": "Public ecology archive: ecosystems, species, and the living world.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

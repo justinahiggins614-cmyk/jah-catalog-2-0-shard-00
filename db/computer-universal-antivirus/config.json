@@ -1,0 +1,15 @@
+{
+ "slug": "computer-universal-antivirus",
+ "name": "Computer Universal Antivirus Database",
+ "tagline": "Public universal antivirus archive: threats, detection, and defense.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

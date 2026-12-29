@@ -1,0 +1,6 @@
+Public Cartographers and Photogrammetrists Database
+Research, study, and prepare maps and other spatial data in digital or graphic form for one or more purposes, such as legal, social, political, educat
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartographers-and-photogrammetrists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cartographers-and-photogrammetrists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

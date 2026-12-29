@@ -1,0 +1,15 @@
+{
+ "slug": "magazines-signature",
+ "name": "Signature Magazines Database",
+ "tagline": "Original Signature magazine journalism \u2014 complete features, field notes, and essays from The Signature Review.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "outdoor-checklists",
+ "name": "The Outdoor Checklists Database",
+ "tagline": "Camping, hiking, fishing, boating, and gardening \u2014 pack right, stay safe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

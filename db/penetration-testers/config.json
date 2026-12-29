@@ -1,0 +1,15 @@
+{
+ "slug": "penetration-testers",
+ "name": "Penetration Testers Database",
+ "tagline": "Evaluate network system security by conducting simulated internal and external cyberattacks using adversary tools and techniques. Attempt to breach an",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

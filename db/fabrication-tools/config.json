@@ -1,0 +1,15 @@
+{
+ "slug": "fabrication-tools",
+ "name": "The Fabrication Tools Database",
+ "tagline": "CAD, CAM, toolpaths, metrology, and digital manufacturing tooling.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "basic-physical-io",
+ "name": "The Basic Physical I/O Tools Database",
+ "tagline": "Stopwatches, input testers, cameras, scanners, and audio I/O testers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

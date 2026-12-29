@@ -1,0 +1,14 @@
+{
+ "slug": "public-dream-records",
+ "name": "Public Dream Record Catalog",
+ "ai_name": "JAH Dream Records Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "dream record",
+ "id_prefix": "JAH-DREC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dream-records/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dream-records/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dream-records/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dream-records/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dream-records/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "data-tools",
+ "name": "The Data Tools Database",
+ "tagline": "Parsers, scrapers, ETL, monitors, fuzzers, and analyzers \u2014 tools that process data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

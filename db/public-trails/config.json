@@ -1,0 +1,15 @@
+{
+ "slug": "public-trails",
+ "name": "Public Trails Database",
+ "tagline": "Major hiking trails worldwide \u2014 Appalachian, Pacific Crest, Camino, Inca Trail, and 56 more. Full route data. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

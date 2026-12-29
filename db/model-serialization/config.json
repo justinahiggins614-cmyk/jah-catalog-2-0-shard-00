@@ -1,0 +1,15 @@
+{
+ "slug": "model-serialization",
+ "name": "The Model Serialization Database",
+ "tagline": "Weight formats: GGUF, SafeTensors, ONNX, AWQ/GPTQ/EXL2, LoRA adapters, and shards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

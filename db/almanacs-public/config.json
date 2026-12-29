@@ -1,0 +1,15 @@
+{
+ "slug": "almanacs-public",
+ "name": "Public Almanacs Database",
+ "tagline": "The public yearly reference \u2014 complete calendars, moon phases, country data, and world records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Analytical OLAP Database
+Snowflake, BigQuery, ClickHouse, DuckDB, Redshift, Druid, Pinot, StarRocks, Trino, Databricks SQL — thinking over billions of rows.
+13 catalog analytical engine record records (referenced, not copied here).
+AI: JAH Analytical Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/analytical-olap/
+Works by Anonymous of Peace. Free to use, no payment needed.

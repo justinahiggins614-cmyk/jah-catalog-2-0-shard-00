@@ -1,0 +1,15 @@
+{
+ "slug": "computer-user-support-specialists",
+ "name": "Computer User Support Specialists Database",
+ "tagline": "Provide technical assistance to computer users. Answer questions or resolve computer problems for clients in person, via telephone, or electronically.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

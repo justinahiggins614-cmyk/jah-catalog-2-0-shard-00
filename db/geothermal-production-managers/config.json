@@ -1,0 +1,15 @@
+{
+ "slug": "geothermal-production-managers",
+ "name": "Geothermal Production Managers Database",
+ "tagline": "Manage operations at geothermal power generation facilities. Maintain and monitor geothermal plant equipment for efficient and safe plant operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

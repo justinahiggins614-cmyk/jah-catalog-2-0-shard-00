@@ -1,0 +1,6 @@
+Public Rehabilitation Counselors Database
+Counsel individuals to maximize the independence and employability of persons coping with personal, social, and vocational difficulties that result fr
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-rehabilitation-counselors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-rehabilitation-counselors/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

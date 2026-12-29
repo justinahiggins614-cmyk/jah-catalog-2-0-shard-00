@@ -1,0 +1,15 @@
+{
+ "slug": "network-fabric",
+ "name": "The Network Fabric Database",
+ "tagline": "Pipelines, streams, meshes, queues, brokers, and messaging fabrics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

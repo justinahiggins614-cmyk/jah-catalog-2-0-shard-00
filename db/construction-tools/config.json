@@ -1,0 +1,15 @@
+{
+ "slug": "construction-tools",
+ "name": "Construction Tools Database",
+ "tagline": "Public construction tools archive: hand tools, power tools, and site gear.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

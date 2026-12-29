@@ -1,0 +1,15 @@
+{
+ "slug": "sheet-music-signature",
+ "name": "Signature Sheet Music Database",
+ "tagline": "Original Signature compositions \u2014 complete scores, fully notated and playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

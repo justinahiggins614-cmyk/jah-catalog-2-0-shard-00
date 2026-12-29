@@ -1,0 +1,6 @@
+Public Secret Menus Database
+Secret and off-menu items customers can request — pieced together from ingredients: how to order, what's in it, what changes. Public records organized in the Signature system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-secret-menus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-secret-menus/api.json
+Catalog records referenced: 60 secret menu item.
+Works by Anonymous of Peace. Free to use, no payment needed.

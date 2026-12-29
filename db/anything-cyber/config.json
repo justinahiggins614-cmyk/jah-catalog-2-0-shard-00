@@ -1,0 +1,15 @@
+{
+ "slug": "anything-cyber",
+ "name": "Anything Cyber Database",
+ "tagline": "Public cyber knowledge archive: security, cryptography, malware, hacking, forensics, warfare, law.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

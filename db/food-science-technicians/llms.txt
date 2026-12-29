@@ -1,0 +1,6 @@
+Food Science Technicians Database
+Work with food scientists or technologists to perform standardized qualitative and quantitative tests to determine physical or chemical properties of 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/food-science-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/food-science-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

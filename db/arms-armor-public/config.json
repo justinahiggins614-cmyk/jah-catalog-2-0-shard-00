@@ -1,0 +1,15 @@
+{
+ "slug": "arms-armor-public",
+ "name": "Arms & Armor Database",
+ "tagline": "Public knowledge archive for arms and armor in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

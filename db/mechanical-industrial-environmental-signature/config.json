@@ -1,0 +1,15 @@
+{
+ "slug": "mechanical-industrial-environmental-signature",
+ "name": "The Mechanical, Industrial, and Environmental Signature Database",
+ "tagline": "Calipers, tachometers, vibration, pressure, air, and weather instruments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

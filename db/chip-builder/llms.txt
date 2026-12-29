@@ -1,0 +1,6 @@
+Chip Builder Database
+Public chip-design archive: transistors to tapeout, HDL to fab.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chip-builder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chip-builder/api.json
+Catalog records referenced: 287 chip design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

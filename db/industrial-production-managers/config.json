@@ -1,0 +1,15 @@
+{
+ "slug": "industrial-production-managers",
+ "name": "Industrial Production Managers Database",
+ "tagline": "Plan, direct, or coordinate the work activities and resources necessary for manufacturing products in accordance with cost, quality, and quantity spec",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

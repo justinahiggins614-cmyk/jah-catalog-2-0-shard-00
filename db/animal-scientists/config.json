@@ -1,0 +1,15 @@
+{
+ "slug": "animal-scientists",
+ "name": "Animal Scientists Database",
+ "tagline": "Conduct research in the genetics, nutrition, reproduction, growth, and development of domestic farm animals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

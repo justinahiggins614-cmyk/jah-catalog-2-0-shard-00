@@ -1,0 +1,15 @@
+{
+ "slug": "childrens-literature-public",
+ "name": "Public Children's Literature Database",
+ "tagline": "The public library of children's literature: complete public-domain stories \u2014 Aesop, Grimm, Andersen \u2014 full text with illustrations and audio.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "public-biostatisticians",
+ "name": "Public Biostatisticians Database",
+ "ai_name": "JAH Public Biostatisticians D Guide",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PBD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-biostatisticians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-biostatisticians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-biostatisticians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-biostatisticians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-biostatisticians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

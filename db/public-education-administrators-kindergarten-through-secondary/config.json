@@ -1,0 +1,15 @@
+{
+ "slug": "public-education-administrators-kindergarten-through-secondary",
+ "name": "Public Education Administrators, Kindergarten through Secondary Database",
+ "tagline": "Plan, direct, or coordinate the academic, administrative, or auxiliary activities of kindergarten, elementary, or secondary schools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

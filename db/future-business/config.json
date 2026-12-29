@@ -1,0 +1,15 @@
+{
+ "slug": "future-business",
+ "name": "Future Business Database",
+ "tagline": "Signature visions of tomorrow's business \u2014 models, markets, ventures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

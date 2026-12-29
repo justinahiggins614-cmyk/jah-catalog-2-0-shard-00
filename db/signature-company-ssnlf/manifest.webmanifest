@@ -1,0 +1,8 @@
+{
+ "name": "Signature Samsung Electronics Co. Database",
+ "short_name": "signature-company-ssnlf",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

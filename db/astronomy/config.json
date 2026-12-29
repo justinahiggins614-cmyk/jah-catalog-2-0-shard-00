@@ -1,0 +1,15 @@
+{
+ "slug": "astronomy",
+ "name": "Astronomy Database",
+ "tagline": "Public astronomy knowledge archive: solar system, stars, galaxies, cosmology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "calculator",
+ "name": "Calculator Database",
+ "ai_name": "JAH Calculator Archivist",
+ "record_count_catalog_referenced": 263,
+ "record_kind": "calculator record",
+ "id_prefix": "JAH-CALC",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculator/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculator/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculator/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculator/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculator/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

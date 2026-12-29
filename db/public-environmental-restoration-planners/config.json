@@ -1,0 +1,15 @@
+{
+ "slug": "public-environmental-restoration-planners",
+ "name": "Public Environmental Restoration Planners Database",
+ "tagline": "Collaborate with field and biology staff to oversee the implementation of restoration projects and to develop new products. Process and synthesize com",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

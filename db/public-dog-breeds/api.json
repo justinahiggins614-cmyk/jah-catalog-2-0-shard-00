@@ -1,0 +1,14 @@
+{
+ "slug": "public-dog-breeds",
+ "name": "Public Dog Breeds Database",
+ "ai_name": "JAH Canine Specialist",
+ "record_count_catalog_referenced": 75,
+ "record_kind": "dog breed",
+ "id_prefix": "JAH-DOGB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dog-breeds/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dog-breeds/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dog-breeds/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dog-breeds/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-dog-breeds/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-poems",
+ "name": "Signature Poems Database",
+ "tagline": "Manon's original Signature poems \u2014 new works in classic and modern forms, each complete with analysis.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

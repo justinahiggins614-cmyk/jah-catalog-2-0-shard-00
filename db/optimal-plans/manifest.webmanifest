@@ -1,0 +1,8 @@
+{
+ "name": "Optimal Plan Database",
+ "short_name": "optimal-plans",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

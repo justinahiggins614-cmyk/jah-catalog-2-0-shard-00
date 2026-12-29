@@ -1,0 +1,15 @@
+{
+ "slug": "public-3d-models",
+ "name": "Public 3D Models Database",
+ "tagline": "Every verified public-domain and openly-licensed 3D model \u2014 NASA spacecraft, museum artifacts, printable designs and game assets, all free to download.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

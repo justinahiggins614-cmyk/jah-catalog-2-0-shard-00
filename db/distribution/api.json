@@ -1,0 +1,14 @@
+{
+ "slug": "distribution",
+ "name": "Distribution Database",
+ "ai_name": "JAH Distribution Archivist",
+ "record_count_catalog_referenced": 271,
+ "record_kind": "distribution record",
+ "id_prefix": "JAH-DIST",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distribution/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distribution/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distribution/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distribution/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distribution/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-company-ibm",
+ "name": "Signature International Business Machines Corporation Database",
+ "tagline": "Manon's Signature version of International Business Machines Corporation \u2014 reimagined products, concepts, and projections.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

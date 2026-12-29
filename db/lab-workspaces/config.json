@@ -1,0 +1,15 @@
+{
+ "slug": "lab-workspaces",
+ "name": "The Lab Workspaces Database",
+ "tagline": "Laboratories, workspaces, testbeds, studios, and control rooms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

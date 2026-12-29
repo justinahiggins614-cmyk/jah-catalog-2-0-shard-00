@@ -1,0 +1,15 @@
+{
+ "slug": "electrical-and-electronics-drafters",
+ "name": "Electrical and Electronics Drafters Database",
+ "tagline": "Prepare wiring diagrams, circuit board assembly diagrams, and layout drawings used for the manufacture, installation, or repair of electrical equipmen",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

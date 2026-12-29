@@ -1,0 +1,8 @@
+{
+ "name": "Public Insurance Appraisers, Auto Damage Database",
+ "short_name": "public-insurance-appraisers-auto-damage",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

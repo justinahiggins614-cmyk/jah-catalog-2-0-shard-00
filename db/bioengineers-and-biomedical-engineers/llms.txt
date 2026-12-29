@@ -1,0 +1,6 @@
+Bioengineers and Biomedical Engineers Database
+Apply knowledge of engineering, biology, chemistry, computer science, and biomechanical principles to the design, development, and evaluation of biolo
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bioengineers-and-biomedical-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bioengineers-and-biomedical-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

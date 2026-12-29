@@ -1,0 +1,15 @@
+{
+ "slug": "public-child-family-and-school-social-workers",
+ "name": "Public Child, Family, and School Social Workers Database",
+ "tagline": "Provide social services and assistance to improve the social and psychological functioning of children and their families and to maximize the family w",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

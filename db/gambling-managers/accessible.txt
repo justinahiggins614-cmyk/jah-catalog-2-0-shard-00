@@ -1,0 +1,6 @@
+Gambling Managers Database
+Plan, direct, or coordinate gambling operations in a casino. May formulate house rules.
+4 catalog database record records (referenced, not copied here).
+AI: JAH Gambling Managers Databas Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gambling-managers/
+Works by Anonymous of Peace. Free to use, no payment needed.

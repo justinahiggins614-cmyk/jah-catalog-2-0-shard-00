@@ -1,0 +1,6 @@
+Insurance Underwriters Database
+Review individual applications for insurance to evaluate degree of risk involved and determine acceptance of applications.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/insurance-underwriters/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/insurance-underwriters/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

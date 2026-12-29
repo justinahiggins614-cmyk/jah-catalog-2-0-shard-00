@@ -1,0 +1,15 @@
+{
+ "slug": "public-logisticians",
+ "name": "Public Logisticians Database",
+ "tagline": "Analyze and coordinate the ongoing logistical functions of a firm or organization. Responsible for the entire life cycle of a product, including acqui",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "electrical-engineering",
+ "name": "Electrical Engineering Database",
+ "tagline": "Public electrical engineering archive: circuits, power, and systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

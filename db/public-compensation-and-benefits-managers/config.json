@@ -1,0 +1,15 @@
+{
+ "slug": "public-compensation-and-benefits-managers",
+ "name": "Public Compensation and Benefits Managers Database",
+ "tagline": "Plan, direct, or coordinate compensation and benefits activities of an organization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

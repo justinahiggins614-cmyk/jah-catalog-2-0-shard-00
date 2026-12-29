@@ -1,0 +1,14 @@
+{
+ "slug": "public-country-calling-codes",
+ "name": "Country Calling Code Database",
+ "ai_name": "JAH Country Code Librarian",
+ "record_count_catalog_referenced": 215,
+ "record_kind": "country calling code record",
+ "id_prefix": "JAH-CC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-country-calling-codes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-country-calling-codes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-country-calling-codes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-country-calling-codes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-country-calling-codes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

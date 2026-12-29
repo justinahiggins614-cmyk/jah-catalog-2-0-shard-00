@@ -1,0 +1,15 @@
+{
+ "slug": "tech-data-checklists",
+ "name": "The Tech and Data Checklists Database",
+ "tagline": "Backups, setups, migrations, security audits, and recovery \u2014 the technologist's runbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

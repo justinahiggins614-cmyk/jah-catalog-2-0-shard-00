@@ -1,0 +1,6 @@
+Containers Database
+Public containers archive: shipping, storage, packaging, and vessels of every kind.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/containers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/containers/api.json
+Catalog records referenced: 294 containers record.
+Works by Anonymous of Peace. Free to use, no payment needed.

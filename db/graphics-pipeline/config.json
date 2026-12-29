@@ -1,0 +1,15 @@
+{
+ "slug": "graphics-pipeline",
+ "name": "The Graphics Pipeline Database",
+ "tagline": "Shaders, BVH, framebuffers, textures, and real-time rendering.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

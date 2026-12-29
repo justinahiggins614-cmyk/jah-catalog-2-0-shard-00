@@ -1,0 +1,15 @@
+{
+ "slug": "atmospheric-and-space-scientists",
+ "name": "Atmospheric and Space Scientists Database",
+ "tagline": "Investigate atmospheric phenomena and interpret meteorological data, gathered by surface and air stations, satellites, and radar to prepare reports an",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

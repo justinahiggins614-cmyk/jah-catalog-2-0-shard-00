@@ -1,0 +1,6 @@
+Public Web Developers Database
+Develop and implement websites, web applications, application databases, and interactive web interfaces. Evaluate code to ensure that it is properly s
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-web-developers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-web-developers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

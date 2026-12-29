@@ -1,0 +1,15 @@
+{
+ "slug": "public-energy-engineers-except-wind-and-solar",
+ "name": "Public Energy Engineers, Except Wind and Solar Database",
+ "tagline": "Design, develop, or evaluate energy-related projects or programs to reduce energy costs or improve energy efficiency during the designing, building, o",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Audiobooks Database
+Real public-domain audiobooks — full volunteer audio plus the complete texts they read.
+32 catalog audiobook records (referenced, not copied here).
+AI: JAH Audiobook Librarian
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audiobooks-public/
+Works by Anonymous of Peace. Free to use, no payment needed.

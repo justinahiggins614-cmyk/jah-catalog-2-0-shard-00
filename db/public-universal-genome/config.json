@@ -1,0 +1,15 @@
+{
+ "slug": "public-universal-genome",
+ "name": "Public Universal Genome Database",
+ "tagline": "Real public genome data \u2014 genes, chromosomes, and milestones with citations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

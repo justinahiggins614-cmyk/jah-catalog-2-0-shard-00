@@ -1,0 +1,15 @@
+{
+ "slug": "containers",
+ "name": "Containers Database",
+ "tagline": "Public containers archive: shipping, storage, packaging, and vessels of every kind.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

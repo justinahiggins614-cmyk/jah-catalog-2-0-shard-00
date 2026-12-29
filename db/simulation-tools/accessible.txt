@@ -1,0 +1,6 @@
+The Simulation Tools Database
+Emulators, simulators, sandboxes, hypervisors, and virtual machines.
+85 catalog simulation tool record records (referenced, not copied here).
+AI: JAH Simulation Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-tools/
+Works by Anonymous of Peace. Free to use, no payment needed.

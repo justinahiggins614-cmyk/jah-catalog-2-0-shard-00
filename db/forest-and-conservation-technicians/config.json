@@ -1,0 +1,15 @@
+{
+ "slug": "forest-and-conservation-technicians",
+ "name": "Forest and Conservation Technicians Database",
+ "tagline": "Provide technical assistance regarding the conservation of soil, water, forests, or related natural resources. May compile data pertaining to size, co",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

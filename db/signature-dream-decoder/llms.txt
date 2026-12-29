@@ -1,0 +1,6 @@
+Signature Dream Decoder Database
+The Signature system's original dream interpretation framework — archive theory, prime coordinates, the 2-6-2 checksum, and dream technology. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-dream-decoder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-dream-decoder/api.json
+Catalog records referenced: 60 decoder concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

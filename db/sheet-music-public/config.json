@@ -1,0 +1,15 @@
+{
+ "slug": "sheet-music-public",
+ "name": "Public Sheet Music Database",
+ "tagline": "Real public-domain scores \u2014 complete notation, playable in the page, with lyrics and histories.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-nuclear-engineers",
+ "name": "Public Nuclear Engineers Database",
+ "tagline": "Conduct research on nuclear engineering projects or apply principles and theory of nuclear science to problems concerned with release, control, and us",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

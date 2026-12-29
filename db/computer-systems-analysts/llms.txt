@@ -1,0 +1,6 @@
+Computer Systems Analysts Database
+Analyze science, engineering, business, and other data processing problems to develop and implement solutions to complex applications problems, system
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-systems-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-systems-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

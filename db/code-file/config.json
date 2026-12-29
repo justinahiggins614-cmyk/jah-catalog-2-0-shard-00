@@ -1,0 +1,15 @@
+{
+ "slug": "code-file",
+ "name": "Code File Database",
+ "tagline": "Public code file archive: formats, configs, manifests, and project files.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

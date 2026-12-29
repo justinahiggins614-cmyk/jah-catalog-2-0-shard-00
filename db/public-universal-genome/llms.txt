@@ -1,0 +1,6 @@
+Public Universal Genome Database
+Real public genome data — genes, chromosomes, and milestones with citations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-universal-genome/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-universal-genome/api.json
+Catalog records referenced: 45 genome record.
+Works by Anonymous of Peace. Free to use, no payment needed.

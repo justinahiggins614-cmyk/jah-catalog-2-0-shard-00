@@ -1,0 +1,6 @@
+Public Clinical Research Coordinators Database
+Plan, direct, or coordinate clinical research projects. Direct the activities of workers engaged in clinical research projects to ensure compliance wi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-clinical-research-coordinators/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-clinical-research-coordinators/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

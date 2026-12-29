@@ -1,0 +1,15 @@
+{
+ "slug": "signature-game-engines",
+ "name": "Signature Game Engines Database",
+ "tagline": "Original Signature game engine concepts \u2014 Prime World Engine, Mosaic Build Farm, Junction Designer, and 57 more. New engines from the Signature lab.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

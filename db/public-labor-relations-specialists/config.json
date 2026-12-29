@@ -1,0 +1,15 @@
+{
+ "slug": "public-labor-relations-specialists",
+ "name": "Public Labor Relations Specialists Database",
+ "tagline": "Resolve disputes between workers and managers, negotiate collective bargaining agreements, or coordinate grievance procedures to handle employee compl",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

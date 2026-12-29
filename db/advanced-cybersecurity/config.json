@@ -1,0 +1,15 @@
+{
+ "slug": "advanced-cybersecurity",
+ "name": "The Advanced Cybersecurity Database",
+ "tagline": "Detection, forensics, reverse engineering, and compliance platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

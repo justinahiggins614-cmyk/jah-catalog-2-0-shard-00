@@ -1,0 +1,15 @@
+{
+ "slug": "documentaries-public",
+ "name": "Public Documentaries Database",
+ "tagline": "Real public-domain documentaries \u2014 full films playable here, with complete viewing guides.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

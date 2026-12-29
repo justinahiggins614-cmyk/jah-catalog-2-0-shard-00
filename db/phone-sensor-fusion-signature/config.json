@@ -1,0 +1,15 @@
+{
+ "slug": "phone-sensor-fusion-signature",
+ "name": "The Smartphone Sensor Fusion Instruments Signature Database",
+ "tagline": "Multi-sensor instruments: fusion engines, oscilloscopes, calibration, anomaly detection, and measurement dashboards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

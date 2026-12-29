@@ -1,0 +1,14 @@
+{
+ "slug": "documentaries-signature",
+ "name": "Signature Documentaries Database",
+ "ai_name": "JAH Documentary Director",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "documentary scene",
+ "id_prefix": "JAH-DOC-SIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

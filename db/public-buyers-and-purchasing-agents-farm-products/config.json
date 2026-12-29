@@ -1,0 +1,15 @@
+{
+ "slug": "public-buyers-and-purchasing-agents-farm-products",
+ "name": "Public Buyers and Purchasing Agents, Farm Products Database",
+ "tagline": "Purchase farm products either for further processing or resale. Includes tree farm contractors, grain brokers and market operators, grain buyers, and ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

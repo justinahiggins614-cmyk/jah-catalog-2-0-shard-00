@@ -1,0 +1,15 @@
+{
+ "slug": "remote-sensing-technicians",
+ "name": "Remote Sensing Technicians Database",
+ "tagline": "Apply remote sensing technologies to assist scientists in areas such as natural resources, urban planning, or homeland security. May prepare flight pl",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

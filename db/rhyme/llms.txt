@@ -1,0 +1,6 @@
+Rhyme Database
+Real English rhymes — perfect and near rhymes for every word, with example lines.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rhyme/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rhyme/api.json
+Catalog records referenced: 625 rhyme entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

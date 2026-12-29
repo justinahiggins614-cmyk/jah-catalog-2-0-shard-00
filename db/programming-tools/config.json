@@ -1,0 +1,15 @@
+{
+ "slug": "programming-tools",
+ "name": "The Programming Tools Database",
+ "tagline": "Editors, compilers, debuggers, testers, and the full development loop.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

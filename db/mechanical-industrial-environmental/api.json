@@ -1,0 +1,14 @@
+{
+ "slug": "mechanical-industrial-environmental",
+ "name": "The Mechanical, Industrial, and Environmental Database",
+ "ai_name": "JAH Measurement Archivist",
+ "record_count_catalog_referenced": 39,
+ "record_kind": "measurement instrument record",
+ "id_prefix": "JAH-MIE-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-industrial-environmental/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

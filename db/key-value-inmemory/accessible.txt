@@ -1,0 +1,6 @@
+The Key-Value and In-Memory Database
+Redis, Memcached, DynamoDB, Aerospike, Riak, Oracle NoSQL, Dragonfly, KeyDB, Hazelcast, Ignite — the fastest lookups on earth.
+11 catalog key-value engine record records (referenced, not copied here).
+AI: JAH Key-Value Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/key-value-inmemory/
+Works by Anonymous of Peace. Free to use, no payment needed.

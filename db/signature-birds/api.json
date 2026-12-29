@@ -1,0 +1,14 @@
+{
+ "slug": "signature-birds",
+ "name": "Signature Birds Database",
+ "ai_name": "JAH Signature Ornithologist",
+ "record_count_catalog_referenced": 30,
+ "record_kind": "bird concept",
+ "id_prefix": "JAH-SBRD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-birds/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-birds/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-birds/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-birds/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-birds/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

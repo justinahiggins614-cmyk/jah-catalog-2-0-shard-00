@@ -1,0 +1,6 @@
+Radio Frequency Identification Device Specialists Database
+Design and implement radio frequency identification device (RFID) systems used to track shipments or goods.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/radio-frequency-identification-device-specialists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/radio-frequency-identification-device-specialists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+JAH Signature Prime-Link Database
+Every file in every JAH database linked to one official prime-number coordinate — sequential allocation, deterministic verification, bidirectional lookup.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-prime-link/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-prime-link/api.json
+Catalog records referenced: 300 prime-link.
+Works by Anonymous of Peace. Free to use, no payment needed.

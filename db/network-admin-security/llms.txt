@@ -1,0 +1,6 @@
+The Network Administration and Security Database
+Network inspection, diagnostics, forensics, and defensive security tools.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/network-admin-security/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/network-admin-security/api.json
+Catalog records referenced: 120 network tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

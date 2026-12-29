@@ -1,0 +1,6 @@
+The Distributed SQL Signature Database
+CockroachDB, YugabyteDB, TiDB, Spanner, SingleStore, NuoDB, VoltDB, Datomic, Vitess, HarperDB — SQL at planetary scale.
+12 catalog distributed SQL engine record records (referenced, not copied here).
+AI: JAH Distributed SQL Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distributed-sql-newsql-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

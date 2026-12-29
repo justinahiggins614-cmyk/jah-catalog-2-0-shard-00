@@ -1,0 +1,8 @@
+{
+ "name": "Biomass Power Plant Managers Database",
+ "short_name": "biomass-power-plant-managers",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

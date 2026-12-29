@@ -1,0 +1,15 @@
+{
+ "slug": "advanced-electronics-diagnostics-signature",
+ "name": "The Advanced Electronics Diagnostics Signature Database",
+ "tagline": "JTAG, bus analyzers, OBD-II, power quality, and component testers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

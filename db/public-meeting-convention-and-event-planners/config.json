@@ -1,0 +1,15 @@
+{
+ "slug": "public-meeting-convention-and-event-planners",
+ "name": "Public Meeting, Convention, and Event Planners Database",
+ "tagline": "Coordinate activities of staff, convention personnel, or clients to make arrangements for group meetings, events, or conventions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

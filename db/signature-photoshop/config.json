@@ -1,0 +1,15 @@
+{
+ "slug": "signature-photoshop",
+ "name": "Signature Photoshop Database",
+ "tagline": "Original Signature image-editing concepts \u2014 edit systems, tools, filters, workflows, and color theories. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

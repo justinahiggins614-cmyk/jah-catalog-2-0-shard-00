@@ -1,0 +1,14 @@
+{
+ "slug": "enterprise-legacy-sql",
+ "name": "The Enterprise Legacy SQL Database",
+ "ai_name": "JAH Enterprise SQL Archivist",
+ "record_count_catalog_referenced": 28,
+ "record_kind": "enterprise engine record",
+ "id_prefix": "JAH-LEGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-legacy-sql/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

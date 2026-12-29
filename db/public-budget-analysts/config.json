@@ -1,0 +1,15 @@
+{
+ "slug": "public-budget-analysts",
+ "name": "Public Budget Analysts Database",
+ "tagline": "Examine budget estimates for completeness, accuracy, and conformance with procedures and regulations. Analyze budgeting and accounting reports.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

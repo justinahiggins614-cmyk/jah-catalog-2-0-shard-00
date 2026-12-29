@@ -1,0 +1,15 @@
+{
+ "slug": "signature-paradox",
+ "name": "Signature Paradox Database",
+ "tagline": "",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

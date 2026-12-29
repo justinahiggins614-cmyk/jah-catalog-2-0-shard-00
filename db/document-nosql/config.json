@@ -1,0 +1,15 @@
+{
+ "slug": "document-nosql",
+ "name": "The Document Database",
+ "tagline": "MongoDB, CouchDB, PouchDB, Couchbase, RethinkDB, RavenDB, ArangoDB, DocumentDB, EJDB2, Ditto \u2014 JSON-first stores.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

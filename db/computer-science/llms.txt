@@ -1,0 +1,6 @@
+Computer Science Database
+Public computer science archive: theory, systems, and intelligence.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-science/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-science/api.json
+Catalog records referenced: 204 computer science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

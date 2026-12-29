@@ -1,0 +1,6 @@
+The Advanced Cybersecurity Signature Database
+Detection, forensics, reverse engineering, and compliance platforms.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advanced-cybersecurity-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advanced-cybersecurity-signature/api.json
+Catalog records referenced: 37 cybersecurity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

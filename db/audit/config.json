@@ -1,0 +1,15 @@
+{
+ "slug": "audit",
+ "name": "Audit Database",
+ "tagline": "Public audit knowledge archive: financial, internal, fraud, compliance, standards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

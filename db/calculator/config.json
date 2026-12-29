@@ -1,0 +1,15 @@
+{
+ "slug": "calculator",
+ "name": "Calculator Database",
+ "tagline": "Public calculation archive: devices, financial math, everyday arithmetic, history.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

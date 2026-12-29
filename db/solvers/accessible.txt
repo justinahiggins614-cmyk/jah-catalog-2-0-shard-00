@@ -1,0 +1,6 @@
+The Solvers Database
+SAT/SMT, theorem provers, optimizers, and numerical solvers.
+57 catalog solver record records (referenced, not copied here).
+AI: JAH Solver Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solvers/
+Works by Anonymous of Peace. Free to use, no payment needed.

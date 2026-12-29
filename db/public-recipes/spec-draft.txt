@@ -1,0 +1,3 @@
+Spec draft — Public Recipes Database
+Draft only, not filed. Slug public-recipes; 531 catalog recipe records (referenced). AI JAH Recipe Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

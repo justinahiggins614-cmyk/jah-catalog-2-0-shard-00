@@ -1,0 +1,15 @@
+{
+ "slug": "school-psychologists",
+ "name": "School Psychologists Database",
+ "tagline": "Diagnose and implement individual or schoolwide interventions or strategies to address educational, behavioral, or developmental issues that adversely",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

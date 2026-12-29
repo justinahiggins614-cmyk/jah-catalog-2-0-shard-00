@@ -1,0 +1,15 @@
+{
+ "slug": "public-cartography",
+ "name": "Public Cartography Database",
+ "tagline": "Notable maps and cartographic works through history \u2014 world maps, projections, survey maps, thematic maps. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

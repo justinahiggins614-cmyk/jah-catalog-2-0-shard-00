@@ -1,0 +1,6 @@
+The Vector and AI Search Signature Database
+Pinecone, Weaviate, Milvus, Qdrant, Chroma, pgvector, Vespa, Zilliz, Vald, Marqo, Faiss, Annoy, ScaNN, HNSWlib, NMSLIB, DiskANN, USearch, Turbopuffer, Superlinked, JVector — search by meaning.
+32 catalog vector engine record records (referenced, not copied here).
+AI: JAH Vector Search Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vector-ai-search-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

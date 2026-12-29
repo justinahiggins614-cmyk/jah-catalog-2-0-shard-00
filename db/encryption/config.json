@@ -1,0 +1,15 @@
+{
+ "slug": "encryption",
+ "name": "Encryption Database",
+ "tagline": "Public encryption archive: ciphers, protocols, and privacy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

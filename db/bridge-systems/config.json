@@ -1,0 +1,15 @@
+{
+ "slug": "bridge-systems",
+ "name": "Bridge Systems Database",
+ "tagline": "Public bridge knowledge archive: bridge types, foundations, inspection, seismic and wind design, construction.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

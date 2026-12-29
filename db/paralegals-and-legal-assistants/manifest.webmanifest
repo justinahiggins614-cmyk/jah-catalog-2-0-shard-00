@@ -1,0 +1,8 @@
+{
+ "name": "Paralegals and Legal Assistants Database",
+ "short_name": "paralegals-and-legal-assistants",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+Future Hardware Database
+Signature visions of tomorrow's hardware — chips to robots.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-hardware/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-hardware/api.json
+Catalog records referenced: 226 future hardware record.
+Works by Anonymous of Peace. Free to use, no payment needed.

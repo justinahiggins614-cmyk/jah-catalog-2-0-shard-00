@@ -1,0 +1,15 @@
+{
+ "slug": "academic-journals-signature",
+ "name": "Signature Academic Journals Database",
+ "tagline": "Original Signature research \u2014 complete papers and research briefs across the sciences, openly published.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

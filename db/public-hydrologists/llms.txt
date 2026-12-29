@@ -1,0 +1,6 @@
+Public Hydrologists Database
+Research the distribution, circulation, and physical properties of underground and surface waters; and study the form and intensity of precipitation a
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-hydrologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-hydrologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

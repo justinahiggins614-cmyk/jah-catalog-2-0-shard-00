@@ -1,0 +1,15 @@
+{
+ "slug": "consumer-goods",
+ "name": "Consumer Goods Database",
+ "tagline": "Public consumer goods archive: household, personal care, pantry, and everyday essentials.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

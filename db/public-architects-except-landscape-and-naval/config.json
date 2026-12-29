@@ -1,0 +1,15 @@
+{
+ "slug": "public-architects-except-landscape-and-naval",
+ "name": "Public Architects, Except Landscape and Naval Database",
+ "tagline": "Plan and design structures, such as private residences, office buildings, theaters, factories, and other structural property.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

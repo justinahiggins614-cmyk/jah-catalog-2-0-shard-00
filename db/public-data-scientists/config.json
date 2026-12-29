@@ -1,0 +1,15 @@
+{
+ "slug": "public-data-scientists",
+ "name": "Public Data Scientists Database",
+ "tagline": "Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

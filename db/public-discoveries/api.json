@@ -1,0 +1,14 @@
+{
+ "slug": "public-discoveries",
+ "name": "Public Discoveries Database",
+ "ai_name": "JAH Discovery Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "discovery record",
+ "id_prefix": "JAH-DISC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-discoveries/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

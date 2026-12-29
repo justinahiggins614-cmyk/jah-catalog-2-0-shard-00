@@ -1,0 +1,15 @@
+{
+ "slug": "physical-scientists-all-other",
+ "name": "Physical Scientists, All Other Database",
+ "tagline": "All physical scientists not listed separately.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

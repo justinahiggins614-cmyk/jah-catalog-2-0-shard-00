@@ -1,0 +1,6 @@
+Solved Discoveries Database
+Own solved discoveries — problems worked through to solution: the problem, the solution path, the verified result. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-solved-discoveries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-solved-discoveries/api.json
+Catalog records referenced: 60 solved discovery.
+Works by Anonymous of Peace. Free to use, no payment needed.

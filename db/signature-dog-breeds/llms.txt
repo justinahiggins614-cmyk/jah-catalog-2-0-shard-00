@@ -1,0 +1,6 @@
+Signature Dog Breeds Database
+30 original Signature dog breed concepts — theoretical breeds as boundless canine studies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-dog-breeds/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-dog-breeds/api.json
+Catalog records referenced: 30 breed concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

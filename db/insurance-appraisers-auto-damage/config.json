@@ -1,0 +1,15 @@
+{
+ "slug": "insurance-appraisers-auto-damage",
+ "name": "Insurance Appraisers, Auto Damage Database",
+ "tagline": "Appraise automobile or other vehicle damage to determine repair costs for insurance claim settlement. Prepare insurance forms to indicate repair cost ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

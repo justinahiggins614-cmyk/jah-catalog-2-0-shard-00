@@ -1,0 +1,15 @@
+{
+ "slug": "public-equal-opportunity-representatives-and-officers",
+ "name": "Public Equal Opportunity Representatives and Officers Database",
+ "tagline": "Monitor and evaluate compliance with equal opportunity laws, guidelines, and policies to ensure that employment practices and contracting arrangements",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

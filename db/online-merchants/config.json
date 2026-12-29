@@ -1,0 +1,15 @@
+{
+ "slug": "online-merchants",
+ "name": "Online Merchants Database",
+ "tagline": "Conduct retail activities of businesses operating exclusively online. May perform duties such as preparing business strategies, buying merchandise, ma",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

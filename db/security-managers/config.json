@@ -1,0 +1,15 @@
+{
+ "slug": "security-managers",
+ "name": "Security Managers Database",
+ "tagline": "Direct an organization's security functions, including physical security and safety of employees and facilities.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-presidents",
+ "name": "Public Presidents Database",
+ "tagline": "All 47 US Presidents \u2014 terms, parties, achievements, and history. The complete reference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

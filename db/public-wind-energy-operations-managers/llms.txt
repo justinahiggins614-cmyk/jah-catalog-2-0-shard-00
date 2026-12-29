@@ -1,0 +1,6 @@
+Public Wind Energy Operations Managers Database
+Manage wind field operations, including personnel, maintenance activities, financial activities, and planning.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wind-energy-operations-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-wind-energy-operations-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

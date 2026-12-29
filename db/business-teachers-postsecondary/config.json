@@ -1,0 +1,15 @@
+{
+ "slug": "business-teachers-postsecondary",
+ "name": "Business Teachers, Postsecondary Database",
+ "tagline": "Teach courses in business administration and management, such as accounting, finance, human resources, labor and industrial relations, marketing, and ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

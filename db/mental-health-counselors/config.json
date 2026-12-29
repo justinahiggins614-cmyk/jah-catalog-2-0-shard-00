@@ -1,0 +1,15 @@
+{
+ "slug": "mental-health-counselors",
+ "name": "Mental Health Counselors Database",
+ "tagline": "Counsel and advise individuals and groups to promote optimum mental and emotional health, with an emphasis on prevention. May help individuals deal wi",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

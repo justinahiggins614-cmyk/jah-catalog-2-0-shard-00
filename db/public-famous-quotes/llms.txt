@@ -1,0 +1,6 @@
+Public Famous Quotes Database
+60 famous quotes — the words that shaped history, with authors, sources, and context.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/api.json
+Catalog records referenced: 60 quote.
+Works by Anonymous of Peace. Free to use, no payment needed.

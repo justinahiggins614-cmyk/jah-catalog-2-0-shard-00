@@ -1,0 +1,15 @@
+{
+ "slug": "public-biologists",
+ "name": "Public Biologists Database",
+ "tagline": "Research or study basic principles of plant and animal life, such as origin, relationship, development, anatomy, and functions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

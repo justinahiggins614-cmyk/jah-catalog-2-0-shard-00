@@ -1,0 +1,15 @@
+{
+ "slug": "public-wholesale-and-retail-buyers-except-farm-products",
+ "name": "Public Wholesale and Retail Buyers, Except Farm Products Database",
+ "tagline": "Buy merchandise or commodities, other than farm products, for resale to consumers at the wholesale or retail level, including both durable and nondura",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

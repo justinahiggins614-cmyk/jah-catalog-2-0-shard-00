@@ -1,0 +1,15 @@
+{
+ "slug": "key-value-inmemory-signature",
+ "name": "The Key-Value and In-Memory Signature Database",
+ "tagline": "Redis, Memcached, DynamoDB, Aerospike, Riak, Oracle NoSQL, Dragonfly, KeyDB, Hazelcast, Ignite \u2014 the fastest lookups on earth.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

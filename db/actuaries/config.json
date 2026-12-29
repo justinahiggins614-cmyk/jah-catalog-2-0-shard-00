@@ -1,0 +1,15 @@
+{
+ "slug": "actuaries",
+ "name": "Actuaries Database",
+ "tagline": "Analyze statistical data, such as mortality, accident, sickness, disability, and retirement rates and construct probability tables to forecast risk an",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

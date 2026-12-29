@@ -1,0 +1,15 @@
+{
+ "slug": "human-resources-specialists",
+ "name": "Human Resources Specialists Database",
+ "tagline": "Recruit, screen, interview, or place individuals within an organization. May perform other activities in multiple human resources areas.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

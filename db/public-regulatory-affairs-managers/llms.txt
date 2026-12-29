@@ -1,0 +1,6 @@
+Public Regulatory Affairs Managers Database
+Plan, direct, or coordinate production activities of an organization to ensure compliance with regulations and standard operating procedures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-regulatory-affairs-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-regulatory-affairs-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Electronics and Industrial Diagnostics Signature Database",
+ "short_name": "phone-electronics-diagnostics-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

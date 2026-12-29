@@ -1,0 +1,14 @@
+{
+ "slug": "model-predictive-control",
+ "name": "Model Predictive Control Database",
+ "ai_name": "JAH MPC Formulator",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "MPC formulation record",
+ "id_prefix": "JAH-MPC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

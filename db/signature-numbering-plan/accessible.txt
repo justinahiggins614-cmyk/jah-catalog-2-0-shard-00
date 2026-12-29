@@ -1,0 +1,6 @@
+Signature Numbering Plan Database
+The original Signature numbering plan — Signature region codes, service codes, exchange codes, toll & info codes, and offsite relay codes. Original Signature creations in the Signature system.
+60 catalog Signature numbering record records (referenced, not copied here).
+AI: JAH Signature Numbering Architect
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-numbering-plan/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "self-upgrade-programs",
+ "name": "Self-Upgrade Programs Database",
+ "tagline": "Programs that upgrade themselves \u2014 real working self-upgrade code for the JAH Signature System, Phibes PC, and every PC.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

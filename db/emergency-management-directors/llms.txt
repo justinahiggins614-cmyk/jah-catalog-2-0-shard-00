@@ -1,0 +1,6 @@
+Emergency Management Directors Database
+Plan and direct disaster response or crisis management activities, provide disaster preparedness training, and prepare emergency plans and procedures 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-management-directors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-management-directors/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "frameworks",
+ "name": "Frameworks Database",
+ "tagline": "Public frameworks archive: every major software framework explained.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

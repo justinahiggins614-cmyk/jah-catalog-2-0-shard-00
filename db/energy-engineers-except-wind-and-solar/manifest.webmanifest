@@ -1,0 +1,8 @@
+{
+ "name": "Energy Engineers, Except Wind and Solar Database",
+ "short_name": "energy-engineers-except-wind-and-solar",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

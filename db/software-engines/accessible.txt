@@ -1,0 +1,6 @@
+The Software Engines Database
+Reusable engines: physics, rendering, inference, rules, workflow, and policy engines.
+61 catalog software engine record records (referenced, not copied here).
+AI: JAH Engine Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-engines/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public Paradox Solutions Database
+
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-paradox-solutions/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-paradox-solutions/api.json
+Catalog records referenced: 39 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public 3D Models Database
+Every verified public-domain and openly-licensed 3D model — NASA spacecraft, museum artifacts, printable designs and game assets, all free to download.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-3d-models/api.json
+Catalog records referenced: 104 public 3D model.
+Works by Anonymous of Peace. Free to use, no payment needed.

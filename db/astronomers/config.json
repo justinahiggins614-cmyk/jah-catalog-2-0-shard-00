@@ -1,0 +1,15 @@
+{
+ "slug": "astronomers",
+ "name": "Astronomers Database",
+ "tagline": "Observe, research, and interpret astronomical phenomena to increase basic knowledge or apply such information to practical problems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

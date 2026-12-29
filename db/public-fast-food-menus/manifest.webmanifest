@@ -1,0 +1,8 @@
+{
+ "name": "Public Fast Food Menus Database",
+ "short_name": "public-fast-food-menus",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

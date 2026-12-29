@@ -1,0 +1,15 @@
+{
+ "slug": "public-managers-all-other",
+ "name": "Public Managers, All Other Database",
+ "tagline": "All managers not listed separately.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

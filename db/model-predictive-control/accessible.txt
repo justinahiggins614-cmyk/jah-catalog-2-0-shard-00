@@ -1,0 +1,6 @@
+Model Predictive Control Database
+Model predictive control formulations — linear, nonlinear, robust, explicit, learning-based, and distributed MPC with horizons, constraints, solvers, and stability notes. Full records, Signature originals.
+60 catalog MPC formulation record records (referenced, not copied here).
+AI: JAH MPC Formulator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-predictive-control/
+Works by Anonymous of Peace. Free to use, no payment needed.

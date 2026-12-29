@@ -1,0 +1,6 @@
+Music Release Database
+
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-release/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-release/api.json
+Catalog records referenced: 50 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

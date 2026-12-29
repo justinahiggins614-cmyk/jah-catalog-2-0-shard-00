@@ -1,0 +1,8 @@
+{
+ "name": "Public TV Shows Database",
+ "short_name": "public-tv-shows",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

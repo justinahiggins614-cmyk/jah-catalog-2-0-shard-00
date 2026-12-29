@@ -1,0 +1,15 @@
+{
+ "slug": "specialty-labs",
+ "name": "The Specialty Labs Database",
+ "tagline": "Specialized laboratories: fab labs, wet/dry labs, optics, forensics, and field sites.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

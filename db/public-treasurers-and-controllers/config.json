@@ -1,0 +1,15 @@
+{
+ "slug": "public-treasurers-and-controllers",
+ "name": "Public Treasurers and Controllers Database",
+ "tagline": "Direct financial activities, such as planning, procurement, and investments for all or part of an organization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Apple Inc. Database
+Products, company info, and patents for Apple Inc. — full public archive.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-apple/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/company-apple/api.json
+Catalog records referenced: 22 company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

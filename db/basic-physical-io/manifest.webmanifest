@@ -1,0 +1,8 @@
+{
+ "name": "The Basic Physical I/O Tools Database",
+ "short_name": "basic-physical-io",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

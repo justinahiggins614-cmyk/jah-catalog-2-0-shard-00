@@ -1,0 +1,6 @@
+Future Legal Database
+Signature visions of tomorrow's law — rights and governance.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/future-legal/api.json
+Catalog records referenced: 276 future legal record.
+Works by Anonymous of Peace. Free to use, no payment needed.

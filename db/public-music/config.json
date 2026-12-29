@@ -1,0 +1,15 @@
+{
+ "slug": "public-music",
+ "name": "Public Music Database",
+ "tagline": "All public music in one archive \u2014 classical masterpieces, folk songs, spirituals, early blues and jazz, ready to listen.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

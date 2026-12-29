@@ -1,0 +1,6 @@
+Lawyers Database
+Represent clients in criminal and civil litigation and other legal proceedings, draw up legal documents, or manage or advise clients on legal transact
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lawyers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lawyers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

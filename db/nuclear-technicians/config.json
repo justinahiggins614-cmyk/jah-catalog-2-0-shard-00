@@ -1,0 +1,15 @@
+{
+ "slug": "nuclear-technicians",
+ "name": "Nuclear Technicians Database",
+ "tagline": "Assist nuclear physicists, nuclear engineers, or other scientists in laboratory, power generation, or electricity production activities. May operate, ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

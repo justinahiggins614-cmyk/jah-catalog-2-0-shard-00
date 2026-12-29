@@ -1,0 +1,15 @@
+{
+ "slug": "public-geodetic-surveyors",
+ "name": "Public Geodetic Surveyors Database",
+ "tagline": "Measure large areas of the Earth's surface using satellite observations, global navigation satellite systems (GNSS), light detection and ranging (LIDA",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

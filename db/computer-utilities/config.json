@@ -1,0 +1,15 @@
+{
+ "slug": "computer-utilities",
+ "name": "The Computer Utilities Database",
+ "tagline": "Everyday software tools: file managers, converters, search, and document utilities.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

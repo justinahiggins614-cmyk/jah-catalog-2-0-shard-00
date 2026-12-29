@@ -1,0 +1,14 @@
+{
+ "slug": "genealogy-public",
+ "name": "Public Genealogy Database",
+ "ai_name": "JAH Public Genealogy Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "public genealogy record",
+ "id_prefix": "JAH-GENPUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genealogy-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genealogy-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genealogy-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genealogy-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genealogy-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

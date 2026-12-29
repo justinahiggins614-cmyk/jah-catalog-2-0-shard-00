@@ -1,0 +1,6 @@
+Databases Database
+Public databases archive: engines, design, and operations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/databases/api.json
+Catalog records referenced: 282 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

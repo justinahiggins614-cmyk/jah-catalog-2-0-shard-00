@@ -1,0 +1,6 @@
+Public Remote Sensing Technicians Database
+Apply remote sensing technologies to assist scientists in areas such as natural resources, urban planning, or homeland security. May prepare flight pl
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-remote-sensing-technicians/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

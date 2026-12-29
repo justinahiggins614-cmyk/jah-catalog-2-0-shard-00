@@ -1,0 +1,15 @@
+{
+ "slug": "fitness-and-wellness-coordinators",
+ "name": "Fitness and Wellness Coordinators Database",
+ "tagline": "Manage or coordinate fitness and wellness programs and services. Manage and train staff of wellness specialists, health educators, or fitness instruct",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

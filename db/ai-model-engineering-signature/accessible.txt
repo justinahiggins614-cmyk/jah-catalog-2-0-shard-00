@@ -1,0 +1,6 @@
+The AI Model Engineering Signature Database
+Local runtimes, quantization, RAG, agents, and model evaluation.
+73 catalog AI engineering record records (referenced, not copied here).
+AI: JAH AI Engineering Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-model-engineering-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Data Scientists Database
+Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-scientists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

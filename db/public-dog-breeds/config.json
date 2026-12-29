@@ -1,0 +1,15 @@
+{
+ "slug": "public-dog-breeds",
+ "name": "Public Dog Breeds Database",
+ "tagline": "50 real dog breeds \u2014 temperament, size, needs, and history. The complete breed reference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

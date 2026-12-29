@@ -1,0 +1,15 @@
+{
+ "slug": "historians",
+ "name": "Historians Database",
+ "tagline": "Research, analyze, record, and interpret the past as recorded in sources, such as government and institutional records, newspapers and other periodica",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

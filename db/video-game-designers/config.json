@@ -1,0 +1,15 @@
+{
+ "slug": "video-game-designers",
+ "name": "Video Game Designers Database",
+ "tagline": "Design core features of video games. Specify innovative game and role-play mechanics, story lines, and character biographies. Create and maintain desi",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

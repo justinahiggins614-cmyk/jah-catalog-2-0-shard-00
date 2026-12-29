@@ -1,0 +1,15 @@
+{
+ "slug": "system-diagnostics-signature",
+ "name": "The System Diagnostics Signature Database",
+ "tagline": "Hardware inventory, monitors, benchmarks, and troubleshooting engines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

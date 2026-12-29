@@ -1,0 +1,6 @@
+Biofuels Production Managers Database
+Manage biofuels production and plant operations. Collect and process information on plant production and performance, diagnose problems, and design co
+4 catalog database record records (referenced, not copied here).
+AI: JAH Biofuels Production Manag Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biofuels-production-managers/
+Works by Anonymous of Peace. Free to use, no payment needed.

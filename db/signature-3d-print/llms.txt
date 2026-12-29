@@ -1,0 +1,6 @@
+Signature 3D Print Database
+Manon's original 3D print designs — full settings, instructions, and working estimator demos.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-3d-print/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-3d-print/api.json
+Catalog records referenced: 60 print design.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Ledger and Cryptographic Database
+immudb, QLDB, BigchainDB, Hyperledger Fabric, Corda, Fluree, ProvenDB, Postchain, Managed Blockchain, Dolt — history you cannot rewrite.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ledger-cryptographic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ledger-cryptographic/api.json
+Catalog records referenced: 23 ledger engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

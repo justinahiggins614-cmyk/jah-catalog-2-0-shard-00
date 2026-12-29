@@ -1,0 +1,14 @@
+{
+ "slug": "phone-sensor-fusion",
+ "name": "The Smartphone Sensor Fusion Instruments Database",
+ "ai_name": "JAH Sensor Fusion Archivist",
+ "record_count_catalog_referenced": 15,
+ "record_kind": "sensor fusion instrument record",
+ "id_prefix": "JAH-PSF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-fusion/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "biological-technicians",
+ "name": "Biological Technicians Database",
+ "tagline": "Assist biological and medical scientists. Set up, operate, and maintain laboratory instruments and equipment, monitor experiments, collect data and sa",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

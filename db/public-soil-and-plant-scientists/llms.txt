@@ -1,0 +1,6 @@
+Public Soil and Plant Scientists Database
+Conduct research in breeding, physiology, production, yield, and management of crops and agricultural plants or trees, shrubs, and nursery stock, thei
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-soil-and-plant-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-soil-and-plant-scientists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

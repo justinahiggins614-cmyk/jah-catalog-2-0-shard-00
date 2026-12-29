@@ -1,0 +1,15 @@
+{
+ "slug": "public-almanac",
+ "name": "Public Almanac Database",
+ "tagline": "The public almanac \u2014 real-world facts, statistics, records and annual reviews, worldwide.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

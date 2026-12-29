@@ -1,0 +1,15 @@
+{
+ "slug": "public-photoshop",
+ "name": "Public Photoshop Database",
+ "tagline": "Real Photoshop \u2014 tools, features, techniques, and version history. Layers, selections, retouching, filters, color correction, and workflows. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

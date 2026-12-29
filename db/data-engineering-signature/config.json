@@ -1,0 +1,15 @@
+{
+ "slug": "data-engineering-signature",
+ "name": "The Data Engineering Signature Database",
+ "tagline": "Importers, cleaners, validators, search engines, and data platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

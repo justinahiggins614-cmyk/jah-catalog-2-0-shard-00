@@ -1,0 +1,14 @@
+{
+ "slug": "forecast",
+ "name": "Forecast Database",
+ "ai_name": "JAH Forecast Archivist",
+ "record_count_catalog_referenced": 300,
+ "record_kind": "forecast record",
+ "id_prefix": "JAH-FCAST",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forecast/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

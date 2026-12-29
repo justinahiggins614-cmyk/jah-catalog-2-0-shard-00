@@ -1,0 +1,14 @@
+{
+ "slug": "public-animal-scientists",
+ "name": "Public Animal Scientists Database",
+ "ai_name": "JAH Public Animal Scientists  Guide",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PAS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-animal-scientists/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-animal-scientists/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-animal-scientists/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-animal-scientists/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-animal-scientists/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

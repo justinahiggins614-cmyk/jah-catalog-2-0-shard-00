@@ -1,0 +1,15 @@
+{
+ "slug": "public-radio",
+ "name": "Public Radio Database",
+ "tagline": "Historic public radio broadcasts \u2014 real old-time-radio recordings you can play, plus complete Signature sample broadcast scripts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Basic Physical I/O Tools Signature Database
+Draft only, not filed. Slug basic-physical-io-signature; 21 catalog physical I/O tool record records (referenced). AI JAH Physical I/O Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

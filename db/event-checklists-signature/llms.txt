@@ -1,0 +1,6 @@
+The Event Checklists Database (Signature)
+Weddings, parties, corporate events, and gatherings — every detail covered.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-checklists-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-checklists-signature/api.json
+Catalog records referenced: 10 scenario checklist record (Signature original).
+Works by Anonymous of Peace. Free to use, no payment needed.

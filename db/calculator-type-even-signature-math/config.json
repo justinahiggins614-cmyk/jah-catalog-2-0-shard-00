@@ -1,0 +1,15 @@
+{
+ "slug": "calculator-type-even-signature-math",
+ "name": "Calculator Type Signature Math Database",
+ "tagline": "Public calculator-types archive: device taxonomy and the math inside the machine.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

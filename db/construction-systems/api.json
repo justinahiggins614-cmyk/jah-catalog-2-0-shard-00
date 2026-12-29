@@ -1,0 +1,14 @@
+{
+ "slug": "construction-systems",
+ "name": "Construction Systems Database",
+ "ai_name": "JAH Construction Systems Archivist",
+ "record_count_catalog_referenced": 281,
+ "record_kind": "construction system record",
+ "id_prefix": "JAH-CSY",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/construction-systems/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

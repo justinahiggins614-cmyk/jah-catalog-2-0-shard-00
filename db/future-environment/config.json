@@ -1,0 +1,15 @@
+{
+ "slug": "future-environment",
+ "name": "Future Environment Database",
+ "tagline": "Signature visions of tomorrow's environment \u2014 restoration, resilience.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

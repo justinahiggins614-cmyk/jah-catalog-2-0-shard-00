@@ -1,0 +1,15 @@
+{
+ "slug": "systems-that-build-systems-signature",
+ "name": "The Systems-That-Build-Systems Signature Database",
+ "tagline": "Factories and pipelines that generate applications, databases, and docs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Podcasts Database
+Public-domain and Creative-Commons podcasts — real episodes you can play, plus clearly-labeled Signature sample episodes with full transcripts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-podcasts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-podcasts/api.json
+Catalog records referenced: 61 podcast episode.
+Works by Anonymous of Peace. Free to use, no payment needed.

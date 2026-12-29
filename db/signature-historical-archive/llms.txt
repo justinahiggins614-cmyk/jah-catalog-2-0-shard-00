@@ -1,0 +1,6 @@
+Signature Historical Archive Database
+Manon's original Signature historical records — the system's own history: laws, engineering, chronicles, and projections, each complete.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-historical-archive/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-historical-archive/api.json
+Catalog records referenced: 60 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "museums-directory-public",
+ "name": "Global Museums Directory Database",
+ "ai_name": "JAH Global Museums Directory Archivist",
+ "record_count_catalog_referenced": 15,
+ "record_kind": "museum directory record",
+ "id_prefix": "JAH-MUS-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museums-directory-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museums-directory-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museums-directory-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museums-directory-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museums-directory-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

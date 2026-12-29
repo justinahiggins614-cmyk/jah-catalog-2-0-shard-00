@@ -1,0 +1,15 @@
+{
+ "slug": "cyber-sensor",
+ "name": "Cyber Sensor Database",
+ "tagline": "Public cyber sensor archive: security sensors and cyber-physical sensing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

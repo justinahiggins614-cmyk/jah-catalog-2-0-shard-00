@@ -1,0 +1,15 @@
+{
+ "slug": "phone-computer-vision-signature",
+ "name": "The Smartphone Camera and Computer Vision Tools Signature Database",
+ "tagline": "Camera instruments: photogrammetry, 3D reconstruction, visual inspection, dimensional measurement, and change detection.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "software-applications",
+ "name": "The Software Applications Database",
+ "ai_name": "JAH Application Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "software application record",
+ "id_prefix": "JAH-APP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

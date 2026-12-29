@@ -1,0 +1,14 @@
+{
+ "slug": "boot-firmware",
+ "name": "The Boot and Firmware Database",
+ "ai_name": "JAH Firmware Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "firmware record",
+ "id_prefix": "JAH-FW-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/boot-firmware/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "signature-prime-link",
+ "name": "JAH Signature Prime-Link Database",
+ "tagline": "Every file in every JAH database linked to one official prime-number coordinate \u2014 sequential allocation, deterministic verification, bidirectional lookup.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

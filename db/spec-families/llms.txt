@@ -1,0 +1,6 @@
+Spec Families Database
+Whole families of specs — every spec needed to complete a thing, with patents and a Lego-style build file for each family.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spec-families/api.json
+Catalog records referenced: 48 spec family.
+Works by Anonymous of Peace. Free to use, no payment needed.

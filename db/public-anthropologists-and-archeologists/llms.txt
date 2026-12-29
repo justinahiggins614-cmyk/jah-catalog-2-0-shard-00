@@ -1,0 +1,6 @@
+Public Anthropologists and Archeologists Database
+Study the origin, development, and behavior of human beings. May study the way of life, language, or physical characteristics of people in various par
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-anthropologists-and-archeologists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-anthropologists-and-archeologists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

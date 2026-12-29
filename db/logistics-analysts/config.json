@@ -1,0 +1,15 @@
+{
+ "slug": "logistics-analysts",
+ "name": "Logistics Analysts Database",
+ "tagline": "Analyze product delivery or supply chain processes to identify or recommend changes. May manage route activity including invoicing, electronic bills, ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

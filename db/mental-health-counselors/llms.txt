@@ -1,0 +1,6 @@
+Mental Health Counselors Database
+Counsel and advise individuals and groups to promote optimum mental and emotional health, with an emphasis on prevention. May help individuals deal wi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health-counselors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health-counselors/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-bioengineers-and-biomedical-engineers",
+ "name": "Public Bioengineers and Biomedical Engineers Database",
+ "tagline": "Apply knowledge of engineering, biology, chemistry, computer science, and biomechanical principles to the design, development, and evaluation of biolo",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "audiobooks-signature",
+ "name": "Signature Audiobooks Database",
+ "tagline": "Original Signature audio stories \u2014 complete short fiction with reading guides, ready to read aloud.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

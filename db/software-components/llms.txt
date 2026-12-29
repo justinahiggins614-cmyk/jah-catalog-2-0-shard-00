@@ -1,0 +1,6 @@
+The Software Components Database
+Extensions, plugins, libraries, drivers, and scripts — the reusable parts software is built from.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-components/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-components/api.json
+Catalog records referenced: 60 software component record.
+Works by Anonymous of Peace. Free to use, no payment needed.

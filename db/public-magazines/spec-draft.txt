@@ -1,0 +1,3 @@
+Spec draft — Public Magazines Database
+Draft only, not filed. Slug public-magazines; 62 catalog magazine records (referenced). AI JAH Magazine Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-compliance-officers",
+ "name": "Public Compliance Officers Database",
+ "tagline": "Examine, evaluate, and investigate eligibility for or conformity with laws and regulations governing contract compliance of licenses and permits, and ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

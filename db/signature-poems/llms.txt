@@ -1,0 +1,6 @@
+Signature Poems Database
+Manon's original Signature poems — new works in classic and modern forms, each complete with analysis.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-poems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-poems/api.json
+Catalog records referenced: 60 poem.
+Works by Anonymous of Peace. Free to use, no payment needed.

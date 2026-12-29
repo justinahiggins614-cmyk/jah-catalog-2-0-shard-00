@@ -1,0 +1,15 @@
+{
+ "slug": "solvers",
+ "name": "The Solvers Database",
+ "tagline": "SAT/SMT, theorem provers, optimizers, and numerical solvers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

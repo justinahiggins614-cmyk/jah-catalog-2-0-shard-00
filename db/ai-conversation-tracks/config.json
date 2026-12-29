@@ -1,0 +1,15 @@
+{
+ "slug": "ai-conversation-tracks",
+ "name": "AI Conversation Tracks Database",
+ "tagline": "Whole example conversations the AI references to stay coherent.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

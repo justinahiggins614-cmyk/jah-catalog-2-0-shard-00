@@ -1,0 +1,6 @@
+Accountants and Auditors Database
+Examine, analyze, and interpret accounting records to prepare financial statements, give advice, or audit and evaluate statements prepared by others. 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accountants-and-auditors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accountants-and-auditors/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

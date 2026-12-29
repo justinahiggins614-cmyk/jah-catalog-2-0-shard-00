@@ -1,0 +1,6 @@
+Arms & Armor Database
+Public knowledge archive for arms and armor in museum collections worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arms-armor-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arms-armor-public/api.json
+Catalog records referenced: 36 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

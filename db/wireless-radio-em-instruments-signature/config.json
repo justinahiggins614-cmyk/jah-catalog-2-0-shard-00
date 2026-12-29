@@ -1,0 +1,15 @@
+{
+ "slug": "wireless-radio-em-instruments-signature",
+ "name": "The Wireless, Radio, and EM Instruments Signature Database",
+ "tagline": "Wi-Fi, Bluetooth, SDR, spectrum, GPS, and EMI instruments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

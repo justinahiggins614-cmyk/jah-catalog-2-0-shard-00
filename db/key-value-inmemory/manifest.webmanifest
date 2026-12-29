@@ -1,0 +1,8 @@
+{
+ "name": "The Key-Value and In-Memory Database",
+ "short_name": "key-value-inmemory",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

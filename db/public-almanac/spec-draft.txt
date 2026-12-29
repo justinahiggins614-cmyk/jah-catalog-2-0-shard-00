@@ -1,0 +1,3 @@
+Spec draft — Public Almanac Database
+Draft only, not filed. Slug public-almanac; 48 catalog almanac entry records (referenced). AI JAH Public Almanac Keeper. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

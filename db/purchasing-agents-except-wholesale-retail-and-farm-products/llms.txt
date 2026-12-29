@@ -1,0 +1,6 @@
+Purchasing Agents, Except Wholesale, Retail, and Farm Products Database
+Purchase machinery, equipment, tools, parts, supplies, or services necessary for the operation of an establishment. Purchase raw or semifinished mater
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/purchasing-agents-except-wholesale-retail-and-farm-products/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/purchasing-agents-except-wholesale-retail-and-farm-products/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

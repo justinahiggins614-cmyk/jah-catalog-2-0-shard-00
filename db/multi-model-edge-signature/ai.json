@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Multi-Model Archivist (Signature)",
+ "slug": "multi-model-edge-signature",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 20
+}

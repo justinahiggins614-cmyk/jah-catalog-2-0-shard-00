@@ -1,0 +1,6 @@
+Financial and Investment Analysts Database
+Conduct quantitative analyses of information involving investment programs or financial data of public or private institutions, including valuation of
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-and-investment-analysts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-and-investment-analysts/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

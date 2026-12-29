@@ -1,0 +1,6 @@
+The Document Signature Database
+MongoDB, CouchDB, PouchDB, Couchbase, RethinkDB, RavenDB, ArangoDB, DocumentDB, EJDB2, Ditto — JSON-first stores.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-nosql-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-nosql-signature/api.json
+Catalog records referenced: 13 document database engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

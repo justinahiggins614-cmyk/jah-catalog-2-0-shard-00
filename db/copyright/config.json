@@ -1,0 +1,15 @@
+{
+ "slug": "copyright",
+ "name": "Copyright Database",
+ "tagline": "Public copyright archive: rights, licensing, fair use, and enforcement.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

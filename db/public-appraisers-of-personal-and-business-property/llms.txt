@@ -1,0 +1,6 @@
+Public Appraisers of Personal and Business Property Database
+Appraise and estimate the fair value of tangible personal or business property, such as jewelry, art, antiques, collectibles, and equipment. May also 
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-appraisers-of-personal-and-business-property/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-appraisers-of-personal-and-business-property/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Security, Access, and Physical Diagnostics Signature Database
+Cable testers, taps, token readers, forensic stations, and destruction verification.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/security-access-physical-diagnostics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/security-access-physical-diagnostics-signature/api.json
+Catalog records referenced: 25 security diagnostic record.
+Works by Anonymous of Peace. Free to use, no payment needed.

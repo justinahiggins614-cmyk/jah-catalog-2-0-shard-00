@@ -1,0 +1,8 @@
+{
+ "name": "Public Industrial Production Managers Database",
+ "short_name": "public-industrial-production-managers",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+Natural Sciences Managers Database
+Plan, direct, or coordinate activities in such fields as life sciences, physical sciences, mathematics, statistics, and research and development in th
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/natural-sciences-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/natural-sciences-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

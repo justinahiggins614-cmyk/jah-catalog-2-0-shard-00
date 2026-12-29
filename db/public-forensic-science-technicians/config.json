@@ -1,0 +1,15 @@
+{
+ "slug": "public-forensic-science-technicians",
+ "name": "Public Forensic Science Technicians Database",
+ "tagline": "Collect, identify, classify, and analyze physical evidence related to criminal investigations. Perform tests on weapons or substances, such as fiber, ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

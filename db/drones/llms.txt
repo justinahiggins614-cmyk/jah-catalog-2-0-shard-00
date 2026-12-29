@@ -1,0 +1,6 @@
+Drones Database
+Public drones archive: UAV technology, flight, and regulation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drones/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drones/api.json
+Catalog records referenced: 282 drone record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Multi-Model and Edge Signature Database
+SurrealDB, Fauna, EdgeDB, Cosmos DB, IRIS, FoundationDB, OrientDB, Tarantool, CrateDB, MarkLogic — one engine, many shapes.
+20 catalog multi-model engine record records (referenced, not copied here).
+AI: JAH Multi-Model Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multi-model-edge-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

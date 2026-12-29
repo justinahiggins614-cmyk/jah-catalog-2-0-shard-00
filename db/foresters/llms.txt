@@ -1,0 +1,6 @@
+Foresters Database
+Manage public and private forested lands for economic, recreational, and conservation purposes. May inventory the type, amount, and location of standi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/foresters/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/foresters/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

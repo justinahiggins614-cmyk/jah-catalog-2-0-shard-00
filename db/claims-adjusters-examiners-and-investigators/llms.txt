@@ -1,0 +1,6 @@
+Claims Adjusters, Examiners, and Investigators Database
+Review settled claims to determine that payments and settlements are made in accordance with company practices and procedures. Confer with legal couns
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/claims-adjusters-examiners-and-investigators/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/claims-adjusters-examiners-and-investigators/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

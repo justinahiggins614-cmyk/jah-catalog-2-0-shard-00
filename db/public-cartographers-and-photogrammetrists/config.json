@@ -1,0 +1,15 @@
+{
+ "slug": "public-cartographers-and-photogrammetrists",
+ "name": "Public Cartographers and Photogrammetrists Database",
+ "tagline": "Research, study, and prepare maps and other spatial data in digital or graphic form for one or more purposes, such as legal, social, political, educat",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

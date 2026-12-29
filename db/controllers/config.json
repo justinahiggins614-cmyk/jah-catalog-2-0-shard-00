@@ -1,0 +1,15 @@
+{
+ "slug": "controllers",
+ "name": "Controllers Database",
+ "tagline": "Public controllers archive: gamepads, industrial controls, remotes, and automation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-speeches",
+ "name": "Public Speeches Database",
+ "tagline": "Famous public speeches \u2014 real historic addresses with audio/video and transcripts, plus complete original Signature orations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

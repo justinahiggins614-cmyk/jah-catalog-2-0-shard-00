@@ -1,0 +1,6 @@
+Certification Database
+Public certification archive: every major credential, the path, the cost, the payoff.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/certification/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/certification/api.json
+Catalog records referenced: 324 certification record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Ecology Database
+Public ecology archive: ecosystems, species, and the living world.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecology/api.json
+Catalog records referenced: 198 ecology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-tv-shows",
+ "name": "Public TV Shows Database",
+ "tagline": "Public-domain TV shows \u2014 real classic-television episodes you can watch, plus complete Signature sample episode treatments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

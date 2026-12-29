@@ -1,0 +1,15 @@
+{
+ "slug": "public-mental-health-and-substance-abuse-social-workers",
+ "name": "Public Mental Health and Substance Abuse Social Workers Database",
+ "tagline": "Assess and treat individuals with mental, emotional, or substance abuse problems, including abuse of alcohol, tobacco, and/or other drugs. Activities ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

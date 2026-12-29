@@ -1,0 +1,14 @@
+{
+ "slug": "consumer-goods",
+ "name": "Consumer Goods Database",
+ "ai_name": "JAH Consumer Goods Archivist",
+ "record_count_catalog_referenced": 322,
+ "record_kind": "consumer goods record",
+ "id_prefix": "JAH-CGD",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

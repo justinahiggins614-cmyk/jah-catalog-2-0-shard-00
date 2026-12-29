@@ -1,0 +1,15 @@
+{
+ "slug": "construction-systems",
+ "name": "Construction Systems Database",
+ "tagline": "Public construction systems archive: structure, envelope, and MEP.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

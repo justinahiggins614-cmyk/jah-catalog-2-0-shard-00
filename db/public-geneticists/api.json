@@ -1,0 +1,14 @@
+{
+ "slug": "public-geneticists",
+ "name": "Public Geneticists Database",
+ "ai_name": "JAH Public Geneticists Databa Guide",
+ "record_count_catalog_referenced": 5,
+ "record_kind": "database record",
+ "id_prefix": "JAH-PGD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geneticists/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geneticists/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geneticists/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geneticists/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-geneticists/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

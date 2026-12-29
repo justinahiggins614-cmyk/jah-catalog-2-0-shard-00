@@ -1,0 +1,15 @@
+{
+ "slug": "embedded-mobile-local",
+ "name": "The Embedded and Mobile Database",
+ "tagline": "SQLite, Realm, ObjectBox, Couchbase Lite, WatermelonDB, RxDB, LokiJS, NeDB, lowdb, SQL.js \u2014 databases that live inside the app.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

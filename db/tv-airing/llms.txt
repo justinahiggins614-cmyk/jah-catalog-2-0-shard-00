@@ -1,0 +1,6 @@
+TV Airing Database
+
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tv-airing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tv-airing/api.json
+Catalog records referenced: 48 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

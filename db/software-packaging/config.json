@@ -1,0 +1,15 @@
+{
+ "slug": "software-packaging",
+ "name": "The Software Packaging Database",
+ "tagline": "Distribution and packaging formats: installers, containers, registries, and release artifacts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

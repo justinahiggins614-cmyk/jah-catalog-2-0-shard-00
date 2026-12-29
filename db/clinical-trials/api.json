@@ -1,0 +1,14 @@
+{
+ "slug": "clinical-trials",
+ "name": "Clinical Trials Database",
+ "ai_name": "JAH Clinical Trials Archivist",
+ "record_count_catalog_referenced": 294,
+ "record_kind": "clinical trials record",
+ "id_prefix": "JAH-CLN",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clinical-trials/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

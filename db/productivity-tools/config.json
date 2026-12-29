@@ -1,0 +1,15 @@
+{
+ "slug": "productivity-tools",
+ "name": "The Productivity Tools Database",
+ "tagline": "Text extraction, transcription, automation, and knowledge tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

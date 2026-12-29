@@ -1,0 +1,8 @@
+{
+ "name": "Automotive Engineers Database",
+ "short_name": "automotive-engineers",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

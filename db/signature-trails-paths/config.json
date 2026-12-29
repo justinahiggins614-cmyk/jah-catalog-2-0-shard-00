@@ -1,0 +1,15 @@
+{
+ "slug": "signature-trails-paths",
+ "name": "Signature Trails and Paths Database",
+ "tagline": "Original Signature trail systems, path designs, and map theories \u2014 wayfinding grammars, trail mathematics, and navigation concepts. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

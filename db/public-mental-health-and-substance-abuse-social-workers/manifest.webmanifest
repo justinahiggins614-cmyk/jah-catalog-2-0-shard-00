@@ -1,0 +1,8 @@
+{
+ "name": "Public Mental Health and Substance Abuse Social Workers Database",
+ "short_name": "public-mental-health-and-substance-abuse",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "company-sony",
+ "name": "Public Sony Group Corporation Database",
+ "tagline": "Products, company info, and patents for Sony Group Corporation \u2014 full public archive.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

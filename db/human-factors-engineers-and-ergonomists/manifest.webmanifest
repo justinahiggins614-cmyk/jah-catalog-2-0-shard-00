@@ -1,0 +1,8 @@
+{
+ "name": "Human Factors Engineers and Ergonomists Database",
+ "short_name": "human-factors-engineers-and-ergonomists",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

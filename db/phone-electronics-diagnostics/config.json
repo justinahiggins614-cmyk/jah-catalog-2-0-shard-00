@@ -1,0 +1,15 @@
+{
+ "slug": "phone-electronics-diagnostics",
+ "name": "The Smartphone Electronics and Industrial Diagnostics Database",
+ "tagline": "Bench instruments through the phone: USB consoles, waveform analysis, motor control, thermal inspection, and cable testing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

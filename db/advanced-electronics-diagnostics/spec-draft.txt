@@ -1,0 +1,3 @@
+Spec draft — The Advanced Electronics Diagnostics Database
+Draft only, not filed. Slug advanced-electronics-diagnostics; 24 catalog electronics diagnostic record records (referenced). AI JAH Electronics Diagnostics Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

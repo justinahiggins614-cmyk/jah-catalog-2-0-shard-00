@@ -1,0 +1,15 @@
+{
+ "slug": "nuclear-monitoring-technicians",
+ "name": "Nuclear Monitoring Technicians Database",
+ "tagline": "Collect and test samples to monitor results of nuclear experiments and contamination of humans, facilities, and environment.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

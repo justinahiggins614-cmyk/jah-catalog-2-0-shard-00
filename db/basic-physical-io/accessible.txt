@@ -1,0 +1,6 @@
+The Basic Physical I/O Tools Database
+Stopwatches, input testers, cameras, scanners, and audio I/O testers.
+21 catalog physical I/O tool record records (referenced, not copied here).
+AI: JAH Physical I/O Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/basic-physical-io/
+Works by Anonymous of Peace. Free to use, no payment needed.

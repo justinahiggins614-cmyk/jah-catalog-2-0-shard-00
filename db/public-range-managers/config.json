@@ -1,0 +1,15 @@
+{
+ "slug": "public-range-managers",
+ "name": "Public Range Managers Database",
+ "tagline": "Research or study range land management practices to provide sustained production of forage, livestock, and wildlife.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

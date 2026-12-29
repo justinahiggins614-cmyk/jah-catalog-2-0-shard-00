@@ -1,0 +1,15 @@
+{
+ "slug": "public-music-production-software",
+ "name": "Public Music Production Software Database",
+ "tagline": "Real music production software \u2014 Ableton Live, FL Studio, Logic Pro, Pro Tools, Cubase, Serum, Kontakt, and 53 more. Features, pricing, platforms, history.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

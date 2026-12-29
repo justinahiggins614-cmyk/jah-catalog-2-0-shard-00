@@ -1,0 +1,15 @@
+{
+ "slug": "medical-and-health-services-managers",
+ "name": "Medical and Health Services Managers Database",
+ "tagline": "Plan, direct, or coordinate medical and health services in hospitals, clinics, managed care organizations, public health agencies, or similar organiza",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

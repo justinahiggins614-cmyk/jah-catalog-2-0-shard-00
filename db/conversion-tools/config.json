@@ -1,0 +1,15 @@
+{
+ "slug": "conversion-tools",
+ "name": "Conversion Tools Database",
+ "tagline": "Public conversion tools archive: units, formats, codes, and calculators.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

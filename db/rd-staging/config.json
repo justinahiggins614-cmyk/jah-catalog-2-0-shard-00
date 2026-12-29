@@ -1,0 +1,15 @@
+{
+ "slug": "rd-staging",
+ "name": "The R&D and Staging Database",
+ "tagline": "Research environments, proving grounds, staging, clusters, and test ranges.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

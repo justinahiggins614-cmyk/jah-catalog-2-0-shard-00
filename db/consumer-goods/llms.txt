@@ -1,0 +1,6 @@
+Consumer Goods Database
+Public consumer goods archive: household, personal care, pantry, and everyday essentials.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/consumer-goods/api.json
+Catalog records referenced: 322 consumer goods record.
+Works by Anonymous of Peace. Free to use, no payment needed.

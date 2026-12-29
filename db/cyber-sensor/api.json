@@ -1,0 +1,14 @@
+{
+ "slug": "cyber-sensor",
+ "name": "Cyber Sensor Database",
+ "ai_name": "JAH Cyber Sensor Archivist",
+ "record_count_catalog_referenced": 298,
+ "record_kind": "cyber sensor record",
+ "id_prefix": "JAH-CSN",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyber-sensor/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

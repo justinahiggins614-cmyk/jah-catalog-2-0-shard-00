@@ -1,0 +1,15 @@
+{
+ "slug": "manufacturing-fabrication-control",
+ "name": "The Manufacturing and Fabrication Control Database",
+ "tagline": "3D printers, CNC, lasers, reflow, motors, and test fixtures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

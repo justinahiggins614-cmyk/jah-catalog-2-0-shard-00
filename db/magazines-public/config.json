@@ -1,0 +1,15 @@
+{
+ "slug": "magazines-public",
+ "name": "Public Magazines Database",
+ "tagline": "The public magazine archive \u2014 complete public-domain stories, poems, and articles with their publication histories.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

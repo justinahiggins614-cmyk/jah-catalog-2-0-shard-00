@@ -1,0 +1,15 @@
+{
+ "slug": "experiment-solver",
+ "name": "Experiment Solver Database",
+ "tagline": "Public experiment solver archive: design, methods, and analysis.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

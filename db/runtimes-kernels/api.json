@@ -1,0 +1,14 @@
+{
+ "slug": "runtimes-kernels",
+ "name": "The Runtimes and Kernels Database",
+ "ai_name": "JAH Runtime Archivist",
+ "record_count_catalog_referenced": 55,
+ "record_kind": "runtime/kernel record",
+ "id_prefix": "JAH-RTK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/runtimes-kernels/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

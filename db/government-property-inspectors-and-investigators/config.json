@@ -1,0 +1,15 @@
+{
+ "slug": "government-property-inspectors-and-investigators",
+ "name": "Government Property Inspectors and Investigators Database",
+ "tagline": "Investigate or inspect government property to ensure compliance with contract agreements and government regulations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

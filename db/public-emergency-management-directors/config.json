@@ -1,0 +1,15 @@
+{
+ "slug": "public-emergency-management-directors",
+ "name": "Public Emergency Management Directors Database",
+ "tagline": "Plan and direct disaster response or crisis management activities, provide disaster preparedness training, and prepare emergency plans and procedures ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

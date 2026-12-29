@@ -1,0 +1,6 @@
+Forestry Database
+Public forestry archive: forests, trees, and timber stewardship.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forestry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forestry/api.json
+Catalog records referenced: 337 forestry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

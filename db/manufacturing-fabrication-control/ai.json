@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Fabrication Archivist",
+ "slug": "manufacturing-fabrication-control",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 21
+}

@@ -1,0 +1,6 @@
+The Software Applications Database
+Applications organized by execution model and architecture, from native apps to serverless functions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-applications/api.json
+Catalog records referenced: 60 software application record.
+Works by Anonymous of Peace. Free to use, no payment needed.

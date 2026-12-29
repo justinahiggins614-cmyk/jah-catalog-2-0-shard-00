@@ -1,0 +1,14 @@
+{
+ "slug": "public-famous-quotes",
+ "name": "Public Famous Quotes Database",
+ "ai_name": "JAH Quote Curator",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "quote",
+ "id_prefix": "JAH-QUOT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-famous-quotes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

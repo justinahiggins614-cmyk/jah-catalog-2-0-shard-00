@@ -1,0 +1,6 @@
+The Data Engineering Database
+Importers, cleaners, validators, search engines, and data platforms.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-engineering/api.json
+Catalog records referenced: 167 data engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

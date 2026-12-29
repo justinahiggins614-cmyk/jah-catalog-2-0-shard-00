@@ -1,0 +1,6 @@
+The Frontier Compound Systems Database
+Operations centers, multi-agent factories, and the universal tool-building ecosystem.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/frontier-compound-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/frontier-compound-systems/api.json
+Catalog records referenced: 46 frontier system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

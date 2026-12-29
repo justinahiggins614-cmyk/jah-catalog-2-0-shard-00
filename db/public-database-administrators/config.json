@@ -1,0 +1,15 @@
+{
+ "slug": "public-database-administrators",
+ "name": "Public Database Administrators Database",
+ "tagline": "Administer, test, and implement computer databases, applying knowledge of database management systems. Coordinate changes to computer databases. Ident",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

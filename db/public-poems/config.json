@@ -1,0 +1,15 @@
+{
+ "slug": "public-poems",
+ "name": "Public Poems Database",
+ "tagline": "Real public-domain poems in full text \u2014 every poem complete, with poet, form, analysis, and citations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

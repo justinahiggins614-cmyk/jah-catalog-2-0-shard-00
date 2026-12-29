@@ -1,0 +1,6 @@
+Public Tax Examiners and Collectors, and Revenue Agents Database
+Determine tax liability or collect taxes from individuals or business firms according to prescribed laws and regulations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-tax-examiners-and-collectors-and-revenue-agents/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-tax-examiners-and-collectors-and-revenue-agents/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

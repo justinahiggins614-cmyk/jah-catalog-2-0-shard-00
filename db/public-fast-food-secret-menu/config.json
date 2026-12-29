@@ -1,0 +1,15 @@
+{
+ "slug": "public-fast-food-secret-menu",
+ "name": "Public Fast Food Secret Menu Database",
+ "tagline": "Documented secret menu items \u2014 what they are, how to order, what gets combined.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

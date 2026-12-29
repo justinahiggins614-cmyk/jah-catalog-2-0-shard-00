@@ -1,0 +1,6 @@
+The Spatial and Array Database
+TileDB, PostGIS, Rasdaman, SciDB, Sedona, GeoMesa, MobilityDB, DuckDB Spatial, Zarr, GeoWave — maps and matrices, stored right.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spatial-array/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spatial-array/api.json
+Catalog records referenced: 16 spatial engine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

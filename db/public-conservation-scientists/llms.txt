@@ -1,0 +1,6 @@
+Public Conservation Scientists Database
+Manage, improve, and protect natural resources to maximize their use without damaging the environment. May conduct soil surveys and develop plans to e
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-conservation-scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-conservation-scientists/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

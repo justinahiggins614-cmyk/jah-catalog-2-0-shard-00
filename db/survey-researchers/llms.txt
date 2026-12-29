@@ -1,0 +1,6 @@
+Survey Researchers Database
+Plan, develop, or conduct surveys. May analyze and interpret the meaning of survey data, determine survey objectives, or suggest or test question word
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/survey-researchers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/survey-researchers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

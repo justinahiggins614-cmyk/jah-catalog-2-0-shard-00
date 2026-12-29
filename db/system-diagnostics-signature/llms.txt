@@ -1,0 +1,6 @@
+The System Diagnostics Signature Database
+Hardware inventory, monitors, benchmarks, and troubleshooting engines.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-diagnostics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-diagnostics-signature/api.json
+Catalog records referenced: 40 system diagnostic record.
+Works by Anonymous of Peace. Free to use, no payment needed.

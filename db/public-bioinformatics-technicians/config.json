@@ -1,0 +1,15 @@
+{
+ "slug": "public-bioinformatics-technicians",
+ "name": "Public Bioinformatics Technicians Database",
+ "tagline": "Apply principles and methods of bioinformatics to assist scientists in areas such as pharmaceuticals, medical technology, biotechnology, computational",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

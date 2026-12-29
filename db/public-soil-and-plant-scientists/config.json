@@ -1,0 +1,15 @@
+{
+ "slug": "public-soil-and-plant-scientists",
+ "name": "Public Soil and Plant Scientists Database",
+ "tagline": "Conduct research in breeding, physiology, production, yield, and management of crops and agricultural plants or trees, shrubs, and nursery stock, thei",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

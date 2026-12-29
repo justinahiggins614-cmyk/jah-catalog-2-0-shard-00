@@ -1,0 +1,8 @@
+{
+ "name": "Public Automotive Engineering Technicians Database",
+ "short_name": "public-automotive-engineering-technician",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

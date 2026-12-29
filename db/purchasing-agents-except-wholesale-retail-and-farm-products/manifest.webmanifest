@@ -1,0 +1,8 @@
+{
+ "name": "Purchasing Agents, Except Wholesale, Retail, and Farm Products Database",
+ "short_name": "purchasing-agents-except-wholesale-retai",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

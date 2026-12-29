@@ -1,0 +1,15 @@
+{
+ "slug": "regulatory-affairs-managers",
+ "name": "Regulatory Affairs Managers Database",
+ "tagline": "Plan, direct, or coordinate production activities of an organization to ensure compliance with regulations and standard operating procedures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

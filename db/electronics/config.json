@@ -1,0 +1,15 @@
+{
+ "slug": "electronics",
+ "name": "Electronics Database",
+ "tagline": "Public electronics archive: components, circuits, and devices.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

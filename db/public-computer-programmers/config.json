@@ -1,0 +1,15 @@
+{
+ "slug": "public-computer-programmers",
+ "name": "Public Computer Programmers Database",
+ "tagline": "Create, modify, and test the code and scripts that allow computer applications to run. Work from specifications drawn up by software and web developer",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

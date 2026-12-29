@@ -1,0 +1,15 @@
+{
+ "slug": "public-fast-food-menus",
+ "name": "Public Fast Food Menus Database",
+ "tagline": "Real fast food menu items across the years \u2014 current and discontinued, with ingredients, cooking methods, nutrition, and years available.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

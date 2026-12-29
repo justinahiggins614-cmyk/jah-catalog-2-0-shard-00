@@ -1,0 +1,15 @@
+{
+ "slug": "signature-discoveries",
+ "name": "Signature Discoveries Database",
+ "tagline": "The Signature system's own discoveries \u2014 original discovery concepts, frameworks, and principles. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

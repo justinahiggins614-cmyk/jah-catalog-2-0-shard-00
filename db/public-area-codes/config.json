@@ -1,0 +1,15 @@
+{
+ "slug": "public-area-codes",
+ "name": "Area Code Database",
+ "tagline": "Every North American Numbering Plan area code \u2014 code, region, country, time zone, overlays, in-service date, and type. Full records, fact-checked. Public records organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

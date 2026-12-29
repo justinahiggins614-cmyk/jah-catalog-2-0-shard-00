@@ -1,0 +1,15 @@
+{
+ "slug": "audio-acoustic-instruments-signature",
+ "name": "The Audio and Acoustic Instruments Signature Database",
+ "tagline": "Oscilloscopes, spectrum analyzers, and acoustic measurement stations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "binary-tools",
+ "name": "The Binary Tools Database",
+ "tagline": "Hex editors, disassemblers, decompilers, and binary analysis tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

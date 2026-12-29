@@ -1,0 +1,15 @@
+{
+ "slug": "clergy",
+ "name": "Clergy Database",
+ "tagline": "Conduct religious worship and perform other spiritual functions associated with beliefs and practices of religious faith or denomination. Provide spir",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

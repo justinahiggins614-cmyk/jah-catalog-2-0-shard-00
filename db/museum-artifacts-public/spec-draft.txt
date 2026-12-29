@@ -1,0 +1,3 @@
+Spec draft — Museum Artifacts Database
+Draft only, not filed. Slug museum-artifacts-public; 12 catalog museum collection record records (referenced). AI JAH Museum Artifacts Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

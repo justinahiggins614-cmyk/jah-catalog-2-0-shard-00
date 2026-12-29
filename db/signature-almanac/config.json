@@ -1,0 +1,15 @@
+{
+ "slug": "signature-almanac",
+ "name": "Signature Almanac Database",
+ "tagline": "The Signature almanac \u2014 his annual tables, constants, records and system milestones.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

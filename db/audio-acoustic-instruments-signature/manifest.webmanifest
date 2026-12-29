@@ -1,0 +1,8 @@
+{
+ "name": "The Audio and Acoustic Instruments Signature Database",
+ "short_name": "audio-acoustic-instruments-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

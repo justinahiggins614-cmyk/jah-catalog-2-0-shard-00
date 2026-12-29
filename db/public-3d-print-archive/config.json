@@ -1,0 +1,15 @@
+{
+ "slug": "public-3d-print-archive",
+ "name": "Public 3D Print Archive Database",
+ "tagline": "Printable 3D designs from the open community \u2014 full print settings, step-by-step instructions, and working estimator demos.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

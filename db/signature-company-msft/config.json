@@ -1,0 +1,15 @@
+{
+ "slug": "signature-company-msft",
+ "name": "Signature Microsoft Corporation Database",
+ "tagline": "Manon's Signature version of Microsoft Corporation \u2014 reimagined products, concepts, and projections.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

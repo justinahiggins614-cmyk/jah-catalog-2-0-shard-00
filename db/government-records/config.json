@@ -1,0 +1,15 @@
+{
+ "slug": "government-records",
+ "name": "Government Records Database",
+ "tagline": "",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Computer Utilities Signature Database
+Everyday software tools: file managers, converters, search, and document utilities.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-utilities-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-utilities-signature/api.json
+Catalog records referenced: 298 computer utility record.
+Works by Anonymous of Peace. Free to use, no payment needed.

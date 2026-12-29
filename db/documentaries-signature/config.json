@@ -1,0 +1,15 @@
+{
+ "slug": "documentaries-signature",
+ "name": "Signature Documentaries Database",
+ "tagline": "Original Signature documentaries \u2014 complete narration scripts and shot lists, scene by scene.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

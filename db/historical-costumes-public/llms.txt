@@ -1,0 +1,6 @@
+Historical Costumes Database
+Public knowledge archive for historical costumes in museum collections worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-costumes-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-costumes-public/api.json
+Catalog records referenced: 12 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

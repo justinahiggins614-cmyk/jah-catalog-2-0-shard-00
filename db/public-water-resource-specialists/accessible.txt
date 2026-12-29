@@ -1,0 +1,6 @@
+Public Water Resource Specialists Database
+Design or implement programs and strategies related to water resource issues such as supply, quality, and regulatory compliance issues.
+4 catalog database record records (referenced, not copied here).
+AI: JAH Public Water Resource Spe Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-water-resource-specialists/
+Works by Anonymous of Peace. Free to use, no payment needed.

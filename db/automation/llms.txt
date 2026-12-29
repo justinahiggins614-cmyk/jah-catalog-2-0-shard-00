@@ -1,0 +1,6 @@
+Automation Database
+Public automation knowledge archive: industrial, robotics, software, buildings.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automation/api.json
+Catalog records referenced: 237 automation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "public-dream-decoder",
+ "name": "Public Dream Decoder Database",
+ "tagline": "Dream symbols and their interpretations from established dream research \u2014 Freud, Jung, Hall/Van de Castle, modern sleep science. Organized in the Signature system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

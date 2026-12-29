@@ -1,0 +1,6 @@
+Impossible AI Systems Database
+AI systems normal AI can't build but the Signature AI can — classifiers, clustering, reinforcement learning, and neural networks with real training runs and measured results. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/impossible-ai-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/impossible-ai-systems/api.json
+Catalog records referenced: 60 AI system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

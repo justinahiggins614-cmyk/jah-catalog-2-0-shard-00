@@ -1,0 +1,15 @@
+{
+ "slug": "abstract-machines",
+ "name": "The Abstract Machines Database",
+ "tagline": "Models of computation: Turing machines, automata, lambda calculus, Petri nets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

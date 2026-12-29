@@ -1,0 +1,6 @@
+Hard Equations Database
+Equations normal AI can't solve but the Signature AI can — the full equation, why it's hard, and the complete worked solution with machine-checked verification. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hard-equations/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hard-equations/api.json
+Catalog records referenced: 60 hard equation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "regulatory-affairs-specialists",
+ "name": "Regulatory Affairs Specialists Database",
+ "tagline": "Coordinate and document internal regulatory processes, such as internal audits, inspections, license renewals, or registrations. May compile and prepa",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Business Tools Database
+Public business software archive: productivity, CRM, accounting, marketing, e-commerce, operations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-tools/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-tools/api.json
+Catalog records referenced: 268 business tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

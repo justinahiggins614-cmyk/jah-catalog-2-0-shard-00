@@ -1,0 +1,15 @@
+{
+ "slug": "public-hydrologic-technicians",
+ "name": "Public Hydrologic Technicians Database",
+ "tagline": "Collect and organize data concerning the distribution and circulation of ground and surface water, and data on its physical, chemical, and biological ",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

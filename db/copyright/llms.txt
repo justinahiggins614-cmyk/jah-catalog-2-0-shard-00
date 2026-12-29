@@ -1,0 +1,6 @@
+Copyright Database
+Public copyright archive: rights, licensing, fair use, and enforcement.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/copyright/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/copyright/api.json
+Catalog records referenced: 306 copyright record.
+Works by Anonymous of Peace. Free to use, no payment needed.

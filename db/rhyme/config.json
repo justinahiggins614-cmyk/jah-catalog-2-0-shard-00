@@ -1,0 +1,15 @@
+{
+ "slug": "rhyme",
+ "name": "Rhyme Database",
+ "tagline": "Real English rhymes \u2014 perfect and near rhymes for every word, with example lines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

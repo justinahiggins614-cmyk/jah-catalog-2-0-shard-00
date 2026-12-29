@@ -1,0 +1,6 @@
+The Data Infrastructure Database
+Caches, lakes, warehouses, archives, and storage infrastructure.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/api.json
+Catalog records referenced: 53 data infrastructure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

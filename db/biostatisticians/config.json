@@ -1,0 +1,15 @@
+{
+ "slug": "biostatisticians",
+ "name": "Biostatisticians Database",
+ "tagline": "Develop and apply biostatistical theory and methods to the study of life sciences.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

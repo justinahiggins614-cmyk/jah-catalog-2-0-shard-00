@@ -1,0 +1,15 @@
+{
+ "slug": "future-legal",
+ "name": "Future Legal Database",
+ "tagline": "Signature visions of tomorrow's law \u2014 rights and governance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

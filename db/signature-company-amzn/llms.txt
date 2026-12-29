@@ -1,0 +1,6 @@
+Signature Amazon.com, Inc. Database
+Manon's Signature version of Amazon.com, Inc. — reimagined products, concepts, and projections.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-company-amzn/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-company-amzn/api.json
+Catalog records referenced: 22 company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Tax Preparers Database
+Prepare tax returns for individuals or small businesses.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tax-preparers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

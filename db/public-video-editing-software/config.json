@@ -1,0 +1,15 @@
+{
+ "slug": "public-video-editing-software",
+ "name": "Public Video Editing Software Database",
+ "tagline": "Real video editing software \u2014 Premiere Pro, DaVinci Resolve, Final Cut Pro, Avid, Vegas, CapCut, Descript, Runway, and 52 more. Features, pricing, platforms, history.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

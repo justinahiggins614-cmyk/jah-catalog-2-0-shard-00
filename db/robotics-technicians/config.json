@@ -1,0 +1,15 @@
+{
+ "slug": "robotics-technicians",
+ "name": "Robotics Technicians Database",
+ "tagline": "Build, install, test, or maintain robotic equipment or related automated production systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

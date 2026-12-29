@@ -1,0 +1,6 @@
+Bridge Systems Database
+Public bridge knowledge archive: bridge types, foundations, inspection, seismic and wind design, construction.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bridge-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bridge-systems/api.json
+Catalog records referenced: 349 bridge system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

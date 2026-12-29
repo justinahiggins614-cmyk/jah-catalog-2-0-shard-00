@@ -1,0 +1,15 @@
+{
+ "slug": "chemists",
+ "name": "Chemists Database",
+ "tagline": "Conduct qualitative and quantitative chemical analyses or experiments in laboratories for quality or process control or to develop new products or kno",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

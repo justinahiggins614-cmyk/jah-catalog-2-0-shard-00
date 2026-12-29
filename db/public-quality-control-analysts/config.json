@@ -1,0 +1,15 @@
+{
+ "slug": "public-quality-control-analysts",
+ "name": "Public Quality Control Analysts Database",
+ "tagline": "Conduct tests to determine quality of raw materials, bulk intermediate and finished products. May conduct stability sample tests.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

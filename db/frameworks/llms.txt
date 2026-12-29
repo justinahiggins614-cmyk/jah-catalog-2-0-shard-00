@@ -1,0 +1,6 @@
+Frameworks Database
+Public frameworks archive: every major software framework explained.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/frameworks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/frameworks/api.json
+Catalog records referenced: 252 framework record.
+Works by Anonymous of Peace. Free to use, no payment needed.

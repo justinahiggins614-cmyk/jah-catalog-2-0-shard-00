@@ -1,0 +1,8 @@
+{
+ "name": "Public Appraisers of Personal and Business Property Database",
+ "short_name": "public-appraisers-of-personal-and-busine",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

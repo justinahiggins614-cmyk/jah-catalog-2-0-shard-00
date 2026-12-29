@@ -1,0 +1,15 @@
+{
+ "slug": "public-comics",
+ "name": "Public Comics Database",
+ "tagline": "Public-domain comics \u2014 Golden Age classics and openly-licensed works.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

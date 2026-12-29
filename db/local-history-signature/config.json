@@ -1,0 +1,15 @@
+{
+ "slug": "local-history-signature",
+ "name": "Signature Local History Database",
+ "tagline": "Signature original local history: original essays, research guides, and clearly-labeled historical vignettes \u2014 every region.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

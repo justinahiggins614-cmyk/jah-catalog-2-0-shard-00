@@ -1,0 +1,6 @@
+Optimal Plan Database
+Computed optimal plans — navigation, manipulation, task, multi-robot, inspection, and assembly plans with goals, criteria, steps, and contingencies. Full records, Signature originals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimal-plans/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimal-plans/api.json
+Catalog records referenced: 60 optimal plan record.
+Works by Anonymous of Peace. Free to use, no payment needed.

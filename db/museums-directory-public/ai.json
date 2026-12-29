@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Global Museums Directory Archivist",
+ "slug": "museums-directory-public",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 15
+}

@@ -1,0 +1,6 @@
+The Smartphone Electronics and Industrial Diagnostics Database
+Bench instruments through the phone: USB consoles, waveform analysis, motor control, thermal inspection, and cable testing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-electronics-diagnostics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-electronics-diagnostics/api.json
+Catalog records referenced: 20 electronics diagnostic record.
+Works by Anonymous of Peace. Free to use, no payment needed.

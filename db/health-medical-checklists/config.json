@@ -1,0 +1,15 @@
+{
+ "slug": "health-medical-checklists",
+ "name": "The Health and Medical Checklists Database",
+ "tagline": "Doctor visits, hospital bags, surgery prep, medications, and care routines \u2014 health, organized.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

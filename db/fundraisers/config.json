@@ -1,0 +1,15 @@
+{
+ "slug": "fundraisers",
+ "name": "Fundraisers Database",
+ "tagline": "Organize activities to raise funds or otherwise solicit and gather monetary donations or other gifts for an organization. May design and produce promo",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

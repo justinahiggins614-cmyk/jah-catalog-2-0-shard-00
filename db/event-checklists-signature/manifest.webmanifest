@@ -1,0 +1,8 @@
+{
+ "name": "The Event Checklists Database (Signature)",
+ "short_name": "event-checklists-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Electrical and Electronic Testing Database
+Multimeters, USB testers, logic analyzers, scopes, and supplies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-electronic-testing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical-electronic-testing/api.json
+Catalog records referenced: 24 electronic test record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public Comics Database
+Public-domain comics — Golden Age classics and openly-licensed works.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-comics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-comics/api.json
+Catalog records referenced: 40 comic.
+Works by Anonymous of Peace. Free to use, no payment needed.

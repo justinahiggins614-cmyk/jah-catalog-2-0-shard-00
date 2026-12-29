@@ -1,0 +1,6 @@
+Public Loss Prevention Managers Database
+Plan and direct policies, procedures, or systems to prevent the loss of assets. Determine risk exposure or potential liability, and develop risk contr
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-loss-prevention-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-loss-prevention-managers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "augmented-media",
+ "name": "Augmented Media Database",
+ "tagline": "Public augmented media knowledge archive: AR, VR, MR hardware, software, applications.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

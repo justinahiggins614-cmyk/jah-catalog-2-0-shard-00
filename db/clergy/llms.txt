@@ -1,0 +1,6 @@
+Clergy Database
+Conduct religious worship and perform other spiritual functions associated with beliefs and practices of religious faith or denomination. Provide spir
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clergy/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

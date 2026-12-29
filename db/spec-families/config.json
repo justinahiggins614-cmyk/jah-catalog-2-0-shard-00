@@ -1,0 +1,15 @@
+{
+ "slug": "spec-families",
+ "name": "Spec Families Database",
+ "tagline": "Whole families of specs \u2014 every spec needed to complete a thing, with patents and a Lego-style build file for each family.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

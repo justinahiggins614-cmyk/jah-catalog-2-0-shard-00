@@ -1,0 +1,15 @@
+{
+ "slug": "public-audiobooks",
+ "name": "Public Audiobooks Database",
+ "tagline": "Public-domain audiobooks (LibriVox and friends) \u2014 real playable recordings, plus Signature sample audiobooks carrying the complete text.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

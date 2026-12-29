@@ -1,0 +1,14 @@
+{
+ "slug": "compliance",
+ "name": "Compliance Database",
+ "ai_name": "JAH Compliance Archivist",
+ "record_count_catalog_referenced": 289,
+ "record_kind": "compliance record",
+ "id_prefix": "JAH-CMP",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliance/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

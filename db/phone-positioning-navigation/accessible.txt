@@ -1,0 +1,6 @@
+The Smartphone Positioning and Navigation Intelligence Database
+Spatial instruments: indoor navigation, dead reckoning, geofencing, floor-plan reconstruction, and spatial data fusion.
+20 catalog positioning intelligence record records (referenced, not copied here).
+AI: JAH Positioning Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-positioning-navigation/
+Works by Anonymous of Peace. Free to use, no payment needed.

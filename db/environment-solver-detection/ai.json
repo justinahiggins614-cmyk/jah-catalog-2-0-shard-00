@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Environment Solver Detection Archivist",
+ "slug": "environment-solver-detection",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 300
+}

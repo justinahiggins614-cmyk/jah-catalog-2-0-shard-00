@@ -1,0 +1,15 @@
+{
+ "slug": "public-precision-agriculture-technicians",
+ "name": "Public Precision Agriculture Technicians Database",
+ "tagline": "Apply geospatial technologies, including geographic information systems (GIS) and Global Positioning System (GPS), to agricultural production or manag",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

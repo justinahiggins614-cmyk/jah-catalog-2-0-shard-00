@@ -1,0 +1,15 @@
+{
+ "slug": "environmental-engineering",
+ "name": "Environmental Engineering Database",
+ "tagline": "Public environmental engineering archive: treatment, control, and remediation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

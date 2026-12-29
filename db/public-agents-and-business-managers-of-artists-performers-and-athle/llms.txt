@@ -1,0 +1,6 @@
+Public Agents and Business Managers of Artists, Performers, and Athletes Database
+Represent and promote artists, performers, and athletes in dealings with current or prospective employers. May handle contract negotiation and other b
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-agents-and-business-managers-of-artists-performers-and-athle/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-agents-and-business-managers-of-artists-performers-and-athle/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

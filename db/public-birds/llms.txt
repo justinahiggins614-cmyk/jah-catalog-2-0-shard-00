@@ -1,0 +1,6 @@
+Public Birds Database
+60 real bird species — identification, habitat, diet, and behavior. Ornithology reference.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-birds/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-birds/api.json
+Catalog records referenced: 60 bird.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "Public Postmasters and Mail Superintendents Database",
+ "short_name": "public-postmasters-and-mail-superintende",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

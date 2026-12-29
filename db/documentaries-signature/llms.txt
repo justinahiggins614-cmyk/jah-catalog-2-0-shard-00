@@ -1,0 +1,6 @@
+Signature Documentaries Database
+Original Signature documentaries — complete narration scripts and shot lists, scene by scene.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/documentaries-signature/api.json
+Catalog records referenced: 32 documentary scene.
+Works by Anonymous of Peace. Free to use, no payment needed.

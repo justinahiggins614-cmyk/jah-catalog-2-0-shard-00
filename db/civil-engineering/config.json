@@ -1,0 +1,15 @@
+{
+ "slug": "civil-engineering",
+ "name": "Civil Engineering Database",
+ "tagline": "Public civil engineering archive: the built world \u2014 structures, ground, water, roads.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-newspapers",
+ "name": "Public Newspapers Database",
+ "tagline": "Historic public-domain newspaper front pages \u2014 every article readable in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

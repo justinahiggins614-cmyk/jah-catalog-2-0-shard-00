@@ -1,0 +1,6 @@
+Components Database
+Public components archive: electronic, mechanical, and software components.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/components/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/components/api.json
+Catalog records referenced: 198 components record.
+Works by Anonymous of Peace. Free to use, no payment needed.

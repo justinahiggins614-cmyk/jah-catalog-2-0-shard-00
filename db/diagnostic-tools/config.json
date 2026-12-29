@@ -1,0 +1,15 @@
+{
+ "slug": "diagnostic-tools",
+ "name": "Diagnostic Tools Database",
+ "tagline": "Public diagnostic tools archive: instruments that find faults.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "cloud-services",
+ "name": "Cloud Services Database",
+ "tagline": "Public cloud services archive: compute, storage, networking, and platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "cybersecurity-tools",
+ "name": "Cybersecurity Tools Database",
+ "tagline": "Public cybersecurity tools archive: defense, detection, and response.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

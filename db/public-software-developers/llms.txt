@@ -1,0 +1,6 @@
+Public Software Developers Database
+Research, design, and develop computer and network software or specialized utility programs. Analyze user needs and develop software solutions, applyi
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software-developers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-software-developers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

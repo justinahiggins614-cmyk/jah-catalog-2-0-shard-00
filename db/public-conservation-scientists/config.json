@@ -1,0 +1,15 @@
+{
+ "slug": "public-conservation-scientists",
+ "name": "Public Conservation Scientists Database",
+ "tagline": "Manage, improve, and protect natural resources to maximize their use without damaging the environment. May conduct soil surveys and develop plans to e",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

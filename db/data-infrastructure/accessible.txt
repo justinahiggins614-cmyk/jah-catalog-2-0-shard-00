@@ -1,0 +1,6 @@
+The Data Infrastructure Database
+Caches, lakes, warehouses, archives, and storage infrastructure.
+53 catalog data infrastructure record records (referenced, not copied here).
+AI: JAH Data Infrastructure Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-infrastructure/
+Works by Anonymous of Peace. Free to use, no payment needed.

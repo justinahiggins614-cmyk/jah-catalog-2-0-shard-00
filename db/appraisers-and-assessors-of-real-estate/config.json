@@ -1,0 +1,15 @@
+{
+ "slug": "appraisers-and-assessors-of-real-estate",
+ "name": "Appraisers and Assessors of Real Estate Database",
+ "tagline": "Appraise real estate, exclusively, and estimate its fair value. May assess taxes in accordance with prescribed schedules.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

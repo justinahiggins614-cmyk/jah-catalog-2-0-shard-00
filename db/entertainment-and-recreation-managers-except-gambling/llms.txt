@@ -1,0 +1,6 @@
+Entertainment and Recreation Managers, Except Gambling Database
+Plan, direct, or coordinate entertainment and recreational activities and operations of a recreational facility, including cruise ships and parks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entertainment-and-recreation-managers-except-gambling/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entertainment-and-recreation-managers-except-gambling/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

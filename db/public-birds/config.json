@@ -1,0 +1,15 @@
+{
+ "slug": "public-birds",
+ "name": "Public Birds Database",
+ "tagline": "60 real bird species \u2014 identification, habitat, diet, and behavior. Ornithology reference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

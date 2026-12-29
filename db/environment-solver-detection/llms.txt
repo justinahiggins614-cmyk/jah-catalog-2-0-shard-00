@@ -1,0 +1,6 @@
+Environment Solver Detection Database
+Public environment solver detection archive: monitoring, sensing, and remediation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/api.json
+Catalog records referenced: 300 environment solver detection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

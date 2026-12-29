@@ -1,0 +1,6 @@
+The Audio DSP Database
+DAWs, synthesizers, plugins, filters, and digital audio processing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-dsp/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-dsp/api.json
+Catalog records referenced: 60 audio record.
+Works by Anonymous of Peace. Free to use, no payment needed.

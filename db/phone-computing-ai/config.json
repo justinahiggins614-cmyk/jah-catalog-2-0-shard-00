@@ -1,0 +1,15 @@
+{
+ "slug": "phone-computing-ai",
+ "name": "The Smartphone Computing, AI, and Software Engineering Database",
+ "tagline": "On-device computing: local AI models, code review, knowledge graphs, forensics, OCR archives, and workflow automation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

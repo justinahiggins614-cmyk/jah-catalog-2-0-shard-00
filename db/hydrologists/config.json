@@ -1,0 +1,15 @@
+{
+ "slug": "hydrologists",
+ "name": "Hydrologists Database",
+ "tagline": "Research the distribution, circulation, and physical properties of underground and surface waters; and study the form and intensity of precipitation a",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

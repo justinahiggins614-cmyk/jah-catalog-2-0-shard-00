@@ -1,0 +1,6 @@
+Signature Universal Genome Database
+Mapping the full universal genome in the Signature framework.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-universal-genome/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-universal-genome/api.json
+Catalog records referenced: 15 genome mapping.
+Works by Anonymous of Peace. Free to use, no payment needed.

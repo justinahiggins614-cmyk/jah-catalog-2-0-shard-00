@@ -1,0 +1,15 @@
+{
+ "slug": "personal-financial-advisors",
+ "name": "Personal Financial Advisors Database",
+ "tagline": "Advise clients on financial plans using knowledge of tax and investment strategies, securities, insurance, pension plans, and real estate. Duties incl",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

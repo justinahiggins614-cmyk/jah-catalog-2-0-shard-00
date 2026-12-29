@@ -1,0 +1,15 @@
+{
+ "slug": "museum-artifacts-public",
+ "name": "Museum Artifacts Database",
+ "tagline": "Public knowledge archive for museum artifacts with full provenance, worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

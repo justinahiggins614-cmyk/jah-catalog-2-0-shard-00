@@ -1,0 +1,14 @@
+{
+ "slug": "yearbooks-signature",
+ "name": "Signature Yearbooks Database",
+ "ai_name": "JAH Signature Yearbook Editor",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "signature yearbook work",
+ "id_prefix": "JAH-YEARSIG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yearbooks-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

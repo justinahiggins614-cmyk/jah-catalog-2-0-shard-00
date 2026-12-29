@@ -1,0 +1,14 @@
+{
+ "slug": "museum-artifacts-public",
+ "name": "Museum Artifacts Database",
+ "ai_name": "JAH Museum Artifacts Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "museum collection record",
+ "id_prefix": "JAH-ARTF-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-artifacts-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-artifacts-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-artifacts-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-artifacts-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-artifacts-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

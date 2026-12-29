@@ -1,0 +1,15 @@
+{
+ "slug": "public-wind-energy-engineers",
+ "name": "Public Wind Energy Engineers Database",
+ "tagline": "Design underground or overhead wind farm collector systems and prepare and develop site specifications.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

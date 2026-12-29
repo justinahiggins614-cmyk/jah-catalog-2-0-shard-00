@@ -1,0 +1,6 @@
+The Embedded Storage Engine Database
+RocksDB, LevelDB, LMDB, Pebble, WiredTiger, BadgerDB, FASTER, Sophia, ForestDB, Berkeley DB — the machinery under the databases.
+28 catalog storage engine record records (referenced, not copied here).
+AI: JAH Storage Engine Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-storage-engines/
+Works by Anonymous of Peace. Free to use, no payment needed.

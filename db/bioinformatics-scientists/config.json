@@ -1,0 +1,15 @@
+{
+ "slug": "bioinformatics-scientists",
+ "name": "Bioinformatics Scientists Database",
+ "tagline": "Conduct research using bioinformatics theory and methods in areas such as pharmaceuticals, medical technology, biotechnology, computational biology, p",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

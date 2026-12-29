@@ -1,0 +1,15 @@
+{
+ "slug": "distribution",
+ "name": "Distribution Database",
+ "tagline": "Public distribution archive: moving goods worldwide.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

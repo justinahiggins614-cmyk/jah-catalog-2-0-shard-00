@@ -1,0 +1,6 @@
+Computer User Support Specialists Database
+Provide technical assistance to computer users. Answer questions or resolve computer problems for clients in person, via telephone, or electronically.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-user-support-specialists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-user-support-specialists/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

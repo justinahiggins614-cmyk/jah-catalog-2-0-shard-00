@@ -1,0 +1,14 @@
+{
+ "slug": "model-serialization",
+ "name": "The Model Serialization Database",
+ "ai_name": "JAH Model Format Archivist",
+ "record_count_catalog_referenced": 64,
+ "record_kind": "model format record",
+ "id_prefix": "JAH-MSF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-serialization/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "genealogy-signature",
+ "name": "Signature Genealogy Database",
+ "tagline": "Signature original genealogy: original research guides, method essays, and clearly-labeled illustrative case studies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

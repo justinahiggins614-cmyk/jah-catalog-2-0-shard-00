@@ -1,0 +1,15 @@
+{
+ "slug": "ethnographic-objects-public",
+ "name": "Ethnographic Objects Database",
+ "tagline": "Public knowledge archive for ethnographic objects in museum collections worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

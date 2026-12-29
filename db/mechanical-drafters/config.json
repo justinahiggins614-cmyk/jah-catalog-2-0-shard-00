@@ -1,0 +1,15 @@
+{
+ "slug": "mechanical-drafters",
+ "name": "Mechanical Drafters Database",
+ "tagline": "Prepare detailed working diagrams of machinery and mechanical devices, including dimensions, fastening methods, and other engineering information.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

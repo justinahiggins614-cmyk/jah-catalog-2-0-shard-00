@@ -1,0 +1,15 @@
+{
+ "slug": "occupational-health-and-safety-technicians",
+ "name": "Occupational Health and Safety Technicians Database",
+ "tagline": "Collect data on work environments for analysis by occupational health and safety specialists. Implement and conduct evaluation of programs designed to",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

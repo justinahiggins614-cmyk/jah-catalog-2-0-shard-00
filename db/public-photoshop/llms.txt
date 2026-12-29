@@ -1,0 +1,6 @@
+Public Photoshop Database
+Real Photoshop — tools, features, techniques, and version history. Layers, selections, retouching, filters, color correction, and workflows. Public records organized in the Signature system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-photoshop/api.json
+Catalog records referenced: 60 photoshop record.
+Works by Anonymous of Peace. Free to use, no payment needed.

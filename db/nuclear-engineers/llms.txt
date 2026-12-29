@@ -1,0 +1,6 @@
+Nuclear Engineers Database
+Conduct research on nuclear engineering projects or apply principles and theory of nuclear science to problems concerned with release, control, and us
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear-engineers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear-engineers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

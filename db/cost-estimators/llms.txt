@@ -1,0 +1,6 @@
+Cost Estimators Database
+Prepare cost estimates for product manufacturing, construction projects, or services to aid management in bidding on or determining price of product o
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cost-estimators/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cost-estimators/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

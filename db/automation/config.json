@@ -1,0 +1,15 @@
+{
+ "slug": "automation",
+ "name": "Automation Database",
+ "tagline": "Public automation knowledge archive: industrial, robotics, software, buildings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

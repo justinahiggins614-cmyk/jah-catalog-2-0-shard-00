@@ -1,0 +1,6 @@
+Signature Game Engines Database
+Original Signature game engine concepts — Prime World Engine, Mosaic Build Farm, Junction Designer, and 57 more. New engines from the Signature lab.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-game-engines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-game-engines/api.json
+Catalog records referenced: 60 game engine concept.
+Works by Anonymous of Peace. Free to use, no payment needed.

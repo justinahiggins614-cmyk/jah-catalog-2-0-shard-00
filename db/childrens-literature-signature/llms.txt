@@ -1,0 +1,6 @@
+Signature Children's Literature Database
+Signature original children's stories: 60 complete original bedtime tales, adventures, animal tales, and rhymes — with illustrations and audio.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/childrens-literature-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/childrens-literature-signature/api.json
+Catalog records referenced: 60 signature children's story.
+Works by Anonymous of Peace. Free to use, no payment needed.

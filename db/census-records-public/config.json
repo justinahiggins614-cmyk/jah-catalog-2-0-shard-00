@@ -1,0 +1,15 @@
+{
+ "slug": "census-records-public",
+ "name": "Public Census Records Database",
+ "tagline": "The public library of census records: real aggregate population statistics from censuses worldwide \u2014 historical and modern.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "environment-solver-detection",
+ "name": "Environment Solver Detection Database",
+ "ai_name": "JAH Environment Solver Detection Archivist",
+ "record_count_catalog_referenced": 300,
+ "record_kind": "environment solver detection record",
+ "id_prefix": "JAH-ENVSOLVDET",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environment-solver-detection/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

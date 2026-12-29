@@ -1,0 +1,6 @@
+The Data Structures Database
+Serializers, B-trees, LSM trees, bloom filters, and persistent structures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-structures/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-structures/api.json
+Catalog records referenced: 59 data structure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

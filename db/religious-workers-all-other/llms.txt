@@ -1,0 +1,6 @@
+Religious Workers, All Other Database
+All religious workers not listed separately.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-workers-all-other/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-workers-all-other/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.
