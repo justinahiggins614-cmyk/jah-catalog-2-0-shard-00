@@ -1,0 +1,6 @@
+Public Computer Vision Database
+Public AI knowledge archive: computer vision
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-vision-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/computer-vision-public-ai/api.json
+Catalog records referenced: 99 public computer vision record.
+Works by Anonymous of Peace. Free to use, no payment needed.

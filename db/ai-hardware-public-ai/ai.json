@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Public AI Hardware Archivist",
+ "slug": "ai-hardware-public-ai",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 100
+}

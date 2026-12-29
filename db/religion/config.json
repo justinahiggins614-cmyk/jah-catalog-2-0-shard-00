@@ -1,0 +1,15 @@
+{
+ "slug": "religion",
+ "name": "JAH Religion Database",
+ "tagline": "Factual, neutral, respectful reference on world religions: texts, beliefs, practices, and holidays.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

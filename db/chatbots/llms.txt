@@ -1,0 +1,6 @@
+Signature Chatbots Database
+Signature explorations of chatbots
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chatbots/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chatbots/api.json
+Catalog records referenced: 26 chatbots exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

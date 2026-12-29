@@ -1,0 +1,15 @@
+{
+ "slug": "dance-signature",
+ "name": "Signature Dance Database",
+ "tagline": "Signature-developed dance creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

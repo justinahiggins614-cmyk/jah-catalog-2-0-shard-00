@@ -1,0 +1,15 @@
+{
+ "slug": "woodworking-signature",
+ "name": "Signature Woodworking Database",
+ "tagline": "Signature-developed woodworking creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ge",
+ "name": "JAH GE Signature Archive Database",
+ "tagline": "Signature-original editions of GE's engineering portfolio: jet engines, military propulsion, avionics systems, energy, and services.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

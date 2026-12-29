@@ -1,0 +1,15 @@
+{
+ "slug": "marketing-advertising-study",
+ "name": "JAH Marketing and Advertising Signature Study Database",
+ "tagline": "Signature scholarship on marketing and advertising.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

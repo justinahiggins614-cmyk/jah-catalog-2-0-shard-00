@@ -1,0 +1,14 @@
+{
+ "slug": "perfumes",
+ "name": "JAH Perfume Database",
+ "ai_name": "JAH Perfume Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "perfume record",
+ "id_prefix": "JAH-PERF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/perfumes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/perfumes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/perfumes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/perfumes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/perfumes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

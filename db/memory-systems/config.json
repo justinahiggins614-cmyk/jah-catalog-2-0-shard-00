@@ -1,0 +1,15 @@
+{
+ "slug": "memory-systems",
+ "name": "JAH AI Memory Database",
+ "tagline": "How AI systems remember: short-term, long-term, episodic, and vector memory designs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

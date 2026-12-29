@@ -1,0 +1,15 @@
+{
+ "slug": "bubbles",
+ "name": "Signature Bubbles Database",
+ "tagline": "Signature fun and futures: bubbles",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

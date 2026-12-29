@@ -1,0 +1,6 @@
+Public Geology Database
+Public knowledge archive for geology
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geology-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geology-public/api.json
+Catalog records referenced: 73 geology knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

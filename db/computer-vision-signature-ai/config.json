@@ -1,0 +1,15 @@
+{
+ "slug": "computer-vision-signature-ai",
+ "name": "Signature Computer Vision Database",
+ "tagline": "Signature AI thinking on computer vision",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "cryptography",
+ "name": "JAH Cryptography Database",
+ "tagline": "Ciphers, hashes, signatures, and protocols \u2014 the mathematics of secrecy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

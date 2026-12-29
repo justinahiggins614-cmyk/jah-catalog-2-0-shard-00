@@ -1,0 +1,15 @@
+{
+ "slug": "parenting",
+ "name": "JAH Parenting Database",
+ "tagline": "Child development stages, parenting methods, and family guidance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "cyberpunk",
+ "name": "Signature Cyberpunk Database",
+ "tagline": "Signature explorations of cyberpunk",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

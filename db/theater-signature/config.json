@@ -1,0 +1,15 @@
+{
+ "slug": "theater-signature",
+ "name": "Signature Theater Database",
+ "tagline": "Signature-developed theater creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

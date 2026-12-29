@@ -1,0 +1,6 @@
+Insurance Basics Database
+Essential knowledge: insurance basics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/insurance-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/insurance-basics/api.json
+Catalog records referenced: 95 insurance basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

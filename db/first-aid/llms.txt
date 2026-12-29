@@ -1,0 +1,6 @@
+First Aid Database
+Essential knowledge: first aid
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/first-aid/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/first-aid/api.json
+Catalog records referenced: 101 first aid record.
+Works by Anonymous of Peace. Free to use, no payment needed.

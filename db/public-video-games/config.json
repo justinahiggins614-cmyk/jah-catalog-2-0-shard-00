@@ -1,0 +1,15 @@
+{
+ "slug": "public-video-games",
+ "name": "Public Video Games Database",
+ "tagline": "Public-domain and openly-licensed video games \u2014 playable right in the browser with keyboard, numpad, and touch controls.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

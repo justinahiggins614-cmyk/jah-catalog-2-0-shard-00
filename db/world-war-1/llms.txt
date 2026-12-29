@@ -1,0 +1,6 @@
+World War 1 Database
+Essential knowledge: world war 1
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/world-war-1/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/world-war-1/api.json
+Catalog records referenced: 87 world war 1 record.
+Works by Anonymous of Peace. Free to use, no payment needed.

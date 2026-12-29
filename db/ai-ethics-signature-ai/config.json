@@ -1,0 +1,15 @@
+{
+ "slug": "ai-ethics-signature-ai",
+ "name": "Signature AI Ethics Database",
+ "tagline": "Signature AI thinking on ai ethics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "neural-networks-public-ai",
+ "name": "Public Neural Networks Database",
+ "tagline": "Public AI knowledge archive: neural networks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

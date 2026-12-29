@@ -1,0 +1,6 @@
+Signature Alien Encounters Database
+Signature explorations of alien encounters
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/alien-encounters/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/alien-encounters/api.json
+Catalog records referenced: 136 alien encounters exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

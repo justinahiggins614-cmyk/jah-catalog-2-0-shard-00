@@ -1,0 +1,15 @@
+{
+ "slug": "unitedhealth",
+ "name": "JAH UnitedHealth Signature Archive Database",
+ "tagline": "Signature-original health plans and care concepts in the spirit of the UnitedHealth universe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

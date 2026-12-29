@@ -1,0 +1,6 @@
+JAH Luxury Handbag Database
+Iconic houses, legendary models, and Signature craftsmanship studies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/handbags/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/handbags/api.json
+Catalog records referenced: 5,000 handbag record.
+Works by Anonymous of Peace. Free to use, no payment needed.

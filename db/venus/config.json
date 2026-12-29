@@ -1,0 +1,15 @@
+{
+ "slug": "venus",
+ "name": "Venus Database",
+ "tagline": "The veiled planet \u2014 Venus' runaway greenhouse, crushing atmosphere, volcanoes, and missions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

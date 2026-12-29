@@ -1,0 +1,6 @@
+Uranus Database
+The sideways world — Uranus' 98° tilt, methane-blue atmosphere, and faint rings.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/uranus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/uranus/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

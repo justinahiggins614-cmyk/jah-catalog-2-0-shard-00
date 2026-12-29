@@ -1,0 +1,15 @@
+{
+ "slug": "management-study",
+ "name": "JAH Management and Administration Signature Study Database",
+ "tagline": "Signature scholarship on management and administration.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

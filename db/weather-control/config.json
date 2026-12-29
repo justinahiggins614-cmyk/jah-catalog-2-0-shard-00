@@ -1,0 +1,15 @@
+{
+ "slug": "weather-control",
+ "name": "Signature Weather Control Database",
+ "tagline": "Signature fun and futures: weather control",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

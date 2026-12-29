@@ -1,0 +1,15 @@
+{
+ "slug": "linguistics-signature",
+ "name": "Signature Linguistics Database",
+ "tagline": "Signature-developed linguistics creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "fun-facts",
+ "name": "Signature Fun Facts Database",
+ "tagline": "Signature fun and futures: fun facts",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

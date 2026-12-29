@@ -1,0 +1,15 @@
+{
+ "slug": "travel",
+ "name": "JAH Travel Database",
+ "tagline": "Destinations, itineraries and travel requirements.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

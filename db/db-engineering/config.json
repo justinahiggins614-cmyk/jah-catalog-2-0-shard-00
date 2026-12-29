@@ -1,0 +1,15 @@
+{
+ "slug": "db-engineering",
+ "name": "JAH Database Engineering Database",
+ "tagline": "Schemas, queries, indexing patterns and performance tests.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

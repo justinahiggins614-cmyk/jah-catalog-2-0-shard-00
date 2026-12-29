@@ -1,0 +1,14 @@
+{
+ "slug": "public-satellite",
+ "name": "Public Satellite Database",
+ "ai_name": "JAH Satellite Archivist",
+ "record_count_catalog_referenced": 99,
+ "record_kind": "satellite record",
+ "id_prefix": "JAH-SAT-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-satellite/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-satellite/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-satellite/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-satellite/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-satellite/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

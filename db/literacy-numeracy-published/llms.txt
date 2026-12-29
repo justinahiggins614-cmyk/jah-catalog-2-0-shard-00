@@ -1,0 +1,6 @@
+JAH Literacy and Numeracy Published Archive Database
+Actual published works in literacy numeracy, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/literacy-numeracy-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/literacy-numeracy-published/api.json
+Catalog records referenced: 5,000 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

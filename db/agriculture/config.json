@@ -1,0 +1,15 @@
+{
+ "slug": "agriculture",
+ "name": "JAH Agriculture Database",
+ "tagline": "Crops, soil, cultivation methods and harvest data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

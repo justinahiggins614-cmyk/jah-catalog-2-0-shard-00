@@ -1,0 +1,15 @@
+{
+ "slug": "wine-investment",
+ "name": "JAH Wine Investment Database",
+ "tagline": "Investment-grade wines, market benchmarks, and Signature cellar studies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

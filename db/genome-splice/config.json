@@ -1,0 +1,15 @@
+{
+ "slug": "genome-splice",
+ "name": "Genome Splice Database",
+ "tagline": "Full code and expected result",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

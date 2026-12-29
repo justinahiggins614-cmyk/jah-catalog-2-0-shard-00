@@ -1,0 +1,3 @@
+Spec draft — JAH Pinball Database
+Draft only, not filed. Slug pinball; 5,000 catalog pinball machine records (referenced). AI JAH Pinball Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

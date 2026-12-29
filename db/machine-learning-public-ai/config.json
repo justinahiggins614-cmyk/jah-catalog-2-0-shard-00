@@ -1,0 +1,15 @@
+{
+ "slug": "machine-learning-public-ai",
+ "name": "Public Machine Learning Database",
+ "tagline": "Public AI knowledge archive: machine learning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

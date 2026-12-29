@@ -1,0 +1,15 @@
+{
+ "slug": "phobos",
+ "name": "Phobos Database",
+ "tagline": "Mars' doomed moon \u2014 Phobos' Stickney crater, decaying orbit, and MMX mission.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

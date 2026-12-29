@@ -1,0 +1,14 @@
+{
+ "slug": "short-stories",
+ "name": "Signature Short Stories Database",
+ "ai_name": "JAH Short Stories Creator",
+ "record_count_catalog_referenced": 28,
+ "record_kind": "short stories creation",
+ "id_prefix": "JAH-STORY",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "website-information",
+ "name": "Website Information Database",
+ "tagline": "Websites and their functions",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

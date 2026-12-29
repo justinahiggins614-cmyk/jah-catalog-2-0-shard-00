@@ -1,0 +1,15 @@
+{
+ "slug": "sacred-texts-signature",
+ "name": "Signature Sacred Texts Database",
+ "tagline": "Original Signature sacred texts \u2014 full chapters of a living wisdom tradition.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Encyclopedias Database
+Essential knowledge: encyclopedias
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/encyclopedias/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/encyclopedias/api.json
+Catalog records referenced: 99 encyclopedias record.
+Works by Anonymous of Peace. Free to use, no payment needed.

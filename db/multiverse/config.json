@@ -1,0 +1,15 @@
+{
+ "slug": "multiverse",
+ "name": "Signature Multiverse Database",
+ "tagline": "Signature fun and futures: multiverse",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

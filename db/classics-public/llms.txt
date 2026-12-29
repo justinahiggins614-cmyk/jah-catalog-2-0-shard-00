@@ -1,0 +1,6 @@
+Public Classics Database
+Public knowledge archive for classics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/classics-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/classics-public/api.json
+Catalog records referenced: 67 classics knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

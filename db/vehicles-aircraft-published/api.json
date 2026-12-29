@@ -1,0 +1,14 @@
+{
+ "slug": "vehicles-aircraft-published",
+ "name": "JAH Motor Vehicles, Ships and Aircraft Published Archive Database",
+ "ai_name": "JAH Vehicles Archivist",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "published work",
+ "id_prefix": "JAH-vehicles-aircraft-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

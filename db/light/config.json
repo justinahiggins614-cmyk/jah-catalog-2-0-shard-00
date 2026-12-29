@@ -1,0 +1,15 @@
+{
+ "slug": "light",
+ "name": "Light Database",
+ "tagline": "Essential knowledge: light",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

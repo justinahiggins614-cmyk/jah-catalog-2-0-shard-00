@@ -1,0 +1,15 @@
+{
+ "slug": "rhea",
+ "name": "Rhea Database",
+ "tagline": "Saturn's icy second \u2014 Rhea's bright craters and wispy streaks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

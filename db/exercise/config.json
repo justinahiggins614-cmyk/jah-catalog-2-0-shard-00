@@ -1,0 +1,15 @@
+{
+ "slug": "exercise",
+ "name": "Exercise Database",
+ "tagline": "Essential knowledge: exercise",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "audiovisual-media-published",
+ "name": "JAH Audio-Visual Techniques and Media Production Published Archive Database",
+ "tagline": "Actual published works in audiovisual media, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

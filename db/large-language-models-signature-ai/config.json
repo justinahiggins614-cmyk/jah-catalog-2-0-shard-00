@@ -1,0 +1,15 @@
+{
+ "slug": "large-language-models-signature-ai",
+ "name": "Signature Large Language Models Database",
+ "tagline": "Signature AI thinking on large language models",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

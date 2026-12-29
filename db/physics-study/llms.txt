@@ -1,0 +1,6 @@
+JAH Physics Signature Study Database
+Signature scholarship in physics: matter, energy, and the laws that govern them.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/physics-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/physics-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "system-security",
+ "name": "JAH System Security Database",
+ "tagline": "How the Signature system stays safe: auth policies, threat models, encryption, access control, and incident response.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

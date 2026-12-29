@@ -1,0 +1,15 @@
+{
+ "slug": "time-travel",
+ "name": "Signature Time Travel Database",
+ "tagline": "Signature explorations of time travel",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

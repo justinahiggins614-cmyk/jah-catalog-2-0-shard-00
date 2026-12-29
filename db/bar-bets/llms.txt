@@ -1,0 +1,6 @@
+Signature Bar Bets Database
+Signature fun and futures: bar bets
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bar-bets/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bar-bets/api.json
+Catalog records referenced: 17 bar bets creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

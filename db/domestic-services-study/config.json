@@ -1,0 +1,15 @@
+{
+ "slug": "domestic-services-study",
+ "name": "JAH Domestic Services Signature Study Database",
+ "tagline": "Scholarly study of domestic services: household management, caregiving, and home operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

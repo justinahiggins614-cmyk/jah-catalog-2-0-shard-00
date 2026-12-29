@@ -1,0 +1,6 @@
+JAH Travel Tourism and Leisure Signature Study Database
+Scholarly study of travel, tourism, and leisure: destinations, experience design, and visitor economics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tourism-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tourism-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

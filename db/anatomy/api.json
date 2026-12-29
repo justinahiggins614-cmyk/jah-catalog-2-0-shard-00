@@ -1,0 +1,14 @@
+{
+ "slug": "anatomy",
+ "name": "JAH Anatomy Database",
+ "ai_name": "JAH Anatomy Creator",
+ "record_count_catalog_referenced": 10166,
+ "record_kind": "anatomy record",
+ "id_prefix": "JAH-ANA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anatomy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anatomy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anatomy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anatomy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anatomy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

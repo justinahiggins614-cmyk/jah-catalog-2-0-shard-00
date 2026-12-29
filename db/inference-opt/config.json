@@ -1,0 +1,15 @@
+{
+ "slug": "inference-opt",
+ "name": "JAH Inference Optimization Database",
+ "tagline": "Faster, cheaper serving: KV-cache, batching, speculative decoding, and kernels.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

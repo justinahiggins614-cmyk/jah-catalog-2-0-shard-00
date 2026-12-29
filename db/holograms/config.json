@@ -1,0 +1,15 @@
+{
+ "slug": "holograms",
+ "name": "Signature Holograms Database",
+ "tagline": "Signature fun and futures: holograms",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

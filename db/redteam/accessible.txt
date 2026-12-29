@@ -1,0 +1,6 @@
+JAH Red-Teaming Database
+Adversarial probes paired with defenses: attack pattern → detection → mitigation.
+5,000 catalog red-team pairs records (referenced, not copied here).
+AI: JAH Red Team Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/redteam/
+Works by Anonymous of Peace. Free to use, no payment needed.

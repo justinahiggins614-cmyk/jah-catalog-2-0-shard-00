@@ -1,0 +1,6 @@
+JAH Marketing Database
+Market segments, campaign structures and positioning.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/api.json
+Catalog records referenced: 10,001 marketing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

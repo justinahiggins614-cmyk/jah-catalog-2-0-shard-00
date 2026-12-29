@@ -1,0 +1,15 @@
+{
+ "slug": "geography-signature",
+ "name": "Signature Geography Database",
+ "tagline": "Signature-developed geography creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

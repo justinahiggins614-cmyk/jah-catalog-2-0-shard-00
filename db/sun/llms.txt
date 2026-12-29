@@ -1,0 +1,6 @@
+Sun Database
+Our star — the Sun's layers, solar cycle, flares, wind, and the missions that touch it.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sun/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sun/api.json
+Catalog records referenced: 60 solar record.
+Works by Anonymous of Peace. Free to use, no payment needed.

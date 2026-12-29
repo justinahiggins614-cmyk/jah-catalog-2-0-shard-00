@@ -1,0 +1,6 @@
+JAH Synthetic Data Database
+Recipes for generating training data: recipe → steps → quality checks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/api.json
+Catalog records referenced: 5,000 synthetic-data recipes.
+Works by Anonymous of Peace. Free to use, no payment needed.

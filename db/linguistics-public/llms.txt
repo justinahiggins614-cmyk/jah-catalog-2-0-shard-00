@@ -1,0 +1,6 @@
+Public Linguistics Database
+Public knowledge archive for linguistics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/api.json
+Catalog records referenced: 77 linguistics knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

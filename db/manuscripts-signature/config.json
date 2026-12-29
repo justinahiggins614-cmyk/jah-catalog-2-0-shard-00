@@ -1,0 +1,15 @@
+{
+ "slug": "manuscripts-signature",
+ "name": "Signature Manuscripts Database",
+ "tagline": "Original Signature manuscripts \u2014 full texts, complete works, Signature-authored.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

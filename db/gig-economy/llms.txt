@@ -1,0 +1,6 @@
+Signature Gig Economy Database
+Signature explorations of gig economy
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gig-economy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gig-economy/api.json
+Catalog records referenced: 44 gig economy exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

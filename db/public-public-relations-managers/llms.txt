@@ -1,0 +1,6 @@
+Public Public Relations Managers Database
+Plan, direct, or coordinate activities designed to create or maintain a favorable public image or raise issue awareness for their organization or clie
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-public-relations-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-public-relations-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

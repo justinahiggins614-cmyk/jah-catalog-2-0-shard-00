@@ -1,0 +1,14 @@
+{
+ "slug": "drawings-prints-public",
+ "name": "Drawings & Prints Database",
+ "ai_name": "JAH Drawings & Prints Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "museum collection record",
+ "id_prefix": "JAH-DRAW-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

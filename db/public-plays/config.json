@@ -1,0 +1,15 @@
+{
+ "slug": "public-plays",
+ "name": "Public Plays Database",
+ "tagline": "Public-domain plays with full text to read, plus study guides.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

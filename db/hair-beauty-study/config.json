@@ -1,0 +1,15 @@
+{
+ "slug": "hair-beauty-study",
+ "name": "JAH Hair and Beauty Services Signature Study Database",
+ "tagline": "Scholarly study of hair and beauty services: cosmetology science, salon practice, and aesthetics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

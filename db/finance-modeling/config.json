@@ -1,0 +1,15 @@
+{
+ "slug": "finance-modeling",
+ "name": "JAH Finance Modeling Database",
+ "tagline": "Financial formulas, valuation methods and scenarios.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

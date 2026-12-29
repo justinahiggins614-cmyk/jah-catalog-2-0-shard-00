@@ -1,0 +1,3 @@
+Spec draft — Library Catalog Database
+Draft only, not filed. Slug library-catalog; 300 catalog catalog entry records (referenced). AI JAH Library Cataloguer. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,6 @@
+Oceans Database
+Essential knowledge: oceans
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceans/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceans/api.json
+Catalog records referenced: 77 oceans record.
+Works by Anonymous of Peace. Free to use, no payment needed.

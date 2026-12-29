@@ -1,0 +1,6 @@
+Public Logic Database
+Public knowledge archive for logic
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/api.json
+Catalog records referenced: 58 logic knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

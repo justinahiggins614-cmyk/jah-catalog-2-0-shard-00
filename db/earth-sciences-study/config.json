@@ -1,0 +1,15 @@
+{
+ "slug": "earth-sciences-study",
+ "name": "JAH Earth Sciences Signature Study Database",
+ "tagline": "Signature scholarship in the earth sciences: the planet\u2019s deep history and living systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

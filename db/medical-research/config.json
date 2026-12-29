@@ -1,0 +1,15 @@
+{
+ "slug": "medical-research",
+ "name": "JAH Medical Research Database",
+ "tagline": "Study designs, evidence summaries and references.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "lucid-dreaming",
+ "name": "Signature Lucid Dreaming Database",
+ "tagline": "Signature explorations of lucid dreaming",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

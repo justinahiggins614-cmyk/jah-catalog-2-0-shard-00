@@ -1,0 +1,15 @@
+{
+ "slug": "civil-rights",
+ "name": "Civil Rights Database",
+ "tagline": "Essential knowledge: civil rights",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

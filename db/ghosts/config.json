@@ -1,0 +1,15 @@
+{
+ "slug": "ghosts",
+ "name": "Signature Ghosts Database",
+ "tagline": "Signature explorations of ghosts",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

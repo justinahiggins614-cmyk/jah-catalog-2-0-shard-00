@@ -1,0 +1,6 @@
+Signature Treaties Database
+Original Signature treaties — full texts of accords for worlds present and to come.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-signature/api.json
+Catalog records referenced: 20 signature treaty.
+Works by Anonymous of Peace. Free to use, no payment needed.

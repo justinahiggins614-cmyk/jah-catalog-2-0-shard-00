@@ -1,0 +1,15 @@
+{
+ "slug": "project-workflow",
+ "name": "JAH Project Workflow Database",
+ "tagline": "Project templates, dependencies and scheduling methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

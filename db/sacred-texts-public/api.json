@@ -1,0 +1,14 @@
+{
+ "slug": "sacred-texts-public",
+ "name": "Public Sacred Texts Database",
+ "ai_name": "JAH Public Sacred Texts Librarian",
+ "record_count_catalog_referenced": 20,
+ "record_kind": "public sacred text record",
+ "id_prefix": "JAH-SAC-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

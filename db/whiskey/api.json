@@ -1,0 +1,14 @@
+{
+ "slug": "whiskey",
+ "name": "JAH Whiskey Database",
+ "ai_name": "JAH Whiskey Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "whiskey record",
+ "id_prefix": "JAH-WHISK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/whiskey/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/whiskey/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/whiskey/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/whiskey/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/whiskey/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

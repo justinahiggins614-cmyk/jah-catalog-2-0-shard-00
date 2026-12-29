@@ -1,0 +1,15 @@
+{
+ "slug": "iapetus",
+ "name": "Iapetus Database",
+ "tagline": "The two-faced moon \u2014 Iapetus' yin-yang hemispheres and equatorial ridge.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

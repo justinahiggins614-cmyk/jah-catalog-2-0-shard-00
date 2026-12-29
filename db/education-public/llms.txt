@@ -1,0 +1,6 @@
+Public Education Database
+Public knowledge archive for education
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-public/api.json
+Catalog records referenced: 56 education knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

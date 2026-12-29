@@ -1,0 +1,15 @@
+{
+ "slug": "mathematics-public",
+ "name": "Public Mathematics Database",
+ "tagline": "Public knowledge archive for mathematics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

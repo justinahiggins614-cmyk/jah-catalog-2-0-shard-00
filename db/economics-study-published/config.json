@@ -1,0 +1,15 @@
+{
+ "slug": "economics-study-published",
+ "name": "JAH Economics Published Archive Database",
+ "tagline": "Actual published works in economics study, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

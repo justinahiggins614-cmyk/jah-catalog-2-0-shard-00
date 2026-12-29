@@ -1,0 +1,6 @@
+JAH Fine-Tuning Database
+Fine-tuning recipes: SFT, LoRA, QLoRA, DPO, datasets, and evaluation.
+5,000 catalog fine-tuning recipe records (referenced, not copied here).
+AI: JAH Fine-Tuning Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finetune/
+Works by Anonymous of Peace. Free to use, no payment needed.

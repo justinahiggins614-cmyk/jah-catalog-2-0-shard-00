@@ -1,0 +1,15 @@
+{
+ "slug": "vinyl",
+ "name": "JAH Vinyl Record Database",
+ "tagline": "Five thousand documented vinyl records, from landmark pressings to new Signature releases.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "car-maintenance",
+ "name": "Car Maintenance Database",
+ "tagline": "Essential knowledge: car maintenance",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

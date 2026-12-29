@@ -1,0 +1,6 @@
+Signature Image Database
+Signature originals and Signature reimaginings of public images — every image a deterministic Signature original.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/api.json
+Catalog records referenced: 200 signature image record.
+Works by Anonymous of Peace. Free to use, no payment needed.

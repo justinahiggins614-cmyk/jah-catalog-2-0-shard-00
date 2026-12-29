@@ -1,0 +1,6 @@
+Explorers Database
+Essential knowledge: explorers
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/explorers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/explorers/api.json
+Catalog records referenced: 98 explorers record.
+Works by Anonymous of Peace. Free to use, no payment needed.

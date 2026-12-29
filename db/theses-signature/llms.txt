@@ -1,0 +1,6 @@
+Signature Theses Database
+Original Signature theses — full academic works, argued and defended.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theses-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theses-signature/api.json
+Catalog records referenced: 20 signature thesis.
+Works by Anonymous of Peace. Free to use, no payment needed.

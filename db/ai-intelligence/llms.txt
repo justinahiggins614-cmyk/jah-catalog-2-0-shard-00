@@ -1,0 +1,6 @@
+AI Intelligence Database
+Public AI knowledge archive: AI intelligence - philosophy, cognitive science, safety, governance, futures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-intelligence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-intelligence/api.json
+Catalog records referenced: 246 AI intelligence record.
+Works by Anonymous of Peace. Free to use, no payment needed.

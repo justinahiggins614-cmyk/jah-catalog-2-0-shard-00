@@ -1,0 +1,15 @@
+{
+ "slug": "public-image-archive",
+ "name": "Public Image Archive Database",
+ "tagline": "Public-domain and Creative Commons images, filed, organized, and searchable \u2014 every image with source, license, and tags.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

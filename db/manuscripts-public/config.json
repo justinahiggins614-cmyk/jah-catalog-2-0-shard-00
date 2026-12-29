@@ -1,0 +1,15 @@
+{
+ "slug": "manuscripts-public",
+ "name": "Public Manuscripts Database",
+ "tagline": "Real historical manuscripts \u2014 full transcriptions, facsimiles, and complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "energy-basics",
+ "name": "Energy Basics Database",
+ "tagline": "Essential knowledge: energy basics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

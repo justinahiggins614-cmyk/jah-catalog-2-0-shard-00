@@ -1,0 +1,15 @@
+{
+ "slug": "capitals",
+ "name": "Capitals Database",
+ "tagline": "Essential knowledge: capitals",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

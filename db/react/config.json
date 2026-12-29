@@ -1,0 +1,15 @@
+{
+ "slug": "react",
+ "name": "JAH ReAct Database",
+ "tagline": "Reasoning + acting trajectories: thought \u2192 action \u2192 observation \u2192 answer.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

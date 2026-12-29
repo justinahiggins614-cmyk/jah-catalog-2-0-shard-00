@@ -1,0 +1,14 @@
+{
+ "slug": "signature-image-archive",
+ "name": "Signature Image Database",
+ "ai_name": "JAH Signature Artist",
+ "record_count_catalog_referenced": 200,
+ "record_kind": "signature image record",
+ "id_prefix": "JAH-SIA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-image-archive/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

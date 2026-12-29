@@ -1,0 +1,6 @@
+Light Database
+Essential knowledge: light
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/light/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/light/api.json
+Catalog records referenced: 69 light record.
+Works by Anonymous of Peace. Free to use, no payment needed.

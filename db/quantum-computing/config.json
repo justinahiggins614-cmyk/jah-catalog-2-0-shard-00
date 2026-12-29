@@ -1,0 +1,15 @@
+{
+ "slug": "quantum-computing",
+ "name": "Signature Quantum Computing Database",
+ "tagline": "Signature explorations of quantum computing",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

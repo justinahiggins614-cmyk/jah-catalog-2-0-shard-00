@@ -1,0 +1,15 @@
+{
+ "slug": "space-planet-orbit-tracker",
+ "name": "Space Planet and Orbit Date Tracker Database",
+ "tagline": "Track planets and orbital dates",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

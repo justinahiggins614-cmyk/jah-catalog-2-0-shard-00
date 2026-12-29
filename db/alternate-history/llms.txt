@@ -1,0 +1,6 @@
+Signature Alternate History Database
+Signature explorations of alternate history
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/alternate-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/alternate-history/api.json
+Catalog records referenced: 138 alternate history exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

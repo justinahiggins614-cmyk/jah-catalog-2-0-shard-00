@@ -1,0 +1,6 @@
+Iapetus Database
+The two-faced moon — Iapetus' yin-yang hemispheres and equatorial ridge.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/iapetus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/iapetus/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

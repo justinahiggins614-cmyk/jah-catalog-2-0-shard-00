@@ -1,0 +1,6 @@
+Pluto Database
+The beloved dwarf — Pluto's heart glacier, nitrogen plains, and five moons.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

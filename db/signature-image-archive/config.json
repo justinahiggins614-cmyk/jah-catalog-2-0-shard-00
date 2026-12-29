@@ -1,0 +1,15 @@
+{
+ "slug": "signature-image-archive",
+ "name": "Signature Image Database",
+ "tagline": "Signature originals and Signature reimaginings of public images \u2014 every image a deterministic Signature original.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

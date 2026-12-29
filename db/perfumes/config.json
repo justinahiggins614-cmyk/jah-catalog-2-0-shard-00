@@ -1,0 +1,15 @@
+{
+ "slug": "perfumes",
+ "name": "JAH Perfume Database",
+ "tagline": "Houses, accords, and Signature composition studies in the art of scent.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

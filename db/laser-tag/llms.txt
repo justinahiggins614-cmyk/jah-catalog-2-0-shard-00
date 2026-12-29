@@ -1,0 +1,6 @@
+Signature Laser Tag Database
+Signature explorations of laser tag
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/laser-tag/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/laser-tag/api.json
+Catalog records referenced: 10 laser tag exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

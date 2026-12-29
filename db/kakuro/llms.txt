@@ -1,0 +1,6 @@
+Signature Kakuro Database
+Signature fun and futures: kakuro
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kakuro/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kakuro/api.json
+Catalog records referenced: 94 kakuro creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

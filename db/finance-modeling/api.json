@@ -1,0 +1,14 @@
+{
+ "slug": "finance-modeling",
+ "name": "JAH Finance Modeling Database",
+ "ai_name": "JAH Finance Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "finance record",
+ "id_prefix": "JAH-FIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-modeling/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-modeling/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-modeling/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-modeling/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-modeling/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

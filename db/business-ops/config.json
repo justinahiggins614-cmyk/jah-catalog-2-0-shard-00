@@ -1,0 +1,15 @@
+{
+ "slug": "business-ops",
+ "name": "JAH Business Operations Database",
+ "tagline": "Business processes, workflows and performance indicators.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

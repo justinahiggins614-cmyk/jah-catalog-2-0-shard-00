@@ -1,0 +1,15 @@
+{
+ "slug": "transport-services-published",
+ "name": "JAH Transport Services Published Archive Database",
+ "tagline": "Actual published works in transport services, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

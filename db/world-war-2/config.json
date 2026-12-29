@@ -1,0 +1,15 @@
+{
+ "slug": "world-war-2",
+ "name": "World War 2 Database",
+ "tagline": "Essential knowledge: world war 2",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

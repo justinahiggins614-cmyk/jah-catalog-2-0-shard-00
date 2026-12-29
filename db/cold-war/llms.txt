@@ -1,0 +1,6 @@
+Cold War Database
+Essential knowledge: cold war
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cold-war/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cold-war/api.json
+Catalog records referenced: 92 cold war record.
+Works by Anonymous of Peace. Free to use, no payment needed.

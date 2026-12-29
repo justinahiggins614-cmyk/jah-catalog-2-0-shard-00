@@ -1,0 +1,15 @@
+{
+ "slug": "medicine-signature",
+ "name": "Signature Medicine Database",
+ "tagline": "Signature-developed medicine creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

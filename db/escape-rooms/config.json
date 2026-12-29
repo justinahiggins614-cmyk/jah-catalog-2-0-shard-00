@@ -1,0 +1,15 @@
+{
+ "slug": "escape-rooms",
+ "name": "Signature Escape Rooms Database",
+ "tagline": "Signature explorations of escape rooms",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "santas-bag",
+ "name": "Santa's Bag Database",
+ "ai_name": "Elves",
+ "record_count_catalog_referenced": 300,
+ "record_kind": "christmas present",
+ "id_prefix": "JAH-SB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

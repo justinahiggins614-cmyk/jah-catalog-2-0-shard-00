@@ -1,0 +1,6 @@
+JAH Sociology and Cultural Studies Published Archive Database
+Actual published works in sociology cultural, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-cultural-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-cultural-published/api.json
+Catalog records referenced: 5,000 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

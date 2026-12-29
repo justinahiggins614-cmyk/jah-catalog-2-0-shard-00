@@ -1,0 +1,6 @@
+AI Workflows Database
+Public AI knowledge archive: AI workflows - automation, agents, patterns, and business processes.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflows/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflows/api.json
+Catalog records referenced: 276 AI workflow record.
+Works by Anonymous of Peace. Free to use, no payment needed.

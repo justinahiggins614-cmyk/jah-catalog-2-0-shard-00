@@ -1,0 +1,15 @@
+{
+ "slug": "cybersecurity",
+ "name": "JAH Cybersecurity Database",
+ "tagline": "Defensive controls, threat classifications and remediation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "15-minute-cities",
+ "name": "Signature 15 Minute Cities Database",
+ "tagline": "Signature explorations of 15 minute cities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

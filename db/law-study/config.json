@@ -1,0 +1,15 @@
+{
+ "slug": "law-study",
+ "name": "JAH Law Signature Study Database",
+ "tagline": "Signature scholarship in law: doctrines, procedures, and the craft of legal reasoning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

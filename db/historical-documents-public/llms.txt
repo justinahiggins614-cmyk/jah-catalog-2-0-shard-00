@@ -1,0 +1,6 @@
+Public Historical Documents Database
+Real historical documents — the charters and declarations that shaped the world, in full.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-public/api.json
+Catalog records referenced: 20 public historical document.
+Works by Anonymous of Peace. Free to use, no payment needed.

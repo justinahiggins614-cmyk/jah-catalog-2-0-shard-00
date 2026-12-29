@@ -1,0 +1,6 @@
+Public Beekeeping Database
+Public knowledge archive for beekeeping
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/api.json
+Catalog records referenced: 59 beekeeping knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

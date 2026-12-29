@@ -1,0 +1,6 @@
+Signature Treasure Hunts Database
+Signature fun and futures: treasure hunts
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/api.json
+Catalog records referenced: 200 treasure hunts creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "edible-packaging",
+ "name": "Signature Edible Packaging Database",
+ "tagline": "Signature fun and futures: edible packaging",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

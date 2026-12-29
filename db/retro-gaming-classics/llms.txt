@@ -1,0 +1,6 @@
+Signature Retro Gaming Classics Database
+Signature explorations of retro gaming classics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retro-gaming-classics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retro-gaming-classics/api.json
+Catalog records referenced: 10 retro gaming classics exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "nano-gel-bot",
+ "name": "Nano Gel Bot Database",
+ "tagline": "Boundless food types to 1M",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

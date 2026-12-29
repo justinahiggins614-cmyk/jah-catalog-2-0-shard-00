@@ -1,0 +1,15 @@
+{
+ "slug": "system-backup",
+ "name": "JAH System Backup Database",
+ "tagline": "Never lose a byte: backup plans, snapshot formats, restore procedures, verification, and disaster recovery.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

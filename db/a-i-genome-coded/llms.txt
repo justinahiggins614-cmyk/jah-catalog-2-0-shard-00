@@ -1,0 +1,6 @@
+A.I. Genome Coded (Human Parallel) Database
+Signature genome-coded AI: the human-parallel genome code system for describing, building, and governing AI.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/a-i-genome-coded/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/a-i-genome-coded/api.json
+Catalog records referenced: 300 genome-coded AI record.
+Works by Anonymous of Peace. Free to use, no payment needed.

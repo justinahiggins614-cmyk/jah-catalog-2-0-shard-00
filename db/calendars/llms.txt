@@ -1,0 +1,6 @@
+Calendars Database
+Essential knowledge: calendars
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/api.json
+Catalog records referenced: 90 calendars record.
+Works by Anonymous of Peace. Free to use, no payment needed.

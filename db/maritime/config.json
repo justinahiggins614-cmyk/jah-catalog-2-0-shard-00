@@ -1,0 +1,15 @@
+{
+ "slug": "maritime",
+ "name": "JAH Maritime Database",
+ "tagline": "Vessels, navigation, tonnage, and maritime law \u2014 the world of ships and seas.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

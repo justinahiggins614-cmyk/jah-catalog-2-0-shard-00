@@ -1,0 +1,15 @@
+{
+ "slug": "landmarks",
+ "name": "Landmarks Database",
+ "tagline": "Essential knowledge: landmarks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "system-registry",
+ "name": "JAH System Registry Database",
+ "tagline": "The Signature system's book of record: ID schemes, manifests, namespaces, versioning, and migrations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

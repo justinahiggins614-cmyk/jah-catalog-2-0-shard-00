@@ -1,0 +1,15 @@
+{
+ "slug": "job-search",
+ "name": "Job Search Database",
+ "tagline": "Essential knowledge: job search",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ai-hardware-public-ai",
+ "name": "Public AI Hardware Database",
+ "tagline": "Public AI knowledge archive: ai hardware",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

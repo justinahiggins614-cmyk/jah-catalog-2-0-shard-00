@@ -1,0 +1,15 @@
+{
+ "slug": "biotech",
+ "name": "JAH Biotechnology Database",
+ "tagline": "Techniques, discoveries, and mechanisms that engineer life \u2014 from CRISPR to biomanufacturing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

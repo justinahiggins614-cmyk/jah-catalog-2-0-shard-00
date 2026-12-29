@@ -1,0 +1,15 @@
+{
+ "slug": "cryptozoology",
+ "name": "Signature Cryptozoology Database",
+ "tagline": "Signature explorations of cryptozoology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

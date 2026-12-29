@@ -1,0 +1,15 @@
+{
+ "slug": "party-games",
+ "name": "Signature Party Games Database",
+ "tagline": "Signature explorations of party games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

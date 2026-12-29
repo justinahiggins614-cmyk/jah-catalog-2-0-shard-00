@@ -1,0 +1,6 @@
+JAH Distillation Database
+Teacher-to-student knowledge transfer: recipes that shrink models without losing skill.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distillation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distillation/api.json
+Catalog records referenced: 5,000 distillation recipe.
+Works by Anonymous of Peace. Free to use, no payment needed.

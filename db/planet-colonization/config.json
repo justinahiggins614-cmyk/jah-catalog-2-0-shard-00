@@ -1,0 +1,15 @@
+{
+ "slug": "planet-colonization",
+ "name": "Planet Colonization Database",
+ "tagline": "Colonizing the planets",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

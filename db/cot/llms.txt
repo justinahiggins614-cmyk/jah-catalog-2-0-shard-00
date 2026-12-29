@@ -1,0 +1,6 @@
+JAH Chain-of-Thought Database
+Step-by-step reasoning traces: problem → thoughts → verified answer.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/api.json
+Catalog records referenced: 5,000 reasoning traces.
+Works by Anonymous of Peace. Free to use, no payment needed.

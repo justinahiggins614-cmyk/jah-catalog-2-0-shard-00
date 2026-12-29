@@ -1,0 +1,14 @@
+{
+ "slug": "jpmorgan",
+ "name": "JAH JPMorgan Chase Signature Archive Database",
+ "ai_name": "JAH JPMorgan Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "signature product archive",
+ "id_prefix": "JAH-JPM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jpmorgan/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jpmorgan/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jpmorgan/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jpmorgan/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jpmorgan/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

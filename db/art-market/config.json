@@ -1,0 +1,15 @@
+{
+ "slug": "art-market",
+ "name": "JAH Art Market Database",
+ "tagline": "Auction records, market movements, and Signature studies of the global art trade.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

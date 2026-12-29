@@ -1,0 +1,15 @@
+{
+ "slug": "journalism-published",
+ "name": "JAH Journalism and Reporting Published Archive Database",
+ "tagline": "Actual published works in journalism, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

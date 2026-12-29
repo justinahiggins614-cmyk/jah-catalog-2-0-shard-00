@@ -1,0 +1,15 @@
+{
+ "slug": "public-records",
+ "name": "JAH Public Records Database",
+ "tagline": "Official statistics, public reports and government datasets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

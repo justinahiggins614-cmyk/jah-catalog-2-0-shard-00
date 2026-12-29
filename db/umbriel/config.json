@@ -1,0 +1,15 @@
+{
+ "slug": "umbriel",
+ "name": "Umbriel Database",
+ "tagline": "The dark moon \u2014 Umbriel's gloom and the bright Wunda crater.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

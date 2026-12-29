@@ -1,0 +1,15 @@
+{
+ "slug": "space-elevator",
+ "name": "Signature Space Elevator Database",
+ "tagline": "Signature explorations of space elevator",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

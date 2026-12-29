@@ -1,0 +1,15 @@
+{
+ "slug": "magic-tricks",
+ "name": "Signature Magic Tricks Database",
+ "tagline": "Signature explorations of magic tricks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

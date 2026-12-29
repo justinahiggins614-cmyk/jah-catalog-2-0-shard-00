@@ -1,0 +1,14 @@
+{
+ "slug": "ai-pipelines",
+ "name": "AI Pipelines Database",
+ "ai_name": "JAH AI Pipelines Archivist",
+ "record_count_catalog_referenced": 288,
+ "record_kind": "AI pipeline record",
+ "id_prefix": "JAH-AIPL",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

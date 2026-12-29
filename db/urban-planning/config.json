@@ -1,0 +1,15 @@
+{
+ "slug": "urban-planning",
+ "name": "JAH Urban Planning Database",
+ "tagline": "Zoning, transit, housing, public-space, and sustainability planning concepts with real city examples.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

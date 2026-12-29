@@ -1,0 +1,6 @@
+JAH Business Operations Database
+Business processes, workflows and performance indicators.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/api.json
+Catalog records referenced: 10,000 operations record.
+Works by Anonymous of Peace. Free to use, no payment needed.

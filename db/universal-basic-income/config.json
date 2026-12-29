@@ -1,0 +1,15 @@
+{
+ "slug": "universal-basic-income",
+ "name": "Signature Universal Basic Income Database",
+ "tagline": "Signature explorations of universal basic income",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

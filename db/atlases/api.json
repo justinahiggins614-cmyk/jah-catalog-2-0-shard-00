@@ -1,0 +1,14 @@
+{
+ "slug": "atlases",
+ "name": "Atlases Database",
+ "ai_name": "JAH Atlases Guide",
+ "record_count_catalog_referenced": 67,
+ "record_kind": "atlases record",
+ "id_prefix": "JAH-ATLAS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atlases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atlases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atlases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atlases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atlases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

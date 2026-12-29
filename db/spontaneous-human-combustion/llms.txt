@@ -1,0 +1,6 @@
+Signature Spontaneous Human Combustion Database
+Signature explorations of spontaneous human combustion
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spontaneous-human-combustion/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spontaneous-human-combustion/api.json
+Catalog records referenced: 106 spontaneous human combustion exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

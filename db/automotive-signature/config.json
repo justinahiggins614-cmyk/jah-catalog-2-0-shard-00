@@ -1,0 +1,15 @@
+{
+ "slug": "automotive-signature",
+ "name": "Signature Automotive Database",
+ "tagline": "Signature-developed automotive creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

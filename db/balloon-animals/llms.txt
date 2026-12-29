@@ -1,0 +1,6 @@
+Signature Balloon Animals Database
+Signature fun and futures: balloon animals
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/balloon-animals/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/balloon-animals/api.json
+Catalog records referenced: 90 balloon animals creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

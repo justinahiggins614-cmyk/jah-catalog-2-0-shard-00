@@ -1,0 +1,15 @@
+{
+ "slug": "qa-reliability",
+ "name": "JAH Quality Assurance Database",
+ "tagline": "Test protocols, failure classifications and quality metrics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "painting-public",
+ "name": "Public Painting Database",
+ "ai_name": "JAH Public Painting Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "painting knowledge record",
+ "id_prefix": "JAH-PAINT-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/painting-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/painting-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/painting-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/painting-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/painting-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

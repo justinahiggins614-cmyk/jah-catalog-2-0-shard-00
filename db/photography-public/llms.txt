@@ -1,0 +1,6 @@
+Public Photography Database
+Public knowledge archive for photography
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/photography-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/photography-public/api.json
+Catalog records referenced: 150 photography knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

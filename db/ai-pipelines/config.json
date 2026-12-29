@@ -1,0 +1,15 @@
+{
+ "slug": "ai-pipelines",
+ "name": "AI Pipelines Database",
+ "tagline": "Public AI knowledge archive: AI pipelines - MLOps, data engineering, training, deployment, monitoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

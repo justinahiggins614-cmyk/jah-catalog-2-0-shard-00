@@ -1,0 +1,15 @@
+{
+ "slug": "safety",
+ "name": "Safety Database",
+ "tagline": "Essential knowledge: safety",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

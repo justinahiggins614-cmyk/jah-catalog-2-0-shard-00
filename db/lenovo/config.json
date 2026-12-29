@@ -1,0 +1,15 @@
+{
+ "slug": "lenovo",
+ "name": "JAH Lenovo Signature Archive Database",
+ "tagline": "Signature versions of Lenovo PCs, workstations and servers, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

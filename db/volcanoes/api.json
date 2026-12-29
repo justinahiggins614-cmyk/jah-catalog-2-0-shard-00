@@ -1,0 +1,14 @@
+{
+ "slug": "volcanoes",
+ "name": "Volcanoes Database",
+ "ai_name": "JAH Volcanoes Guide",
+ "record_count_catalog_referenced": 68,
+ "record_kind": "volcanoes record",
+ "id_prefix": "JAH-VOLC",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanoes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanoes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanoes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanoes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanoes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

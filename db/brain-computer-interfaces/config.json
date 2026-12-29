@@ -1,0 +1,15 @@
+{
+ "slug": "brain-computer-interfaces",
+ "name": "Signature Brain Computer Interfaces Database",
+ "tagline": "Signature explorations of brain computer interfaces",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

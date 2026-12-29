@@ -1,0 +1,6 @@
+JAH Hair and Beauty Services Signature Study Database
+Scholarly study of hair and beauty services: cosmetology science, salon practice, and aesthetics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hair-beauty-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hair-beauty-study/api.json
+Catalog records referenced: 5,050 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

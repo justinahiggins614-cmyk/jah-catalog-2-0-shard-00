@@ -1,0 +1,15 @@
+{
+ "slug": "titan",
+ "name": "Titan Database",
+ "tagline": "The hazy world \u2014 Titan's methane lakes, thick air, and Huygens landing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

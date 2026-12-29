@@ -1,0 +1,3 @@
+Spec draft — JAH Luxury Watch Database
+Draft only, not filed. Slug luxury-watches; 5,000 catalog luxury watch records (referenced). AI JAH Watch Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

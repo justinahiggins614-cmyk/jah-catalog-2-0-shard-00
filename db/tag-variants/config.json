@@ -1,0 +1,15 @@
+{
+ "slug": "tag-variants",
+ "name": "Signature Tag Variants Database",
+ "tagline": "Signature fun and futures: tag variants",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

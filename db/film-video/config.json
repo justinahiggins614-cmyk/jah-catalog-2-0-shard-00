@@ -1,0 +1,15 @@
+{
+ "slug": "film-video",
+ "name": "JAH Film and Video Database",
+ "tagline": "Shot types, camera moves, scenes and techniques.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

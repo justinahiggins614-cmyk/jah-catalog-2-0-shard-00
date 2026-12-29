@@ -1,0 +1,15 @@
+{
+ "slug": "automotive",
+ "name": "JAH Automotive Database",
+ "tagline": "Vehicle specs, maintenance and diagnostic records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

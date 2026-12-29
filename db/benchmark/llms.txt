@@ -1,0 +1,6 @@
+JAH Benchmark Suite Database
+Evaluation suites with metrics: benchmark → measures → example → results.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/api.json
+Catalog records referenced: 5,000 benchmark suites.
+Works by Anonymous of Peace. Free to use, no payment needed.

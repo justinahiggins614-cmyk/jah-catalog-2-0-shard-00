@@ -1,0 +1,15 @@
+{
+ "slug": "tesla",
+ "name": "JAH Tesla Signature Archive Database",
+ "tagline": "Signature versions of Tesla vehicles, energy and robotics products, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

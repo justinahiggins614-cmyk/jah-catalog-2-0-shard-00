@@ -1,0 +1,15 @@
+{
+ "slug": "deep-learning-signature-ai",
+ "name": "Signature Deep Learning Database",
+ "tagline": "Signature AI thinking on deep learning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

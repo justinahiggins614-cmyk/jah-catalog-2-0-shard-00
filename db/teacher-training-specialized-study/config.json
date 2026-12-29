@@ -1,0 +1,15 @@
+{
+ "slug": "teacher-training-specialized-study",
+ "name": "JAH Specialized Teacher Training Signature Study Database",
+ "tagline": "Specialist preparation: special needs, gifted, and subject-depth teaching.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

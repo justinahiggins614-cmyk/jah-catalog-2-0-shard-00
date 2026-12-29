@@ -1,0 +1,15 @@
+{
+ "slug": "drone-models",
+ "name": "Drone Models Database",
+ "tagline": "Drone designs and models",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

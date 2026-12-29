@@ -1,0 +1,15 @@
+{
+ "slug": "symbolic-logic",
+ "name": "Symbolic Logic Database",
+ "tagline": "Formal symbolic logic",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

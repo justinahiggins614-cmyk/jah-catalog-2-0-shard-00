@@ -1,0 +1,14 @@
+{
+ "slug": "anthropology-public",
+ "name": "Public Anthropology Database",
+ "ai_name": "JAH Public Anthropology Archivist",
+ "record_count_catalog_referenced": 24,
+ "record_kind": "anthropology knowledge record",
+ "id_prefix": "JAH-ANTH-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

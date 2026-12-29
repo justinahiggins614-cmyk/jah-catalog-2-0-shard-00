@@ -1,0 +1,6 @@
+Scientific Formulas Database
+The universal catalog of all scientific formulas across every science — physics, chemistry, biology, mathematics, astronomy, and more.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/api.json
+Catalog records referenced: 2,250 scientific formula.
+Works by Anonymous of Peace. Free to use, no payment needed.

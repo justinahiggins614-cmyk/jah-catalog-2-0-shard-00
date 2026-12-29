@@ -1,0 +1,14 @@
+{
+ "slug": "mountains",
+ "name": "Mountains Database",
+ "ai_name": "JAH Mountains Guide",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "mountains record",
+ "id_prefix": "JAH-MTN",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mountains/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mountains/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mountains/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mountains/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mountains/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

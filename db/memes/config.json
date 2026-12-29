@@ -1,0 +1,15 @@
+{
+ "slug": "memes",
+ "name": "Signature Memes Database",
+ "tagline": "Signature explorations of memes",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

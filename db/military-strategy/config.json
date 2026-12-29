@@ -1,0 +1,15 @@
+{
+ "slug": "military-strategy",
+ "name": "JAH Military Strategy Database",
+ "tagline": "Doctrine, battles, principles, and command.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

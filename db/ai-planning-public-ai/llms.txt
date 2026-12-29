@@ -1,0 +1,6 @@
+Public AI Planning Database
+Public AI knowledge archive: ai planning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/api.json
+Catalog records referenced: 99 public ai planning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

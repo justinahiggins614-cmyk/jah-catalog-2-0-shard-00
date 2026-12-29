@@ -1,0 +1,6 @@
+JAH Hospitality and Catering Signature Study Database
+Scholarly study of hospitality and catering: guest service, food operations, and event management.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Signature Haiku Database
+Signature fun and futures: haiku
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/haiku/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/haiku/api.json
+Catalog records referenced: 6 haiku creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

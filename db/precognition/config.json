@@ -1,0 +1,15 @@
+{
+ "slug": "precognition",
+ "name": "Signature Precognition Database",
+ "tagline": "Signature explorations of precognition",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

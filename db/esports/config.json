@@ -1,0 +1,15 @@
+{
+ "slug": "esports",
+ "name": "JAH Esports Database",
+ "tagline": "Tournaments, teams, titles, players and venues \u2014 competitive gaming history as full records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

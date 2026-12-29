@@ -1,0 +1,6 @@
+Signature 15 Minute Cities Database
+Signature explorations of 15 minute cities
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/15-minute-cities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/15-minute-cities/api.json
+Catalog records referenced: 98 15 minute cities exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "sociology-signature",
+ "name": "Signature Sociology Database",
+ "tagline": "Signature-developed sociology creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

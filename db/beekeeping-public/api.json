@@ -1,0 +1,14 @@
+{
+ "slug": "beekeeping-public",
+ "name": "Public Beekeeping Database",
+ "ai_name": "JAH Public Beekeeping Archivist",
+ "record_count_catalog_referenced": 59,
+ "record_kind": "beekeeping knowledge record",
+ "id_prefix": "JAH-BEE-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/beekeeping-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

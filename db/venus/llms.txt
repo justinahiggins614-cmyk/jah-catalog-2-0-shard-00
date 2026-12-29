@@ -1,0 +1,6 @@
+Venus Database
+The veiled planet — Venus' runaway greenhouse, crushing atmosphere, volcanoes, and missions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/venus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/venus/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

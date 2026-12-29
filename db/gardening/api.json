@@ -1,0 +1,14 @@
+{
+ "slug": "gardening",
+ "name": "JAH Gardening Database",
+ "ai_name": "JAH Gardening Creator",
+ "record_count_catalog_referenced": 10025,
+ "record_kind": "gardening record",
+ "id_prefix": "JAH-GARD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

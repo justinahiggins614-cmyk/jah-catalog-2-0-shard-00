@@ -1,0 +1,6 @@
+Ganymede Database
+The giant moon — Ganymede, larger than Mercury, with its own magnetic field.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ganymede/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ganymede/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

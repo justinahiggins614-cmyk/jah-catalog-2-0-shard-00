@@ -1,0 +1,6 @@
+JAH AI Evaluation Database
+Real AI benchmarks with metrics and methods, plus Signature-original evaluation suites.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/eval-harness/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/eval-harness/api.json
+Catalog records referenced: 5,000 evaluation suite.
+Works by Anonymous of Peace. Free to use, no payment needed.

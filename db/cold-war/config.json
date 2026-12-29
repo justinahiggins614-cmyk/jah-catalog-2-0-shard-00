@@ -1,0 +1,15 @@
+{
+ "slug": "cold-war",
+ "name": "Cold War Database",
+ "tagline": "Essential knowledge: cold war",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

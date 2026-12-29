@@ -1,0 +1,14 @@
+{
+ "slug": "microbiology",
+ "name": "JAH Microbiology Database",
+ "ai_name": "JAH Microbiology Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "microbiology record",
+ "id_prefix": "JAH-MIC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microbiology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microbiology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microbiology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microbiology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microbiology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

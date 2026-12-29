@@ -1,0 +1,6 @@
+Signature Limericks Database
+Signature fun and futures: limericks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/api.json
+Catalog records referenced: 14 limericks creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

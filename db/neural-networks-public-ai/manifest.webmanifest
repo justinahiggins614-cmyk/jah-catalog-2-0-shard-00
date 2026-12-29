@@ -1,0 +1,8 @@
+{
+ "name": "Public Neural Networks Database",
+ "short_name": "neural-networks-public-ai",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

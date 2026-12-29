@@ -1,0 +1,15 @@
+{
+ "slug": "explorers",
+ "name": "Explorers Database",
+ "tagline": "Essential knowledge: explorers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

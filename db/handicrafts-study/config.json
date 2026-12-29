@@ -1,0 +1,15 @@
+{
+ "slug": "handicrafts-study",
+ "name": "JAH Handicrafts Signature Study Database",
+ "tagline": "Handwork traditions, techniques, materials and makers \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

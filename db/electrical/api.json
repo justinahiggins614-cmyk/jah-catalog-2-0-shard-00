@@ -1,0 +1,14 @@
+{
+ "slug": "electrical",
+ "name": "JAH Electrical Engineering Database",
+ "ai_name": "JAH Electrical Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "electrical record",
+ "id_prefix": "JAH-ELEC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrical/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

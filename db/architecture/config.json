@@ -1,0 +1,15 @@
+{
+ "slug": "architecture",
+ "name": "JAH Architecture Database",
+ "tagline": "Building components, plans, structures and methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "letters-public",
+ "name": "Public Letters Database",
+ "tagline": "Real historical letters \u2014 full texts of the world\u2019s great correspondence.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

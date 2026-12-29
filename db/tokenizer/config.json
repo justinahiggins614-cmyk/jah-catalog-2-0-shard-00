@@ -1,0 +1,15 @@
+{
+ "slug": "tokenizer",
+ "name": "JAH Tokenizer Database",
+ "tagline": "Real tokenizer vocabularies and algorithms analyzed, plus Signature-original tokenizer designs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — JAH Model Card Database
+Draft only, not filed. Slug model-cards; 5,000 catalog model card records (referenced). AI JAH Model Card Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

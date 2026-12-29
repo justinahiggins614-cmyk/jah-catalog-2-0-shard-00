@@ -1,0 +1,15 @@
+{
+ "slug": "digital-afterlife",
+ "name": "Signature Digital Afterlife Database",
+ "tagline": "Signature explorations of digital afterlife",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

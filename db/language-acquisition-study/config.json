@@ -1,0 +1,15 @@
+{
+ "slug": "language-acquisition-study",
+ "name": "JAH Language Acquisition Signature Study Database",
+ "tagline": "How humans learn languages \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

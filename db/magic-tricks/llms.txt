@@ -1,0 +1,6 @@
+Signature Magic Tricks Database
+Signature explorations of magic tricks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magic-tricks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/magic-tricks/api.json
+Catalog records referenced: 79 magic tricks exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+JAH System Monitoring Database
+Keeping the Signature system healthy: health checks, metrics, alerts, dashboards, and incident records.
+5,000 catalog monitoring record records (referenced, not copied here).
+AI: JAH Monitor Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-monitor/
+Works by Anonymous of Peace. Free to use, no payment needed.

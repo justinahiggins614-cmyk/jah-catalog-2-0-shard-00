@@ -1,0 +1,15 @@
+{
+ "slug": "public-satellite",
+ "name": "Public Satellite Database",
+ "tagline": "Public satellite information",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

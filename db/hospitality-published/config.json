@@ -1,0 +1,15 @@
+{
+ "slug": "hospitality-published",
+ "name": "JAH Hotel, Restaurants and Catering Published Archive Database",
+ "tagline": "Actual published works in hospitality, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

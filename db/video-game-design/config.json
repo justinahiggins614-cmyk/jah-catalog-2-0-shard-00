@@ -1,0 +1,15 @@
+{
+ "slug": "video-game-design",
+ "name": "Signature Video Game Design Database",
+ "tagline": "Signature explorations of video game design",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

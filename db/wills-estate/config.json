@@ -1,0 +1,15 @@
+{
+ "slug": "wills-estate",
+ "name": "Wills and Estate Planning Database",
+ "tagline": "Wills and estate planning essentials",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

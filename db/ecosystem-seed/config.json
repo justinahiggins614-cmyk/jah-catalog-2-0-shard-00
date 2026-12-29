@@ -1,0 +1,15 @@
+{
+ "slug": "ecosystem-seed",
+ "name": "Universal Ecosystem Seed Database",
+ "tagline": "Builds everything Signature, one at a time",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "biopunk",
+ "name": "Signature Biopunk Database",
+ "ai_name": "JAH Biopunk Explorer",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "biopunk exploration",
+ "id_prefix": "JAH-BIO-PUNK",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

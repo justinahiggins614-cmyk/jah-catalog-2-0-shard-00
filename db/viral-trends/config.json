@@ -1,0 +1,15 @@
+{
+ "slug": "viral-trends",
+ "name": "Signature Viral Trends Database",
+ "tagline": "Signature explorations of viral trends",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

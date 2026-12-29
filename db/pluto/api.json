@@ -1,0 +1,14 @@
+{
+ "slug": "pluto",
+ "name": "Pluto Database",
+ "ai_name": "JAH Pluto Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "planetary record",
+ "id_prefix": "JAH-PLU-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pluto/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

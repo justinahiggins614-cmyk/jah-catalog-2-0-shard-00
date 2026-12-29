@@ -1,0 +1,14 @@
+{
+ "slug": "project-workflow",
+ "name": "JAH Project Workflow Database",
+ "ai_name": "JAH Project Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "project record",
+ "id_prefix": "JAH-PM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-workflow/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-workflow/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-workflow/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-workflow/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/project-workflow/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

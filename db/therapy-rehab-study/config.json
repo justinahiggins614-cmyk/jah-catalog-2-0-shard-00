@@ -1,0 +1,15 @@
+{
+ "slug": "therapy-rehab-study",
+ "name": "JAH Therapy and Rehabilitation Signature Study Database",
+ "tagline": "Signature-grade therapy and rehabilitation studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Configuration Solver Database
+Solves any configuration
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/configuration-solver/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/configuration-solver/api.json
+Catalog records referenced: 105 configuration solution.
+Works by Anonymous of Peace. Free to use, no payment needed.

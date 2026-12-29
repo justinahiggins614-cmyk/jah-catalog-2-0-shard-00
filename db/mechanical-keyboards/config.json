@@ -1,0 +1,15 @@
+{
+ "slug": "mechanical-keyboards",
+ "name": "JAH Keyboard Database",
+ "tagline": "Switches, layouts, keycaps and boards \u2014 the full mechanical keyboard universe as searchable records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "sewing-public",
+ "name": "Public Sewing Database",
+ "ai_name": "JAH Public Sewing Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "sewing knowledge record",
+ "id_prefix": "JAH-SEW-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sewing-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sewing-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sewing-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sewing-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sewing-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

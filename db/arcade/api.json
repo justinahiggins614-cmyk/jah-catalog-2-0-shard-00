@@ -1,0 +1,14 @@
+{
+ "slug": "arcade",
+ "name": "JAH Arcade Game Database",
+ "ai_name": "JAH Arcade Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "arcade game",
+ "id_prefix": "JAH-ARC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arcade/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arcade/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arcade/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arcade/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/arcade/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "disney",
+ "name": "JAH Disney Signature Archive Database",
+ "tagline": "Signature-original entertainment, parks, and streaming concepts in the spirit of the Disney universe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

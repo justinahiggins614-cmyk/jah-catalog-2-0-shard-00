@@ -1,0 +1,15 @@
+{
+ "slug": "brain-teasers",
+ "name": "Signature Brain Teasers Database",
+ "tagline": "Signature fun and futures: brain teasers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

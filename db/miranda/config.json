@@ -1,0 +1,15 @@
+{
+ "slug": "miranda",
+ "name": "Miranda Database",
+ "tagline": "The shattered moon \u2014 Miranda's chaotic cliffs, including the tallest known.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

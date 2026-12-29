@@ -1,0 +1,6 @@
+JAH Secretarial and Office Work Published Archive Database
+Actual published works in office work, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/office-work-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/office-work-published/api.json
+Catalog records referenced: 5,000 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

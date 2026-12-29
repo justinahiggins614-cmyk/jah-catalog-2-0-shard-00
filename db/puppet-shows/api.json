@@ -1,0 +1,14 @@
+{
+ "slug": "puppet-shows",
+ "name": "Signature Puppet Shows Database",
+ "ai_name": "JAH Puppet Shows Creator",
+ "record_count_catalog_referenced": 150,
+ "record_kind": "puppet shows creation",
+ "id_prefix": "JAH-PUPPET",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puppet-shows/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puppet-shows/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puppet-shows/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puppet-shows/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puppet-shows/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

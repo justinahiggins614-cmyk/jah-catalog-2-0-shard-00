@@ -1,0 +1,15 @@
+{
+ "slug": "archaeology",
+ "name": "JAH Archaeology Database",
+ "tagline": "Sites, civilizations, artifacts, and dating methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

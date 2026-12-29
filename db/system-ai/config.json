@@ -1,0 +1,15 @@
+{
+ "slug": "system-ai",
+ "name": "JAH System AI Database",
+ "tagline": "The overarching Signature system AI's own knowledge base: capabilities, roles, directives, and knowledge domains.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

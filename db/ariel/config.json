@@ -1,0 +1,15 @@
+{
+ "slug": "ariel",
+ "name": "Ariel Database",
+ "tagline": "Uranus' bright moon \u2014 Ariel's valleys, carbon-dioxide ice, and smooth plains.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

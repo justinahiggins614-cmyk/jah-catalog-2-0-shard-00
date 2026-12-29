@@ -1,0 +1,6 @@
+JAH Mechanical Engineering Database
+Components, mechanisms, calculations and tolerances.
+10,075 catalog mechanical design records (referenced, not copied here).
+AI: JAH Mechanical Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mech-engineering/
+Works by Anonymous of Peace. Free to use, no payment needed.

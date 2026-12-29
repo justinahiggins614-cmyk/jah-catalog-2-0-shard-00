@@ -1,0 +1,14 @@
+{
+ "slug": "servicenow",
+ "name": "JAH ServiceNow Signature Archive Database",
+ "ai_name": "JAH ServiceNow Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "signature product archive",
+ "id_prefix": "JAH-NOW-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/servicenow/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/servicenow/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/servicenow/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/servicenow/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/servicenow/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

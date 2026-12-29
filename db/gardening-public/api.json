@@ -1,0 +1,14 @@
+{
+ "slug": "gardening-public",
+ "name": "Public Gardening Database",
+ "ai_name": "JAH Public Gardening Archivist",
+ "record_count_catalog_referenced": 29,
+ "record_kind": "gardening knowledge record",
+ "id_prefix": "JAH-GARD-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

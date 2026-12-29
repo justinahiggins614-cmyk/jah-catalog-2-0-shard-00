@@ -1,0 +1,15 @@
+{
+ "slug": "jokes",
+ "name": "Signature Jokes Database",
+ "tagline": "Signature fun and futures: jokes",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

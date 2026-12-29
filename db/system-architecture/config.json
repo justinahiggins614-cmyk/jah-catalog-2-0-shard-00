@@ -1,0 +1,15 @@
+{
+ "slug": "system-architecture",
+ "name": "JAH System Architecture Database",
+ "tagline": "How the Signature system is built: layers, data flow, stores, network topology, and scaling patterns.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

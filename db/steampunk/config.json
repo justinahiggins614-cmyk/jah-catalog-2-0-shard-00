@@ -1,0 +1,15 @@
+{
+ "slug": "steampunk",
+ "name": "Signature Steampunk Database",
+ "tagline": "Signature explorations of steampunk",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

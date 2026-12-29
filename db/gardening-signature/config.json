@@ -1,0 +1,15 @@
+{
+ "slug": "gardening-signature",
+ "name": "Signature Gardening Database",
+ "tagline": "Signature-developed gardening creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

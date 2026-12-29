@@ -1,0 +1,15 @@
+{
+ "slug": "saturn",
+ "name": "Saturn Database",
+ "tagline": "The ringed jewel \u2014 Saturn's rings, moons, hexagon storm, and the Cassini legacy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

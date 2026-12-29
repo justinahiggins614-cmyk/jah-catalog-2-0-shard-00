@@ -1,0 +1,15 @@
+{
+ "slug": "whiskey",
+ "name": "JAH Whiskey Database",
+ "tagline": "Distilleries, expressions, and Signature tasting studies from every whiskey region.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

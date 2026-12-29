@@ -1,0 +1,15 @@
+{
+ "slug": "jupiter",
+ "name": "Jupiter Database",
+ "tagline": "The giant \u2014 Jupiter's storms, bands, magnetosphere, and 95 moons, fully mapped.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

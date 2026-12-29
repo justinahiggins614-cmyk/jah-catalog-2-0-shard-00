@@ -1,0 +1,15 @@
+{
+ "slug": "fine-arts-study",
+ "name": "JAH Fine Arts Signature Study Database",
+ "tagline": "Painting, sculpture, and the drawn line: the fine arts in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

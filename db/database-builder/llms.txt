@@ -1,0 +1,6 @@
+Database Builder Database
+The meta-database: how to build databases
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-builder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-builder/api.json
+Catalog records referenced: 168 database construction pattern.
+Works by Anonymous of Peace. Free to use, no payment needed.

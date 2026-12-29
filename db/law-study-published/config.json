@@ -1,0 +1,15 @@
+{
+ "slug": "law-study-published",
+ "name": "JAH Law Published Archive Database",
+ "tagline": "Actual published works in law study, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "handbags",
+ "name": "JAH Luxury Handbag Database",
+ "tagline": "Iconic houses, legendary models, and Signature craftsmanship studies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

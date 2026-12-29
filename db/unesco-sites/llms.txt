@@ -1,0 +1,6 @@
+UNESCO Sites Database
+Essential knowledge: unesco sites
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unesco-sites/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unesco-sites/api.json
+Catalog records referenced: 54 unesco sites record.
+Works by Anonymous of Peace. Free to use, no payment needed.

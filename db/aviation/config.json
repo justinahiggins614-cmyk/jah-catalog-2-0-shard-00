@@ -1,0 +1,15 @@
+{
+ "slug": "aviation",
+ "name": "JAH Aviation Database",
+ "tagline": "Aircraft, engines, avionics, and flight operations \u2014 the science of flight.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

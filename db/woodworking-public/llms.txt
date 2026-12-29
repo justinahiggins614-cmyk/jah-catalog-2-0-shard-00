@@ -1,0 +1,6 @@
+Public Woodworking Database
+Public knowledge archive for woodworking
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/api.json
+Catalog records referenced: 28 woodworking knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

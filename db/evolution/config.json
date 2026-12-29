@@ -1,0 +1,15 @@
+{
+ "slug": "evolution",
+ "name": "Evolution Database",
+ "tagline": "Essential knowledge: evolution",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

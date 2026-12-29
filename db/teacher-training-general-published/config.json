@@ -1,0 +1,15 @@
+{
+ "slug": "teacher-training-general-published",
+ "name": "JAH Teacher Training (General) Published Archive Database",
+ "tagline": "Actual published works in teacher training general, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

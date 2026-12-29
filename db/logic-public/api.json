@@ -1,0 +1,14 @@
+{
+ "slug": "logic-public",
+ "name": "Public Logic Database",
+ "ai_name": "JAH Public Logic Archivist",
+ "record_count_catalog_referenced": 58,
+ "record_kind": "logic knowledge record",
+ "id_prefix": "JAH-LOGIC-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

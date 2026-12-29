@@ -1,0 +1,15 @@
+{
+ "slug": "nano-gel-bot-origins",
+ "name": "Nano Gel Bot Origins Database",
+ "tagline": "The food and how it got there",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

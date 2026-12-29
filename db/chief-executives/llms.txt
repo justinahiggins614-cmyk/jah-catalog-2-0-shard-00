@@ -1,0 +1,6 @@
+Chief Executives Database
+Determine and formulate policies and provide overall direction of companies or private and public sector organizations within guidelines set up by a b
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chief-executives/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chief-executives/api.json
+Catalog records referenced: 3 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

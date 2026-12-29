@@ -1,0 +1,15 @@
+{
+ "slug": "anthropology-public",
+ "name": "Public Anthropology Database",
+ "tagline": "Public knowledge archive for anthropology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

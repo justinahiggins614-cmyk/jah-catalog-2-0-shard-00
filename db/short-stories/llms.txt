@@ -1,0 +1,6 @@
+Signature Short Stories Database
+Signature fun and futures: short stories
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/short-stories/api.json
+Catalog records referenced: 28 short stories creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "utopia",
+ "name": "Signature Utopia Database",
+ "tagline": "Signature explorations of utopia",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

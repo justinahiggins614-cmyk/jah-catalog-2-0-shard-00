@@ -1,0 +1,6 @@
+Atom Mixes Environment Database
+The universal catalog of what atoms do — every element pair of all 118 elements, 16 phenomena, 8 environments from the deep void to the Big Bang.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atom-mixes-environment/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atom-mixes-environment/api.json
+Catalog records referenced: 3,000 atomic phenomenon record.
+Works by Anonymous of Peace. Free to use, no payment needed.

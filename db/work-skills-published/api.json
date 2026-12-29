@@ -1,0 +1,14 @@
+{
+ "slug": "work-skills-published",
+ "name": "JAH Work Skills Published Archive Database",
+ "ai_name": "JAH Work Skills Archivist",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "published work",
+ "id_prefix": "JAH-work-skills-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/work-skills-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/work-skills-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/work-skills-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/work-skills-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/work-skills-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

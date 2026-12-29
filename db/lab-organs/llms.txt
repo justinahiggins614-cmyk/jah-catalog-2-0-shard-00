@@ -1,0 +1,6 @@
+Signature Lab Organs Database
+Signature fun and futures: lab organs
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/api.json
+Catalog records referenced: 76 lab organs creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

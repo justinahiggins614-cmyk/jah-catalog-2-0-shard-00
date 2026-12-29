@@ -1,0 +1,15 @@
+{
+ "slug": "literature-linguistics-study",
+ "name": "JAH Literature and Linguistics Signature Study Database",
+ "tagline": "Stories, language structure and literary art \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

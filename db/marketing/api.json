@@ -1,0 +1,14 @@
+{
+ "slug": "marketing",
+ "name": "JAH Marketing Database",
+ "ai_name": "JAH Marketing Creator",
+ "record_count_catalog_referenced": 10001,
+ "record_kind": "marketing record",
+ "id_prefix": "JAH-MKT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marketing/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

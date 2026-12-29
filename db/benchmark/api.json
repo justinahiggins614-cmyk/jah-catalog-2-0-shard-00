@@ -1,0 +1,14 @@
+{
+ "slug": "benchmark",
+ "name": "JAH Benchmark Suite Database",
+ "ai_name": "JAH Benchmark Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "benchmark suites",
+ "id_prefix": "JAH-BENCH-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

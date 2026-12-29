@@ -1,0 +1,15 @@
+{
+ "slug": "astronomy-public",
+ "name": "Public Astronomy Database",
+ "tagline": "Public knowledge archive for astronomy",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

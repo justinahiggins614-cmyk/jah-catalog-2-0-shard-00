@@ -1,0 +1,15 @@
+{
+ "slug": "robotics-ai-public-ai",
+ "name": "Public Robotics AI Database",
+ "tagline": "Public AI knowledge archive: robotics ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

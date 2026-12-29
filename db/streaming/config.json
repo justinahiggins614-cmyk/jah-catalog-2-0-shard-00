@@ -1,0 +1,15 @@
+{
+ "slug": "streaming",
+ "name": "Signature Streaming Database",
+ "tagline": "Signature explorations of streaming",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

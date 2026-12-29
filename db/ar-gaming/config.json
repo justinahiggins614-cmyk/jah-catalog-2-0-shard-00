@@ -1,0 +1,15 @@
+{
+ "slug": "ar-gaming",
+ "name": "Signature AR Gaming Database",
+ "tagline": "Signature explorations of ar gaming",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

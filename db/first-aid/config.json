@@ -1,0 +1,15 @@
+{
+ "slug": "first-aid",
+ "name": "First Aid Database",
+ "tagline": "Essential knowledge: first aid",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

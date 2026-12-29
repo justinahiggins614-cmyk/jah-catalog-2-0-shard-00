@@ -1,0 +1,15 @@
+{
+ "slug": "productivity",
+ "name": "JAH Productivity Database",
+ "tagline": "Planning methods, routines, goals and frameworks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

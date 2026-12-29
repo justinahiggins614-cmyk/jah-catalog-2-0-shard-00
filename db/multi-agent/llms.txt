@@ -1,0 +1,6 @@
+JAH Multi-Agent Database
+Teams of agents: orchestration, debate, swarms, and coordination protocols.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multi-agent/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multi-agent/api.json
+Catalog records referenced: 5,000 multi-agent coordination pattern.
+Works by Anonymous of Peace. Free to use, no payment needed.

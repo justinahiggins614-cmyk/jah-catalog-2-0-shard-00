@@ -1,0 +1,8 @@
+{
+ "name": "Public Natural Language Processing Database",
+ "short_name": "natural-language-public-ai",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "art-history-public",
+ "name": "Public Art History Database",
+ "ai_name": "JAH Public Art History Archivist",
+ "record_count_catalog_referenced": 37,
+ "record_kind": "art history knowledge record",
+ "id_prefix": "JAH-ARTH-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-history-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-history-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-history-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-history-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-history-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

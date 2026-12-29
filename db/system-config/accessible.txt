@@ -1,0 +1,6 @@
+JAH System Configuration Database
+Every switch and dial in the Signature system: flags, profiles, defaults, validation, and feature toggles.
+5,000 catalog configuration record records (referenced, not copied here).
+AI: JAH Config Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-config/
+Works by Anonymous of Peace. Free to use, no payment needed.

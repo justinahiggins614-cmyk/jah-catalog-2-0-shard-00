@@ -1,0 +1,6 @@
+Signature Paper Airplanes Database
+Signature fun and futures: paper airplanes
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/paper-airplanes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/paper-airplanes/api.json
+Catalog records referenced: 150 paper airplanes creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

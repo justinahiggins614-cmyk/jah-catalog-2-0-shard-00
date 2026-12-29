@@ -1,0 +1,14 @@
+{
+ "slug": "curiosities",
+ "name": "Signature Curiosities Database",
+ "ai_name": "JAH Curiosities Explorer",
+ "record_count_catalog_referenced": 104,
+ "record_kind": "curiosities exploration",
+ "id_prefix": "JAH-CURIO",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curiosities/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curiosities/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curiosities/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curiosities/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/curiosities/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

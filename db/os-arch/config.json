@@ -1,0 +1,15 @@
+{
+ "slug": "os-arch",
+ "name": "JAH OS and Architecture Database",
+ "tagline": "OS concepts, processor architectures and runtime behavior.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

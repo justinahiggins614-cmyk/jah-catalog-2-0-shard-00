@@ -1,0 +1,15 @@
+{
+ "slug": "global-yellow-pages",
+ "name": "Global Yellow Pages Database",
+ "tagline": "Global business phone directory \u2014 real publicly-advertised listings plus labeled samples.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

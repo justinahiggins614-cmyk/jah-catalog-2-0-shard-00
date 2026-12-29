@@ -1,0 +1,15 @@
+{
+ "slug": "veterinary-published",
+ "name": "JAH Veterinary Published Archive Database",
+ "tagline": "Actual published works in veterinary, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

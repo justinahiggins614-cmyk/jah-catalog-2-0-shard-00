@@ -1,0 +1,15 @@
+{
+ "slug": "stamps",
+ "name": "JAH Stamp Collecting Database",
+ "tagline": "Five thousand documented postage stamps, from postal history classics to new Signature issues.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

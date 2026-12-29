@@ -1,0 +1,6 @@
+JAH Medical Research Database
+Study designs, evidence summaries and references.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medical-research/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medical-research/api.json
+Catalog records referenced: 10,000 medical study.
+Works by Anonymous of Peace. Free to use, no payment needed.

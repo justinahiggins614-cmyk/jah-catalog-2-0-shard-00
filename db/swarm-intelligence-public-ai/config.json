@@ -1,0 +1,15 @@
+{
+ "slug": "swarm-intelligence-public-ai",
+ "name": "Public Swarm Intelligence Database",
+ "tagline": "Public AI knowledge archive: swarm intelligence",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

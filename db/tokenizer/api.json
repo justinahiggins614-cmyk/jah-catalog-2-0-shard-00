@@ -1,0 +1,14 @@
+{
+ "slug": "tokenizer",
+ "name": "JAH Tokenizer Database",
+ "ai_name": "JAH Tokenizer Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "tokenizer record",
+ "id_prefix": "JAH-TOK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

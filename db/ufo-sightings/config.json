@@ -1,0 +1,15 @@
+{
+ "slug": "ufo-sightings",
+ "name": "Signature UFO Sightings Database",
+ "tagline": "Signature explorations of ufo sightings",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

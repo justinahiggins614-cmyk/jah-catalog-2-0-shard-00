@@ -1,0 +1,15 @@
+{
+ "slug": "signature-plays",
+ "name": "Signature Plays Database",
+ "tagline": "Original Signature-made plays \u2014 full acts, scenes, and dialogue.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

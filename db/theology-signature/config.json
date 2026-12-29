@@ -1,0 +1,15 @@
+{
+ "slug": "theology-signature",
+ "name": "Signature Theology Database",
+ "tagline": "Signature-developed theology creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

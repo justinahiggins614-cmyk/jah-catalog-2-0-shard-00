@@ -1,0 +1,14 @@
+{
+ "slug": "medicine-public",
+ "name": "Public Medicine Database",
+ "ai_name": "JAH Public Medicine Archivist",
+ "record_count_catalog_referenced": 57,
+ "record_kind": "medicine knowledge record",
+ "id_prefix": "JAH-MED-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

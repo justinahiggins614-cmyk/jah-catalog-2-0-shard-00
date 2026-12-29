@@ -1,0 +1,3 @@
+Spec draft — JAH Keyboard Database
+Draft only, not filed. Slug mechanical-keyboards; 5,025 catalog keyboard entry records (referenced). AI JAH Keyboard Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "ai-agents",
+ "name": "AI Agents Database",
+ "tagline": "Public AI knowledge archive: AI agents - architectures, frameworks, protocols, safety.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

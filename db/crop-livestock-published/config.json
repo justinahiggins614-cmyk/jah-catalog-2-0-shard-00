@@ -1,0 +1,15 @@
+{
+ "slug": "crop-livestock-published",
+ "name": "JAH Crop and Livestock Production Published Archive Database",
+ "tagline": "Actual published works in crop livestock, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

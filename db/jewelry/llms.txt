@@ -1,0 +1,6 @@
+JAH Jewelry Database
+Gems, maisons, and Signature craftsmanship studies in fine jewelry.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/api.json
+Catalog records referenced: 5,025 jewelry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

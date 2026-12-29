@@ -1,0 +1,15 @@
+{
+ "slug": "graphic-design-public",
+ "name": "Public Graphic Design Database",
+ "tagline": "Public knowledge archive for graphic design",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

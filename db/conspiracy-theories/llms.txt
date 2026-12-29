@@ -1,0 +1,6 @@
+Signature Conspiracy Theories Database
+Signature explorations of conspiracy theories
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/conspiracy-theories/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/conspiracy-theories/api.json
+Catalog records referenced: 131 conspiracy theories exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

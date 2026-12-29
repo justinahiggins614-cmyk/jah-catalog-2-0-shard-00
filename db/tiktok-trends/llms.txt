@@ -1,0 +1,6 @@
+Signature TikTok Trends Database
+Signature explorations of tiktok trends
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tiktok-trends/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tiktok-trends/api.json
+Catalog records referenced: 65 tiktok trends exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

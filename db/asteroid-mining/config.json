@@ -1,0 +1,15 @@
+{
+ "slug": "asteroid-mining",
+ "name": "Signature Asteroid Mining Database",
+ "tagline": "Signature fun and futures: asteroid mining",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

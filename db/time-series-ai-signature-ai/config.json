@@ -1,0 +1,15 @@
+{
+ "slug": "time-series-ai-signature-ai",
+ "name": "Signature Time Series AI Database",
+ "tagline": "Signature AI thinking on time series ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

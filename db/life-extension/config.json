@@ -1,0 +1,15 @@
+{
+ "slug": "life-extension",
+ "name": "Signature Life Extension Database",
+ "tagline": "Signature explorations of life extension",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

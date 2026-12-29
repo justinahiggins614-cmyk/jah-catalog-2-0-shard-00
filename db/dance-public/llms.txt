@@ -1,0 +1,6 @@
+Public Dance Database
+Public knowledge archive for dance
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dance-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dance-public/api.json
+Catalog records referenced: 38 dance knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

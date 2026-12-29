@@ -1,0 +1,15 @@
+{
+ "slug": "office-work-study",
+ "name": "JAH Secretarial and Office Work Signature Study Database",
+ "tagline": "Signature scholarship on secretarial science and office administration.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

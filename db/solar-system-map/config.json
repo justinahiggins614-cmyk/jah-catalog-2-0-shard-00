@@ -1,0 +1,15 @@
+{
+ "slug": "solar-system-map",
+ "name": "Solar System Master Map Database",
+ "tagline": "One map for everything \u2014 every planet, moon, the Sun, and small-body orbits, linked and explorable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "energy",
+ "name": "JAH Energy Systems Database",
+ "tagline": "Generation methods, storage tech and efficiency data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

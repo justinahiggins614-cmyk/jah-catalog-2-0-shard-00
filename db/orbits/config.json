@@ -1,0 +1,15 @@
+{
+ "slug": "orbits",
+ "name": "Orbits Database",
+ "tagline": "Small bodies, big paths \u2014 asteroids, comets, meteor showers, meteorites, and orbital mechanics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

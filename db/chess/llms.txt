@@ -1,0 +1,6 @@
+Signature Chess Database
+Signature explorations of chess
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chess/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chess/api.json
+Catalog records referenced: 7 chess exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

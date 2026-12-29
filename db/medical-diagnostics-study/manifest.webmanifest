@@ -1,0 +1,8 @@
+{
+ "name": "JAH Medical Diagnostics Technology Signature Study Database",
+ "short_name": "medical-diagnostics-study",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

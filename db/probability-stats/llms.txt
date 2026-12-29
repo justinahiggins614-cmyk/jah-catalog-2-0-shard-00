@@ -1,0 +1,6 @@
+JAH Probability and Statistics Database
+Distributions, statistical tests and probability problems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/probability-stats/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/probability-stats/api.json
+Catalog records referenced: 10,020 statistics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

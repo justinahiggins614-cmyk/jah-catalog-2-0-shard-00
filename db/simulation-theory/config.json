@@ -1,0 +1,15 @@
+{
+ "slug": "simulation-theory",
+ "name": "Signature Simulation Theory Database",
+ "tagline": "Signature fun and futures: simulation theory",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

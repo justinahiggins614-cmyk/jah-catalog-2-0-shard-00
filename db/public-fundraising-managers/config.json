@@ -1,0 +1,15 @@
+{
+ "slug": "public-fundraising-managers",
+ "name": "Public Fundraising Managers Database",
+ "tagline": "Plan, direct, or coordinate activities to solicit and maintain funds for special projects or nonprofit organizations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

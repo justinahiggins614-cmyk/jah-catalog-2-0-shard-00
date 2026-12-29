@@ -1,0 +1,15 @@
+{
+ "slug": "esports-competition",
+ "name": "Signature Esports Competition Database",
+ "tagline": "Signature explorations of esports competition",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

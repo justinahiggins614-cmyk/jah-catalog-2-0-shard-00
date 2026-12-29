@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-mysteries",
+ "name": "Signature Unsolved Mysteries Database",
+ "tagline": "Signature explorations of unsolved mysteries",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

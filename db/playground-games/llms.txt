@@ -1,0 +1,6 @@
+Signature Playground Games Database
+Signature fun and futures: playground games
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/playground-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/playground-games/api.json
+Catalog records referenced: 150 playground games creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

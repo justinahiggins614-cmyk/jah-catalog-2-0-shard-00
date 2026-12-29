@@ -1,0 +1,15 @@
+{
+ "slug": "public-publications",
+ "name": "Public Publications Database",
+ "tagline": "Public publications, full text in file",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

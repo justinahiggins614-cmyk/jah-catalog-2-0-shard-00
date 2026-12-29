@@ -1,0 +1,15 @@
+{
+ "slug": "vehicles-aircraft-study",
+ "name": "JAH Vehicles Ships and Aircraft Signature Study Database",
+ "tagline": "Scholar-grade study of vehicles, ships, and aircraft \u2014 machines that move the world: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

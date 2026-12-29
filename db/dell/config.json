@@ -1,0 +1,15 @@
+{
+ "slug": "dell",
+ "name": "JAH Dell Signature Archive Database",
+ "tagline": "Signature versions of Dell PCs, displays and infrastructure products, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

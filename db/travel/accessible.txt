@@ -1,0 +1,6 @@
+JAH Travel Database
+Destinations, itineraries and travel requirements.
+10,024 catalog travel record records (referenced, not copied here).
+AI: JAH Travel Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/travel/
+Works by Anonymous of Peace. Free to use, no payment needed.

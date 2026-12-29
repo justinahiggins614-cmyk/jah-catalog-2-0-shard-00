@@ -1,0 +1,15 @@
+{
+ "slug": "board-games",
+ "name": "Signature Board Games Database",
+ "tagline": "Signature explorations of board games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

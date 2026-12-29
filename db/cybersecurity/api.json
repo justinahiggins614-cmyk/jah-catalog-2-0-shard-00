@@ -1,0 +1,14 @@
+{
+ "slug": "cybersecurity",
+ "name": "JAH Cybersecurity Database",
+ "ai_name": "JAH Security Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "security record",
+ "id_prefix": "JAH-SEC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

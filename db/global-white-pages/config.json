@@ -1,0 +1,15 @@
+{
+ "slug": "global-white-pages",
+ "name": "Global White Pages Database",
+ "tagline": "Global public directory \u2014 public offices, embassies, helplines. No private numbers, ever.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

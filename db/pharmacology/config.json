@@ -1,0 +1,15 @@
+{
+ "slug": "pharmacology",
+ "name": "JAH Pharmacology Database",
+ "tagline": "Drug classes and mechanisms of action \u2014 how medicines work. Educational reference only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

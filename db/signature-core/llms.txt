@@ -1,0 +1,6 @@
+JAH Signature Core Database
+The heart of the Signature system: principles, identity, canon rules, lenses, and quality bars.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-core/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-core/api.json
+Catalog records referenced: 5,000 Signature core record.
+Works by Anonymous of Peace. Free to use, no payment needed.

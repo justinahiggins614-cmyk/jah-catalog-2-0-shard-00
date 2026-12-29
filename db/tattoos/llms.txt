@@ -1,0 +1,6 @@
+JAH Tattoo Database
+Styles, masters, and Signature design studies in the art of tattoo.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tattoos/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tattoos/api.json
+Catalog records referenced: 5,015 tattoo record.
+Works by Anonymous of Peace. Free to use, no payment needed.

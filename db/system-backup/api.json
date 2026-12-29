@@ -1,0 +1,14 @@
+{
+ "slug": "system-backup",
+ "name": "JAH System Backup Database",
+ "ai_name": "JAH Backup Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "backup record",
+ "id_prefix": "JAH-SYSBAK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-backup/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-backup/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-backup/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-backup/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-backup/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

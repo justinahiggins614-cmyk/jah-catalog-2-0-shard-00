@@ -1,0 +1,6 @@
+Maps Database
+Essential knowledge: maps
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maps/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maps/api.json
+Catalog records referenced: 55 maps record.
+Works by Anonymous of Peace. Free to use, no payment needed.

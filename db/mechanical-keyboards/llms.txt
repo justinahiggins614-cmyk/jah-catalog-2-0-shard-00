@@ -1,0 +1,6 @@
+JAH Keyboard Database
+Switches, layouts, keycaps and boards — the full mechanical keyboard universe as searchable records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-keyboards/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-keyboards/api.json
+Catalog records referenced: 5,025 keyboard entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

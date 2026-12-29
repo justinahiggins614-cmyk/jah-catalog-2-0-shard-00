@@ -1,0 +1,15 @@
+{
+ "slug": "statistics-study",
+ "name": "JAH Statistics Signature Study Database",
+ "tagline": "Signature scholarship in statistics: data, uncertainty, and the science of inference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

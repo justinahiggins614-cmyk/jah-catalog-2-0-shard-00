@@ -1,0 +1,6 @@
+JAH Geography Atlas Database
+Locations, features, boundaries and regional information.
+10,050 catalog geography record records (referenced, not copied here).
+AI: JAH Geography Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/
+Works by Anonymous of Peace. Free to use, no payment needed.

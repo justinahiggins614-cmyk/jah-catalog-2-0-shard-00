@@ -1,0 +1,15 @@
+{
+ "slug": "demography-signature",
+ "name": "Signature Demography Database",
+ "tagline": "Signature-developed demography creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

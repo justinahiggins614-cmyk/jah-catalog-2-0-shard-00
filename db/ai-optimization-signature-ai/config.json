@@ -1,0 +1,15 @@
+{
+ "slug": "ai-optimization-signature-ai",
+ "name": "Signature AI Optimization Database",
+ "tagline": "Signature AI thinking on ai optimization",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

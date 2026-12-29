@@ -1,0 +1,15 @@
+{
+ "slug": "sociology",
+ "name": "JAH Sociology Database",
+ "tagline": "Social theories, institutions, movements, and demographic patterns.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

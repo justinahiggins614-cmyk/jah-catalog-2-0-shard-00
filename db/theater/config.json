@@ -1,0 +1,15 @@
+{
+ "slug": "theater",
+ "name": "JAH Theater Database",
+ "tagline": "Plays, playwrights, theatrical forms, and stagecraft.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

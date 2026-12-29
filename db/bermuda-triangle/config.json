@@ -1,0 +1,15 @@
+{
+ "slug": "bermuda-triangle",
+ "name": "Signature Bermuda Triangle Database",
+ "tagline": "Signature explorations of bermuda triangle",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

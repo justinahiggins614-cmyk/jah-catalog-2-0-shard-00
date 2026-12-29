@@ -1,0 +1,14 @@
+{
+ "slug": "human-body",
+ "name": "Human Body Database",
+ "ai_name": "JAH Human Body Guide",
+ "record_count_catalog_referenced": 123,
+ "record_kind": "human body record",
+ "id_prefix": "JAH-BODY",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

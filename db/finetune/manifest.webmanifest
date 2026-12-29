@@ -1,0 +1,8 @@
+{
+ "name": "JAH Fine-Tuning Database",
+ "short_name": "finetune",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

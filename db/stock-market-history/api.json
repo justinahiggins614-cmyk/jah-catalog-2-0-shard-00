@@ -1,0 +1,14 @@
+{
+ "slug": "stock-market-history",
+ "name": "Stock Market Since Started Database",
+ "ai_name": "JAH Market Historian",
+ "record_count_catalog_referenced": 95,
+ "record_kind": "market history record",
+ "id_prefix": "JAH-STOCKHIST",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

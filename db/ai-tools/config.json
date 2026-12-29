@@ -1,0 +1,15 @@
+{
+ "slug": "ai-tools",
+ "name": "AI Tools Database",
+ "tagline": "Public AI knowledge archive: AI tools - coding assistants, chatbots, image/video/voice generators, productivity.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

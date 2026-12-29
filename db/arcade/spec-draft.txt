@@ -1,0 +1,3 @@
+Spec draft — JAH Arcade Game Database
+Draft only, not filed. Slug arcade; 5,000 catalog arcade game records (referenced). AI JAH Arcade Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

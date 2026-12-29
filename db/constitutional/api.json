@@ -1,0 +1,14 @@
+{
+ "slug": "constitutional",
+ "name": "JAH Constitutional AI Database",
+ "ai_name": "JAH Constitution Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "constitutional principles",
+ "id_prefix": "JAH-CONST-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constitutional/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constitutional/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constitutional/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constitutional/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constitutional/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

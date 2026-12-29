@@ -1,0 +1,15 @@
+{
+ "slug": "theses-signature",
+ "name": "Signature Theses Database",
+ "tagline": "Original Signature theses \u2014 full academic works, argued and defended.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

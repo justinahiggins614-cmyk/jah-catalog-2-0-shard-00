@@ -1,0 +1,15 @@
+{
+ "slug": "flying-vehicles",
+ "name": "Signature Flying Vehicles Database",
+ "tagline": "Signature fun and futures: flying vehicles",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

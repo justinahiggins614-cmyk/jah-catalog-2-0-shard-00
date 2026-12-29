@@ -1,0 +1,15 @@
+{
+ "slug": "music-theory-public",
+ "name": "Public Music Theory Database",
+ "tagline": "Public knowledge archive for music theory",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

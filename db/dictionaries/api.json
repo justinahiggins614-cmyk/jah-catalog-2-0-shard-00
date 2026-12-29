@@ -1,0 +1,14 @@
+{
+ "slug": "dictionaries",
+ "name": "Dictionaries Database",
+ "ai_name": "JAH Dictionaries Guide",
+ "record_count_catalog_referenced": 99,
+ "record_kind": "dictionaries record",
+ "id_prefix": "JAH-DICT-REF",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

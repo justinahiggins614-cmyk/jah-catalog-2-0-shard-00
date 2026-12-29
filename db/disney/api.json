@@ -1,0 +1,14 @@
+{
+ "slug": "disney",
+ "name": "JAH Disney Signature Archive Database",
+ "ai_name": "JAH Disney Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "signature product archive",
+ "id_prefix": "JAH-DIS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

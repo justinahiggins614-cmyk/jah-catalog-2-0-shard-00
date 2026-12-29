@@ -1,0 +1,15 @@
+{
+ "slug": "finance-banking-insurance-published",
+ "name": "JAH Finance, Banking and Insurance Published Archive Database",
+ "tagline": "Actual published works in finance banking insurance, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Europa Database
+The ocean moon — Europa's hidden sea, cracked ice, and the search for life.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/europa/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/europa/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

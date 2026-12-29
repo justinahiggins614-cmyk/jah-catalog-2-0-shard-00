@@ -1,0 +1,15 @@
+{
+ "slug": "ups",
+ "name": "JAH UPS Signature Archive Database",
+ "tagline": "Signature-original delivery and supply-chain concepts in the spirit of the UPS universe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

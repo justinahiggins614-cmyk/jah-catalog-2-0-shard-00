@@ -1,0 +1,15 @@
+{
+ "slug": "theses-public",
+ "name": "Public Theses Database",
+ "tagline": "Real theses that changed the world \u2014 Luther, Marx, Einstein, Curie and more, in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+JAH Data Labeling Database
+Annotation guidelines with worked examples: task → guidelines → gold labels.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/api.json
+Catalog records referenced: 5,000 labeling guidelines.
+Works by Anonymous of Peace. Free to use, no payment needed.

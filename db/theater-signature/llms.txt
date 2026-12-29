@@ -1,0 +1,6 @@
+Signature Theater Database
+Signature-developed theater creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/api.json
+Catalog records referenced: 88 signature theater creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

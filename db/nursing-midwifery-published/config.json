@@ -1,0 +1,15 @@
+{
+ "slug": "nursing-midwifery-published",
+ "name": "JAH Nursing and Midwifery Published Archive Database",
+ "tagline": "Actual published works in nursing midwifery, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

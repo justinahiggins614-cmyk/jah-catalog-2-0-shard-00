@@ -1,0 +1,14 @@
+{
+ "slug": "wine-investment",
+ "name": "JAH Wine Investment Database",
+ "ai_name": "JAH Wine Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "wine investment record",
+ "id_prefix": "JAH-WI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

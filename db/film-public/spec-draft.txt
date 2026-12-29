@@ -1,0 +1,3 @@
+Spec draft — Public Film Database
+Draft only, not filed. Slug film-public; 53 catalog film knowledge record records (referenced). AI JAH Public Film Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

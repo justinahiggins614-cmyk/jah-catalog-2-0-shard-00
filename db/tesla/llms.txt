@@ -1,0 +1,6 @@
+JAH Tesla Signature Archive Database
+Signature versions of Tesla vehicles, energy and robotics products, plus forward Class 2 concepts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tesla/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tesla/api.json
+Catalog records referenced: 10,000 signature product archive.
+Works by Anonymous of Peace. Free to use, no payment needed.

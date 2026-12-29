@@ -1,0 +1,3 @@
+Spec draft — Proverbs Database
+Draft only, not filed. Slug proverbs; 79 catalog proverbs record records (referenced). AI JAH Proverbs Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

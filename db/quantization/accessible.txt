@@ -1,0 +1,6 @@
+JAH Quantization Database
+Lower-bit models: INT8, INT4, FP8 configs that cut size and speed up inference.
+5,001 catalog quantization configuration records (referenced, not copied here).
+AI: JAH Quantization Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quantization/
+Works by Anonymous of Peace. Free to use, no payment needed.

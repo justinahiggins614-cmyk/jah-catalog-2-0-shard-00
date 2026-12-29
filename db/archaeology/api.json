@@ -1,0 +1,14 @@
+{
+ "slug": "archaeology",
+ "name": "JAH Archaeology Database",
+ "ai_name": "JAH Archaeology Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "archaeology record",
+ "id_prefix": "JAH-ARC2-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

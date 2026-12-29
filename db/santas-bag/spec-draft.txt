@@ -1,0 +1,3 @@
+Spec draft — Santa's Bag Database
+Draft only, not filed. Slug santas-bag; 300 catalog christmas present records (referenced). AI Elves. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

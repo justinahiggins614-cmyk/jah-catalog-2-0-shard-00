@@ -1,0 +1,15 @@
+{
+ "slug": "public-image-catalog",
+ "name": "Global Public Image Catalog Database",
+ "tagline": "Public images, saved in the file",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

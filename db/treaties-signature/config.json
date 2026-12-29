@@ -1,0 +1,15 @@
+{
+ "slug": "treaties-signature",
+ "name": "Signature Treaties Database",
+ "tagline": "Original Signature treaties \u2014 full texts of accords for worlds present and to come.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

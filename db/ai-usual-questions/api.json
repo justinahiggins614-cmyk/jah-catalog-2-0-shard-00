@@ -1,0 +1,14 @@
+{
+ "slug": "ai-usual-questions",
+ "name": "AI Responses to Usual Questions Database",
+ "ai_name": "JAH Usual Answers",
+ "record_count_catalog_referenced": 300,
+ "record_kind": "answered question",
+ "id_prefix": "JAH-AUQ-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-usual-questions/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-usual-questions/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-usual-questions/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-usual-questions/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-usual-questions/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

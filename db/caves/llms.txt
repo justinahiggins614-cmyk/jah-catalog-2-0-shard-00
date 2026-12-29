@@ -1,0 +1,6 @@
+Caves Database
+Essential knowledge: caves
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/caves/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/caves/api.json
+Catalog records referenced: 100 caves record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "graphic-design-signature",
+ "name": "Signature Graphic Design Database",
+ "tagline": "Signature-developed graphic design creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

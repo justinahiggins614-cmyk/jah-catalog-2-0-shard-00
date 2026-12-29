@@ -1,0 +1,6 @@
+JAH Luxury Watch Database
+Five thousand documented luxury timepieces, from historic references to new Signature creations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/luxury-watches/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/luxury-watches/api.json
+Catalog records referenced: 5,000 luxury watch.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "languages-explained",
+ "name": "All Languages Explained Database",
+ "tagline": "Every language explained",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

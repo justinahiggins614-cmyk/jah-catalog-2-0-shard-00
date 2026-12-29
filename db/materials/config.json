@@ -1,0 +1,15 @@
+{
+ "slug": "materials",
+ "name": "JAH Materials Database",
+ "tagline": "Materials, properties, processes and performance data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

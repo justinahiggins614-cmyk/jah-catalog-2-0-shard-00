@@ -1,0 +1,15 @@
+{
+ "slug": "rlhf",
+ "name": "JAH RLHF Feedback Database",
+ "tagline": "Human preference pairs with rationales: what good answers look like, and why.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

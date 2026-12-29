@@ -1,0 +1,15 @@
+{
+ "slug": "lab-organs",
+ "name": "Signature Lab Organs Database",
+ "tagline": "Signature fun and futures: lab organs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

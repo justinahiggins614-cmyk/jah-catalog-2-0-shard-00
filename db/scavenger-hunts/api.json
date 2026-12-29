@@ -1,0 +1,14 @@
+{
+ "slug": "scavenger-hunts",
+ "name": "Signature Scavenger Hunts Database",
+ "ai_name": "JAH Scavenger Hunts Creator",
+ "record_count_catalog_referenced": 200,
+ "record_kind": "scavenger hunts creation",
+ "id_prefix": "JAH-SCAV",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Signature Speculative Fiction Database
+Signature explorations of speculative fiction
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/speculative-fiction/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/speculative-fiction/api.json
+Catalog records referenced: 3 speculative fiction exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

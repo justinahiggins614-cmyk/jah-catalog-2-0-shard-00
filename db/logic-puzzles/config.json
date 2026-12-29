@@ -1,0 +1,15 @@
+{
+ "slug": "logic-puzzles",
+ "name": "Signature Logic Puzzles Database",
+ "tagline": "Signature fun and futures: logic puzzles",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

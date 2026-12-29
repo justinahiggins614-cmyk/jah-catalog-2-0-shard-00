@@ -1,0 +1,15 @@
+{
+ "slug": "synthetic-data",
+ "name": "JAH Synthetic Data Database",
+ "tagline": "Recipes for generating training data: recipe \u2192 steps \u2192 quality checks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

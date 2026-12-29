@@ -1,0 +1,15 @@
+{
+ "slug": "multi-agent",
+ "name": "JAH Multi-Agent Database",
+ "tagline": "Teams of agents: orchestration, debate, swarms, and coordination protocols.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

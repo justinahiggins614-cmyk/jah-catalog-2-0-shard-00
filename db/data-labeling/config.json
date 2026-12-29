@@ -1,0 +1,15 @@
+{
+ "slug": "data-labeling",
+ "name": "JAH Data Labeling Database",
+ "tagline": "Annotation guidelines with worked examples: task \u2192 guidelines \u2192 gold labels.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

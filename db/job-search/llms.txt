@@ -1,0 +1,6 @@
+Job Search Database
+Essential knowledge: job search
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/job-search/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/job-search/api.json
+Catalog records referenced: 84 job search record.
+Works by Anonymous of Peace. Free to use, no payment needed.

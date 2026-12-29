@@ -1,0 +1,6 @@
+Public Video Games Database
+Public-domain and openly-licensed video games — playable right in the browser with keyboard, numpad, and touch controls.
+50 catalog video game records (referenced, not copied here).
+AI: JAH Arcade Keeper
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-video-games/
+Works by Anonymous of Peace. Free to use, no payment needed.

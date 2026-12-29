@@ -1,0 +1,6 @@
+All Events in History Database
+Every significant event in history
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/api.json
+Catalog records referenced: 114 historical event record.
+Works by Anonymous of Peace. Free to use, no payment needed.

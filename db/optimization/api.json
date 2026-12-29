@@ -1,0 +1,14 @@
+{
+ "slug": "optimization",
+ "name": "JAH Optimization Database",
+ "ai_name": "JAH Optimization Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "optimization case",
+ "id_prefix": "JAH-OPT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimization/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimization/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimization/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimization/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optimization/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

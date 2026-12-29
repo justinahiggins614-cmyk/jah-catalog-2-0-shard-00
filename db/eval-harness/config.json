@@ -1,0 +1,15 @@
+{
+ "slug": "eval-harness",
+ "name": "JAH AI Evaluation Database",
+ "tagline": "Real AI benchmarks with metrics and methods, plus Signature-original evaluation suites.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

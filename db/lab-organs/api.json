@@ -1,0 +1,14 @@
+{
+ "slug": "lab-organs",
+ "name": "Signature Lab Organs Database",
+ "ai_name": "JAH Lab Organs Creator",
+ "record_count_catalog_referenced": 76,
+ "record_kind": "lab organs creation",
+ "id_prefix": "JAH-LAB-ORG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lab-organs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

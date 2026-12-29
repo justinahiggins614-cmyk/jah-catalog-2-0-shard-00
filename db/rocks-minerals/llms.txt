@@ -1,0 +1,6 @@
+Rocks and Minerals Database
+Essential knowledge: rocks and minerals
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rocks-minerals/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rocks-minerals/api.json
+Catalog records referenced: 52 rocks and minerals record.
+Works by Anonymous of Peace. Free to use, no payment needed.

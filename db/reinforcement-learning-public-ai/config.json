@@ -1,0 +1,15 @@
+{
+ "slug": "reinforcement-learning-public-ai",
+ "name": "Public Reinforcement Learning Database",
+ "tagline": "Public AI knowledge archive: reinforcement learning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ai-planning-public-ai",
+ "name": "Public AI Planning Database",
+ "tagline": "Public AI knowledge archive: ai planning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

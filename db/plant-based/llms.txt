@@ -1,0 +1,6 @@
+Signature Plant Based Database
+Signature explorations of plant based
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plant-based/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plant-based/api.json
+Catalog records referenced: 25 plant based exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

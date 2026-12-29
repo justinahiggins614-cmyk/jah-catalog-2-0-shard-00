@@ -1,0 +1,15 @@
+{
+ "slug": "semantic-search-public-ai",
+ "name": "Public Semantic Search Database",
+ "tagline": "Public AI knowledge archive: semantic search",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

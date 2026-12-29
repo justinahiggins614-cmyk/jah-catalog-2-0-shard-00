@@ -1,0 +1,3 @@
+Spec draft — AI Responses to Usual Questions Database
+Draft only, not filed. Slug ai-usual-questions; 300 catalog answered question records (referenced). AI JAH Usual Answers. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

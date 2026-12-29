@@ -1,0 +1,15 @@
+{
+ "slug": "microbiology",
+ "name": "JAH Microbiology Database",
+ "tagline": "Microorganism classifications, traits and relationships.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

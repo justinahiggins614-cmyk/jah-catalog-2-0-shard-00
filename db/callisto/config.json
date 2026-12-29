@@ -1,0 +1,15 @@
+{
+ "slug": "callisto",
+ "name": "Callisto Database",
+ "tagline": "The ancient moon \u2014 Callisto's battered face, oldest surface in the solar system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

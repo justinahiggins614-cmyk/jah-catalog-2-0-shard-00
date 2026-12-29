@@ -1,0 +1,15 @@
+{
+ "slug": "ai-frameworks",
+ "name": "AI Frameworks Database",
+ "tagline": "Public AI knowledge archive: AI frameworks - deep learning, NLP, boosting, distributed training, inference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

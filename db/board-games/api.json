@@ -1,0 +1,14 @@
+{
+ "slug": "board-games",
+ "name": "Signature Board Games Database",
+ "ai_name": "JAH Board Games Explorer",
+ "record_count_catalog_referenced": 44,
+ "record_kind": "board games exploration",
+ "id_prefix": "JAH-BOARD",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/board-games/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/board-games/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/board-games/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/board-games/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/board-games/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

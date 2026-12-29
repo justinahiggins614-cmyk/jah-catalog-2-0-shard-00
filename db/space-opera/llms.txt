@@ -1,0 +1,6 @@
+Signature Space Opera Database
+Signature explorations of space opera
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-opera/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-opera/api.json
+Catalog records referenced: 4 space opera exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

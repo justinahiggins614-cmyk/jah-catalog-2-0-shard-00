@@ -1,0 +1,6 @@
+Signature Brain Computer Interfaces Database
+Signature explorations of brain computer interfaces
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brain-computer-interfaces/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brain-computer-interfaces/api.json
+Catalog records referenced: 129 brain computer interfaces exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

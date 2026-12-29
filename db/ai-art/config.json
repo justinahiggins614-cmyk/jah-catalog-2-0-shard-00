@@ -1,0 +1,15 @@
+{
+ "slug": "ai-art",
+ "name": "Signature AI Art Database",
+ "tagline": "Signature explorations of ai art",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

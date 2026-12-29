@@ -1,0 +1,15 @@
+{
+ "slug": "transport-services-study",
+ "name": "JAH Transport Services Signature Study Database",
+ "tagline": "Scholarly study of transport services: mobility systems, logistics networks, and passenger operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

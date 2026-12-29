@@ -1,0 +1,15 @@
+{
+ "slug": "sleep",
+ "name": "Sleep Database",
+ "tagline": "Essential knowledge: sleep",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

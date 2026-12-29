@@ -1,0 +1,15 @@
+{
+ "slug": "social-media",
+ "name": "Signature Social Media Database",
+ "tagline": "Signature explorations of social media",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "classics-public",
+ "name": "Public Classics Database",
+ "tagline": "Public knowledge archive for classics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

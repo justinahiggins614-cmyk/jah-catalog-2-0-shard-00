@@ -1,0 +1,15 @@
+{
+ "slug": "shadow-puppets",
+ "name": "Signature Shadow Puppets Database",
+ "tagline": "Signature fun and futures: shadow puppets",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

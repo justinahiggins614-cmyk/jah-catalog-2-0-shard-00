@@ -1,0 +1,14 @@
+{
+ "slug": "fisheries-published",
+ "name": "JAH Fisheries Published Archive Database",
+ "ai_name": "JAH Fisheries Archivist",
+ "record_count_catalog_referenced": 5001,
+ "record_kind": "published work",
+ "id_prefix": "JAH-fisheries-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fisheries-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fisheries-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fisheries-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fisheries-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fisheries-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

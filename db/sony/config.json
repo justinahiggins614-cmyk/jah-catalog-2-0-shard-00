@@ -1,0 +1,15 @@
+{
+ "slug": "sony",
+ "name": "JAH Sony Signature Archive Database",
+ "tagline": "Signature versions of Sony electronics and entertainment products, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

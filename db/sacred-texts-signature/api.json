@@ -1,0 +1,14 @@
+{
+ "slug": "sacred-texts-signature",
+ "name": "Signature Sacred Texts Database",
+ "ai_name": "JAH Signature Sacred Texts Keeper",
+ "record_count_catalog_referenced": 20,
+ "record_kind": "signature sacred text",
+ "id_prefix": "JAH-SAC-SIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Drawings & Prints Database
+Public knowledge archive for drawings and prints held by museums worldwide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/drawings-prints-public/api.json
+Catalog records referenced: 12 museum collection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

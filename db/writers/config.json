@@ -1,0 +1,15 @@
+{
+ "slug": "writers",
+ "name": "Writers Database",
+ "tagline": "Essential knowledge: writers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

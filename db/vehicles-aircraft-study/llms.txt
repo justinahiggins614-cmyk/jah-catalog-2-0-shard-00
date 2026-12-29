@@ -1,0 +1,6 @@
+JAH Vehicles Ships and Aircraft Signature Study Database
+Scholar-grade study of vehicles, ships, and aircraft — machines that move the world: curriculum, qualifications, research, findings, methods, and textbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vehicles-aircraft-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

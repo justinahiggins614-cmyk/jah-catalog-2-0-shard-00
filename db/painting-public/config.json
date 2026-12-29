@@ -1,0 +1,15 @@
+{
+ "slug": "painting-public",
+ "name": "Public Painting Database",
+ "tagline": "Public knowledge archive for painting",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

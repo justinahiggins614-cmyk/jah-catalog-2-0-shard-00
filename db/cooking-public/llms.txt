@@ -1,0 +1,6 @@
+Public Cooking Database
+Public knowledge archive for cooking
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cooking-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cooking-public/api.json
+Catalog records referenced: 38 cooking knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

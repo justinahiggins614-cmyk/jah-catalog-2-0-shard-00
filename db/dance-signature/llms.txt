@@ -1,0 +1,6 @@
+Signature Dance Database
+Signature-developed dance creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dance-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dance-signature/api.json
+Catalog records referenced: 79 signature dance creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

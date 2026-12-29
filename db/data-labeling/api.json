@@ -1,0 +1,14 @@
+{
+ "slug": "data-labeling",
+ "name": "JAH Data Labeling Database",
+ "ai_name": "JAH Labeling Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "labeling guidelines",
+ "id_prefix": "JAH-DL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-labeling/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

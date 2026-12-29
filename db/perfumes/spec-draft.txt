@@ -1,0 +1,3 @@
+Spec draft — JAH Perfume Database
+Draft only, not filed. Slug perfumes; 5,000 catalog perfume record records (referenced). AI JAH Perfume Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

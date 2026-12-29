@@ -1,0 +1,3 @@
+Spec draft — JAH System Configuration Database
+Draft only, not filed. Slug system-config; 5,000 catalog configuration record records (referenced). AI JAH Config Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

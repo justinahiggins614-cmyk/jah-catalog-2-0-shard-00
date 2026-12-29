@@ -1,0 +1,15 @@
+{
+ "slug": "system-orchestration",
+ "name": "JAH System Orchestration Database",
+ "tagline": "How the Signature system's work gets done: workflows, schedules, agents, handoffs, retries, and pipelines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

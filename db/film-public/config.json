@@ -1,0 +1,15 @@
+{
+ "slug": "film-public",
+ "name": "Public Film Database",
+ "tagline": "Public knowledge archive for film",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

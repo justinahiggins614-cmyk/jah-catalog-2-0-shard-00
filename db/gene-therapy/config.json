@@ -1,0 +1,15 @@
+{
+ "slug": "gene-therapy",
+ "name": "Signature Gene Therapy Database",
+ "tagline": "Signature fun and futures: gene therapy",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

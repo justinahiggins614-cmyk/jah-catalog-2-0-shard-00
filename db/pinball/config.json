@@ -1,0 +1,15 @@
+{
+ "slug": "pinball",
+ "name": "JAH Pinball Database",
+ "tagline": "Every pinball machine, from electromechanical classics to modern LCD originals \u2014 a permanent archive, a boundless generator, and an archive-aware AI.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

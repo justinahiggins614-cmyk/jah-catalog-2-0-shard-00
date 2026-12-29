@@ -1,0 +1,15 @@
+{
+ "slug": "number-puzzles",
+ "name": "Signature Number Puzzles Database",
+ "tagline": "Signature fun and futures: number puzzles",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

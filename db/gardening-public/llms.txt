@@ -1,0 +1,6 @@
+Public Gardening Database
+Public knowledge archive for gardening
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening-public/api.json
+Catalog records referenced: 29 gardening knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "marketing",
+ "name": "JAH Marketing Database",
+ "tagline": "Market segments, campaign structures and positioning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

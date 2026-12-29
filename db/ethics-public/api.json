@@ -1,0 +1,14 @@
+{
+ "slug": "ethics-public",
+ "name": "Public Ethics Database",
+ "ai_name": "JAH Public Ethics Archivist",
+ "record_count_catalog_referenced": 69,
+ "record_kind": "ethics knowledge record",
+ "id_prefix": "JAH-ETH-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethics-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethics-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethics-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethics-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ethics-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

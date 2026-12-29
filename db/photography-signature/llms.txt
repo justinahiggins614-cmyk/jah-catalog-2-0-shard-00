@@ -1,0 +1,6 @@
+Signature Photography Database
+Signature-developed photography creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/photography-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/photography-signature/api.json
+Catalog records referenced: 139 signature photography creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

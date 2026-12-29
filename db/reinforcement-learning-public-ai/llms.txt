@@ -1,0 +1,6 @@
+Public Reinforcement Learning Database
+Public AI knowledge archive: reinforcement learning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reinforcement-learning-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reinforcement-learning-public-ai/api.json
+Catalog records referenced: 156 public reinforcement learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

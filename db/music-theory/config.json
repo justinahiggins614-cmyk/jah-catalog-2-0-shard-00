@@ -1,0 +1,15 @@
+{
+ "slug": "music-theory",
+ "name": "JAH Music Theory Database",
+ "tagline": "Scales, chords, rhythms and sound parameters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

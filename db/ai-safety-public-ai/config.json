@@ -1,0 +1,15 @@
+{
+ "slug": "ai-safety-public-ai",
+ "name": "Public AI Safety Database",
+ "tagline": "Public AI knowledge archive: ai safety",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

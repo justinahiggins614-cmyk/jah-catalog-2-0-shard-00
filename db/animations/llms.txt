@@ -1,0 +1,6 @@
+Animations Database
+Public animation knowledge archive: techniques, principles, history, and craft - from flipbooks to CGI.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animations/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animations/api.json
+Catalog records referenced: 338 animation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

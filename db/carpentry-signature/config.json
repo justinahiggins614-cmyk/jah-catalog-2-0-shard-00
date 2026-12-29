@@ -1,0 +1,15 @@
+{
+ "slug": "carpentry-signature",
+ "name": "Signature Carpentry Database",
+ "tagline": "Signature-developed carpentry creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

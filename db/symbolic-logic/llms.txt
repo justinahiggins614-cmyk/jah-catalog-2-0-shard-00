@@ -1,0 +1,6 @@
+Symbolic Logic Database
+Formal symbolic logic
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/symbolic-logic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/symbolic-logic/api.json
+Catalog records referenced: 91 logic record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Signature Vertical Cities Database
+Signature fun and futures: vertical cities
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vertical-cities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vertical-cities/api.json
+Catalog records referenced: 175 vertical cities creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

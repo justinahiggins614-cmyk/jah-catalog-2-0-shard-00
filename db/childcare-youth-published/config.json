@@ -1,0 +1,15 @@
+{
+ "slug": "childcare-youth-published",
+ "name": "JAH Child Care and Youth Services Published Archive Database",
+ "tagline": "Actual published works in childcare youth, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

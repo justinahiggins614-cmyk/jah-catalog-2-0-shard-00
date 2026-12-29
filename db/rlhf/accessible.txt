@@ -1,0 +1,6 @@
+JAH RLHF Feedback Database
+Human preference pairs with rationales: what good answers look like, and why.
+5,000 catalog RLHF preference pair records (referenced, not copied here).
+AI: JAH Feedback Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rlhf/
+Works by Anonymous of Peace. Free to use, no payment needed.

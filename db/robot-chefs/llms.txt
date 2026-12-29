@@ -1,0 +1,6 @@
+Signature Robot Chefs Database
+Signature fun and futures: robot chefs
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robot-chefs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robot-chefs/api.json
+Catalog records referenced: 150 robot chefs creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

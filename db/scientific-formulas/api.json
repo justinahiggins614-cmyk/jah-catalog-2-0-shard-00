@@ -1,0 +1,14 @@
+{
+ "slug": "scientific-formulas",
+ "name": "Scientific Formulas Database",
+ "ai_name": "JAH Formula Librarian",
+ "record_count_catalog_referenced": 2250,
+ "record_kind": "scientific formula",
+ "id_prefix": "JAH-SF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-formulas/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "encyclopedias",
+ "name": "Encyclopedias Database",
+ "tagline": "Essential knowledge: encyclopedias",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

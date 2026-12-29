@@ -1,0 +1,15 @@
+{
+ "slug": "neuroscience",
+ "name": "JAH Neuroscience Database",
+ "tagline": "Brain regions, neurotransmitters, and neural signaling \u2014 how the nervous system works.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

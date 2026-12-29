@@ -1,0 +1,15 @@
+{
+ "slug": "personal-skills-published",
+ "name": "JAH Personal Skills and Development Published Archive Database",
+ "tagline": "Actual published works in personal skills, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

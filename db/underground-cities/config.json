@@ -1,0 +1,15 @@
+{
+ "slug": "underground-cities",
+ "name": "Signature Underground Cities Database",
+ "tagline": "Signature explorations of underground cities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

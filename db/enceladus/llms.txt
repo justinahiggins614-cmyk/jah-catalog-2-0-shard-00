@@ -1,0 +1,6 @@
+Enceladus Database
+The geyser moon — Enceladus' ocean plumes spraying into space.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enceladus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enceladus/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

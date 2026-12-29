@@ -1,0 +1,15 @@
+{
+ "slug": "edge-ai-signature-ai",
+ "name": "Signature Edge AI Database",
+ "tagline": "Signature AI thinking on edge ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

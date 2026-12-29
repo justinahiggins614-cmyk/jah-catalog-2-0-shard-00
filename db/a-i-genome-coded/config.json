@@ -1,0 +1,15 @@
+{
+ "slug": "a-i-genome-coded",
+ "name": "A.I. Genome Coded (Human Parallel) Database",
+ "tagline": "Signature genome-coded AI: the human-parallel genome code system for describing, building, and governing AI.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

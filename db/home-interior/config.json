@@ -1,0 +1,15 @@
+{
+ "slug": "home-interior",
+ "name": "JAH Home and Interior Database",
+ "tagline": "Furniture dimensions, room layouts and design rules.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

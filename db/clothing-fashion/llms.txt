@@ -1,0 +1,6 @@
+Signature Clothing and Fashion Database
+Signature explorations of clothing and fashion
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clothing-fashion/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/clothing-fashion/api.json
+Catalog records referenced: 131 clothing and fashion exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

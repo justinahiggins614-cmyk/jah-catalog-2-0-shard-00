@@ -1,0 +1,15 @@
+{
+ "slug": "invisibility",
+ "name": "Signature Invisibility Database",
+ "tagline": "Signature fun and futures: invisibility",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

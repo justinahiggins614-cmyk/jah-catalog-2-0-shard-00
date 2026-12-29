@@ -1,0 +1,15 @@
+{
+ "slug": "gardening",
+ "name": "JAH Gardening Database",
+ "tagline": "Plant species, growing conditions and care schedules.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public General and Operations Managers Database
+Plan, direct, or coordinate the operations of public or private sector organizations, overseeing multiple departments or locations. Duties and respons
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-general-and-operations-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-general-and-operations-managers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

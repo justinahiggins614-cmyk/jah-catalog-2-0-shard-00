@@ -1,0 +1,8 @@
+{
+ "name": "Signature Sacred Texts Database",
+ "short_name": "sacred-texts-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

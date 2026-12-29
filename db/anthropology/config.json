@@ -1,0 +1,15 @@
+{
+ "slug": "anthropology",
+ "name": "JAH Anthropology Database",
+ "tagline": "Cultures, kinship, ritual, and economy \u2014 the human story.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

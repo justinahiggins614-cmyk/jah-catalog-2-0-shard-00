@@ -1,0 +1,6 @@
+Ancient Egypt Database
+Essential knowledge: ancient egypt
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ancient-egypt/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ancient-egypt/api.json
+Catalog records referenced: 102 ancient egypt record.
+Works by Anonymous of Peace. Free to use, no payment needed.

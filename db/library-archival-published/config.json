@@ -1,0 +1,15 @@
+{
+ "slug": "library-archival-published",
+ "name": "JAH Library, Information and Archival Studies Published Archive Database",
+ "tagline": "Actual published works in library archival, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

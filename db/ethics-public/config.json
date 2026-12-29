@@ -1,0 +1,15 @@
+{
+ "slug": "ethics-public",
+ "name": "Public Ethics Database",
+ "tagline": "Public knowledge archive for ethics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

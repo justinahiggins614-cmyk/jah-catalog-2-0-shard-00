@@ -1,0 +1,15 @@
+{
+ "slug": "occupational-safety-study",
+ "name": "JAH Occupational Health and Safety Signature Study Database",
+ "tagline": "Scholarly study of occupational health and safety: workplace risk, prevention, and worker wellbeing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

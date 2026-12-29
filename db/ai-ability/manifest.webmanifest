@@ -1,0 +1,8 @@
+{
+ "name": "AI Ability Database",
+ "short_name": "ai-ability",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

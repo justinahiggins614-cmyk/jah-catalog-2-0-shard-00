@@ -1,0 +1,14 @@
+{
+ "slug": "binary-encoding",
+ "name": "JAH Binary and Encoding Database",
+ "ai_name": "JAH Encoding Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "encoding record",
+ "id_prefix": "JAH-BIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

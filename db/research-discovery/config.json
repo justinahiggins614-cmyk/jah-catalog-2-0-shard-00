@@ -1,0 +1,15 @@
+{
+ "slug": "research-discovery",
+ "name": "JAH Research Discovery Database",
+ "tagline": "Research findings, hypotheses, methods and references.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

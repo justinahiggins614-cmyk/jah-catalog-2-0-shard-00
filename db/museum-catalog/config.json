@@ -1,0 +1,15 @@
+{
+ "slug": "museum-catalog",
+ "name": "Museum Catalog Database",
+ "tagline": "Master catalog of every museum database \u2014 collection types, galleries, and planned collections, all indexed in one place.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

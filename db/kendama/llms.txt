@@ -1,0 +1,6 @@
+Signature Kendama Database
+Signature fun and futures: kendama
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kendama/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kendama/api.json
+Catalog records referenced: 87 kendama creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Public Urban Planning Database
+Public knowledge archive for urban planning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/urban-planning-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/urban-planning-public/api.json
+Catalog records referenced: 23 urban planning knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

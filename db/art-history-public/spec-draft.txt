@@ -1,0 +1,3 @@
+Spec draft — Public Art History Database
+Draft only, not filed. Slug art-history-public; 37 catalog art history knowledge record records (referenced). AI JAH Public Art History Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

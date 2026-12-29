@@ -1,0 +1,15 @@
+{
+ "slug": "acronyms",
+ "name": "Acronyms Database",
+ "tagline": "Essential knowledge: acronyms",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Human Body Database
+Essential knowledge: human body
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-body/api.json
+Catalog records referenced: 123 human body record.
+Works by Anonymous of Peace. Free to use, no payment needed.

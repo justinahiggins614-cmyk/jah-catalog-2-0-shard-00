@@ -1,0 +1,15 @@
+{
+ "slug": "remote-work",
+ "name": "Signature Remote Work Database",
+ "tagline": "Signature explorations of remote work",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

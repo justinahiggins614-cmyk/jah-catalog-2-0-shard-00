@@ -1,0 +1,6 @@
+JAH Basic Programmes and Qualifications Published Archive Database
+Actual published works in basic programmes, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/basic-programmes-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/basic-programmes-published/api.json
+Catalog records referenced: 5,000 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

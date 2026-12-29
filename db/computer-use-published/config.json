@@ -1,0 +1,15 @@
+{
+ "slug": "computer-use-published",
+ "name": "JAH Computer Use Published Archive Database",
+ "tagline": "Actual published works in computer use, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

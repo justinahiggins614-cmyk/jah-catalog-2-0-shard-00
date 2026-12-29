@@ -1,0 +1,15 @@
+{
+ "slug": "interpretability",
+ "name": "JAH Interpretability Database",
+ "tagline": "Techniques for seeing inside models: method \u2192 how it works \u2192 findings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

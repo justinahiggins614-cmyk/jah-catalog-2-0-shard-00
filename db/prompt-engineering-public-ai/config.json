@@ -1,0 +1,15 @@
+{
+ "slug": "prompt-engineering-public-ai",
+ "name": "Public Prompt Engineering Database",
+ "tagline": "Public AI knowledge archive: prompt engineering",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

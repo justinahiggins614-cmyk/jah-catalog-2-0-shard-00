@@ -1,0 +1,6 @@
+Signature Letters Database
+Original Signature letters — full texts, complete works, Signature-authored.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/letters-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/letters-signature/api.json
+Catalog records referenced: 20 signature letter.
+Works by Anonymous of Peace. Free to use, no payment needed.

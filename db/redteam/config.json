@@ -1,0 +1,15 @@
+{
+ "slug": "redteam",
+ "name": "JAH Red-Teaming Database",
+ "tagline": "Adversarial probes paired with defenses: attack pattern \u2192 detection \u2192 mitigation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

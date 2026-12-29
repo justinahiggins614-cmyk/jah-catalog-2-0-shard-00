@@ -1,0 +1,15 @@
+{
+ "slug": "mining-extraction-study",
+ "name": "JAH Mining and Extraction Signature Study Database",
+ "tagline": "Mining and extraction \u2014 a scholar-grade Signature study archive: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "theater-public",
+ "name": "Public Theater Database",
+ "tagline": "Public knowledge archive for theater",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

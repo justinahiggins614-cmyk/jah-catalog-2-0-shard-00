@@ -1,0 +1,15 @@
+{
+ "slug": "meta",
+ "name": "JAH Meta Signature Archive Database",
+ "tagline": "Signature versions of Meta hardware and AI products, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

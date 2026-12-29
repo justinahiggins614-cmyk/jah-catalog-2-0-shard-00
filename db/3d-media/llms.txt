@@ -1,0 +1,6 @@
+3D Media Database
+Public 3D media knowledge archive: stereoscopy, 3D displays, 3D formats, 3D printing, 3D rendering.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/api.json
+Catalog records referenced: 256 3D media record.
+Works by Anonymous of Peace. Free to use, no payment needed.

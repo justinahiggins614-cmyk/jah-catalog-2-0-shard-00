@@ -1,0 +1,15 @@
+{
+ "slug": "toyota",
+ "name": "JAH Toyota Signature Archive Database",
+ "tagline": "Signature-original editions of Toyota's vehicle lineup: sedans, SUVs, trucks, sports cars, hybrids, vans, electric and commercial vehicles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

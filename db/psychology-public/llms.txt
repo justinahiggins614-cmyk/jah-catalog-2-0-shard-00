@@ -1,0 +1,6 @@
+Public Psychology Database
+Public knowledge archive for psychology
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychology-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychology-public/api.json
+Catalog records referenced: 41 psychology knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

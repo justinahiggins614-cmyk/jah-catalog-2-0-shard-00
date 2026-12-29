@@ -1,0 +1,15 @@
+{
+ "slug": "telepathy",
+ "name": "Signature Telepathy Database",
+ "tagline": "Signature explorations of telepathy",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

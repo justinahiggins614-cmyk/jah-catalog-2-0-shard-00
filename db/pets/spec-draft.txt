@@ -1,0 +1,3 @@
+Spec draft — JAH Pet Care Database
+Draft only, not filed. Slug pets; 10,060 catalog pet care entry records (referenced). AI JAH Pet Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

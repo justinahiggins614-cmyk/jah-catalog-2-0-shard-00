@@ -1,0 +1,6 @@
+Signature Speedrunning Database
+Signature explorations of speedrunning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/speedrunning/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/speedrunning/api.json
+Catalog records referenced: 6 speedrunning exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

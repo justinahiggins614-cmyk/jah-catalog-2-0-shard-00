@@ -1,0 +1,15 @@
+{
+ "slug": "accounting-taxation-study",
+ "name": "JAH Accounting and Taxation Signature Study Database",
+ "tagline": "Signature scholarship on accounting practice and tax systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

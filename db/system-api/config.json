@@ -1,0 +1,15 @@
+{
+ "slug": "system-api",
+ "name": "JAH System API Database",
+ "tagline": "The Signature system's contracts: endpoints, schemas, error codes, auth flows, rate limits, and versioning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

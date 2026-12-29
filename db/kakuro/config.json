@@ -1,0 +1,15 @@
+{
+ "slug": "kakuro",
+ "name": "Signature Kakuro Database",
+ "tagline": "Signature fun and futures: kakuro",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

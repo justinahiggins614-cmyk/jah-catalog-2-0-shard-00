@@ -1,0 +1,14 @@
+{
+ "slug": "3d-media",
+ "name": "3D Media Database",
+ "ai_name": "JAH 3D Media Archivist",
+ "record_count_catalog_referenced": 256,
+ "record_kind": "3D media record",
+ "id_prefix": "JAH-3DMEDIA",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/3d-media/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

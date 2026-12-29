@@ -1,0 +1,6 @@
+Quarks Subatomic Database
+The universal catalog of what subatomic particles do — quarks, leptons, bosons, hadrons across 16 phenomena and 8 environments from the deep void to the Big Bang.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/api.json
+Catalog records referenced: 3,000 subatomic phenomenon record.
+Works by Anonymous of Peace. Free to use, no payment needed.

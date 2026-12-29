@@ -1,0 +1,14 @@
+{
+ "slug": "quarks-subatomic",
+ "name": "Quarks Subatomic Database",
+ "ai_name": "JAH Quark Archivist",
+ "record_count_catalog_referenced": 3000,
+ "record_kind": "subatomic phenomenon record",
+ "id_prefix": "JAH-QRK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quarks-subatomic/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

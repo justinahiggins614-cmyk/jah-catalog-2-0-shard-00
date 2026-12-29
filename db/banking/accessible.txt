@@ -1,0 +1,6 @@
+JAH Banking Database
+Banking instruments, payment rails, and regulatory mechanics, explained in plain terms.
+10,140 catalog banking instrument records (referenced, not copied here).
+AI: JAH Banking Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/banking/
+Works by Anonymous of Peace. Free to use, no payment needed.

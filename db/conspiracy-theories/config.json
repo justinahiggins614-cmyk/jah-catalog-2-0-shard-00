@@ -1,0 +1,15 @@
+{
+ "slug": "conspiracy-theories",
+ "name": "Signature Conspiracy Theories Database",
+ "tagline": "Signature explorations of conspiracy theories",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

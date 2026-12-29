@@ -1,0 +1,15 @@
+{
+ "slug": "unesco-sites",
+ "name": "UNESCO Sites Database",
+ "tagline": "Essential knowledge: unesco sites",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

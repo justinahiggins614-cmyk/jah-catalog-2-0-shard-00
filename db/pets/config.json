@@ -1,0 +1,15 @@
+{
+ "slug": "pets",
+ "name": "JAH Pet Care Database",
+ "tagline": "Pet breeds, care guides, health, nutrition, and training.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

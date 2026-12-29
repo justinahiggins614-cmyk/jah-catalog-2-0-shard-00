@@ -1,0 +1,15 @@
+{
+ "slug": "treaties-public",
+ "name": "Public Treaties Database",
+ "tagline": "Real treaties of all nations \u2014 the accords that drew the world\u2019s borders and laws, in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

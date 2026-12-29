@@ -1,0 +1,6 @@
+JAH Chess and Board Games Database
+Chess openings, board games, rules, and strategies.
+10,000 catalog game entry records (referenced, not copied here).
+AI: JAH Games Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chess-games/
+Works by Anonymous of Peace. Free to use, no payment needed.

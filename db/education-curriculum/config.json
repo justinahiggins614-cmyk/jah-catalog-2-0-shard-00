@@ -1,0 +1,15 @@
+{
+ "slug": "education-curriculum",
+ "name": "JAH Education Database",
+ "tagline": "Lessons, exercises, curricula and teaching approaches.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "civil-engineering-study",
+ "name": "JAH Building and Civil Engineering Signature Study Database",
+ "tagline": "Building and civil engineering \u2014 a scholar-grade Signature study archive: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

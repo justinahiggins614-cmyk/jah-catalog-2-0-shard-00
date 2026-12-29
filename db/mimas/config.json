@@ -1,0 +1,15 @@
+{
+ "slug": "mimas",
+ "name": "Mimas Database",
+ "tagline": "The Death Star moon \u2014 Mimas' Herschel crater and hidden ocean.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

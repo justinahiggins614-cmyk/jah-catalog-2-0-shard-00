@@ -1,0 +1,6 @@
+Animals Database
+Essential knowledge: animals
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animals/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animals/api.json
+Catalog records referenced: 93 animals record.
+Works by Anonymous of Peace. Free to use, no payment needed.

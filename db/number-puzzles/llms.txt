@@ -1,0 +1,6 @@
+Signature Number Puzzles Database
+Signature fun and futures: number puzzles
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/number-puzzles/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/number-puzzles/api.json
+Catalog records referenced: 175 number puzzles creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

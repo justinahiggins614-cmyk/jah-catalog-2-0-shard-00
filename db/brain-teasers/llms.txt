@@ -1,0 +1,6 @@
+Signature Brain Teasers Database
+Signature fun and futures: brain teasers
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brain-teasers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brain-teasers/api.json
+Catalog records referenced: 112 brain teasers creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

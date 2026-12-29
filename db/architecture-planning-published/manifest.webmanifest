@@ -1,0 +1,8 @@
+{
+ "name": "JAH Architecture and Town Planning Published Archive Database",
+ "short_name": "architecture-planning-published",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

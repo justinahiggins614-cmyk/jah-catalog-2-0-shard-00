@@ -1,0 +1,6 @@
+Public Treaties Database
+Real treaties of all nations — the accords that drew the world’s borders and laws, in full.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/api.json
+Catalog records referenced: 20 public treaty record.
+Works by Anonymous of Peace. Free to use, no payment needed.

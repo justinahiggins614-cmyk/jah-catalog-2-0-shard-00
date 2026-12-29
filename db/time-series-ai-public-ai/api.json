@@ -1,0 +1,14 @@
+{
+ "slug": "time-series-ai-public-ai",
+ "name": "Public Time Series AI Database",
+ "ai_name": "JAH Public Time Series AI Archivist",
+ "record_count_catalog_referenced": 156,
+ "record_kind": "public time series ai record",
+ "id_prefix": "JAH-TS-AI-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series-ai-public-ai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series-ai-public-ai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series-ai-public-ai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series-ai-public-ai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-series-ai-public-ai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

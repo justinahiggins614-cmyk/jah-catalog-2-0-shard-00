@@ -1,0 +1,6 @@
+Global White Pages Database
+Global public directory — public offices, embassies, helplines. No private numbers, ever.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/global-white-pages/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/global-white-pages/api.json
+Catalog records referenced: 60 public directory listing.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "biopunk",
+ "name": "Signature Biopunk Database",
+ "tagline": "Signature explorations of biopunk",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

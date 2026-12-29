@@ -1,0 +1,15 @@
+{
+ "slug": "self-driving-cars",
+ "name": "Signature Self Driving Cars Database",
+ "tagline": "Signature fun and futures: self driving cars",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

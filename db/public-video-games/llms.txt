@@ -1,0 +1,6 @@
+Public Video Games Database
+Public-domain and openly-licensed video games — playable right in the browser with keyboard, numpad, and touch controls.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-video-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-video-games/api.json
+Catalog records referenced: 50 video game.
+Works by Anonymous of Peace. Free to use, no payment needed.

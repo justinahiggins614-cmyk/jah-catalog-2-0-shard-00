@@ -1,0 +1,14 @@
+{
+ "slug": "system-ai",
+ "name": "JAH System AI Database",
+ "ai_name": "JAH System AI Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "system AI knowledge entry",
+ "id_prefix": "JAH-SYSAI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-ai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-ai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-ai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-ai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-ai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

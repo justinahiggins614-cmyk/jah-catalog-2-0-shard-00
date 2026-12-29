@@ -1,0 +1,15 @@
+{
+ "slug": "audiovisual-media-study",
+ "name": "JAH Audio-Visual Media Production Signature Study Database",
+ "tagline": "Sound and image made with intent: production craft from script to screen.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

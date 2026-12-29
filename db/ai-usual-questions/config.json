@@ -1,0 +1,15 @@
+{
+ "slug": "ai-usual-questions",
+ "name": "AI Responses to Usual Questions Database",
+ "tagline": "The questions people ask every day - answered thoroughly, with full helpful AI answers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

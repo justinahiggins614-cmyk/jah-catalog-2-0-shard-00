@@ -1,0 +1,15 @@
+{
+ "slug": "systems-invention",
+ "name": "JAH Systems Invention Database",
+ "tagline": "Cross-disciplinary invention candidates and validations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

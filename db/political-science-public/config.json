@@ -1,0 +1,15 @@
+{
+ "slug": "political-science-public",
+ "name": "Public Political Science Database",
+ "tagline": "Public knowledge archive for political science",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

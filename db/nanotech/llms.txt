@@ -1,0 +1,6 @@
+JAH Nanotechnology Database
+Nanomaterials, fabrication methods, and applications with real property values — a permanent archive, a boundless generator, and an archive-aware AI.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanotech/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanotech/api.json
+Catalog records referenced: 10,001 nanotechnology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

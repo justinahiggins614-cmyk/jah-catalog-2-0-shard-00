@@ -1,0 +1,6 @@
+Signature Sudoku Database
+Signature fun and futures: sudoku
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sudoku/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sudoku/api.json
+Catalog records referenced: 150 sudoku creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

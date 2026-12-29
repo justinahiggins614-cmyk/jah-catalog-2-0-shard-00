@@ -1,0 +1,14 @@
+{
+ "slug": "environmental-science-public",
+ "name": "Public Environmental Science Database",
+ "ai_name": "JAH Public Environmental Science Archivist",
+ "record_count_catalog_referenced": 48,
+ "record_kind": "environmental science knowledge record",
+ "id_prefix": "JAH-ENV-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-science-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-science-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-science-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-science-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/environmental-science-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

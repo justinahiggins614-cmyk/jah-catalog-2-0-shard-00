@@ -1,0 +1,15 @@
+{
+ "slug": "artists",
+ "name": "Artists Database",
+ "tagline": "Essential knowledge: artists",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "embeddings",
+ "name": "JAH Embedding Database",
+ "tagline": "Real embedding models, benchmarks and techniques \u2014 every record complete with dimensions and methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

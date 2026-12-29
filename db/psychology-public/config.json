@@ -1,0 +1,15 @@
+{
+ "slug": "psychology-public",
+ "name": "Public Psychology Database",
+ "tagline": "Public knowledge archive for psychology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "emergency",
+ "name": "JAH Emergency Preparedness Database",
+ "tagline": "Emergency procedures, disaster plans, and safety protocols.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

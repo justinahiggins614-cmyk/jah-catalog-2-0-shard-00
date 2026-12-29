@@ -1,0 +1,15 @@
+{
+ "slug": "universal-generator",
+ "name": "Universal Generator Database",
+ "tagline": "The genre-free database: describe anything \u2014 any topic, any type, any field \u2014 and the boundless generator builds a full, complete record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

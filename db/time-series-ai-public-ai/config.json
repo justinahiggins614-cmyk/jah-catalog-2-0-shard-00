@@ -1,0 +1,15 @@
+{
+ "slug": "time-series-ai-public-ai",
+ "name": "Public Time Series AI Database",
+ "tagline": "Public AI knowledge archive: time series ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

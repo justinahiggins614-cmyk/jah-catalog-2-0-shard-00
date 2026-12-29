@@ -1,0 +1,6 @@
+Home Repair Database
+Essential knowledge: home repair
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-repair/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-repair/api.json
+Catalog records referenced: 91 home repair record.
+Works by Anonymous of Peace. Free to use, no payment needed.

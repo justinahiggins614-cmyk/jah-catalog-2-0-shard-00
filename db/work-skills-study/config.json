@@ -1,0 +1,15 @@
+{
+ "slug": "work-skills-study",
+ "name": "JAH Work Skills Signature Study Database",
+ "tagline": "Signature scholarship on workplace skills and professional competencies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

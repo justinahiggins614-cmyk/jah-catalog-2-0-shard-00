@@ -1,0 +1,15 @@
+{
+ "slug": "fisheries-study",
+ "name": "JAH Fisheries Signature Study Database",
+ "tagline": "Fisheries \u2014 a scholar-grade Signature study archive: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

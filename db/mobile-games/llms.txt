@@ -1,0 +1,6 @@
+Signature Mobile Games Database
+Signature explorations of mobile games
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mobile-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mobile-games/api.json
+Catalog records referenced: 8 mobile games exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

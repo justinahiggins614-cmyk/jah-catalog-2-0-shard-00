@@ -1,0 +1,14 @@
+{
+ "slug": "systems-invention",
+ "name": "JAH Systems Invention Database",
+ "ai_name": "JAH Invention Creator",
+ "record_count_catalog_referenced": 10275,
+ "record_kind": "invention candidate",
+ "id_prefix": "JAH-SYS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-invention/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-invention/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-invention/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-invention/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/systems-invention/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

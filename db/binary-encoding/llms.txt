@@ -1,0 +1,6 @@
+JAH Binary and Encoding Database
+Number systems, encodings, conversions and checksums.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/binary-encoding/api.json
+Catalog records referenced: 10,000 encoding record.
+Works by Anonymous of Peace. Free to use, no payment needed.

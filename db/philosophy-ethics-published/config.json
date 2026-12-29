@@ -1,0 +1,15 @@
+{
+ "slug": "philosophy-ethics-published",
+ "name": "JAH Philosophy and Ethics Published Archive Database",
+ "tagline": "Actual published works in philosophy ethics, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "all-events-history",
+ "name": "All Events in History Database",
+ "ai_name": "JAH History Chronicler",
+ "record_count_catalog_referenced": 114,
+ "record_kind": "historical event record",
+ "id_prefix": "JAH-EVENT",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-events-history/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

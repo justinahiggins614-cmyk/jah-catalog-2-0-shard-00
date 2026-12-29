@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Colonization Planner",
+ "slug": "planet-colonization",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 117
+}

@@ -1,0 +1,6 @@
+JAH Food Processing Signature Study Database
+Scholar-grade study of food processing — safety, preservation, and production: curriculum, qualifications, research, findings, methods, and textbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/food-processing-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/food-processing-study/api.json
+Catalog records referenced: 5,075 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

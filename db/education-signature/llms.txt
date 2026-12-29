@@ -1,0 +1,6 @@
+Signature Education Database
+Signature-developed education creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-signature/api.json
+Catalog records referenced: 90 signature education creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

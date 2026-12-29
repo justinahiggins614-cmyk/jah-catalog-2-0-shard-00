@@ -1,0 +1,15 @@
+{
+ "slug": "alignment",
+ "name": "JAH Alignment Database",
+ "tagline": "Methods for steering AI toward human intent: method \u2192 mechanics \u2192 trade-offs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

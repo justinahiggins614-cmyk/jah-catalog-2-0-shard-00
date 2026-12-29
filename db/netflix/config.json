@@ -1,0 +1,15 @@
+{
+ "slug": "netflix",
+ "name": "JAH Netflix Signature Archive Database",
+ "tagline": "Signature-original editions of Netflix's entertainment portfolio: original series, films, documentaries, animation, plans, features, and interactive titles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

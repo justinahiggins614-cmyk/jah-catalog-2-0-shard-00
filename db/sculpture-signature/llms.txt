@@ -1,0 +1,6 @@
+Signature Sculpture Database
+Signature-developed sculpture creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sculpture-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sculpture-signature/api.json
+Catalog records referenced: 94 signature sculpture creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

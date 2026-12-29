@@ -1,0 +1,14 @@
+{
+ "slug": "rag-corpora",
+ "name": "JAH RAG Corpus Database",
+ "ai_name": "JAH RAG Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "RAG corpus entry",
+ "id_prefix": "JAH-RAG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rag-corpora/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rag-corpora/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rag-corpora/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rag-corpora/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rag-corpora/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

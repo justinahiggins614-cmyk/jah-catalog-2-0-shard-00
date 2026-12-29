@@ -1,0 +1,15 @@
+{
+ "slug": "recommendation-systems-public-ai",
+ "name": "Public Recommendation Systems Database",
+ "tagline": "Public AI knowledge archive: recommendation systems",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

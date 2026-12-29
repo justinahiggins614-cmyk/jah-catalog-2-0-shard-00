@@ -1,0 +1,15 @@
+{
+ "slug": "palantir",
+ "name": "JAH Palantir Signature Archive Database",
+ "tagline": "Signature-original editions of Palantir's software portfolio: data platforms, AI platforms, defense operations, and deployment systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

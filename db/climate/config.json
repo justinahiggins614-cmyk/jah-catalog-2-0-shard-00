@@ -1,0 +1,15 @@
+{
+ "slug": "climate",
+ "name": "Climate Database",
+ "tagline": "Essential knowledge: climate",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

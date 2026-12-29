@@ -1,0 +1,15 @@
+{
+ "slug": "chemistry-signature",
+ "name": "Signature Chemistry Database",
+ "tagline": "Signature-developed chemistry creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

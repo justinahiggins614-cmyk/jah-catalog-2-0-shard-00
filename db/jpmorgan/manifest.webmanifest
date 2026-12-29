@@ -1,0 +1,8 @@
+{
+ "name": "JAH JPMorgan Chase Signature Archive Database",
+ "short_name": "jpmorgan",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "literacy-numeracy-published",
+ "name": "JAH Literacy and Numeracy Published Archive Database",
+ "tagline": "Actual published works in literacy numeracy, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

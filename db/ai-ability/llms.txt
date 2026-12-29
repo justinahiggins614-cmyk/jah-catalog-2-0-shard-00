@@ -1,0 +1,6 @@
+AI Ability Database
+Public AI knowledge archive: AI abilities - the complete record of what AI can do.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-ability/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-ability/api.json
+Catalog records referenced: 228 AI ability record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "puzzle-games",
+ "name": "Signature Puzzle Games Database",
+ "tagline": "Signature explorations of puzzle games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

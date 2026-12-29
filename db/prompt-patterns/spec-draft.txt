@@ -1,0 +1,3 @@
+Spec draft — JAH Prompt Pattern Database
+Draft only, not filed. Slug prompt-patterns; 5,000 catalog prompt pattern records (referenced). AI JAH Prompt Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

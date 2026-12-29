@@ -1,0 +1,6 @@
+JAH Gardening Database
+Plant species, growing conditions and care schedules.
+10,025 catalog gardening record records (referenced, not copied here).
+AI: JAH Gardening Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gardening/
+Works by Anonymous of Peace. Free to use, no payment needed.

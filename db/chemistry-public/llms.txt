@@ -1,0 +1,6 @@
+Public Chemistry Database
+Public knowledge archive for chemistry
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/api.json
+Catalog records referenced: 78 chemistry knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

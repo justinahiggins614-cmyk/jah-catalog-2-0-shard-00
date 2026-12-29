@@ -1,0 +1,15 @@
+{
+ "slug": "deja-vu",
+ "name": "Signature Deja Vu Database",
+ "tagline": "Signature explorations of deja vu",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

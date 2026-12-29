@@ -1,0 +1,6 @@
+Public Archaeology Database
+Public knowledge archive for archaeology
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archaeology-public/api.json
+Catalog records referenced: 70 archaeology knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

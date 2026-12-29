@@ -1,0 +1,15 @@
+{
+ "slug": "quantization",
+ "name": "JAH Quantization Database",
+ "tagline": "Lower-bit models: INT8, INT4, FP8 configs that cut size and speed up inference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

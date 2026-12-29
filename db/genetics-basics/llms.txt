@@ -1,0 +1,6 @@
+Genetics Basics Database
+Essential knowledge: genetics basics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genetics-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genetics-basics/api.json
+Catalog records referenced: 82 genetics basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

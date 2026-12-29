@@ -1,0 +1,15 @@
+{
+ "slug": "finetune",
+ "name": "JAH Fine-Tuning Database",
+ "tagline": "Fine-tuning recipes: SFT, LoRA, QLoRA, DPO, datasets, and evaluation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

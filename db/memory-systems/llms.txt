@@ -1,0 +1,6 @@
+JAH AI Memory Database
+How AI systems remember: short-term, long-term, episodic, and vector memory designs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/memory-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/memory-systems/api.json
+Catalog records referenced: 5,001 AI memory architecture.
+Works by Anonymous of Peace. Free to use, no payment needed.

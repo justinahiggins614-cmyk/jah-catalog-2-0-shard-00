@@ -1,0 +1,15 @@
+{
+ "slug": "system-logs",
+ "name": "JAH System Log Database",
+ "tagline": "The Signature system's memory: log formats, retention rules, audit trails, and the error taxonomy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

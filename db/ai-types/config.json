@@ -1,0 +1,15 @@
+{
+ "slug": "ai-types",
+ "name": "AI Types Database",
+ "tagline": "Public AI knowledge archive: AI types - the complete taxonomy from narrow AI to AGI, symbolic to neural.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

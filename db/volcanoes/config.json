@@ -1,0 +1,15 @@
+{
+ "slug": "volcanoes",
+ "name": "Volcanoes Database",
+ "tagline": "Essential knowledge: volcanoes",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

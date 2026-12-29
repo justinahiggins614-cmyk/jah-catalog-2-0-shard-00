@@ -1,0 +1,15 @@
+{
+ "slug": "storytelling",
+ "name": "JAH Storytelling Database",
+ "tagline": "Plot structures, archetypes, devices and settings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

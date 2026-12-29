@@ -1,0 +1,6 @@
+JAH Self-Refine Database
+Iterative self-improvement: draft → critique → refined output.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/self-refine/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/self-refine/api.json
+Catalog records referenced: 5,000 refinement cycles.
+Works by Anonymous of Peace. Free to use, no payment needed.

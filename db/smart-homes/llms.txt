@@ -1,0 +1,6 @@
+Signature Smart Homes Database
+Signature fun and futures: smart homes
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-homes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-homes/api.json
+Catalog records referenced: 16 smart homes creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

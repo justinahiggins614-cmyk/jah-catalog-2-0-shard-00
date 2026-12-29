@@ -1,0 +1,15 @@
+{
+ "slug": "sports-study",
+ "name": "JAH Sports Signature Study Database",
+ "tagline": "Scholarly study of sport: athletic performance, coaching science, and sports management.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

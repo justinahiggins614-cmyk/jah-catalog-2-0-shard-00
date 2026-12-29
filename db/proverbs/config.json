@@ -1,0 +1,15 @@
+{
+ "slug": "proverbs",
+ "name": "Proverbs Database",
+ "tagline": "Essential knowledge: proverbs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

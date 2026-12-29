@@ -1,0 +1,15 @@
+{
+ "slug": "model-cards",
+ "name": "JAH Model Card Database",
+ "tagline": "Real model cards with specs and licenses, plus Signature-original models \u2014 every card complete.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

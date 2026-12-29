@@ -1,0 +1,15 @@
+{
+ "slug": "physics-study",
+ "name": "JAH Physics Signature Study Database",
+ "tagline": "Signature scholarship in physics: matter, energy, and the laws that govern them.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

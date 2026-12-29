@@ -1,0 +1,6 @@
+JAH Parenting Database
+Child development stages, parenting methods, and family guidance.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/parenting/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/parenting/api.json
+Catalog records referenced: 10,024 parenting guide.
+Works by Anonymous of Peace. Free to use, no payment needed.

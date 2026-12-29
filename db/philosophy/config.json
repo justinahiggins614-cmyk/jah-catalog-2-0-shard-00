@@ -1,0 +1,15 @@
+{
+ "slug": "philosophy",
+ "name": "JAH Philosophy Database",
+ "tagline": "Philosophical concepts, arguments, schools, and thought experiments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

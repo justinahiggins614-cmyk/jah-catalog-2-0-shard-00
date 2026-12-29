@@ -1,0 +1,15 @@
+{
+ "slug": "chemistry-public",
+ "name": "Public Chemistry Database",
+ "tagline": "Public knowledge archive for chemistry",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

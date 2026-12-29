@@ -1,0 +1,14 @@
+{
+ "slug": "synthetic-data",
+ "name": "JAH Synthetic Data Database",
+ "ai_name": "JAH Synthetic Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "synthetic-data recipes",
+ "id_prefix": "JAH-SYN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

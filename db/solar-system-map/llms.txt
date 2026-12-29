@@ -1,0 +1,6 @@
+Solar System Master Map Database
+One map for everything — every planet, moon, the Sun, and small-body orbits, linked and explorable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/api.json
+Catalog records referenced: 85 system map record.
+Works by Anonymous of Peace. Free to use, no payment needed.

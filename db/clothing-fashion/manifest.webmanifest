@@ -1,0 +1,8 @@
+{
+ "name": "Signature Clothing and Fashion Database",
+ "short_name": "clothing-fashion",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

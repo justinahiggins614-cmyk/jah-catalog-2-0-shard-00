@@ -1,0 +1,6 @@
+JAH Agriculture Database
+Crops, soil, cultivation methods and harvest data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture/api.json
+Catalog records referenced: 10,027 agriculture record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "basic-programmes-study",
+ "name": "JAH Basic Programmes and Qualifications Signature Study Database",
+ "tagline": "Foundational programmes and qualifications: structures, standards, and learner pathways.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

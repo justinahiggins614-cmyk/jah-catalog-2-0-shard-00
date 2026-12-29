@@ -1,0 +1,15 @@
+{
+ "slug": "io",
+ "name": "Io Database",
+ "tagline": "The volcanic moon \u2014 Io's sulfurous eruptions, the most active world known.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

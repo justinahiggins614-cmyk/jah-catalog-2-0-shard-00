@@ -1,0 +1,6 @@
+Signature Recommendation Systems Database
+Signature AI thinking on recommendation systems
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/recommendation-systems-signature-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/recommendation-systems-signature-ai/api.json
+Catalog records referenced: 156 signature recommendation systems insight.
+Works by Anonymous of Peace. Free to use, no payment needed.

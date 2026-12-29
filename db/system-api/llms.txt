@@ -1,0 +1,6 @@
+JAH System API Database
+The Signature system's contracts: endpoints, schemas, error codes, auth flows, rate limits, and versioning.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-api/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-api/api.json
+Catalog records referenced: 5,000 API record.
+Works by Anonymous of Peace. Free to use, no payment needed.

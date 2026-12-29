@@ -1,0 +1,15 @@
+{
+ "slug": "smart-cities",
+ "name": "Signature Smart Cities Database",
+ "tagline": "Signature explorations of smart cities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

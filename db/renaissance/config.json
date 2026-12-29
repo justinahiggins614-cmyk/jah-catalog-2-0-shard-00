@@ -1,0 +1,15 @@
+{
+ "slug": "renaissance",
+ "name": "Renaissance Database",
+ "tagline": "Essential knowledge: renaissance",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

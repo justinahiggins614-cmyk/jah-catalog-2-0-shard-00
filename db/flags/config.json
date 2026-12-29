@@ -1,0 +1,15 @@
+{
+ "slug": "flags",
+ "name": "Flags Database",
+ "tagline": "Essential knowledge: flags",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

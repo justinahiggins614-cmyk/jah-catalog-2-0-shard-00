@@ -1,0 +1,15 @@
+{
+ "slug": "oceanography",
+ "name": "JAH Oceanography Database",
+ "tagline": "Oceans, currents, marine zones, and seafloor features.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

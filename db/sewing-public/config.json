@@ -1,0 +1,15 @@
+{
+ "slug": "sewing-public",
+ "name": "Public Sewing Database",
+ "tagline": "Public knowledge archive for sewing",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

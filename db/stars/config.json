@@ -1,0 +1,15 @@
+{
+ "slug": "stars",
+ "name": "Stars Database",
+ "tagline": "Essential knowledge: stars",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

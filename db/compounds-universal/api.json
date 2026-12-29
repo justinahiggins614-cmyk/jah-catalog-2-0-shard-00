@@ -1,0 +1,14 @@
+{
+ "slug": "compounds-universal",
+ "name": "Compounds Universal Database",
+ "ai_name": "JAH Compound Cataloger",
+ "record_count_catalog_referenced": 2563,
+ "record_kind": "compound phenomenon",
+ "id_prefix": "JAH-CMP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compounds-universal/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compounds-universal/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compounds-universal/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compounds-universal/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compounds-universal/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

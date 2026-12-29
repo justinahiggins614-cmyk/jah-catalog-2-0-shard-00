@@ -1,0 +1,3 @@
+Spec draft — JAH Auction Database
+Draft only, not filed. Slug auction; 5,000 catalog auction lot records (referenced). AI JAH Auction Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

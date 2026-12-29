@@ -1,0 +1,6 @@
+Islands Database
+Essential knowledge: islands
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/islands/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/islands/api.json
+Catalog records referenced: 109 islands record.
+Works by Anonymous of Peace. Free to use, no payment needed.

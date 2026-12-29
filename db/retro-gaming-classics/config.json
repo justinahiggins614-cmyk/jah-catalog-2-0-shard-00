@@ -1,0 +1,15 @@
+{
+ "slug": "retro-gaming-classics",
+ "name": "Signature Retro Gaming Classics Database",
+ "tagline": "Signature explorations of retro gaming classics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

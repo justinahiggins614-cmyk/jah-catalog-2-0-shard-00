@@ -1,0 +1,15 @@
+{
+ "slug": "mars",
+ "name": "Mars Database",
+ "tagline": "The red planet \u2014 Mars' deserts, volcanoes, ancient rivers, rovers, and the road to humans.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

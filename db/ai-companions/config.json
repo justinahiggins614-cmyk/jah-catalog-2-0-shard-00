@@ -1,0 +1,15 @@
+{
+ "slug": "ai-companions",
+ "name": "Signature AI Companions Database",
+ "tagline": "Signature fun and futures: ai companions",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

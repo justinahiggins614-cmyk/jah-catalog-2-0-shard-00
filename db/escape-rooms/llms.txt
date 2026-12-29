@@ -1,0 +1,6 @@
+Signature Escape Rooms Database
+Signature explorations of escape rooms
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/escape-rooms/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/escape-rooms/api.json
+Catalog records referenced: 112 escape rooms exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

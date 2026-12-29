@@ -1,0 +1,14 @@
+{
+ "slug": "agent-scaffolds",
+ "name": "JAH Agent Scaffold Database",
+ "ai_name": "JAH Scaffold Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "agent scaffold pattern",
+ "id_prefix": "JAH-AS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-scaffolds/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-scaffolds/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-scaffolds/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-scaffolds/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-scaffolds/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

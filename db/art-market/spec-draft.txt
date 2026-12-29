@@ -1,0 +1,3 @@
+Spec draft — JAH Art Market Database
+Draft only, not filed. Slug art-market; 5,000 catalog art market record records (referenced). AI JAH Art Market Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

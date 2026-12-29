@@ -1,0 +1,15 @@
+{
+ "slug": "linguistics",
+ "name": "JAH Linguistics Database",
+ "tagline": "Languages, sounds, grammar, and meaning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

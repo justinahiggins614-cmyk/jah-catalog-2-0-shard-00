@@ -1,0 +1,15 @@
+{
+ "slug": "mechanics-metal-published",
+ "name": "JAH Mechanics and Metal Trades Published Archive Database",
+ "tagline": "Actual published works in mechanics metal, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

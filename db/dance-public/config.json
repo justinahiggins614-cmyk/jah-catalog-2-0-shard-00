@@ -1,0 +1,15 @@
+{
+ "slug": "dance-public",
+ "name": "Public Dance Database",
+ "tagline": "Public knowledge archive for dance",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

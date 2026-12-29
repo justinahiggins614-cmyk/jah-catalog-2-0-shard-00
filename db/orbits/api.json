@@ -1,0 +1,14 @@
+{
+ "slug": "orbits",
+ "name": "Orbits Database",
+ "ai_name": "JAH Orbital Archivist",
+ "record_count_catalog_referenced": 60,
+ "record_kind": "orbital record",
+ "id_prefix": "JAH-ORB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orbits/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orbits/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orbits/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orbits/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orbits/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Signature Puzzles Database
+Signature fun and futures: puzzles
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/api.json
+Catalog records referenced: 37 puzzles creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

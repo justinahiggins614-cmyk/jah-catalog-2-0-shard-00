@@ -1,0 +1,15 @@
+{
+ "slug": "arcade",
+ "name": "JAH Arcade Game Database",
+ "tagline": "Golden-age cabinets, fighters, shooters, racers and more \u2014 every arcade game preserved as a full record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

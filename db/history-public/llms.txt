@@ -1,0 +1,6 @@
+Public History Database
+Public knowledge archive for history
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-public/api.json
+Catalog records referenced: 71 history knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

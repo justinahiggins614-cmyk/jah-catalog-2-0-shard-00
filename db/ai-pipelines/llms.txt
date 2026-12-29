@@ -1,0 +1,6 @@
+AI Pipelines Database
+Public AI knowledge archive: AI pipelines - MLOps, data engineering, training, deployment, monitoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-pipelines/api.json
+Catalog records referenced: 288 AI pipeline record.
+Works by Anonymous of Peace. Free to use, no payment needed.

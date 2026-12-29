@@ -1,0 +1,15 @@
+{
+ "slug": "education-signature",
+ "name": "Signature Education Database",
+ "tagline": "Signature-developed education creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

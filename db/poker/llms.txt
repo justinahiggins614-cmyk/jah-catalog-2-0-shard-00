@@ -1,0 +1,6 @@
+Signature Poker Database
+Signature explorations of poker
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/poker/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/poker/api.json
+Catalog records referenced: 10 poker exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

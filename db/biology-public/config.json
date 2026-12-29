@@ -1,0 +1,15 @@
+{
+ "slug": "biology-public",
+ "name": "Public Biology Database",
+ "tagline": "Public knowledge archive for biology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

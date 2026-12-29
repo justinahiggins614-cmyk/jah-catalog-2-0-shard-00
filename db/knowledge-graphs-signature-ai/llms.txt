@@ -1,0 +1,6 @@
+Signature Knowledge Graphs Database
+Signature AI thinking on knowledge graphs
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-graphs-signature-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-graphs-signature-ai/api.json
+Catalog records referenced: 99 signature knowledge graphs insight.
+Works by Anonymous of Peace. Free to use, no payment needed.

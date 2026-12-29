@@ -1,0 +1,14 @@
+{
+ "slug": "jokes",
+ "name": "Signature Jokes Database",
+ "ai_name": "JAH Jokes Creator",
+ "record_count_catalog_referenced": 86,
+ "record_kind": "jokes creation",
+ "id_prefix": "JAH-JOKE",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jokes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jokes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jokes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jokes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jokes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

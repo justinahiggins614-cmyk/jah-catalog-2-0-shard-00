@@ -1,0 +1,15 @@
+{
+ "slug": "home-repair",
+ "name": "Home Repair Database",
+ "tagline": "Essential knowledge: home repair",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

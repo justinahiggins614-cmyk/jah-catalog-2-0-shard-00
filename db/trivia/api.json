@@ -1,0 +1,14 @@
+{
+ "slug": "trivia",
+ "name": "Signature Trivia Database",
+ "ai_name": "JAH Trivia Creator",
+ "record_count_catalog_referenced": 109,
+ "record_kind": "trivia creation",
+ "id_prefix": "JAH-TRIVIA",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/trivia/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/trivia/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/trivia/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/trivia/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/trivia/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

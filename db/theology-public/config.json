@@ -1,0 +1,15 @@
+{
+ "slug": "theology-public",
+ "name": "Public Theology Database",
+ "tagline": "Public knowledge archive for theology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

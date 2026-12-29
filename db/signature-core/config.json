@@ -1,0 +1,15 @@
+{
+ "slug": "signature-core",
+ "name": "JAH Signature Core Database",
+ "tagline": "The heart of the Signature system: principles, identity, canon rules, lenses, and quality bars.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

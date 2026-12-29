@@ -1,0 +1,15 @@
+{
+ "slug": "psychology",
+ "name": "JAH Psychology Database",
+ "tagline": "Psychological concepts, theories, experiments, and therapeutic methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

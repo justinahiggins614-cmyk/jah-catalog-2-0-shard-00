@@ -1,0 +1,6 @@
+Retirement Database
+Essential knowledge: retirement
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retirement/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retirement/api.json
+Catalog records referenced: 87 retirement record.
+Works by Anonymous of Peace. Free to use, no payment needed.

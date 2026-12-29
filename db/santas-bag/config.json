@@ -1,0 +1,15 @@
+{
+ "slug": "santas-bag",
+ "name": "Santa's Bag Database",
+ "tagline": "Santa's Present Factory: full creations \u2014 apps, 3D plans, patents, packages, stories \u2014 wrapped like Christmas gifts by Santa's Workshop, with the Elves.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

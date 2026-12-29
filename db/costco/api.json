@@ -1,0 +1,14 @@
+{
+ "slug": "costco",
+ "name": "JAH Costco Signature Archive Database",
+ "ai_name": "JAH Costco Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "signature product archive",
+ "id_prefix": "JAH-COST-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costco/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costco/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costco/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costco/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costco/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

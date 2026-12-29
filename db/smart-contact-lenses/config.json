@@ -1,0 +1,15 @@
+{
+ "slug": "smart-contact-lenses",
+ "name": "Signature Smart Contact Lenses Database",
+ "tagline": "Signature fun and futures: smart contact lenses",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "textiles-published",
+ "name": "JAH Textiles Published Archive Database",
+ "tagline": "Actual published works in textiles, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

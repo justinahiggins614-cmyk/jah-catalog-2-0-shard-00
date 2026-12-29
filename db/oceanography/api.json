@@ -1,0 +1,14 @@
+{
+ "slug": "oceanography",
+ "name": "JAH Oceanography Database",
+ "ai_name": "JAH Ocean Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "ocean entry",
+ "id_prefix": "JAH-OCE-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceanography/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceanography/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceanography/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceanography/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oceanography/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

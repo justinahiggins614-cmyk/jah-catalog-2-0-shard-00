@@ -1,0 +1,3 @@
+Spec draft — Public Manuscripts Database
+Draft only, not filed. Slug manuscripts-public; 20 catalog public manuscript record records (referenced). AI JAH Public Manuscripts Librarian. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

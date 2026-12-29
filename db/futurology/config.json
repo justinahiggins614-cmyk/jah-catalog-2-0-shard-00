@@ -1,0 +1,15 @@
+{
+ "slug": "futurology",
+ "name": "JAH Future Studies Database",
+ "tagline": "Future scenarios, trends, forecasts, and emerging technologies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

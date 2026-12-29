@@ -1,0 +1,14 @@
+{
+ "slug": "calendars",
+ "name": "Calendars Database",
+ "ai_name": "JAH Calendars Guide",
+ "record_count_catalog_referenced": 90,
+ "record_kind": "calendars record",
+ "id_prefix": "JAH-CAL",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calendars/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

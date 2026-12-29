@@ -1,0 +1,14 @@
+{
+ "slug": "emergency-prep",
+ "name": "Emergency Prep Database",
+ "ai_name": "JAH Emergency Prep Guide",
+ "record_count_catalog_referenced": 96,
+ "record_kind": "emergency prep record",
+ "id_prefix": "JAH-EMERG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

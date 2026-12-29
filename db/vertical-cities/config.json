@@ -1,0 +1,15 @@
+{
+ "slug": "vertical-cities",
+ "name": "Signature Vertical Cities Database",
+ "tagline": "Signature fun and futures: vertical cities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

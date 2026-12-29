@@ -1,0 +1,15 @@
+{
+ "slug": "ecosystems",
+ "name": "Ecosystems Database",
+ "tagline": "Essential knowledge: ecosystems",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

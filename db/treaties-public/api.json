@@ -1,0 +1,14 @@
+{
+ "slug": "treaties-public",
+ "name": "Public Treaties Database",
+ "ai_name": "JAH Public Treaties Librarian",
+ "record_count_catalog_referenced": 20,
+ "record_kind": "public treaty record",
+ "id_prefix": "JAH-TRE-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treaties-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

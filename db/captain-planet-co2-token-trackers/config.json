@@ -1,0 +1,15 @@
+{
+ "slug": "captain-planet-co2-token-trackers",
+ "name": "Captain Planet CO2 Token Trackers Database",
+ "tagline": "Green token (CO2) applications, the grand tracking system, and CO2 saving tools \u2014 idle hardware earning environmental tokens, from a phone to planetary scale and back.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

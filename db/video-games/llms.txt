@@ -1,0 +1,6 @@
+Signature Video Games Database
+Signature explorations of video games
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/video-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/video-games/api.json
+Catalog records referenced: 14 video games exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

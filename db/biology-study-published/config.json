@@ -1,0 +1,15 @@
+{
+ "slug": "biology-study-published",
+ "name": "JAH Biology Published Archive Database",
+ "tagline": "Actual published works in biology study, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Riddles Database
+Signature fun and futures: riddles
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riddles/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riddles/api.json
+Catalog records referenced: 103 riddles creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

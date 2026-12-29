@@ -1,0 +1,15 @@
+{
+ "slug": "novel-writing-signature",
+ "name": "Signature Novel Writing Database",
+ "tagline": "Signature-developed novel writing creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

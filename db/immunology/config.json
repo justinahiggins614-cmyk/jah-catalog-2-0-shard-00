@@ -1,0 +1,15 @@
+{
+ "slug": "immunology",
+ "name": "JAH Immunology Database",
+ "tagline": "Immune cells, antibodies, and vaccines \u2014 the body\u2019s defense systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

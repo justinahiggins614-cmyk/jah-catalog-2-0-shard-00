@@ -1,0 +1,8 @@
+{
+ "name": "JAH Medical Diagnostic and Treatment Technology Published Archive Database",
+ "short_name": "medical-diagnostics-published",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

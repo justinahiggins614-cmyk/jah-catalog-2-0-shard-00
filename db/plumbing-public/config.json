@@ -1,0 +1,15 @@
+{
+ "slug": "plumbing-public",
+ "name": "Public Plumbing Database",
+ "tagline": "Public knowledge archive for plumbing",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

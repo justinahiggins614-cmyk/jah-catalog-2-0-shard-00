@@ -1,0 +1,6 @@
+Signature Textbook Database
+Signature-made full textbooks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/textbook-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/textbook-signature/api.json
+Catalog records referenced: 101 signature textbook.
+Works by Anonymous of Peace. Free to use, no payment needed.

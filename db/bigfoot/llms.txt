@@ -1,0 +1,6 @@
+Signature Bigfoot Database
+Signature explorations of bigfoot
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bigfoot/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bigfoot/api.json
+Catalog records referenced: 102 bigfoot exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

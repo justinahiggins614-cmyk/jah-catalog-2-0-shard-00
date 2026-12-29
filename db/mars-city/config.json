@@ -1,0 +1,15 @@
+{
+ "slug": "mars-city",
+ "name": "Signature Mars City Database",
+ "tagline": "Signature fun and futures: mars city",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

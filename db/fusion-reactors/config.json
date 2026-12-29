@@ -1,0 +1,15 @@
+{
+ "slug": "fusion-reactors",
+ "name": "Signature Fusion Reactors Database",
+ "tagline": "Signature fun and futures: fusion reactors",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

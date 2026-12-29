@@ -1,0 +1,15 @@
+{
+ "slug": "genetics",
+ "name": "JAH Genetics Database",
+ "tagline": "Genes, variants, pathways and research associations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

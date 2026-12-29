@@ -1,0 +1,15 @@
+{
+ "slug": "sneakers",
+ "name": "JAH Sneaker Database",
+ "tagline": "Five thousand documented sneakers, from court classics to new Signature silhouettes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

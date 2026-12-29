@@ -1,0 +1,15 @@
+{
+ "slug": "taxes",
+ "name": "Taxes Database",
+ "tagline": "Essential knowledge: taxes",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

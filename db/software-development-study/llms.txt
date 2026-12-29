@@ -1,0 +1,6 @@
+JAH Software Development and Analysis Signature Study Database
+Scholar-grade study of software development and analysis — craft, method, and reasoning: curriculum, qualifications, research, findings, methods, and textbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-development-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-development-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

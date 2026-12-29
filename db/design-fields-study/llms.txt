@@ -1,0 +1,6 @@
+JAH Design (Fashion/Interior/Industrial) Signature Study Database
+Fashion, interior, and industrial design: form made to serve life.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/design-fields-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/design-fields-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

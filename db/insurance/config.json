@@ -1,0 +1,15 @@
+{
+ "slug": "insurance",
+ "name": "JAH Insurance Database",
+ "tagline": "Insurance types, policies, terms, and coverage guides.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

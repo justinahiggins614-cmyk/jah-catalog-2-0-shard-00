@@ -1,0 +1,15 @@
+{
+ "slug": "trading-cards",
+ "name": "JAH Trading Card Database",
+ "tagline": "Five thousand documented trading cards, from cardboard legends to new Signature issues.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

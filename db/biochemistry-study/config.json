@@ -1,0 +1,15 @@
+{
+ "slug": "biochemistry-study",
+ "name": "JAH Biochemistry Signature Study Database",
+ "tagline": "Signature scholarship in biochemistry: the molecular machinery of living systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

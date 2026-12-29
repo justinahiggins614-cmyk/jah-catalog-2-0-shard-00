@@ -1,0 +1,3 @@
+Spec draft — Public Theses Database
+Draft only, not filed. Slug theses-public; 20 catalog public thesis record records (referenced). AI JAH Public Theses Librarian. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

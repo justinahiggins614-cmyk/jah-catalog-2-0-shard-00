@@ -1,0 +1,15 @@
+{
+ "slug": "ancient-greece",
+ "name": "Ancient Greece Database",
+ "tagline": "Essential knowledge: ancient greece",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

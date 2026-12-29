@@ -1,0 +1,6 @@
+Public Natural Language Processing Database
+Public AI knowledge archive: natural language processing
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/natural-language-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/natural-language-public-ai/api.json
+Catalog records referenced: 156 public natural language processing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

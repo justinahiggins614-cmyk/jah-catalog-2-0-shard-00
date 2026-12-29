@@ -1,0 +1,15 @@
+{
+ "slug": "mercury",
+ "name": "Mercury Database",
+ "tagline": "The swift planet \u2014 Mercury's geology, exosphere, craters, and missions, fully mapped.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

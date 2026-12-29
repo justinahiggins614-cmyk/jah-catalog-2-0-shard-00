@@ -1,0 +1,15 @@
+{
+ "slug": "textbook-signature",
+ "name": "Signature Textbook Database",
+ "tagline": "Signature-made full textbooks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

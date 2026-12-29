@@ -1,0 +1,15 @@
+{
+ "slug": "moon",
+ "name": "Earth's Moon Database",
+ "tagline": "Our Moon \u2014 maria, craters, Apollo landings, and the Artemis return.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

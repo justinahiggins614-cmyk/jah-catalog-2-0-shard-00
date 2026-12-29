@@ -1,0 +1,15 @@
+{
+ "slug": "sewing-signature",
+ "name": "Signature Sewing Database",
+ "tagline": "Signature-developed sewing creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "sociology-public",
+ "name": "Public Sociology Database",
+ "tagline": "Public knowledge archive for sociology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

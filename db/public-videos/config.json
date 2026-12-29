@@ -1,0 +1,15 @@
+{
+ "slug": "public-videos",
+ "name": "Public Videos Database",
+ "tagline": "Every verified public-domain and openly-licensed video \u2014 animation, documentary, newsreels, space footage and more, all free to watch.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

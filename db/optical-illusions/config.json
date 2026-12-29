@@ -1,0 +1,15 @@
+{
+ "slug": "optical-illusions",
+ "name": "Signature Optical Illusions Database",
+ "tagline": "Signature fun and futures: optical illusions",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "mythical-creatures",
+ "name": "Signature Mythical Creatures Database",
+ "tagline": "Signature explorations of mythical creatures",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

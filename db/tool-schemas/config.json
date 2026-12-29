@@ -1,0 +1,15 @@
+{
+ "slug": "tool-schemas",
+ "name": "JAH Tool Schema Database",
+ "tagline": "Machine-readable tool definitions: schemas, examples, and calling conventions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

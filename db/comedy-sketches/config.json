@@ -1,0 +1,15 @@
+{
+ "slug": "comedy-sketches",
+ "name": "Signature Comedy Sketches Database",
+ "tagline": "Signature fun and futures: comedy sketches",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

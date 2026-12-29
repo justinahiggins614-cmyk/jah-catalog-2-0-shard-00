@@ -1,0 +1,14 @@
+{
+ "slug": "system-logs",
+ "name": "JAH System Log Database",
+ "ai_name": "JAH Log Creator",
+ "record_count_catalog_referenced": 5001,
+ "record_kind": "system log record",
+ "id_prefix": "JAH-SYSLOG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-logs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-logs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-logs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-logs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-logs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "alien-encounters",
+ "name": "Signature Alien Encounters Database",
+ "tagline": "Signature explorations of alien encounters",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

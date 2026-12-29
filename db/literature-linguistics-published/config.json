@@ -1,0 +1,15 @@
+{
+ "slug": "literature-linguistics-published",
+ "name": "JAH Literature and Linguistics Published Archive Database",
+ "tagline": "Actual published works in literature linguistics, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

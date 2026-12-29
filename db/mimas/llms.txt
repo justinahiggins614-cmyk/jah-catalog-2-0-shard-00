@@ -1,0 +1,6 @@
+Mimas Database
+The Death Star moon — Mimas' Herschel crater and hidden ocean.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mimas/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mimas/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

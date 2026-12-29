@@ -1,0 +1,15 @@
+{
+ "slug": "industrial-revolution",
+ "name": "Industrial Revolution Database",
+ "tagline": "Essential knowledge: industrial revolution",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

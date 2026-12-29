@@ -1,0 +1,15 @@
+{
+ "slug": "generative-ai-public-ai",
+ "name": "Public Generative AI Database",
+ "tagline": "Public AI knowledge archive: generative ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

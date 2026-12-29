@@ -1,0 +1,15 @@
+{
+ "slug": "environmental-sciences-published",
+ "name": "JAH Environmental Sciences Published Archive Database",
+ "tagline": "Actual published works in environmental sciences, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

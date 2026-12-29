@@ -1,0 +1,6 @@
+Museum Catalog Database
+Master catalog of every museum database — collection types, galleries, and planned collections, all indexed in one place.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-catalog/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/museum-catalog/api.json
+Catalog records referenced: 325 catalog entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

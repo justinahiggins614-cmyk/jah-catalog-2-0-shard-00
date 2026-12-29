@@ -1,0 +1,6 @@
+Signature Viral Trends Database
+Signature explorations of viral trends
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/viral-trends/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/viral-trends/api.json
+Catalog records referenced: 149 viral trends exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "film-video",
+ "name": "JAH Film and Video Database",
+ "ai_name": "JAH Film Creator",
+ "record_count_catalog_referenced": 10025,
+ "record_kind": "film record",
+ "id_prefix": "JAH-FILM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-video/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-video/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-video/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-video/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/film-video/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

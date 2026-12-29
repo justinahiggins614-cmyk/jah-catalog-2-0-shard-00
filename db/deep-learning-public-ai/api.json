@@ -1,0 +1,14 @@
+{
+ "slug": "deep-learning-public-ai",
+ "name": "Public Deep Learning Database",
+ "ai_name": "JAH Public Deep Learning Archivist",
+ "record_count_catalog_referenced": 99,
+ "record_kind": "public deep learning record",
+ "id_prefix": "JAH-DL-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-learning-public-ai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-learning-public-ai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-learning-public-ai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-learning-public-ai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-learning-public-ai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+JAH Pet Care Database
+Pet breeds, care guides, health, nutrition, and training.
+10,060 catalog pet care entry records (referenced, not copied here).
+AI: JAH Pet Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pets/
+Works by Anonymous of Peace. Free to use, no payment needed.

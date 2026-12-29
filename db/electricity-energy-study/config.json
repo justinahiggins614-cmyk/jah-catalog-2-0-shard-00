@@ -1,0 +1,15 @@
+{
+ "slug": "electricity-energy-study",
+ "name": "JAH Electricity and Energy Signature Study Database",
+ "tagline": "Scholar-grade study of electricity and energy \u2014 generation, distribution, and use: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

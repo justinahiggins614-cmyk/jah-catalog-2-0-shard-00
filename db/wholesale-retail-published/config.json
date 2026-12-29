@@ -1,0 +1,15 @@
+{
+ "slug": "wholesale-retail-published",
+ "name": "JAH Wholesale and Retail Sales Published Archive Database",
+ "tagline": "Actual published works in wholesale retail, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

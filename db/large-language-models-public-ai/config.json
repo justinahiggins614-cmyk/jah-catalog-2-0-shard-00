@@ -1,0 +1,15 @@
+{
+ "slug": "large-language-models-public-ai",
+ "name": "Public Large Language Models Database",
+ "tagline": "Public AI knowledge archive: large language models",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

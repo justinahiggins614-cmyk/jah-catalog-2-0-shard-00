@@ -1,0 +1,6 @@
+JAH System Orchestration Database
+How the Signature system's work gets done: workflows, schedules, agents, handoffs, retries, and pipelines.
+5,000 catalog orchestration record records (referenced, not copied here).
+AI: JAH Orchestration Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-orchestration/
+Works by Anonymous of Peace. Free to use, no payment needed.

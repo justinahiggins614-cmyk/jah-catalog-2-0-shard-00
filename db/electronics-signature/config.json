@@ -1,0 +1,15 @@
+{
+ "slug": "electronics-signature",
+ "name": "Signature Electronics Database",
+ "tagline": "Signature-developed electronics creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

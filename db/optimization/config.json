@@ -1,0 +1,15 @@
+{
+ "slug": "optimization",
+ "name": "JAH Optimization Database",
+ "tagline": "Optimization problems, constraints and verified solutions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

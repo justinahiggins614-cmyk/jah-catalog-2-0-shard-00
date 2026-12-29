@@ -1,0 +1,15 @@
+{
+ "slug": "electricity-energy-published",
+ "name": "JAH Electricity and Energy Published Archive Database",
+ "tagline": "Actual published works in electricity energy, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

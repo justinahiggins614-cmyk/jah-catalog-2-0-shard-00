@@ -1,0 +1,6 @@
+JAH Agriculture Database
+Crops, soil, cultivation methods and harvest data.
+10,027 catalog agriculture record records (referenced, not copied here).
+AI: JAH Agriculture Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture/
+Works by Anonymous of Peace. Free to use, no payment needed.

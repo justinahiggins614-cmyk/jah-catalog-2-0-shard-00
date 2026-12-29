@@ -1,0 +1,15 @@
+{
+ "slug": "genetics-basics",
+ "name": "Genetics Basics Database",
+ "tagline": "Essential knowledge: genetics basics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

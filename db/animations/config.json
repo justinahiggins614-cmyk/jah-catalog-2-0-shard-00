@@ -1,0 +1,15 @@
+{
+ "slug": "animations",
+ "name": "Animations Database",
+ "tagline": "Public animation knowledge archive: techniques, principles, history, and craft - from flipbooks to CGI.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

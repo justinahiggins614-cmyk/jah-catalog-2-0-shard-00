@@ -1,0 +1,6 @@
+JAH Vintage Car Database
+Five thousand documented vintage automobiles, from motoring milestones to new Signature builds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-cars/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-cars/api.json
+Catalog records referenced: 5,025 vintage car.
+Works by Anonymous of Peace. Free to use, no payment needed.

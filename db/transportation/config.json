@@ -1,0 +1,15 @@
+{
+ "slug": "transportation",
+ "name": "JAH Transportation Database",
+ "tagline": "Networks, routes, vehicle specs and mobility patterns.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

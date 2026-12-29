@@ -1,0 +1,15 @@
+{
+ "slug": "geology-signature",
+ "name": "Signature Geology Database",
+ "tagline": "Signature-developed geology creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

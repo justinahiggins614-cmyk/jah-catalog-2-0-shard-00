@@ -1,0 +1,15 @@
+{
+ "slug": "compounds-universal",
+ "name": "Compounds Universal Database",
+ "tagline": "The universal catalog of all things compounds can do: every phenomenon across every environment, known and speculative findings kept separate.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

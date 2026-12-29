@@ -1,0 +1,15 @@
+{
+ "slug": "elder-care-study",
+ "name": "JAH Elder and Disability Care Signature Study Database",
+ "tagline": "Signature-grade elder and disability care studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

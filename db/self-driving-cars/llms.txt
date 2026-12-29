@@ -1,0 +1,6 @@
+Signature Self Driving Cars Database
+Signature fun and futures: self driving cars
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/self-driving-cars/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/self-driving-cars/api.json
+Catalog records referenced: 150 self driving cars creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

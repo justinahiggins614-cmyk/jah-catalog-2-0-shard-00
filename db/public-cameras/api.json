@@ -1,0 +1,14 @@
+{
+ "slug": "public-cameras",
+ "name": "Public Cameras Database",
+ "ai_name": "JAH Camera Locator",
+ "record_count_catalog_referenced": 100,
+ "record_kind": "camera listing",
+ "id_prefix": "JAH-PCAM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

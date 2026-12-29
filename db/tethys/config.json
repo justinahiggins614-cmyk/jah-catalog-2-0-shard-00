@@ -1,0 +1,15 @@
+{
+ "slug": "tethys",
+ "name": "Tethys Database",
+ "tagline": "The canyon moon \u2014 Tethys' giant Odysseus crater and Ithaca Chasma.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

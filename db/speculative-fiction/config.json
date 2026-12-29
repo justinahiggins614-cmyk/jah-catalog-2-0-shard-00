@@ -1,0 +1,15 @@
+{
+ "slug": "speculative-fiction",
+ "name": "Signature Speculative Fiction Database",
+ "tagline": "Signature explorations of speculative fiction",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

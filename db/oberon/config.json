@@ -1,0 +1,15 @@
+{
+ "slug": "oberon",
+ "name": "Oberon Database",
+ "tagline": "The outer sentinel \u2014 Oberon's red tints and ancient craters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

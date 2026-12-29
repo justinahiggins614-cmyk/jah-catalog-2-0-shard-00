@@ -1,0 +1,6 @@
+Signature Mythical Creatures Database
+Signature explorations of mythical creatures
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mythical-creatures/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mythical-creatures/api.json
+Catalog records referenced: 106 mythical creatures exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

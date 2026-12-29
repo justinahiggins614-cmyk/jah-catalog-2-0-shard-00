@@ -1,0 +1,15 @@
+{
+ "slug": "photography",
+ "name": "JAH Photography Database",
+ "tagline": "Cameras, lenses, techniques, composition, and lighting.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

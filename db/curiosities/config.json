@@ -1,0 +1,15 @@
+{
+ "slug": "curiosities",
+ "name": "Signature Curiosities Database",
+ "tagline": "Signature explorations of curiosities",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

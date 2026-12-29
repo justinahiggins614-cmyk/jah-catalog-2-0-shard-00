@@ -1,0 +1,15 @@
+{
+ "slug": "pluto",
+ "name": "Pluto Database",
+ "tagline": "The beloved dwarf \u2014 Pluto's heart glacier, nitrogen plains, and five moons.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "mobile-games",
+ "name": "Signature Mobile Games Database",
+ "tagline": "Signature explorations of mobile games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

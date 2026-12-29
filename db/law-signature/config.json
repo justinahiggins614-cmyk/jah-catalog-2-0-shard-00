@@ -1,0 +1,15 @@
+{
+ "slug": "law-signature",
+ "name": "Signature Law Database",
+ "tagline": "Signature-developed law creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

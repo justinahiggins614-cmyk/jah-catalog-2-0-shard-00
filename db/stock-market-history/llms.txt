@@ -1,0 +1,6 @@
+Stock Market Since Started Database
+Stock market from the beginning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stock-market-history/api.json
+Catalog records referenced: 95 market history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

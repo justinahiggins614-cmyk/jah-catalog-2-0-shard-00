@@ -1,0 +1,6 @@
+Signature Oddities Database
+Signature explorations of oddities
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oddities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oddities/api.json
+Catalog records referenced: 128 oddities exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

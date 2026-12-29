@@ -1,0 +1,15 @@
+{
+ "slug": "van-life",
+ "name": "Signature Van Life Database",
+ "tagline": "Signature explorations of van life",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

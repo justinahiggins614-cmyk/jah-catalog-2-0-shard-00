@@ -1,0 +1,15 @@
+{
+ "slug": "textbook-public",
+ "name": "Public Textbook Database",
+ "tagline": "Public textbooks in the Signature system",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

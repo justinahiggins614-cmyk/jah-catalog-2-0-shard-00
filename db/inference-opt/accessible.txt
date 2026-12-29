@@ -1,0 +1,6 @@
+JAH Inference Optimization Database
+Faster, cheaper serving: KV-cache, batching, speculative decoding, and kernels.
+5,000 catalog inference optimization technique records (referenced, not copied here).
+AI: JAH Inference Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/
+Works by Anonymous of Peace. Free to use, no payment needed.

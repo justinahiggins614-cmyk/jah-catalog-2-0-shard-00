@@ -1,0 +1,8 @@
+{
+ "name": "Signature Art History Database",
+ "short_name": "art-history-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

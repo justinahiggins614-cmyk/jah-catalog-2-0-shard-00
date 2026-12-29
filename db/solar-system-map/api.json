@@ -1,0 +1,14 @@
+{
+ "slug": "solar-system-map",
+ "name": "Solar System Master Map Database",
+ "ai_name": "JAH System Cartographer",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "system map record",
+ "id_prefix": "JAH-SSM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/solar-system-map/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

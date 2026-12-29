@@ -1,0 +1,6 @@
+Signature Scavenger Hunts Database
+Signature fun and futures: scavenger hunts
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scavenger-hunts/api.json
+Catalog records referenced: 200 scavenger hunts creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "fitness",
+ "name": "JAH Fitness Database",
+ "tagline": "Exercises, muscle groups, form cues, and program structures. General educational information only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

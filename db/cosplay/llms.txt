@@ -1,0 +1,6 @@
+JAH Cosplay Database
+Characters, craft techniques, and Signature build studies for cosplayers.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/api.json
+Catalog records referenced: 5,025 cosplay record.
+Works by Anonymous of Peace. Free to use, no payment needed.

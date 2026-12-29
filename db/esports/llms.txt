@@ -1,0 +1,6 @@
+JAH Esports Database
+Tournaments, teams, titles, players and venues — competitive gaming history as full records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/esports/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/esports/api.json
+Catalog records referenced: 5,000 esports record.
+Works by Anonymous of Peace. Free to use, no payment needed.

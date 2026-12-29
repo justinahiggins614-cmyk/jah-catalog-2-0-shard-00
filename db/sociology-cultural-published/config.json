@@ -1,0 +1,15 @@
+{
+ "slug": "sociology-cultural-published",
+ "name": "JAH Sociology and Cultural Studies Published Archive Database",
+ "tagline": "Actual published works in sociology cultural, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

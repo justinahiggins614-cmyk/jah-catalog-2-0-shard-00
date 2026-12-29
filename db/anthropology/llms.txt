@@ -1,0 +1,6 @@
+JAH Anthropology Database
+Cultures, kinship, ritual, and economy — the human story.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/anthropology/api.json
+Catalog records referenced: 10,000 anthropology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

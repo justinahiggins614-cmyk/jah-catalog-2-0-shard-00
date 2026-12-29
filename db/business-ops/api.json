@@ -1,0 +1,14 @@
+{
+ "slug": "business-ops",
+ "name": "JAH Business Operations Database",
+ "ai_name": "JAH Operations Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "operations record",
+ "id_prefix": "JAH-BIZ-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/business-ops/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

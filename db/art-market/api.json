@@ -1,0 +1,14 @@
+{
+ "slug": "art-market",
+ "name": "JAH Art Market Database",
+ "ai_name": "JAH Art Market Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "art market record",
+ "id_prefix": "JAH-ARTM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-market/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-market/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-market/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-market/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/art-market/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

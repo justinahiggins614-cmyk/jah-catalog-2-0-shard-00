@@ -1,0 +1,15 @@
+{
+ "slug": "earth-planet",
+ "name": "Earth Planetary Database",
+ "tagline": "The blue marble \u2014 Earth's geology, oceans, atmosphere, and biosphere as a planet.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

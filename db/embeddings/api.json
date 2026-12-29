@@ -1,0 +1,14 @@
+{
+ "slug": "embeddings",
+ "name": "JAH Embedding Database",
+ "ai_name": "JAH Embedding Creator",
+ "record_count_catalog_referenced": 5001,
+ "record_kind": "embedding record",
+ "id_prefix": "JAH-EMB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embeddings/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embeddings/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embeddings/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embeddings/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embeddings/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "fisheries-published",
+ "name": "JAH Fisheries Published Archive Database",
+ "tagline": "Actual published works in fisheries, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

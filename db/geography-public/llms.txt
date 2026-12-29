@@ -1,0 +1,6 @@
+Public Geography Database
+Public knowledge archive for geography
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-public/api.json
+Catalog records referenced: 27 geography knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "JAH Music and Performing Arts Published Archive Database",
+ "short_name": "music-performing-arts-published",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "probability-stats",
+ "name": "JAH Probability and Statistics Database",
+ "tagline": "Distributions, statistical tests and probability problems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

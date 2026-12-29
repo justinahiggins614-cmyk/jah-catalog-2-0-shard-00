@@ -1,0 +1,3 @@
+Spec draft — 3D Media Database
+Draft only, not filed. Slug 3d-media; 256 catalog 3D media record records (referenced). AI JAH 3D Media Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

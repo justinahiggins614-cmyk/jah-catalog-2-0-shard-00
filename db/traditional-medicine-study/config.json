@@ -1,0 +1,15 @@
+{
+ "slug": "traditional-medicine-study",
+ "name": "JAH Traditional and Complementary Medicine Signature Study Database",
+ "tagline": "Signature-grade traditional and complementary medicine studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

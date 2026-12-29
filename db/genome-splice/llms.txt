@@ -1,0 +1,6 @@
+Genome Splice Database
+Full code and expected result
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genome-splice/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genome-splice/api.json
+Catalog records referenced: 101 genome splice record.
+Works by Anonymous of Peace. Free to use, no payment needed.

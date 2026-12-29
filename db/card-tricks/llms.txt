@@ -1,0 +1,6 @@
+Signature Card Tricks Database
+Signature fun and futures: card tricks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/card-tricks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/card-tricks/api.json
+Catalog records referenced: 3 card tricks creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

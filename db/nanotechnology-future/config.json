@@ -1,0 +1,15 @@
+{
+ "slug": "nanotechnology-future",
+ "name": "Signature Nanotechnology Future Database",
+ "tagline": "Signature explorations of nanotechnology future",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

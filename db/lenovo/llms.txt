@@ -1,0 +1,6 @@
+JAH Lenovo Signature Archive Database
+Signature versions of Lenovo PCs, workstations and servers, plus forward Class 2 concepts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lenovo/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lenovo/api.json
+Catalog records referenced: 10,000 signature product archive.
+Works by Anonymous of Peace. Free to use, no payment needed.

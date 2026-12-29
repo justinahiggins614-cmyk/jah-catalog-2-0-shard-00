@@ -1,0 +1,15 @@
+{
+ "slug": "lost-civilizations",
+ "name": "Signature Lost Civilizations Database",
+ "tagline": "Signature explorations of lost civilizations",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

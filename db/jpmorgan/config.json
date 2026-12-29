@@ -1,0 +1,15 @@
+{
+ "slug": "jpmorgan",
+ "name": "JAH JPMorgan Chase Signature Archive Database",
+ "tagline": "Signature-original banking and finance concepts in the spirit of the JPMorgan Chase universe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "ai-planning-public-ai",
+ "name": "Public AI Planning Database",
+ "ai_name": "JAH Public AI Planning Archivist",
+ "record_count_catalog_referenced": 99,
+ "record_kind": "public ai planning record",
+ "id_prefix": "JAH-PLAN-AI-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-planning-public-ai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

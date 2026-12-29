@@ -1,0 +1,6 @@
+JAH Synthetic Data Database
+Recipes for generating training data: recipe → steps → quality checks.
+5,000 catalog synthetic-data recipes records (referenced, not copied here).
+AI: JAH Synthetic Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-data/
+Works by Anonymous of Peace. Free to use, no payment needed.

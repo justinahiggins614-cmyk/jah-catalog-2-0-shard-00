@@ -1,0 +1,15 @@
+{
+ "slug": "rare-books",
+ "name": "JAH Rare Book Database",
+ "tagline": "Five thousand documented rare books, from printing landmarks to new Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

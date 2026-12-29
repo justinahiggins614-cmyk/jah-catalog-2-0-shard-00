@@ -1,0 +1,15 @@
+{
+ "slug": "europa",
+ "name": "Europa Database",
+ "tagline": "The ocean moon \u2014 Europa's hidden sea, cracked ice, and the search for life.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

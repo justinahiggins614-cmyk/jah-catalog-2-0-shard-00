@@ -1,0 +1,6 @@
+Signature Maze Designs Database
+Signature fun and futures: maze designs
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maze-designs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maze-designs/api.json
+Catalog records referenced: 2 maze designs creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

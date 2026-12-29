@@ -1,0 +1,6 @@
+Fundraising Managers Database
+Plan, direct, or coordinate activities to solicit and maintain funds for special projects or nonprofit organizations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fundraising-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fundraising-managers/api.json
+Catalog records referenced: 4 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

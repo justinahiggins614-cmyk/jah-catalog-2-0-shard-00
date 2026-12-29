@@ -1,0 +1,15 @@
+{
+ "slug": "fusion-energy",
+ "name": "Signature Fusion Energy Database",
+ "tagline": "Signature explorations of fusion energy",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Plants Database
+Essential knowledge: plants
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plants/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plants/api.json
+Catalog records referenced: 69 plants record.
+Works by Anonymous of Peace. Free to use, no payment needed.

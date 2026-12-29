@@ -1,0 +1,6 @@
+Public Generative AI Database
+Public AI knowledge archive: generative ai
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/generative-ai-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/generative-ai-public-ai/api.json
+Catalog records referenced: 93 public generative ai record.
+Works by Anonymous of Peace. Free to use, no payment needed.

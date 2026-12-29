@@ -1,0 +1,15 @@
+{
+ "slug": "public-legislators",
+ "name": "Public Legislators Database",
+ "tagline": "Develop, introduce, or enact laws and statutes at the local, tribal, state, or federal level. Includes only workers in elected positions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

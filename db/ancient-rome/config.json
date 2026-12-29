@@ -1,0 +1,15 @@
+{
+ "slug": "ancient-rome",
+ "name": "Ancient Rome Database",
+ "tagline": "Essential knowledge: ancient rome",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "historical-documents-signature",
+ "name": "Signature Historical Documents Database",
+ "ai_name": "JAH Signature Documents Keeper",
+ "record_count_catalog_referenced": 20,
+ "record_kind": "signature historical document",
+ "id_prefix": "JAH-HIS-SIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/historical-documents-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

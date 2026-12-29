@@ -1,0 +1,14 @@
+{
+ "slug": "jewelry",
+ "name": "JAH Jewelry Database",
+ "ai_name": "JAH Jewelry Creator",
+ "record_count_catalog_referenced": 5025,
+ "record_kind": "jewelry record",
+ "id_prefix": "JAH-JWL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jewelry/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

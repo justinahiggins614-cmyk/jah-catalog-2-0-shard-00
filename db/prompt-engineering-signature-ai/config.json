@@ -1,0 +1,15 @@
+{
+ "slug": "prompt-engineering-signature-ai",
+ "name": "Signature Prompt Engineering Database",
+ "tagline": "Signature AI thinking on prompt engineering",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

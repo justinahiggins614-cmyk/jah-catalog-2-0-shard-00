@@ -1,0 +1,15 @@
+{
+ "slug": "fashion",
+ "name": "JAH Fashion Database",
+ "tagline": "Garment components, fabrics, sizing and specs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Financial Literacy Database
+Essential knowledge: financial literacy
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/api.json
+Catalog records referenced: 85 financial literacy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

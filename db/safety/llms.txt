@@ -1,0 +1,6 @@
+Safety Database
+Essential knowledge: safety
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/safety/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/safety/api.json
+Catalog records referenced: 77 safety record.
+Works by Anonymous of Peace. Free to use, no payment needed.

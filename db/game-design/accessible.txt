@@ -1,0 +1,6 @@
+JAH Game Design Database
+Mechanics, levels, quests, rules and parameters.
+10,070 catalog game record records (referenced, not copied here).
+AI: JAH Game Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/game-design/
+Works by Anonymous of Peace. Free to use, no payment needed.

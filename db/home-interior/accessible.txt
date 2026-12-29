@@ -1,0 +1,6 @@
+JAH Home and Interior Database
+Furniture dimensions, room layouts and design rules.
+10,050 catalog interior record records (referenced, not copied here).
+AI: JAH Interior Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-interior/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "demography-signature",
+ "name": "Signature Demography Database",
+ "ai_name": "JAH Signature Demography Creator",
+ "record_count_catalog_referenced": 89,
+ "record_kind": "signature demography creation",
+ "id_prefix": "JAH-DEMO-SIG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/demography-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/demography-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/demography-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/demography-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/demography-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

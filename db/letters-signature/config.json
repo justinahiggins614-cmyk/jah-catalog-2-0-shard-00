@@ -1,0 +1,15 @@
+{
+ "slug": "letters-signature",
+ "name": "Signature Letters Database",
+ "tagline": "Original Signature letters \u2014 full texts, complete works, Signature-authored.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

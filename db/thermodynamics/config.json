@@ -1,0 +1,15 @@
+{
+ "slug": "thermodynamics",
+ "name": "JAH Thermodynamics Database",
+ "tagline": "Heat engines and refrigeration \u2014 cycles, real efficiencies, exact formulas \u2014 a permanent archive, a boundless generator, and an archive-aware AI.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

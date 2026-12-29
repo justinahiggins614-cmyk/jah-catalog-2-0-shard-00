@@ -1,0 +1,15 @@
+{
+ "slug": "self-refine",
+ "name": "JAH Self-Refine Database",
+ "tagline": "Iterative self-improvement: draft \u2192 critique \u2192 refined output.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

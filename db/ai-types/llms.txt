@@ -1,0 +1,6 @@
+AI Types Database
+Public AI knowledge archive: AI types - the complete taxonomy from narrow AI to AGI, symbolic to neural.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-types/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-types/api.json
+Catalog records referenced: 258 AI type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

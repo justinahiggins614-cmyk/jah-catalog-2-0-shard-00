@@ -1,0 +1,15 @@
+{
+ "slug": "auction",
+ "name": "JAH Auction Database",
+ "tagline": "Five thousand documented auction lots, from record-breaking sales to new Signature offerings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

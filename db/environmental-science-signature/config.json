@@ -1,0 +1,15 @@
+{
+ "slug": "environmental-science-signature",
+ "name": "Signature Environmental Science Database",
+ "tagline": "Signature-developed environmental science creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

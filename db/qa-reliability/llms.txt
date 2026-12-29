@@ -1,0 +1,6 @@
+JAH Quality Assurance Database
+Test protocols, failure classifications and quality metrics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/qa-reliability/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/qa-reliability/api.json
+Catalog records referenced: 10,024 quality record.
+Works by Anonymous of Peace. Free to use, no payment needed.

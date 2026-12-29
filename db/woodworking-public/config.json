@@ -1,0 +1,15 @@
+{
+ "slug": "woodworking-public",
+ "name": "Public Woodworking Database",
+ "tagline": "Public knowledge archive for woodworking",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

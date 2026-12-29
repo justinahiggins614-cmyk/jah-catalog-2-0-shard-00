@@ -1,0 +1,6 @@
+Signature Nonograms Database
+Signature fun and futures: nonograms
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nonograms/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nonograms/api.json
+Catalog records referenced: 150 nonograms creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

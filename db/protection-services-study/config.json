@@ -1,0 +1,15 @@
+{
+ "slug": "protection-services-study",
+ "name": "JAH Protection of Persons and Property Signature Study Database",
+ "tagline": "Scholarly study of protection of persons and property: security practice, risk assessment, and asset protection.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

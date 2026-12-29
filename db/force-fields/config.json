@@ -1,0 +1,15 @@
+{
+ "slug": "force-fields",
+ "name": "Signature Force Fields Database",
+ "tagline": "Signature fun and futures: force fields",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

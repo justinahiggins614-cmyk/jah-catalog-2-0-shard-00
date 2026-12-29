@@ -1,0 +1,6 @@
+JAH Wildlife and Natural Environments Signature Study Database
+Signature scholarship in wildlife and natural environments: species, habitats, and conservation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wildlife-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wildlife-study/api.json
+Catalog records referenced: 5,025 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "military-defence-published",
+ "name": "JAH Military and Defence Published Archive Database",
+ "ai_name": "JAH Defence Archivist",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "published work",
+ "id_prefix": "JAH-military-defence-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

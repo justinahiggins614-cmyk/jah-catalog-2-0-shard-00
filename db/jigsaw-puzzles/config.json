@@ -1,0 +1,15 @@
+{
+ "slug": "jigsaw-puzzles",
+ "name": "Signature Jigsaw Puzzles Database",
+ "tagline": "Signature fun and futures: jigsaw puzzles",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

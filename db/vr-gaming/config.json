@@ -1,0 +1,15 @@
+{
+ "slug": "vr-gaming",
+ "name": "Signature VR Gaming Database",
+ "tagline": "Signature explorations of vr gaming",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

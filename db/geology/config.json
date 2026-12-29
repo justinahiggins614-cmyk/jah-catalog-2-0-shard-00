@@ -1,0 +1,15 @@
+{
+ "slug": "geology",
+ "name": "JAH Geology Database",
+ "tagline": "Rocks, minerals, formations, eras, and geological processes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

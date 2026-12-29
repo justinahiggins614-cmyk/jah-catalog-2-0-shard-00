@@ -1,0 +1,14 @@
+{
+ "slug": "movies-signature",
+ "name": "Signature Movies Database",
+ "ai_name": "JAH Movie Creator",
+ "record_count_catalog_referenced": 131,
+ "record_kind": "signature movie creation",
+ "id_prefix": "JAH-MOVIE-SIG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

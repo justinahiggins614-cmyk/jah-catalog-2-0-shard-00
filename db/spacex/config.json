@@ -1,0 +1,15 @@
+{
+ "slug": "spacex",
+ "name": "JAH SpaceX Signature Archive Database",
+ "tagline": "Signature versions of SpaceX launch and spaceflight systems, plus forward Class 2 concepts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

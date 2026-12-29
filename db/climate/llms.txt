@@ -1,0 +1,6 @@
+Climate Database
+Essential knowledge: climate
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/climate/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/climate/api.json
+Catalog records referenced: 72 climate record.
+Works by Anonymous of Peace. Free to use, no payment needed.

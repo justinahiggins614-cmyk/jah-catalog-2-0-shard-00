@@ -1,0 +1,6 @@
+Nutrition Basics Database
+Essential knowledge: nutrition basics
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nutrition-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nutrition-basics/api.json
+Catalog records referenced: 63 nutrition basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

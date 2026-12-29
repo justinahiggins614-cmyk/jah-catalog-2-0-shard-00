@@ -1,0 +1,14 @@
+{
+ "slug": "cot",
+ "name": "JAH Chain-of-Thought Database",
+ "ai_name": "JAH Reasoning Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "reasoning traces",
+ "id_prefix": "JAH-COT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cot/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

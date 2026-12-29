@@ -1,0 +1,14 @@
+{
+ "slug": "earthquake-prediction",
+ "name": "Signature Earthquake Prediction Database",
+ "ai_name": "JAH Earthquake Prediction Creator",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "earthquake prediction creation",
+ "id_prefix": "JAH-QUAKE-P",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-prediction/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-prediction/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-prediction/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-prediction/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-prediction/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

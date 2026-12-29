@@ -1,0 +1,8 @@
+{
+ "name": "Signature Word Games Database",
+ "short_name": "word-games",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

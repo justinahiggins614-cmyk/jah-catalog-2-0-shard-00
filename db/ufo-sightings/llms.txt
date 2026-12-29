@@ -1,0 +1,6 @@
+Signature UFO Sightings Database
+Signature explorations of ufo sightings
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/api.json
+Catalog records referenced: 90 ufo sightings exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "strategy-games",
+ "name": "Signature Strategy Games Database",
+ "tagline": "Signature explorations of strategy games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

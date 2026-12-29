@@ -1,0 +1,15 @@
+{
+ "slug": "charon",
+ "name": "Charon Database",
+ "tagline": "Pluto's twin \u2014 Charon's red pole, canyons, and binary dance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

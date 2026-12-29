@@ -1,0 +1,15 @@
+{
+ "slug": "antiques",
+ "name": "JAH Antique Database",
+ "tagline": "Five thousand documented antiques, from centuries-old craft to new Signature heirlooms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

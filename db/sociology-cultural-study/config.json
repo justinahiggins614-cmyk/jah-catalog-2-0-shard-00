@@ -1,0 +1,15 @@
+{
+ "slug": "sociology-cultural-study",
+ "name": "JAH Sociology and Cultural Studies Signature Study Database",
+ "tagline": "Signature scholarship on society, culture, and human behavior.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

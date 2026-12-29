@@ -1,0 +1,15 @@
+{
+ "slug": "civil-engineering-published",
+ "name": "JAH Building and Civil Engineering Published Archive Database",
+ "tagline": "Actual published works in civil engineering, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

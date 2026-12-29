@@ -1,0 +1,15 @@
+{
+ "slug": "dental-study",
+ "name": "JAH Dental Studies Signature Study Database",
+ "tagline": "Signature-grade dental studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

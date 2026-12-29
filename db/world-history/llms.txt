@@ -1,0 +1,6 @@
+JAH World History Database
+Historical events, people, cultures and timelines.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/world-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/world-history/api.json
+Catalog records referenced: 10,075 history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

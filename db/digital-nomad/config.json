@@ -1,0 +1,15 @@
+{
+ "slug": "digital-nomad",
+ "name": "Signature Digital Nomad Database",
+ "tagline": "Signature explorations of digital nomad",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

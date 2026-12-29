@@ -1,0 +1,15 @@
+{
+ "slug": "novel-writing-public",
+ "name": "Public Novel Writing Database",
+ "tagline": "Public knowledge archive for novel writing",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

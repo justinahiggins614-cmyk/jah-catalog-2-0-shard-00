@@ -1,0 +1,14 @@
+{
+ "slug": "mathematics-public",
+ "name": "Public Mathematics Database",
+ "ai_name": "JAH Public Mathematics Archivist",
+ "record_count_catalog_referenced": 81,
+ "record_kind": "mathematics knowledge record",
+ "id_prefix": "JAH-MATH-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematics-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematics-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematics-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematics-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematics-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

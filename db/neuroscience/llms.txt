@@ -1,0 +1,6 @@
+JAH Neuroscience Database
+Brain regions, neurotransmitters, and neural signaling — how the nervous system works.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neuroscience/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neuroscience/api.json
+Catalog records referenced: 10,002 neuroscience records.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "rpg-games",
+ "name": "Signature RPG Games Database",
+ "tagline": "Signature explorations of rpg games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

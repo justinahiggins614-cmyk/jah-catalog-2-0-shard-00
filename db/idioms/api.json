@@ -1,0 +1,14 @@
+{
+ "slug": "idioms",
+ "name": "Idioms Database",
+ "ai_name": "JAH Idioms Guide",
+ "record_count_catalog_referenced": 52,
+ "record_kind": "idioms record",
+ "id_prefix": "JAH-IDIOM",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/idioms/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/idioms/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/idioms/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/idioms/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/idioms/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

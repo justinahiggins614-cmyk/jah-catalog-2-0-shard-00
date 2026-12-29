@@ -1,0 +1,6 @@
+Mars Database
+The red planet — Mars' deserts, volcanoes, ancient rivers, rovers, and the road to humans.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mars/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mars/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

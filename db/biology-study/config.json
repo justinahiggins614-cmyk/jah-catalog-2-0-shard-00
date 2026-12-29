@@ -1,0 +1,15 @@
+{
+ "slug": "biology-study",
+ "name": "JAH Biology Signature Study Database",
+ "tagline": "Signature scholarship in biology: the study of life from molecules to ecosystems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

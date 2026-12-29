@@ -1,0 +1,15 @@
+{
+ "slug": "benchmark",
+ "name": "JAH Benchmark Suite Database",
+ "tagline": "Evaluation suites with metrics: benchmark \u2192 measures \u2192 example \u2192 results.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

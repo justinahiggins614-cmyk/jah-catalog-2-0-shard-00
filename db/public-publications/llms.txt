@@ -1,0 +1,6 @@
+Public Publications Database
+Public publications, full text in file
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-publications/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-publications/api.json
+Catalog records referenced: 93 publication record.
+Works by Anonymous of Peace. Free to use, no payment needed.

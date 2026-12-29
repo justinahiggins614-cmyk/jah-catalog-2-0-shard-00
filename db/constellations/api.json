@@ -1,0 +1,14 @@
+{
+ "slug": "constellations",
+ "name": "Constellations Database",
+ "ai_name": "JAH Constellations Guide",
+ "record_count_catalog_referenced": 59,
+ "record_kind": "constellations record",
+ "id_prefix": "JAH-CONST",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constellations/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constellations/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constellations/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constellations/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constellations/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

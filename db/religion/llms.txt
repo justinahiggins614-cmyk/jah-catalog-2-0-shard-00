@@ -1,0 +1,6 @@
+JAH Religion Database
+Factual, neutral, respectful reference on world religions: texts, beliefs, practices, and holidays.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religion/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religion/api.json
+Catalog records referenced: 10,040 religion reference entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

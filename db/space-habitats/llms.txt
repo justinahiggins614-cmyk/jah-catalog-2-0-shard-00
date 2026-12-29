@@ -1,0 +1,6 @@
+Signature Space Habitats Database
+Signature fun and futures: space habitats
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-habitats/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-habitats/api.json
+Catalog records referenced: 150 space habitats creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

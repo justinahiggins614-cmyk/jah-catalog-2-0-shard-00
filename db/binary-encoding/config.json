@@ -1,0 +1,15 @@
+{
+ "slug": "binary-encoding",
+ "name": "JAH Binary and Encoding Database",
+ "tagline": "Number systems, encodings, conversions and checksums.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

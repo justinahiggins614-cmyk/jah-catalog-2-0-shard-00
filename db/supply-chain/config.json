@@ -1,0 +1,15 @@
+{
+ "slug": "supply-chain",
+ "name": "JAH Supply Chain Database",
+ "tagline": "Routes, inventory policies and logistics operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

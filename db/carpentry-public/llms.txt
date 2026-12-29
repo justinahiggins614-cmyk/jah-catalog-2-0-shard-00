@@ -1,0 +1,6 @@
+Public Carpentry Database
+Public knowledge archive for carpentry
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/carpentry-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/carpentry-public/api.json
+Catalog records referenced: 41 carpentry knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

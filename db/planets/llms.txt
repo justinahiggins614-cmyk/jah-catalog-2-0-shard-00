@@ -1,0 +1,6 @@
+Planets Database
+Essential knowledge: planets
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/planets/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/planets/api.json
+Catalog records referenced: 51 planets record.
+Works by Anonymous of Peace. Free to use, no payment needed.

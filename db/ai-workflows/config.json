@@ -1,0 +1,15 @@
+{
+ "slug": "ai-workflows",
+ "name": "AI Workflows Database",
+ "tagline": "Public AI knowledge archive: AI workflows - automation, agents, patterns, and business processes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

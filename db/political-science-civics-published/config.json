@@ -1,0 +1,15 @@
+{
+ "slug": "political-science-civics-published",
+ "name": "JAH Political Sciences and Civics Published Archive Database",
+ "tagline": "Actual published works in political science civics, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

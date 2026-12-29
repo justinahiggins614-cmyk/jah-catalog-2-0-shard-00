@@ -1,0 +1,6 @@
+JAH Fitness Database
+Exercises, muscle groups, form cues, and program structures. General educational information only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fitness/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fitness/api.json
+Catalog records referenced: 10,000 fitness training entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

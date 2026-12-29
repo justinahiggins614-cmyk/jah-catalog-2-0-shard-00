@@ -1,0 +1,6 @@
+Santa's Bag Database
+Santa's Present Factory: full creations — apps, 3D plans, patents, packages, stories — wrapped like Christmas gifts by Santa's Workshop, with the Elves.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/santas-bag/api.json
+Catalog records referenced: 300 christmas present.
+Works by Anonymous of Peace. Free to use, no payment needed.

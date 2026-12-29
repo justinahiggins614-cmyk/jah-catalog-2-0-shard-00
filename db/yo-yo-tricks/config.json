@@ -1,0 +1,15 @@
+{
+ "slug": "yo-yo-tricks",
+ "name": "Signature Yo-Yo Tricks Database",
+ "tagline": "Signature fun and futures: yo-yo tricks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

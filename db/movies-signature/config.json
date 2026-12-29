@@ -1,0 +1,15 @@
+{
+ "slug": "movies-signature",
+ "name": "Signature Movies Database",
+ "tagline": "Signature-made movie creations",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

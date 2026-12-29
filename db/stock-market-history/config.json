@@ -1,0 +1,15 @@
+{
+ "slug": "stock-market-history",
+ "name": "Stock Market Since Started Database",
+ "tagline": "Stock market from the beginning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "history-archaeology-published",
+ "name": "JAH History and Archaeology Published Archive Database",
+ "tagline": "Actual published works in history archaeology, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

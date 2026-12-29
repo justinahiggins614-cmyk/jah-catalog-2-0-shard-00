@@ -1,0 +1,6 @@
+Signature Tongue Twisters Database
+Signature fun and futures: tongue twisters
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tongue-twisters/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tongue-twisters/api.json
+Catalog records referenced: 16 tongue twisters creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

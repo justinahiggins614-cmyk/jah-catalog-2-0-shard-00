@@ -1,0 +1,15 @@
+{
+ "slug": "crisis-hotline",
+ "name": "Crisis Hotline Database",
+ "tagline": "Life-saving crisis resources and hotlines",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

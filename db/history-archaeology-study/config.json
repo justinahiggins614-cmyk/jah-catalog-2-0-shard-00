@@ -1,0 +1,15 @@
+{
+ "slug": "history-archaeology-study",
+ "name": "JAH History and Archaeology Signature Study Database",
+ "tagline": "Civilizations, artifacts and the human past \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

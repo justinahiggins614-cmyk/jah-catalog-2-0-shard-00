@@ -1,0 +1,6 @@
+Public Law Database
+Public knowledge archive for law
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/law-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/law-public/api.json
+Catalog records referenced: 42 law knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "food-processing-published",
+ "name": "JAH Food Processing Published Archive Database",
+ "tagline": "Actual published works in food processing, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

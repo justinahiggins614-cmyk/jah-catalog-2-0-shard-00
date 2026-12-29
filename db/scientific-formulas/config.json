@@ -1,0 +1,15 @@
+{
+ "slug": "scientific-formulas",
+ "name": "Scientific Formulas Database",
+ "tagline": "The universal catalog of all scientific formulas across every science \u2014 physics, chemistry, biology, mathematics, astronomy, and more.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

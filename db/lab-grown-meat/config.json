@@ -1,0 +1,15 @@
+{
+ "slug": "lab-grown-meat",
+ "name": "Signature Lab Grown Meat Database",
+ "tagline": "Signature explorations of lab grown meat",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

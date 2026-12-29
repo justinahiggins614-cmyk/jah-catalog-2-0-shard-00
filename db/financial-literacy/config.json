@@ -1,0 +1,15 @@
+{
+ "slug": "financial-literacy",
+ "name": "Financial Literacy Database",
+ "tagline": "Essential knowledge: financial literacy",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

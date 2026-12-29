@@ -1,0 +1,14 @@
+{
+ "slug": "engineering-public",
+ "name": "Public Engineering Database",
+ "ai_name": "JAH Public Engineering Archivist",
+ "record_count_catalog_referenced": 65,
+ "record_kind": "engineering knowledge record",
+ "id_prefix": "JAH-ENG-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

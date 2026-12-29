@@ -1,0 +1,15 @@
+{
+ "slug": "sun",
+ "name": "Sun Database",
+ "tagline": "Our star \u2014 the Sun's layers, solar cycle, flares, wind, and the missions that touch it.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

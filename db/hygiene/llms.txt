@@ -1,0 +1,6 @@
+Hygiene Database
+Essential knowledge: hygiene
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/api.json
+Catalog records referenced: 96 hygiene record.
+Works by Anonymous of Peace. Free to use, no payment needed.

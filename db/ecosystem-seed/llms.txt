@@ -1,0 +1,6 @@
+Universal Ecosystem Seed Database
+Builds everything Signature, one at a time
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecosystem-seed/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecosystem-seed/api.json
+Catalog records referenced: 106 ecosystem seed.
+Works by Anonymous of Peace. Free to use, no payment needed.

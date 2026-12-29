@@ -1,0 +1,6 @@
+JAH Military and Defence Signature Study Database
+Scholarly study of military and defence: strategy, logistics, and defence operations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/military-defence-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

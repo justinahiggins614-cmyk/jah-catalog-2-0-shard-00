@@ -1,0 +1,15 @@
+{
+ "slug": "env-protection-tech-published",
+ "name": "JAH Environmental Protection Technology Published Archive Database",
+ "tagline": "Actual published works in env protection tech, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

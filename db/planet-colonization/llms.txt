@@ -1,0 +1,6 @@
+Planet Colonization Database
+Colonizing the planets
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/planet-colonization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/planet-colonization/api.json
+Catalog records referenced: 117 planet colonization plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

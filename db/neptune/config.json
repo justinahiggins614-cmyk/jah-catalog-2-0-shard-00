@@ -1,0 +1,15 @@
+{
+ "slug": "neptune",
+ "name": "Neptune Database",
+ "tagline": "The windy giant \u2014 Neptune's supersonic storms, dark spots, and Triton.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

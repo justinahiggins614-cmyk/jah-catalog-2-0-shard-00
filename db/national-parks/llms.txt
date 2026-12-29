@@ -1,0 +1,6 @@
+National Parks Database
+Essential knowledge: national parks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/national-parks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/national-parks/api.json
+Catalog records referenced: 72 national parks record.
+Works by Anonymous of Peace. Free to use, no payment needed.

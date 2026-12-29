@@ -1,0 +1,6 @@
+JAH Sneaker Database
+Five thousand documented sneakers, from court classics to new Signature silhouettes.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sneakers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sneakers/api.json
+Catalog records referenced: 5,075 sneaker.
+Works by Anonymous of Peace. Free to use, no payment needed.

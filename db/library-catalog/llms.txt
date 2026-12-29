@@ -1,0 +1,6 @@
+Library Catalog Database
+Master catalog of every library database — sections, collections, and planned collections, all indexed in one place.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-catalog/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-catalog/api.json
+Catalog records referenced: 300 catalog entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

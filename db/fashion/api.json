@@ -1,0 +1,14 @@
+{
+ "slug": "fashion",
+ "name": "JAH Fashion Database",
+ "ai_name": "JAH Fashion Creator",
+ "record_count_catalog_referenced": 10149,
+ "record_kind": "fashion record",
+ "id_prefix": "JAH-FASH-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

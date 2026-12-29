@@ -1,0 +1,6 @@
+Signature Campfire Songs Database
+Signature fun and futures: campfire songs
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/campfire-songs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/campfire-songs/api.json
+Catalog records referenced: 94 campfire songs creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

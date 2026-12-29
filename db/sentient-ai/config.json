@@ -1,0 +1,15 @@
+{
+ "slug": "sentient-ai",
+ "name": "Sentient AI Database",
+ "tagline": "The database of machine sentience: every concept of artificial feeling and subjective experience \u2014 qualia, valence, phenomenal consciousness \u2014 with known research and speculative frontiers kept separate.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

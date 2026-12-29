@@ -1,0 +1,6 @@
+Signature Space Elevator Database
+Signature explorations of space elevator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-elevator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-elevator/api.json
+Catalog records referenced: 104 space elevator exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "Global Yellow Pages Database",
+ "short_name": "global-yellow-pages",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

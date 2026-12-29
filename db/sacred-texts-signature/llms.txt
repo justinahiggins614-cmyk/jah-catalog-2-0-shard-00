@@ -1,0 +1,6 @@
+Signature Sacred Texts Database
+Original Signature sacred texts — full chapters of a living wisdom tradition.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sacred-texts-signature/api.json
+Catalog records referenced: 20 signature sacred text.
+Works by Anonymous of Peace. Free to use, no payment needed.

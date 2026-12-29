@@ -1,0 +1,15 @@
+{
+ "slug": "entrepreneurship",
+ "name": "JAH Entrepreneurship Database",
+ "tagline": "Business models, startup plans and market strategies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Chemistry Database
+Signature-developed chemistry creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-signature/api.json
+Catalog records referenced: 119 signature chemistry creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+JAH Nursing and Midwifery Signature Study Database
+Signature-grade nursing and midwifery studies: curriculum, qualifications, research, findings, methods, and textbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nursing-midwifery-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nursing-midwifery-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

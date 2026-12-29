@@ -1,0 +1,6 @@
+Signature Medicine Database
+Signature-developed medicine creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-signature/api.json
+Catalog records referenced: 87 signature medicine creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

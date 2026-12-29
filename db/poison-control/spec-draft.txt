@@ -1,0 +1,3 @@
+Spec draft — Poison Control Database
+Draft only, not filed. Slug poison-control; 102 catalog poison safety record records (referenced). AI JAH Poison Safety Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

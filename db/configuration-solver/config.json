@@ -1,0 +1,15 @@
+{
+ "slug": "configuration-solver",
+ "name": "Signature Configuration Solver Database",
+ "tagline": "Solves any configuration",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

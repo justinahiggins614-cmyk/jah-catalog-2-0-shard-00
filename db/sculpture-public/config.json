@@ -1,0 +1,15 @@
+{
+ "slug": "sculpture-public",
+ "name": "Public Sculpture Database",
+ "tagline": "Public knowledge archive for sculpture",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

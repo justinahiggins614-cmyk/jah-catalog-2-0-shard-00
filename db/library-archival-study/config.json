@@ -1,0 +1,15 @@
+{
+ "slug": "library-archival-study",
+ "name": "JAH Library Information and Archival Studies Signature Study Database",
+ "tagline": "Signature scholarship on libraries, information science, and archives.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

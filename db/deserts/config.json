@@ -1,0 +1,15 @@
+{
+ "slug": "deserts",
+ "name": "Deserts Database",
+ "tagline": "Essential knowledge: deserts",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

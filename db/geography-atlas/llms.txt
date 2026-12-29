@@ -1,0 +1,6 @@
+JAH Geography Atlas Database
+Locations, features, boundaries and regional information.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/api.json
+Catalog records referenced: 10,050 geography record.
+Works by Anonymous of Peace. Free to use, no payment needed.

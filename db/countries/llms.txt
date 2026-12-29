@@ -1,0 +1,6 @@
+Countries Database
+Essential knowledge: countries
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries/api.json
+Catalog records referenced: 103 countries record.
+Works by Anonymous of Peace. Free to use, no payment needed.

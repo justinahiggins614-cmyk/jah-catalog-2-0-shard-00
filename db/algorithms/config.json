@@ -1,0 +1,15 @@
+{
+ "slug": "algorithms",
+ "name": "JAH Algorithm Database",
+ "tagline": "Algorithms with examples, complexity analysis and test cases.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

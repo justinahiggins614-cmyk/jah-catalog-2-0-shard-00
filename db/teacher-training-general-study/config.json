@@ -1,0 +1,15 @@
+{
+ "slug": "teacher-training-general-study",
+ "name": "JAH General Teacher Training Signature Study Database",
+ "tagline": "The making of teachers: craft, classroom, and professional formation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+JAH Coin Collecting Database
+Five thousand documented coins, from ancient strikes to new Signature mintages.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/coins/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/coins/api.json
+Catalog records referenced: 5,025 coin.
+Works by Anonymous of Peace. Free to use, no payment needed.

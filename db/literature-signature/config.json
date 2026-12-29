@@ -1,0 +1,15 @@
+{
+ "slug": "literature-signature",
+ "name": "Signature Literature Database",
+ "tagline": "Signature-developed literature creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

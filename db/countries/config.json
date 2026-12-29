@@ -1,0 +1,15 @@
+{
+ "slug": "countries",
+ "name": "Countries Database",
+ "tagline": "Essential knowledge: countries",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

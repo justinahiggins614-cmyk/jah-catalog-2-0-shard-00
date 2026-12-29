@@ -1,0 +1,6 @@
+Signature Novel Writing Database
+Signature-developed novel writing creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/novel-writing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/novel-writing-signature/api.json
+Catalog records referenced: 94 signature novel writing creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

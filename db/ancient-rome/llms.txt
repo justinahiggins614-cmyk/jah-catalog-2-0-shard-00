@@ -1,0 +1,6 @@
+Ancient Rome Database
+Essential knowledge: ancient rome
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ancient-rome/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ancient-rome/api.json
+Catalog records referenced: 92 ancient rome record.
+Works by Anonymous of Peace. Free to use, no payment needed.

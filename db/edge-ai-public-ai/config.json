@@ -1,0 +1,15 @@
+{
+ "slug": "edge-ai-public-ai",
+ "name": "Public Edge AI Database",
+ "tagline": "Public AI knowledge archive: edge ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

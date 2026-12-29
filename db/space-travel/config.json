@@ -1,0 +1,15 @@
+{
+ "slug": "space-travel",
+ "name": "Signature Space Travel Database",
+ "tagline": "Signature explorations of space travel",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

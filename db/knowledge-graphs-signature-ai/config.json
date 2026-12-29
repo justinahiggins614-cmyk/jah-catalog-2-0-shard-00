@@ -1,0 +1,15 @@
+{
+ "slug": "knowledge-graphs-signature-ai",
+ "name": "Signature Knowledge Graphs Database",
+ "tagline": "Signature AI thinking on knowledge graphs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

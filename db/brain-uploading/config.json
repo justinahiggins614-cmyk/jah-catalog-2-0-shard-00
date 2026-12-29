@@ -1,0 +1,15 @@
+{
+ "slug": "brain-uploading",
+ "name": "Signature Brain Uploading Database",
+ "tagline": "Signature fun and futures: brain uploading",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

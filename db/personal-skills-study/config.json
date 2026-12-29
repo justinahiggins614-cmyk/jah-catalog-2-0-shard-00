@@ -1,0 +1,15 @@
+{
+ "slug": "personal-skills-study",
+ "name": "JAH Personal Skills and Development Signature Study Database",
+ "tagline": "The skills of the person: communication, conduct, craft, and growth.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

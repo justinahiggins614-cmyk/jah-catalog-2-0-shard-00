@@ -1,0 +1,15 @@
+{
+ "slug": "drawings-prints-public",
+ "name": "Drawings & Prints Database",
+ "tagline": "Public knowledge archive for drawings and prints held by museums worldwide",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

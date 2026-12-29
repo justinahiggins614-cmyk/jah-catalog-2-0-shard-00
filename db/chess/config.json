@@ -1,0 +1,15 @@
+{
+ "slug": "chess",
+ "name": "Signature Chess Database",
+ "tagline": "Signature explorations of chess",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

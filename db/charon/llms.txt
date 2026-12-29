@@ -1,0 +1,6 @@
+Charon Database
+Pluto's twin — Charon's red pole, canyons, and binary dance.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/charon/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/charon/api.json
+Catalog records referenced: 60 planetary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

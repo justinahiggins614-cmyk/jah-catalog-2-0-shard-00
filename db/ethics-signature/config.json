@@ -1,0 +1,15 @@
+{
+ "slug": "ethics-signature",
+ "name": "Signature Ethics Database",
+ "tagline": "Signature-developed ethics creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

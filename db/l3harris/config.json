@@ -1,0 +1,15 @@
+{
+ "slug": "l3harris",
+ "name": "JAH L3Harris Signature Archive Database",
+ "tagline": "Signature-original editions of L3Harris' defense electronics portfolio: tactical radios, night vision, avionics, space payloads, and electronic warfare.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

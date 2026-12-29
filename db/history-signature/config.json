@@ -1,0 +1,15 @@
+{
+ "slug": "history-signature",
+ "name": "Signature History Database",
+ "tagline": "Signature-developed history creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

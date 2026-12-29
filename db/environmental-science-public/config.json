@@ -1,0 +1,15 @@
+{
+ "slug": "environmental-science-public",
+ "name": "Public Environmental Science Database",
+ "tagline": "Public knowledge archive for environmental science",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

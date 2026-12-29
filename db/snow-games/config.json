@@ -1,0 +1,15 @@
+{
+ "slug": "snow-games",
+ "name": "Signature Snow Games Database",
+ "tagline": "Signature fun and futures: snow games",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

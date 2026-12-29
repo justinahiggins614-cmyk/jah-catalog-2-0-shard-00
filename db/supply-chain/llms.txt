@@ -1,0 +1,6 @@
+JAH Supply Chain Database
+Routes, inventory policies and logistics operations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain/api.json
+Catalog records referenced: 10,000 logistics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

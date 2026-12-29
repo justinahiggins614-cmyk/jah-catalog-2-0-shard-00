@@ -1,0 +1,15 @@
+{
+ "slug": "ai-planning-signature-ai",
+ "name": "Signature AI Planning Database",
+ "tagline": "Signature AI thinking on ai planning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

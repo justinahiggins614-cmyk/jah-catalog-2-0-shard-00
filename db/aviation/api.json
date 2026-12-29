@@ -1,0 +1,14 @@
+{
+ "slug": "aviation",
+ "name": "JAH Aviation Database",
+ "ai_name": "JAH Aviation Creator",
+ "record_count_catalog_referenced": 10026,
+ "record_kind": "aviation records",
+ "id_prefix": "JAH-AVI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

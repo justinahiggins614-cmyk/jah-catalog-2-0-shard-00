@@ -1,0 +1,15 @@
+{
+ "slug": "prompt-patterns",
+ "name": "JAH Prompt Pattern Database",
+ "tagline": "Real, verified prompting techniques plus Signature originals \u2014 every pattern with examples.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

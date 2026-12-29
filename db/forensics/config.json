@@ -1,0 +1,15 @@
+{
+ "slug": "forensics",
+ "name": "JAH Forensics Database",
+ "tagline": "Forensic techniques, evidence types, and legal standards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

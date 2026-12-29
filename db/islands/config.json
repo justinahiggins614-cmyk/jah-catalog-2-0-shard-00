@@ -1,0 +1,15 @@
+{
+ "slug": "islands",
+ "name": "Islands Database",
+ "tagline": "Essential knowledge: islands",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

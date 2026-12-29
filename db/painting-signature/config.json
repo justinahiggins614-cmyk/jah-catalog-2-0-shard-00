@@ -1,0 +1,15 @@
+{
+ "slug": "painting-signature",
+ "name": "Signature Painting Database",
+ "tagline": "Signature-developed painting creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

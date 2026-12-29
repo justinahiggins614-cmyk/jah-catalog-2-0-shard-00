@@ -1,0 +1,15 @@
+{
+ "slug": "political-science",
+ "name": "JAH Political Science Database",
+ "tagline": "Political systems, theories, movements, and governance records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

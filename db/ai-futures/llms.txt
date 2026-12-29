@@ -1,0 +1,6 @@
+Signature AI Futures Database
+Signature explorations of ai futures
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-futures/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-futures/api.json
+Catalog records referenced: 79 ai futures exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "maze-designs",
+ "name": "Signature Maze Designs Database",
+ "tagline": "Signature fun and futures: maze designs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

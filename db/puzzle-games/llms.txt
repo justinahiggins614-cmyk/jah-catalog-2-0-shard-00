@@ -1,0 +1,6 @@
+Signature Puzzle Games Database
+Signature explorations of puzzle games
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzle-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzle-games/api.json
+Catalog records referenced: 186 puzzle games exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

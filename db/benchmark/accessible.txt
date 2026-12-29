@@ -1,0 +1,6 @@
+JAH Benchmark Suite Database
+Evaluation suites with metrics: benchmark → measures → example → results.
+5,000 catalog benchmark suites records (referenced, not copied here).
+AI: JAH Benchmark Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/benchmark/
+Works by Anonymous of Peace. Free to use, no payment needed.

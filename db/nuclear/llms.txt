@@ -1,0 +1,6 @@
+JAH Nuclear Science Database
+Isotopes with real half-lives, decay modes, and applications — a permanent archive, a boundless generator, and an archive-aware AI.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nuclear/api.json
+Catalog records referenced: 10,000 nuclear science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

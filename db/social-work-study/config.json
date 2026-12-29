@@ -1,0 +1,15 @@
+{
+ "slug": "social-work-study",
+ "name": "JAH Social Work and Counselling Signature Study Database",
+ "tagline": "Signature-grade social work and counselling studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

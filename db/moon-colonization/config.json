@@ -1,0 +1,15 @@
+{
+ "slug": "moon-colonization",
+ "name": "Moon Colonization Database",
+ "tagline": "Colonizing the moons",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

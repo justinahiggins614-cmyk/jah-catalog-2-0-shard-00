@@ -1,0 +1,3 @@
+Spec draft — Signature Kakuro Database
+Draft only, not filed. Slug kakuro; 94 catalog kakuro creation records (referenced). AI JAH Kakuro Creator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

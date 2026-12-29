@@ -1,0 +1,15 @@
+{
+ "slug": "tourism-study",
+ "name": "JAH Travel Tourism and Leisure Signature Study Database",
+ "tagline": "Scholarly study of travel, tourism, and leisure: destinations, experience design, and visitor economics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

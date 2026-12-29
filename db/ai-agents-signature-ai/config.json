@@ -1,0 +1,15 @@
+{
+ "slug": "ai-agents-signature-ai",
+ "name": "Signature AI Agents Database",
+ "tagline": "Signature AI thinking on ai agents",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

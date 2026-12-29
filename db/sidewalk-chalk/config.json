@@ -1,0 +1,15 @@
+{
+ "slug": "sidewalk-chalk",
+ "name": "Signature Sidewalk Chalk Database",
+ "tagline": "Signature fun and futures: sidewalk chalk",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

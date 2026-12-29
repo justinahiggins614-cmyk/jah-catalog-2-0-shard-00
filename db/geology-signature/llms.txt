@@ -1,0 +1,6 @@
+Signature Geology Database
+Signature-developed geology creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geology-signature/api.json
+Catalog records referenced: 89 signature geology creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

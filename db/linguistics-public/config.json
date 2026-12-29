@@ -1,0 +1,15 @@
+{
+ "slug": "linguistics-public",
+ "name": "Public Linguistics Database",
+ "tagline": "Public knowledge archive for linguistics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

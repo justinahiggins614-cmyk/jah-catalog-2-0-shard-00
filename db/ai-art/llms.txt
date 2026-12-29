@@ -1,0 +1,6 @@
+Signature AI Art Database
+Signature explorations of ai art
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-art/api.json
+Catalog records referenced: 56 ai art exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

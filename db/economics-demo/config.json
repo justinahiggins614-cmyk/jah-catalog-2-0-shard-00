@@ -1,0 +1,15 @@
+{
+ "slug": "economics-demo",
+ "name": "JAH Economics Database",
+ "tagline": "Economic indicators, demographics and regional comparisons.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

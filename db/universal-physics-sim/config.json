@@ -1,0 +1,15 @@
+{
+ "slug": "universal-physics-sim",
+ "name": "Universal Physics Simulation Database",
+ "tagline": "Accurate universe simulations recreated from the whole physics archive \u2014 our universe as the baseline record, variant universes branching from it.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

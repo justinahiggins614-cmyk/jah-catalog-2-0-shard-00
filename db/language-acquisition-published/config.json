@@ -1,0 +1,15 @@
+{
+ "slug": "language-acquisition-published",
+ "name": "JAH Language Acquisition Published Archive Database",
+ "tagline": "Actual published works in language acquisition, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

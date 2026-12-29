@@ -1,0 +1,6 @@
+JAH Visual Concept Database
+Visual concepts, scene descriptions and composition parameters.
+10,000 catalog visual concept records (referenced, not copied here).
+AI: JAH Visual Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/visual-concepts/
+Works by Anonymous of Peace. Free to use, no payment needed.

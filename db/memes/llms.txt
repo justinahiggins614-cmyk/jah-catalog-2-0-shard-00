@@ -1,0 +1,6 @@
+Signature Memes Database
+Signature explorations of memes
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/memes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/memes/api.json
+Catalog records referenced: 141 memes exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "voting-elections",
+ "name": "Voting and Elections Database",
+ "tagline": "Civic participation: voting and elections",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "medical-imaging",
+ "name": "JAH Medical Imaging Database",
+ "tagline": "Imaging protocols, annotations and performance results.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

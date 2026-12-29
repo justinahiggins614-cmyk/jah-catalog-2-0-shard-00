@@ -1,0 +1,6 @@
+Public Medicine Database
+Public knowledge archive for medicine
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-public/api.json
+Catalog records referenced: 57 medicine knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

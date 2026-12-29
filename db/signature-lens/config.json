@@ -1,0 +1,15 @@
+{
+ "slug": "signature-lens",
+ "name": "JAH Signature Lens Database",
+ "tagline": "Every lens in the Signature system: what each lens does, when to apply it, and how lenses compose.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

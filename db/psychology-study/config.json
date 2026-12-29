@@ -1,0 +1,15 @@
+{
+ "slug": "psychology-study",
+ "name": "JAH Psychology Signature Study Database",
+ "tagline": "Mind, behavior and human development \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

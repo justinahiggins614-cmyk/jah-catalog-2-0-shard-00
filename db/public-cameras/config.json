@@ -1,0 +1,15 @@
+{
+ "slug": "public-cameras",
+ "name": "Public Cameras Database",
+ "tagline": "Where all public recording happens \u2014 a mapped global directory of publicly-accessible cameras.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

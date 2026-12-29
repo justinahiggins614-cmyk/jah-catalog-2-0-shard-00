@@ -1,0 +1,6 @@
+Signature Lost Civilizations Database
+Signature explorations of lost civilizations
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lost-civilizations/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lost-civilizations/api.json
+Catalog records referenced: 127 lost civilizations exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

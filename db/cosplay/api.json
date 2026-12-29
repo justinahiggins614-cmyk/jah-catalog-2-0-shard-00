@@ -1,0 +1,14 @@
+{
+ "slug": "cosplay",
+ "name": "JAH Cosplay Database",
+ "ai_name": "JAH Cosplay Creator",
+ "record_count_catalog_referenced": 5025,
+ "record_kind": "cosplay record",
+ "id_prefix": "JAH-COS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosplay/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

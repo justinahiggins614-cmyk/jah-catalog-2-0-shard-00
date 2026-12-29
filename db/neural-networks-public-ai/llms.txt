@@ -1,0 +1,6 @@
+Public Neural Networks Database
+Public AI knowledge archive: neural networks
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neural-networks-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neural-networks-public-ai/api.json
+Catalog records referenced: 156 public neural networks record.
+Works by Anonymous of Peace. Free to use, no payment needed.

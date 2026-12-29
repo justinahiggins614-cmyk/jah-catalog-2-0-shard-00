@@ -1,0 +1,15 @@
+{
+ "slug": "tattoos",
+ "name": "JAH Tattoo Database",
+ "tagline": "Styles, masters, and Signature design studies in the art of tattoo.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

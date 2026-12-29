@@ -1,0 +1,15 @@
+{
+ "slug": "rtx",
+ "name": "JAH RTX Signature Archive Database",
+ "tagline": "Signature-original editions of RTX's aerospace and defense portfolio: missiles, air defense, aircraft engines, avionics, and sensors.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

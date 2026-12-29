@@ -1,0 +1,15 @@
+{
+ "slug": "maps",
+ "name": "Maps Database",
+ "tagline": "Essential knowledge: maps",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

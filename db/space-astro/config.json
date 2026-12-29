@@ -1,0 +1,15 @@
+{
+ "slug": "space-astro",
+ "name": "JAH Astronomy Database",
+ "tagline": "Celestial objects, orbits, missions and observations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

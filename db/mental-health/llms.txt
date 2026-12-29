@@ -1,0 +1,6 @@
+Mental Health Database
+Essential knowledge: mental health
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health/api.json
+Catalog records referenced: 86 mental health record.
+Works by Anonymous of Peace. Free to use, no payment needed.

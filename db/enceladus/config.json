@@ -1,0 +1,15 @@
+{
+ "slug": "enceladus",
+ "name": "Enceladus Database",
+ "tagline": "The geyser moon \u2014 Enceladus' ocean plumes spraying into space.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

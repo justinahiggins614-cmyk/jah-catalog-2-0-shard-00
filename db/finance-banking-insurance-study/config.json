@@ -1,0 +1,15 @@
+{
+ "slug": "finance-banking-insurance-study",
+ "name": "JAH Finance Banking and Insurance Signature Study Database",
+ "tagline": "Signature scholarship on finance, banking, and insurance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

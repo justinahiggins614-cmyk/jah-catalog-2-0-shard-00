@@ -1,0 +1,15 @@
+{
+ "slug": "automotive-public",
+ "name": "Public Automotive Database",
+ "tagline": "Public knowledge archive for automotive",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

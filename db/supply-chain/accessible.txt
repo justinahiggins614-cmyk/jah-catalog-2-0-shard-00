@@ -1,0 +1,6 @@
+JAH Supply Chain Database
+Routes, inventory policies and logistics operations.
+10,000 catalog logistics record records (referenced, not copied here).
+AI: JAH Logistics Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain/
+Works by Anonymous of Peace. Free to use, no payment needed.

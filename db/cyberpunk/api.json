@@ -1,0 +1,14 @@
+{
+ "slug": "cyberpunk",
+ "name": "Signature Cyberpunk Database",
+ "ai_name": "JAH Cyberpunk Explorer",
+ "record_count_catalog_referenced": 21,
+ "record_kind": "cyberpunk exploration",
+ "id_prefix": "JAH-CYBER",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyberpunk/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyberpunk/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyberpunk/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyberpunk/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cyberpunk/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

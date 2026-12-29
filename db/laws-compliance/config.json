@@ -1,0 +1,15 @@
+{
+ "slug": "laws-compliance",
+ "name": "JAH Law and Compliance Database",
+ "tagline": "Statutes, regulations, jurisdictions and citations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

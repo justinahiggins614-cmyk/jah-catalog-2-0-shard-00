@@ -1,0 +1,14 @@
+{
+ "slug": "stamps",
+ "name": "JAH Stamp Collecting Database",
+ "ai_name": "JAH Stamp Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "postage stamp",
+ "id_prefix": "JAH-STAMP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stamps/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stamps/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stamps/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stamps/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/stamps/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

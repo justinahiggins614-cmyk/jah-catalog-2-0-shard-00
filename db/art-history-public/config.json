@@ -1,0 +1,15 @@
+{
+ "slug": "art-history-public",
+ "name": "Public Art History Database",
+ "tagline": "Public knowledge archive for art history",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

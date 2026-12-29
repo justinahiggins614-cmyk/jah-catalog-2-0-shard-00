@@ -1,0 +1,15 @@
+{
+ "slug": "natural-language-public-ai",
+ "name": "Public Natural Language Processing Database",
+ "tagline": "Public AI knowledge archive: natural language processing",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

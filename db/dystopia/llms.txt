@@ -1,0 +1,6 @@
+Signature Dystopia Database
+Signature explorations of dystopia
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dystopia/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dystopia/api.json
+Catalog records referenced: 4 dystopia exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "all-events-history",
+ "name": "All Events in History Database",
+ "tagline": "Every significant event in history",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

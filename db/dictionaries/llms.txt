@@ -1,0 +1,6 @@
+Dictionaries Database
+Essential knowledge: dictionaries
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dictionaries/api.json
+Catalog records referenced: 99 dictionaries record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "origami",
+ "name": "Signature Origami Database",
+ "tagline": "Signature fun and futures: origami",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

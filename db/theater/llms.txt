@@ -1,0 +1,6 @@
+JAH Theater Database
+Plays, playwrights, theatrical forms, and stagecraft.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater/api.json
+Catalog records referenced: 10,000 theater entry.
+Works by Anonymous of Peace. Free to use, no payment needed.

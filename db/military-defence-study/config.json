@@ -1,0 +1,15 @@
+{
+ "slug": "military-defence-study",
+ "name": "JAH Military and Defence Signature Study Database",
+ "tagline": "Scholarly study of military and defence: strategy, logistics, and defence operations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

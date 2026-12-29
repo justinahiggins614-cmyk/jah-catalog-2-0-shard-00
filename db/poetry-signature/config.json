@@ -1,0 +1,15 @@
+{
+ "slug": "poetry-signature",
+ "name": "Signature Poetry Database",
+ "tagline": "Signature-developed poetry creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

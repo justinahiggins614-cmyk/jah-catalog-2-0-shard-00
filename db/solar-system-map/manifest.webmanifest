@@ -1,0 +1,8 @@
+{
+ "name": "Solar System Master Map Database",
+ "short_name": "solar-system-map",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

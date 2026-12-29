@@ -1,0 +1,6 @@
+JAH System Architecture Database
+How the Signature system is built: layers, data flow, stores, network topology, and scaling patterns.
+5,000 catalog system architecture record records (referenced, not copied here).
+AI: JAH Architecture Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-architecture/
+Works by Anonymous of Peace. Free to use, no payment needed.

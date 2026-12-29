@@ -1,0 +1,8 @@
+{
+ "name": "Signature Number Puzzles Database",
+ "short_name": "number-puzzles",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

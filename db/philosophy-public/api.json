@@ -1,0 +1,14 @@
+{
+ "slug": "philosophy-public",
+ "name": "Public Philosophy Database",
+ "ai_name": "JAH Public Philosophy Archivist",
+ "record_count_catalog_referenced": 62,
+ "record_kind": "philosophy knowledge record",
+ "id_prefix": "JAH-PHIL-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

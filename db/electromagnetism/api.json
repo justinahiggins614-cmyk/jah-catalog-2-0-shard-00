@@ -1,0 +1,14 @@
+{
+ "slug": "electromagnetism",
+ "name": "JAH Electromagnetism Database",
+ "ai_name": "JAH Electromagnetism Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "electromagnetism record",
+ "id_prefix": "JAH-EM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetism/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetism/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetism/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetism/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetism/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

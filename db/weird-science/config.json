@@ -1,0 +1,15 @@
+{
+ "slug": "weird-science",
+ "name": "Signature Weird Science Database",
+ "tagline": "Signature explorations of weird science",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

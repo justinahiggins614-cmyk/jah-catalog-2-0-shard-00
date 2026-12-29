@@ -1,0 +1,6 @@
+JAH Rare Book Database
+Five thousand documented rare books, from printing landmarks to new Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rare-books/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rare-books/api.json
+Catalog records referenced: 5,000 rare book.
+Works by Anonymous of Peace. Free to use, no payment needed.

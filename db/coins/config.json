@@ -1,0 +1,15 @@
+{
+ "slug": "coins",
+ "name": "JAH Coin Collecting Database",
+ "tagline": "Five thousand documented coins, from ancient strikes to new Signature mintages.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

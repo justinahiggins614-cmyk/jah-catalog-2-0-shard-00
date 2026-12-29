@@ -1,0 +1,15 @@
+{
+ "slug": "digital-twins",
+ "name": "Signature Digital Twins Database",
+ "tagline": "Signature fun and futures: digital twins",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

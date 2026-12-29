@@ -1,0 +1,6 @@
+Signature Campfire Stories Database
+Signature fun and futures: campfire stories
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/campfire-stories/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/campfire-stories/api.json
+Catalog records referenced: 86 campfire stories creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

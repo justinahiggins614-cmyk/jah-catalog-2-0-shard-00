@@ -1,0 +1,15 @@
+{
+ "slug": "anatomy",
+ "name": "JAH Anatomy Database",
+ "tagline": "Anatomical structures, processes and terminology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

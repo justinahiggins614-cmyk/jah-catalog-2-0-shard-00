@@ -1,0 +1,6 @@
+Public Cameras Database
+Where all public recording happens — a mapped global directory of publicly-accessible cameras.
+100 catalog camera listing records (referenced, not copied here).
+AI: JAH Camera Locator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-cameras/
+Works by Anonymous of Peace. Free to use, no payment needed.

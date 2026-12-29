@@ -1,0 +1,14 @@
+{
+ "slug": "inference-opt",
+ "name": "JAH Inference Optimization Database",
+ "ai_name": "JAH Inference Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "inference optimization technique",
+ "id_prefix": "JAH-IO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inference-opt/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

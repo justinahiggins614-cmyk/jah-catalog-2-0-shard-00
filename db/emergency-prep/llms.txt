@@ -1,0 +1,6 @@
+Emergency Prep Database
+Essential knowledge: emergency prep
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-prep/api.json
+Catalog records referenced: 96 emergency prep record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Signature Mars Colonization Database
+Signature explorations of mars colonization
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mars-colonization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mars-colonization/api.json
+Catalog records referenced: 102 mars colonization exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

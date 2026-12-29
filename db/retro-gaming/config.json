@@ -1,0 +1,15 @@
+{
+ "slug": "retro-gaming",
+ "name": "JAH Retro Gaming Database",
+ "tagline": "Consoles, handhelds, games and peripherals of the retro era \u2014 full records, boundless generation, archive-aware AI.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

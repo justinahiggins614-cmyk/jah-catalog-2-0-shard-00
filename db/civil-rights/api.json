@@ -1,0 +1,14 @@
+{
+ "slug": "civil-rights",
+ "name": "Civil Rights Database",
+ "ai_name": "JAH Civil Rights Guide",
+ "record_count_catalog_referenced": 100,
+ "record_kind": "civil rights record",
+ "id_prefix": "JAH-CIVIL-R",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-rights/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-rights/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-rights/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-rights/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-rights/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

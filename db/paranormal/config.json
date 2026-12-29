@@ -1,0 +1,15 @@
+{
+ "slug": "paranormal",
+ "name": "Signature Paranormal Database",
+ "tagline": "Signature explorations of paranormal",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "public-image-catalog",
+ "name": "Global Public Image Catalog Database",
+ "ai_name": "JAH Image Curator",
+ "record_count_catalog_referenced": 82,
+ "record_kind": "image catalog record",
+ "id_prefix": "JAH-IMGCAT",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-image-catalog/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-image-catalog/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-image-catalog/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-image-catalog/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-image-catalog/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

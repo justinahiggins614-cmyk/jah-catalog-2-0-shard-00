@@ -1,0 +1,15 @@
+{
+ "slug": "juggling",
+ "name": "Signature Juggling Database",
+ "tagline": "Signature fun and futures: juggling",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

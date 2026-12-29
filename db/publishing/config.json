@@ -1,0 +1,15 @@
+{
+ "slug": "publishing",
+ "name": "JAH Publishing Database",
+ "tagline": "Publishing processes, formats, genres, and industry records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

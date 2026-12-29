@@ -1,0 +1,6 @@
+Signature Fusion Energy Database
+Signature explorations of fusion energy
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fusion-energy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fusion-energy/api.json
+Catalog records referenced: 90 fusion energy exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

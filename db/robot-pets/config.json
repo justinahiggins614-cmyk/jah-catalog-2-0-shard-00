@@ -1,0 +1,15 @@
+{
+ "slug": "robot-pets",
+ "name": "Signature Robot Pets Database",
+ "tagline": "Signature fun and futures: robot pets",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

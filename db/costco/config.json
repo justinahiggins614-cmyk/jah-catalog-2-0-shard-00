@@ -1,0 +1,15 @@
+{
+ "slug": "costco",
+ "name": "JAH Costco Signature Archive Database",
+ "tagline": "Signature-original warehouse and value concepts in the spirit of the Costco universe.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

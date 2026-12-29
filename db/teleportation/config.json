@@ -1,0 +1,15 @@
+{
+ "slug": "teleportation",
+ "name": "Signature Teleportation Database",
+ "tagline": "Signature fun and futures: teleportation",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

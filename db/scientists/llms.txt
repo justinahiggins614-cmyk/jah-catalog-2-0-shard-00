@@ -1,0 +1,6 @@
+Scientists Database
+Essential knowledge: scientists
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientists/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientists/api.json
+Catalog records referenced: 65 scientists record.
+Works by Anonymous of Peace. Free to use, no payment needed.

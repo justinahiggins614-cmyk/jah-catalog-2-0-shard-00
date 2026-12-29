@@ -1,0 +1,6 @@
+Signature Paranormal Database
+Signature explorations of paranormal
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/paranormal/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/paranormal/api.json
+Catalog records referenced: 89 paranormal exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

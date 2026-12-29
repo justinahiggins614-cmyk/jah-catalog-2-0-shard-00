@@ -1,0 +1,6 @@
+JAH Education Science Signature Study Database
+The science of teaching and learning: evidence, theory, and practice.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-science-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-science-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

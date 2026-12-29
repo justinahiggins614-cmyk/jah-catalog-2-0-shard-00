@@ -1,0 +1,15 @@
+{
+ "slug": "environment",
+ "name": "JAH Environment Database",
+ "tagline": "Ecosystems, species observations and conservation data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

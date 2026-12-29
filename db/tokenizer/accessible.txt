@@ -1,0 +1,6 @@
+JAH Tokenizer Database
+Real tokenizer vocabularies and algorithms analyzed, plus Signature-original tokenizer designs.
+5,000 catalog tokenizer record records (referenced, not copied here).
+AI: JAH Tokenizer Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tokenizer/
+Works by Anonymous of Peace. Free to use, no payment needed.

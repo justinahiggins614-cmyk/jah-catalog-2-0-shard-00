@@ -1,0 +1,6 @@
+JAH Tool Schema Database
+Machine-readable tool definitions: schemas, examples, and calling conventions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/api.json
+Catalog records referenced: 5,001 tool schema.
+Works by Anonymous of Peace. Free to use, no payment needed.

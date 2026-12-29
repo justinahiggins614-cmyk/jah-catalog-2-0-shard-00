@@ -1,0 +1,15 @@
+{
+ "slug": "cot",
+ "name": "JAH Chain-of-Thought Database",
+ "tagline": "Step-by-step reasoning traces: problem \u2192 thoughts \u2192 verified answer.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

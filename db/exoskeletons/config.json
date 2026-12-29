@@ -1,0 +1,15 @@
+{
+ "slug": "exoskeletons",
+ "name": "Signature Exoskeletons Database",
+ "tagline": "Signature fun and futures: exoskeletons",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

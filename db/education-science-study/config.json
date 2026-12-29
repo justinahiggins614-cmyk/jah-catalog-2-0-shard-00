@@ -1,0 +1,15 @@
+{
+ "slug": "education-science-study",
+ "name": "JAH Education Science Signature Study Database",
+ "tagline": "The science of teaching and learning: evidence, theory, and practice.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

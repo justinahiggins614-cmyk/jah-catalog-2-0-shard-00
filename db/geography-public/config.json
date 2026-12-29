@@ -1,0 +1,15 @@
+{
+ "slug": "geography-public",
+ "name": "Public Geography Database",
+ "tagline": "Public knowledge archive for geography",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

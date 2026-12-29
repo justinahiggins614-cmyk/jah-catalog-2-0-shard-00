@@ -1,0 +1,15 @@
+{
+ "slug": "banking",
+ "name": "JAH Banking Database",
+ "tagline": "Banking instruments, payment rails, and regulatory mechanics, explained in plain terms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

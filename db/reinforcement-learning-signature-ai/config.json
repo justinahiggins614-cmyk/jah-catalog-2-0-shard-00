@@ -1,0 +1,15 @@
+{
+ "slug": "reinforcement-learning-signature-ai",
+ "name": "Signature Reinforcement Learning Database",
+ "tagline": "Signature AI thinking on reinforcement learning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

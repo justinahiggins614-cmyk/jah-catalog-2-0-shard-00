@@ -1,0 +1,15 @@
+{
+ "slug": "servicenow",
+ "name": "JAH ServiceNow Signature Archive Database",
+ "tagline": "Signature-original editions of ServiceNow's workflow portfolio: IT service, operations, HR, customer service, security, and app engine.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

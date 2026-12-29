@@ -1,0 +1,15 @@
+{
+ "slug": "ganymede",
+ "name": "Ganymede Database",
+ "tagline": "The giant moon \u2014 Ganymede, larger than Mercury, with its own magnetic field.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

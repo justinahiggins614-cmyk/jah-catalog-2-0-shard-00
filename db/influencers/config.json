@@ -1,0 +1,15 @@
+{
+ "slug": "influencers",
+ "name": "Signature Influencers Database",
+ "tagline": "Signature explorations of influencers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

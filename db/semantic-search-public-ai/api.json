@@ -1,0 +1,14 @@
+{
+ "slug": "semantic-search-public-ai",
+ "name": "Public Semantic Search Database",
+ "ai_name": "JAH Public Semantic Search Archivist",
+ "record_count_catalog_referenced": 156,
+ "record_kind": "public semantic search record",
+ "id_prefix": "JAH-SEM-S-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-search-public-ai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-search-public-ai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-search-public-ai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-search-public-ai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/semantic-search-public-ai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

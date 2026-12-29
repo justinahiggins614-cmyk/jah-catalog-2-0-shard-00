@@ -1,0 +1,15 @@
+{
+ "slug": "nutrition",
+ "name": "JAH Nutrition Database",
+ "tagline": "Nutrient data, ingredients, safety and methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

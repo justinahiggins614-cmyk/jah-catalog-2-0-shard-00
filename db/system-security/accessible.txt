@@ -1,0 +1,6 @@
+JAH System Security Database
+How the Signature system stays safe: auth policies, threat models, encryption, access control, and incident response.
+5,024 catalog security record records (referenced, not copied here).
+AI: JAH Security Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-security/
+Works by Anonymous of Peace. Free to use, no payment needed.

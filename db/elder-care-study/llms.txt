@@ -1,0 +1,6 @@
+JAH Elder and Disability Care Signature Study Database
+Signature-grade elder and disability care studies: curriculum, qualifications, research, findings, methods, and textbooks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care-study/api.json
+Catalog records referenced: 5,025 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

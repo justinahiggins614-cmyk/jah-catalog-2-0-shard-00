@@ -1,0 +1,15 @@
+{
+ "slug": "coin-tricks",
+ "name": "Signature Coin Tricks Database",
+ "tagline": "Signature fun and futures: coin tricks",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

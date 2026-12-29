@@ -1,0 +1,15 @@
+{
+ "slug": "nursing-midwifery-study",
+ "name": "JAH Nursing and Midwifery Signature Study Database",
+ "tagline": "Signature-grade nursing and midwifery studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "historical-documents-signature",
+ "name": "Signature Historical Documents Database",
+ "tagline": "Original Signature historical documents \u2014 charters, declarations, proclamations in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

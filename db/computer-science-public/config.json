@@ -1,0 +1,15 @@
+{
+ "slug": "computer-science-public",
+ "name": "Public Computer Science Database",
+ "tagline": "Public knowledge archive for computer science",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

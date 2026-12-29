@@ -1,0 +1,15 @@
+{
+ "slug": "paintball",
+ "name": "Signature Paintball Database",
+ "tagline": "Signature explorations of paintball",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

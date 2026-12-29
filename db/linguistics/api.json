@@ -1,0 +1,14 @@
+{
+ "slug": "linguistics",
+ "name": "JAH Linguistics Database",
+ "ai_name": "JAH Linguistics Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "linguistics record",
+ "id_prefix": "JAH-LIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

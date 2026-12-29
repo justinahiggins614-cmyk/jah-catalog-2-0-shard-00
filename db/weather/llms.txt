@@ -1,0 +1,6 @@
+Weather Database
+Essential knowledge: weather
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/weather/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/weather/api.json
+Catalog records referenced: 38 weather record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "dyson-sphere",
+ "name": "Signature Dyson Sphere Database",
+ "tagline": "Signature fun and futures: dyson sphere",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

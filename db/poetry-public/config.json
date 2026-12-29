@@ -1,0 +1,15 @@
+{
+ "slug": "poetry-public",
+ "name": "Public Poetry Database",
+ "tagline": "Public knowledge archive for poetry",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

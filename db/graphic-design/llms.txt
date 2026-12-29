@@ -1,0 +1,6 @@
+JAH Graphic Design Database
+Layouts, typography, palettes and composition rules.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graphic-design/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/graphic-design/api.json
+Catalog records referenced: 10,020 design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

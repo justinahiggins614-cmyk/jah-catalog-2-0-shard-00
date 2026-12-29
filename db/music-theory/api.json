@@ -1,0 +1,14 @@
+{
+ "slug": "music-theory",
+ "name": "JAH Music Theory Database",
+ "ai_name": "JAH Music Creator",
+ "record_count_catalog_referenced": 10000,
+ "record_kind": "music record",
+ "id_prefix": "JAH-MUS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "mechanics-metal-study",
+ "name": "JAH Mechanics and Metal Trades Signature Study Database",
+ "tagline": "Scholar-grade study of mechanics and metal trades \u2014 machining, joining, and materials: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

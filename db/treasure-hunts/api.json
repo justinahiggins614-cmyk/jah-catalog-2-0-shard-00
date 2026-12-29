@@ -1,0 +1,14 @@
+{
+ "slug": "treasure-hunts",
+ "name": "Signature Treasure Hunts Database",
+ "ai_name": "JAH Treasure Hunts Creator",
+ "record_count_catalog_referenced": 200,
+ "record_kind": "treasure hunts creation",
+ "id_prefix": "JAH-TREAS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/treasure-hunts/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "database-builder",
+ "name": "Database Builder Database",
+ "tagline": "The meta-database: how to build databases",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

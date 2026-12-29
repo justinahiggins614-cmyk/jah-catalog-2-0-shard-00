@@ -1,0 +1,6 @@
+JAH Cigar Database
+Vitolas, regions, and Signature tasting studies for the cigar connoisseur.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cigars/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cigars/api.json
+Catalog records referenced: 5,000 cigar record.
+Works by Anonymous of Peace. Free to use, no payment needed.

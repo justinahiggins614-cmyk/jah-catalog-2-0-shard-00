@@ -1,0 +1,15 @@
+{
+ "slug": "deimos",
+ "name": "Deimos Database",
+ "tagline": "Mars' outer moon \u2014 tiny Deimos, smooth and quiet.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "elder-care-published",
+ "name": "JAH Care of the Elderly and Disabled Adults Published Archive Database",
+ "tagline": "Actual published works in elder care, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

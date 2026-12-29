@@ -1,0 +1,15 @@
+{
+ "slug": "astronomy-signature",
+ "name": "Signature Astronomy Database",
+ "tagline": "Signature-developed astronomy creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

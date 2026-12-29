@@ -1,0 +1,15 @@
+{
+ "slug": "food-processing-study",
+ "name": "JAH Food Processing Signature Study Database",
+ "tagline": "Scholar-grade study of food processing \u2014 safety, preservation, and production: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

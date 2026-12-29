@@ -1,0 +1,15 @@
+{
+ "slug": "explainable-ai-public-ai",
+ "name": "Public Explainable AI Database",
+ "tagline": "Public AI knowledge archive: explainable ai",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

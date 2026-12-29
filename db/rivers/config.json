@@ -1,0 +1,15 @@
+{
+ "slug": "rivers",
+ "name": "Rivers Database",
+ "tagline": "Essential knowledge: rivers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

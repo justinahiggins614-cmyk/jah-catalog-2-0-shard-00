@@ -1,0 +1,6 @@
+Investing Database
+Essential knowledge: investing
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/investing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/investing/api.json
+Catalog records referenced: 51 investing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

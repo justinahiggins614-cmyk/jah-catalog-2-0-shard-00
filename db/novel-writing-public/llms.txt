@@ -1,0 +1,6 @@
+Public Novel Writing Database
+Public knowledge archive for novel writing
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/novel-writing-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/novel-writing-public/api.json
+Catalog records referenced: 12 novel writing knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

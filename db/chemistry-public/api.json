@@ -1,0 +1,14 @@
+{
+ "slug": "chemistry-public",
+ "name": "Public Chemistry Database",
+ "ai_name": "JAH Public Chemistry Archivist",
+ "record_count_catalog_referenced": 78,
+ "record_kind": "chemistry knowledge record",
+ "id_prefix": "JAH-CHEM-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

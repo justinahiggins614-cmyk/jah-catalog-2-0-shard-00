@@ -1,0 +1,15 @@
+{
+ "slug": "ocean-colonization",
+ "name": "Signature Ocean Colonization Database",
+ "tagline": "Signature explorations of ocean colonization",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

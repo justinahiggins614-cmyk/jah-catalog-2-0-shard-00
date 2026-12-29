@@ -1,0 +1,6 @@
+Public Music Theory Database
+Public knowledge archive for music theory
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-theory-public/api.json
+Catalog records referenced: 26 music theory knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

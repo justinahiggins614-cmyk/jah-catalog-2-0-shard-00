@@ -1,0 +1,15 @@
+{
+ "slug": "four-day-week",
+ "name": "Signature Four Day Week Database",
+ "tagline": "Signature explorations of four day week",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

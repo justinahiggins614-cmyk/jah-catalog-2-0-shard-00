@@ -1,0 +1,6 @@
+Signature Psychology Database
+Signature-developed psychology creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychology-signature/api.json
+Catalog records referenced: 89 signature psychology creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

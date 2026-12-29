@@ -1,0 +1,15 @@
+{
+ "slug": "biology-signature",
+ "name": "Signature Biology Database",
+ "tagline": "Signature-developed biology creations and methods",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

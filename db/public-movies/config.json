@@ -1,0 +1,15 @@
+{
+ "slug": "public-movies",
+ "name": "Public Movies Database",
+ "tagline": "Global archive of public-domain movies, ready to watch \u2014 real films with verified watch links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

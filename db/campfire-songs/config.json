@@ -1,0 +1,15 @@
+{
+ "slug": "campfire-songs",
+ "name": "Signature Campfire Songs Database",
+ "tagline": "Signature fun and futures: campfire songs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

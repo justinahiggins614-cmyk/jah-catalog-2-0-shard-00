@@ -1,0 +1,15 @@
+{
+ "slug": "game-design",
+ "name": "JAH Game Design Database",
+ "tagline": "Mechanics, levels, quests, rules and parameters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

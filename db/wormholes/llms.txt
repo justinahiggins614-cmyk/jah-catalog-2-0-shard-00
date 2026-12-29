@@ -1,0 +1,6 @@
+Signature Wormholes Database
+Signature fun and futures: wormholes
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wormholes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wormholes/api.json
+Catalog records referenced: 15 wormholes creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

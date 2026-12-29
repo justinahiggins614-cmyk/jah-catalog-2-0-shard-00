@@ -1,0 +1,15 @@
+{
+ "slug": "sign-language",
+ "name": "Sign Language Database",
+ "tagline": "Sign languages of the world",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

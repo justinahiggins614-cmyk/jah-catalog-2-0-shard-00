@@ -1,0 +1,15 @@
+{
+ "slug": "literacy-numeracy-study",
+ "name": "JAH Literacy and Numeracy Signature Study Database",
+ "tagline": "Reading, writing, and number: the foundations of learning, studied in full.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "woodworking-public",
+ "name": "Public Woodworking Database",
+ "ai_name": "JAH Public Woodworking Archivist",
+ "record_count_catalog_referenced": 28,
+ "record_kind": "woodworking knowledge record",
+ "id_prefix": "JAH-WOOD-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

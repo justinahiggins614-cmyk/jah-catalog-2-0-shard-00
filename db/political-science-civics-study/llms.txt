@@ -1,0 +1,6 @@
+JAH Political Science and Civics Signature Study Database
+Governance, power and civic life — Signature scholarship.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-science-civics-study/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-science-civics-study/api.json
+Catalog records referenced: 5,000 Signature study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

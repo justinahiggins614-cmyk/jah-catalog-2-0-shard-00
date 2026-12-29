@@ -1,0 +1,6 @@
+Public Sociology Database
+Public knowledge archive for sociology
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-public/api.json
+Catalog records referenced: 18 sociology knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

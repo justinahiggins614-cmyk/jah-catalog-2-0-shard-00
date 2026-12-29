@@ -1,0 +1,15 @@
+{
+ "slug": "ai-futures",
+ "name": "Signature AI Futures Database",
+ "tagline": "Signature explorations of ai futures",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

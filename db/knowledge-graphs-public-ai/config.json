@@ -1,0 +1,15 @@
+{
+ "slug": "knowledge-graphs-public-ai",
+ "name": "Public Knowledge Graphs Database",
+ "tagline": "Public AI knowledge archive: knowledge graphs",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

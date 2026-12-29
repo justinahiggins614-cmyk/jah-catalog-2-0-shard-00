@@ -1,0 +1,6 @@
+Public Administrative Services Managers Database
+Plan, direct, or coordinate one or more administrative services of an organization, such as records and information management, mail distribution, and
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-administrative-services-managers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-administrative-services-managers/api.json
+Catalog records referenced: 5 database record.
+Works by Anonymous of Peace. Free to use, no payment needed.

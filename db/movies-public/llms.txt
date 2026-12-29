@@ -1,0 +1,6 @@
+Public Movies Database
+Documenting public cinema
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/movies-public/api.json
+Catalog records referenced: 101 cinema record.
+Works by Anonymous of Peace. Free to use, no payment needed.

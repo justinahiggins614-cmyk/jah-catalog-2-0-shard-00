@@ -1,0 +1,15 @@
+{
+ "slug": "medical-diagnostics-study",
+ "name": "JAH Medical Diagnostics Technology Signature Study Database",
+ "tagline": "Signature-grade medical diagnostics studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

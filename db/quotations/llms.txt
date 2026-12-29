@@ -1,0 +1,6 @@
+Quotations Database
+Essential knowledge: quotations
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quotations/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quotations/api.json
+Catalog records referenced: 102 quotations record.
+Works by Anonymous of Peace. Free to use, no payment needed.

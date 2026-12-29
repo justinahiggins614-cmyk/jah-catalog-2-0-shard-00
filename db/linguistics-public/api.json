@@ -1,0 +1,14 @@
+{
+ "slug": "linguistics-public",
+ "name": "Public Linguistics Database",
+ "ai_name": "JAH Public Linguistics Archivist",
+ "record_count_catalog_referenced": 77,
+ "record_kind": "linguistics knowledge record",
+ "id_prefix": "JAH-LING-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/linguistics-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

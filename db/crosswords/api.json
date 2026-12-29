@@ -1,0 +1,14 @@
+{
+ "slug": "crosswords",
+ "name": "Signature Crosswords Database",
+ "ai_name": "JAH Crosswords Creator",
+ "record_count_catalog_referenced": 90,
+ "record_kind": "crosswords creation",
+ "id_prefix": "JAH-CROSS",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crosswords/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crosswords/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crosswords/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crosswords/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crosswords/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

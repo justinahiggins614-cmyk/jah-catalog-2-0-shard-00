@@ -1,0 +1,15 @@
+{
+ "slug": "scavenger-hunts",
+ "name": "Signature Scavenger Hunts Database",
+ "tagline": "Signature fun and futures: scavenger hunts",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

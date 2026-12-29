@@ -1,0 +1,6 @@
+Signature Rubiks Cube Database
+Signature fun and futures: rubiks cube
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rubiks-cube/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rubiks-cube/api.json
+Catalog records referenced: 150 rubiks cube creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

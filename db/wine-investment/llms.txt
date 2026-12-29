@@ -1,0 +1,6 @@
+JAH Wine Investment Database
+Investment-grade wines, market benchmarks, and Signature cellar studies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wine-investment/api.json
+Catalog records referenced: 5,000 wine investment record.
+Works by Anonymous of Peace. Free to use, no payment needed.

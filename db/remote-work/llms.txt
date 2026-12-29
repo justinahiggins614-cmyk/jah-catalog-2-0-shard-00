@@ -1,0 +1,6 @@
+Signature Remote Work Database
+Signature explorations of remote work
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/remote-work/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/remote-work/api.json
+Catalog records referenced: 66 remote work exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

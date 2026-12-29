@@ -1,0 +1,15 @@
+{
+ "slug": "global-stockmarkets",
+ "name": "Global Stockmarkets Database",
+ "tagline": "Every stock market in the world",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "theater-signature",
+ "name": "Signature Theater Database",
+ "ai_name": "JAH Signature Theater Creator",
+ "record_count_catalog_referenced": 88,
+ "record_kind": "signature theater creation",
+ "id_prefix": "JAH-THEA-SIG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/theater-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

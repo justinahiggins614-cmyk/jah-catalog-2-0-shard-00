@@ -1,0 +1,15 @@
+{
+ "slug": "hospitality-study",
+ "name": "JAH Hospitality and Catering Signature Study Database",
+ "tagline": "Scholarly study of hospitality and catering: guest service, food operations, and event management.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

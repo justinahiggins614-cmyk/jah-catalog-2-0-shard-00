@@ -1,0 +1,15 @@
+{
+ "slug": "chemistry-study",
+ "name": "JAH Chemistry Signature Study Database",
+ "tagline": "Signature scholarship in chemistry: matter, change, and the molecular world.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

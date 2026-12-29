@@ -1,0 +1,15 @@
+{
+ "slug": "medicine-study",
+ "name": "JAH Medicine Signature Study Database",
+ "tagline": "Signature-grade medicine studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "jewelry",
+ "name": "JAH Jewelry Database",
+ "tagline": "Gems, maisons, and Signature craftsmanship studies in fine jewelry.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

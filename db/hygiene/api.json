@@ -1,0 +1,14 @@
+{
+ "slug": "hygiene",
+ "name": "Hygiene Database",
+ "ai_name": "JAH Hygiene Guide",
+ "record_count_catalog_referenced": 96,
+ "record_kind": "hygiene record",
+ "id_prefix": "JAH-HYG",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hygiene/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

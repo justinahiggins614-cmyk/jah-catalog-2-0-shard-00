@@ -1,0 +1,14 @@
+{
+ "slug": "library-archival-published",
+ "name": "JAH Library, Information and Archival Studies Published Archive Database",
+ "ai_name": "JAH Library Archivist",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "published work",
+ "id_prefix": "JAH-library-archival-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-archival-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-archival-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-archival-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-archival-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/library-archival-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

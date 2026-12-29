@@ -1,0 +1,6 @@
+Signature Smart Cities Database
+Signature explorations of smart cities
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-cities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-cities/api.json
+Catalog records referenced: 99 smart cities exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

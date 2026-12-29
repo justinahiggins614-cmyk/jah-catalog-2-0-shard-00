@@ -1,0 +1,15 @@
+{
+ "slug": "wholesale-retail-study",
+ "name": "JAH Wholesale and Retail Sales Signature Study Database",
+ "tagline": "Signature scholarship on wholesale and retail trade.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

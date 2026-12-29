@@ -1,0 +1,15 @@
+{
+ "slug": "solarpunk",
+ "name": "Signature Solarpunk Database",
+ "tagline": "Signature explorations of solarpunk",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

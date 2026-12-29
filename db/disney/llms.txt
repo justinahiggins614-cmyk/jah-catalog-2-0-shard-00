@@ -1,0 +1,6 @@
+JAH Disney Signature Archive Database
+Signature-original entertainment, parks, and streaming concepts in the spirit of the Disney universe.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disney/api.json
+Catalog records referenced: 10,000 signature product archive.
+Works by Anonymous of Peace. Free to use, no payment needed.

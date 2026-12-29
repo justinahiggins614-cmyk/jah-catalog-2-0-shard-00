@@ -1,0 +1,15 @@
+{
+ "slug": "bar-bets",
+ "name": "Signature Bar Bets Database",
+ "tagline": "Signature fun and futures: bar bets",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "flying-cars",
+ "name": "Signature Flying Cars Database",
+ "tagline": "Signature explorations of flying cars",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

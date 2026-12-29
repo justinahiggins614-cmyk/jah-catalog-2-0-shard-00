@@ -1,0 +1,6 @@
+Flags Database
+Essential knowledge: flags
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/flags/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/flags/api.json
+Catalog records referenced: 96 flags record.
+Works by Anonymous of Peace. Free to use, no payment needed.

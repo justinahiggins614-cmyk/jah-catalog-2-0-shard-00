@@ -1,0 +1,15 @@
+{
+ "slug": "triton",
+ "name": "Triton Database",
+ "tagline": "The captured world \u2014 Triton's nitrogen geysers and backwards orbit.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

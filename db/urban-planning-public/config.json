@@ -1,0 +1,15 @@
+{
+ "slug": "urban-planning-public",
+ "name": "Public Urban Planning Database",
+ "tagline": "Public knowledge archive for urban planning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

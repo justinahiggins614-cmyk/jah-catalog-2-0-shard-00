@@ -1,0 +1,6 @@
+Signature Smart Contact Lenses Database
+Signature fun and futures: smart contact lenses
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-contact-lenses/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/smart-contact-lenses/api.json
+Catalog records referenced: 150 smart contact lenses creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

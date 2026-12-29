@@ -1,0 +1,15 @@
+{
+ "slug": "simulation",
+ "name": "JAH Simulation Database",
+ "tagline": "System models, simulation parameters and validation results.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

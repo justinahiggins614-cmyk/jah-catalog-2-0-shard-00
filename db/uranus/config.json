@@ -1,0 +1,15 @@
+{
+ "slug": "uranus",
+ "name": "Uranus Database",
+ "tagline": "The sideways world \u2014 Uranus' 98\u00b0 tilt, methane-blue atmosphere, and faint rings.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

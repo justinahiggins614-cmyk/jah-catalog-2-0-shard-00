@@ -1,0 +1,6 @@
+Signature RPG Games Database
+Signature explorations of rpg games
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rpg-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rpg-games/api.json
+Catalog records referenced: 11 rpg games exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

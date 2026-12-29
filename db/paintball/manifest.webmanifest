@@ -1,0 +1,8 @@
+{
+ "name": "Signature Paintball Database",
+ "short_name": "paintball",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

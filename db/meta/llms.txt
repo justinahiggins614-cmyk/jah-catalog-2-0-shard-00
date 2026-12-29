@@ -1,0 +1,6 @@
+JAH Meta Signature Archive Database
+Signature versions of Meta hardware and AI products, plus forward Class 2 concepts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meta/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meta/api.json
+Catalog records referenced: 10,020 signature product archive.
+Works by Anonymous of Peace. Free to use, no payment needed.

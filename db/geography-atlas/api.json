@@ -1,0 +1,14 @@
+{
+ "slug": "geography-atlas",
+ "name": "JAH Geography Atlas Database",
+ "ai_name": "JAH Geography Creator",
+ "record_count_catalog_referenced": 10050,
+ "record_kind": "geography record",
+ "id_prefix": "JAH-GEO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-atlas/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

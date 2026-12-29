@@ -1,0 +1,15 @@
+{
+ "slug": "nfts",
+ "name": "Signature NFTs Database",
+ "tagline": "Signature explorations of nfts",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

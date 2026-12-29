@@ -1,0 +1,15 @@
+{
+ "slug": "storytelling-art",
+ "name": "Signature Storytelling Art Database",
+ "tagline": "Signature fun and futures: storytelling art",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

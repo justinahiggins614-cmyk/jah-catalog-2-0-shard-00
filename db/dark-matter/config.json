@@ -1,0 +1,15 @@
+{
+ "slug": "dark-matter",
+ "name": "Signature Dark Matter Database",
+ "tagline": "Signature fun and futures: dark matter",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

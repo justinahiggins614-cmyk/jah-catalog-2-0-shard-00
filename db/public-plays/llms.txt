@@ -1,0 +1,6 @@
+Public Plays Database
+Public-domain plays with full text to read, plus study guides.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-plays/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-plays/api.json
+Catalog records referenced: 51 public play.
+Works by Anonymous of Peace. Free to use, no payment needed.

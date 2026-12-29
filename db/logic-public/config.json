@@ -1,0 +1,15 @@
+{
+ "slug": "logic-public",
+ "name": "Public Logic Database",
+ "tagline": "Public knowledge archive for logic",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

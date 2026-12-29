@@ -1,0 +1,6 @@
+Signature Biopunk Database
+Signature explorations of biopunk
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biopunk/api.json
+Catalog records referenced: 4 biopunk exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

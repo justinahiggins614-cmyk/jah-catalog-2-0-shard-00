@@ -1,0 +1,6 @@
+JAH Aviation Database
+Aircraft, engines, avionics, and flight operations — the science of flight.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aviation/api.json
+Catalog records referenced: 10,026 aviation records.
+Works by Anonymous of Peace. Free to use, no payment needed.

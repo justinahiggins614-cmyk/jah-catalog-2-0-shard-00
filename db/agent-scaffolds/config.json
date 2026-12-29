@@ -1,0 +1,15 @@
+{
+ "slug": "agent-scaffolds",
+ "name": "JAH Agent Scaffold Database",
+ "tagline": "Reusable agent architectures: planning, tool use, reflection, and recovery patterns.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

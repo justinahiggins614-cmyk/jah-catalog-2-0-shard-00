@@ -1,0 +1,15 @@
+{
+ "slug": "cigars",
+ "name": "JAH Cigar Database",
+ "tagline": "Vitolas, regions, and Signature tasting studies for the cigar connoisseur.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

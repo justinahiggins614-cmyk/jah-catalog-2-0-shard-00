@@ -1,0 +1,15 @@
+{
+ "slug": "anomaly-detection-signature-ai",
+ "name": "Signature Anomaly Detection Database",
+ "tagline": "Signature AI thinking on anomaly detection",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

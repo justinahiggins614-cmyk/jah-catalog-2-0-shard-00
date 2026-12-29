@@ -1,0 +1,15 @@
+{
+ "slug": "rubiks-cube",
+ "name": "Signature Rubiks Cube Database",
+ "tagline": "Signature fun and futures: rubiks cube",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

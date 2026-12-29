@@ -1,0 +1,15 @@
+{
+ "slug": "earthquake-prediction",
+ "name": "Signature Earthquake Prediction Database",
+ "tagline": "Signature fun and futures: earthquake prediction",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

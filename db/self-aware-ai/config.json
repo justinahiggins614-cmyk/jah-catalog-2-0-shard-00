@@ -1,0 +1,15 @@
+{
+ "slug": "self-aware-ai",
+ "name": "Self Aware AI Models Database",
+ "tagline": "The catalog of self-aware AI models and concepts \u2014 introspection, metacognition, self-modeling, theory of mind, self-reflection, and the architectures behind them.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Manuscripts Database
+Original Signature manuscripts — full texts, complete works, Signature-authored.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manuscripts-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manuscripts-signature/api.json
+Catalog records referenced: 20 signature manuscript.
+Works by Anonymous of Peace. Free to use, no payment needed.

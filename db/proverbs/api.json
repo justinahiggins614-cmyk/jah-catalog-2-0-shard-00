@@ -1,0 +1,14 @@
+{
+ "slug": "proverbs",
+ "name": "Proverbs Database",
+ "ai_name": "JAH Proverbs Guide",
+ "record_count_catalog_referenced": 79,
+ "record_kind": "proverbs record",
+ "id_prefix": "JAH-PROV",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/proverbs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/proverbs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/proverbs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/proverbs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/proverbs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ai-ability",
+ "name": "AI Ability Database",
+ "tagline": "Public AI knowledge archive: AI abilities - the complete record of what AI can do.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

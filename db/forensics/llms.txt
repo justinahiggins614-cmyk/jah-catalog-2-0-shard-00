@@ -1,0 +1,6 @@
+JAH Forensics Database
+Forensic techniques, evidence types, and legal standards.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forensics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/forensics/api.json
+Catalog records referenced: 10,000 forensics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "cosplay",
+ "name": "JAH Cosplay Database",
+ "tagline": "Characters, craft techniques, and Signature build studies for cosplayers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

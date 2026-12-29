@@ -1,0 +1,6 @@
+JAH Model Card Database
+Real model cards with specs and licenses, plus Signature-original models — every card complete.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-cards/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/model-cards/api.json
+Catalog records referenced: 5,000 model card.
+Works by Anonymous of Peace. Free to use, no payment needed.

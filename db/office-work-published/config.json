@@ -1,0 +1,15 @@
+{
+ "slug": "office-work-published",
+ "name": "JAH Secretarial and Office Work Published Archive Database",
+ "tagline": "Actual published works in office work, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

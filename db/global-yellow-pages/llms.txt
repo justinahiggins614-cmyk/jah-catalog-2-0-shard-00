@@ -1,0 +1,6 @@
+Global Yellow Pages Database
+Global business phone directory — real publicly-advertised listings plus labeled samples.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/global-yellow-pages/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/global-yellow-pages/api.json
+Catalog records referenced: 100 business listing.
+Works by Anonymous of Peace. Free to use, no payment needed.

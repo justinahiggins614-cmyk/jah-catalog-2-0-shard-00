@@ -1,0 +1,14 @@
+{
+ "slug": "limericks",
+ "name": "Signature Limericks Database",
+ "ai_name": "JAH Limericks Creator",
+ "record_count_catalog_referenced": 14,
+ "record_kind": "limericks creation",
+ "id_prefix": "JAH-LIMER",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/limericks/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

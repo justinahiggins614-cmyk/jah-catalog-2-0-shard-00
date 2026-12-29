@@ -1,0 +1,15 @@
+{
+ "slug": "education-public",
+ "name": "Public Education Database",
+ "tagline": "Public knowledge archive for education",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "puzzles",
+ "name": "Signature Puzzles Database",
+ "ai_name": "JAH Puzzles Creator",
+ "record_count_catalog_referenced": 37,
+ "record_kind": "puzzles creation",
+ "id_prefix": "JAH-PUZZ",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/puzzles/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

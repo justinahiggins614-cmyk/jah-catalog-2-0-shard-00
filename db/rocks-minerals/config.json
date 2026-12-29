@@ -1,0 +1,15 @@
+{
+ "slug": "rocks-minerals",
+ "name": "Rocks and Minerals Database",
+ "tagline": "Essential knowledge: rocks and minerals",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

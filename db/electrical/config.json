@@ -1,0 +1,15 @@
+{
+ "slug": "electrical",
+ "name": "JAH Electrical Engineering Database",
+ "tagline": "Circuits, components, properties and test results.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

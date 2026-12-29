@@ -1,0 +1,6 @@
+Public Sculpture Database
+Public knowledge archive for sculpture
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sculpture-public/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sculpture-public/api.json
+Catalog records referenced: 137 sculpture knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

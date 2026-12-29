@@ -1,0 +1,14 @@
+{
+ "slug": "tool-schemas",
+ "name": "JAH Tool Schema Database",
+ "ai_name": "JAH Tool Creator",
+ "record_count_catalog_referenced": 5001,
+ "record_kind": "tool schema",
+ "id_prefix": "JAH-TS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tool-schemas/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

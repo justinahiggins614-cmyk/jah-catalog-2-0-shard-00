@@ -1,0 +1,15 @@
+{
+ "slug": "federated-learning-signature-ai",
+ "name": "Signature Federated Learning Database",
+ "tagline": "Signature AI thinking on federated learning",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ai-intelligence",
+ "name": "AI Intelligence Database",
+ "tagline": "Public AI knowledge archive: AI intelligence - philosophy, cognitive science, safety, governance, futures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "middle-ages",
+ "name": "Middle Ages Database",
+ "tagline": "Essential knowledge: middle ages",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

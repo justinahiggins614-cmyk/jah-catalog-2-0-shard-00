@@ -1,0 +1,15 @@
+{
+ "slug": "dione",
+ "name": "Dione Database",
+ "tagline": "Saturn's cratered companion \u2014 Dione's cliffs, craters, and possible ocean.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "mathematics-study",
+ "name": "JAH Mathematics Signature Study Database",
+ "tagline": "Signature scholarship in mathematics: proof, structure, and mathematical reasoning.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

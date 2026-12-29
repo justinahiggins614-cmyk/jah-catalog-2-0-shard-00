@@ -1,0 +1,14 @@
+{
+ "slug": "astronomy-public",
+ "name": "Public Astronomy Database",
+ "ai_name": "JAH Public Astronomy Archivist",
+ "record_count_catalog_referenced": 28,
+ "record_kind": "astronomy knowledge record",
+ "id_prefix": "JAH-ASTR-PUB",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy-public/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy-public/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy-public/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy-public/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astronomy-public/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

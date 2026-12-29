@@ -1,0 +1,15 @@
+{
+ "slug": "system-monitor",
+ "name": "JAH System Monitoring Database",
+ "tagline": "Keeping the Signature system healthy: health checks, metrics, alerts, dashboards, and incident records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

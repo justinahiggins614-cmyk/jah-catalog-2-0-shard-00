@@ -1,0 +1,6 @@
+JAH Social Work and Counselling Published Archive Database
+Actual published works in social work, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/api.json
+Catalog records referenced: 5,000 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "Signature Campfire Songs Database",
+ "short_name": "campfire-songs",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

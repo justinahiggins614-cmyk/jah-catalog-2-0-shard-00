@@ -1,0 +1,15 @@
+{
+ "slug": "mythology",
+ "name": "JAH Mythology Database",
+ "tagline": "Myths, deities, creatures, and legends from world cultures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

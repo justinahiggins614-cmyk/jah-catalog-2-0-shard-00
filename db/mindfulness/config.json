@@ -1,0 +1,15 @@
+{
+ "slug": "mindfulness",
+ "name": "Signature Mindfulness Database",
+ "tagline": "Signature explorations of mindfulness",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

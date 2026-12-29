@@ -1,0 +1,6 @@
+JAH Materials Database
+Materials, properties, processes and performance data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/materials/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/materials/api.json
+Catalog records referenced: 10,049 material record.
+Works by Anonymous of Peace. Free to use, no payment needed.

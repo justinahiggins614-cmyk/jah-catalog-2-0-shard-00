@@ -1,0 +1,15 @@
+{
+ "slug": "clothing-fashion",
+ "name": "Signature Clothing and Fashion Database",
+ "tagline": "Signature explorations of clothing and fashion",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

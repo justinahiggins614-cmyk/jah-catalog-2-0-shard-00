@@ -1,0 +1,15 @@
+{
+ "slug": "library-catalog",
+ "name": "Library Catalog Database",
+ "tagline": "Master catalog of every library database \u2014 sections, collections, and planned collections, all indexed in one place.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

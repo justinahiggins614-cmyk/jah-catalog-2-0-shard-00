@@ -1,0 +1,15 @@
+{
+ "slug": "demography-public",
+ "name": "Public Demography Database",
+ "tagline": "Public knowledge archive for demography",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "carbon-capture",
+ "name": "Signature Carbon Capture Database",
+ "tagline": "Signature explorations of carbon capture",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

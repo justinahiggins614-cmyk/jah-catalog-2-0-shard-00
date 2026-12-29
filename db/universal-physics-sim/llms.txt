@@ -1,0 +1,6 @@
+Universal Physics Simulation Database
+Accurate universe simulations recreated from the whole physics archive — our universe as the baseline record, variant universes branching from it.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-physics-sim/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-physics-sim/api.json
+Catalog records referenced: 301 universe simulation.
+Works by Anonymous of Peace. Free to use, no payment needed.

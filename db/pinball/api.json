@@ -1,0 +1,14 @@
+{
+ "slug": "pinball",
+ "name": "JAH Pinball Database",
+ "ai_name": "JAH Pinball Creator",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "pinball machine",
+ "id_prefix": "JAH-PIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pinball/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pinball/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pinball/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pinball/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pinball/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

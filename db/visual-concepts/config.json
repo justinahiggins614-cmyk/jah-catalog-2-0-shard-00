@@ -1,0 +1,15 @@
+{
+ "slug": "visual-concepts",
+ "name": "JAH Visual Concept Database",
+ "tagline": "Visual concepts, scene descriptions and composition parameters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

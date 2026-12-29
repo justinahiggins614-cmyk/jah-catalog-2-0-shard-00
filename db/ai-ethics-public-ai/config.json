@@ -1,0 +1,15 @@
+{
+ "slug": "ai-ethics-public-ai",
+ "name": "Public AI Ethics Database",
+ "tagline": "Public AI knowledge archive: ai ethics",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "lego-satellite",
+ "name": "Universal Lego Build Satellite Database",
+ "ai_name": "JAH Lego Engineer",
+ "record_count_catalog_referenced": 106,
+ "record_kind": "lego satellite build",
+ "id_prefix": "JAH-LEGOSAT",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lego-satellite/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lego-satellite/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lego-satellite/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lego-satellite/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/lego-satellite/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

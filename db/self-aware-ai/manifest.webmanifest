@@ -1,0 +1,8 @@
+{
+ "name": "Self Aware AI Models Database",
+ "short_name": "self-aware-ai",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

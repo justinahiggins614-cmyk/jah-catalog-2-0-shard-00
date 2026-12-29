@@ -1,0 +1,15 @@
+{
+ "slug": "system-config",
+ "name": "JAH System Configuration Database",
+ "tagline": "Every switch and dial in the Signature system: flags, profiles, defaults, validation, and feature toggles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+JAH Logic and Proof Database
+Logical rules, proofs, truth tables and inference patterns.
+10,000 catalog logic proof records (referenced, not copied here).
+AI: JAH Logic Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logic-proofs/
+Works by Anonymous of Peace. Free to use, no payment needed.

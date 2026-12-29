@@ -1,0 +1,15 @@
+{
+ "slug": "spontaneous-human-combustion",
+ "name": "Signature Spontaneous Human Combustion Database",
+ "tagline": "Signature explorations of spontaneous human combustion",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

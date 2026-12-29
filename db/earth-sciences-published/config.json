@@ -1,0 +1,15 @@
+{
+ "slug": "earth-sciences-published",
+ "name": "JAH Earth Sciences Published Archive Database",
+ "tagline": "Actual published works in earth sciences, with sources and Signature links.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

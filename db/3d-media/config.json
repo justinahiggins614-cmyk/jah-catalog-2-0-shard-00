@@ -1,0 +1,15 @@
+{
+ "slug": "3d-media",
+ "name": "3D Media Database",
+ "tagline": "Public 3D media knowledge archive: stereoscopy, 3D displays, 3D formats, 3D printing, 3D rendering.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

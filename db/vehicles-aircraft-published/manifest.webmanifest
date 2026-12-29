@@ -1,0 +1,8 @@
+{
+ "name": "JAH Motor Vehicles, Ships and Aircraft Published Archive Database",
+ "short_name": "vehicles-aircraft-published",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

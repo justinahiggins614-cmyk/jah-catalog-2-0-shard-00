@@ -1,0 +1,6 @@
+Public Machine Learning Database
+Public AI knowledge archive: machine learning
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/machine-learning-public-ai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/machine-learning-public-ai/api.json
+Catalog records referenced: 99 public machine learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

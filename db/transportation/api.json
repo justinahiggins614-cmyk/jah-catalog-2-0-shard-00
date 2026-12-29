@@ -1,0 +1,14 @@
+{
+ "slug": "transportation",
+ "name": "JAH Transportation Database",
+ "ai_name": "JAH Transport Creator",
+ "record_count_catalog_referenced": 10100,
+ "record_kind": "transport record",
+ "id_prefix": "JAH-TRN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transportation/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transportation/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transportation/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transportation/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transportation/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

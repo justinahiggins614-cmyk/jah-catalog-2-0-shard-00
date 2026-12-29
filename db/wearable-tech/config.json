@@ -1,0 +1,15 @@
+{
+ "slug": "wearable-tech",
+ "name": "Signature Wearable Tech Database",
+ "tagline": "Signature fun and futures: wearable tech",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

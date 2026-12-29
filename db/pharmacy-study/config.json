@@ -1,0 +1,15 @@
+{
+ "slug": "pharmacy-study",
+ "name": "JAH Pharmacy Signature Study Database",
+ "tagline": "Signature-grade pharmacy studies: curriculum, qualifications, research, findings, methods, and textbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

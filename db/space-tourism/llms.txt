@@ -1,0 +1,6 @@
+Signature Space Tourism Database
+Signature fun and futures: space tourism
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-tourism/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-tourism/api.json
+Catalog records referenced: 150 space tourism creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

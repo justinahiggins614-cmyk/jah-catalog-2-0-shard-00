@@ -1,0 +1,6 @@
+JAH Automotive Database
+Vehicle specs, maintenance and diagnostic records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive/api.json
+Catalog records referenced: 10,001 automotive record.
+Works by Anonymous of Peace. Free to use, no payment needed.

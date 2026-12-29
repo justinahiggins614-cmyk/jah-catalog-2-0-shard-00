@@ -1,0 +1,15 @@
+{
+ "slug": "composers",
+ "name": "Composers Database",
+ "tagline": "Essential knowledge: composers",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

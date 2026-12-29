@@ -1,0 +1,3 @@
+Spec draft — Signature Puzzle Games Database
+Draft only, not filed. Slug puzzle-games; 186 catalog puzzle games exploration records (referenced). AI JAH Puzzle Games Explorer. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

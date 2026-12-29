@@ -1,0 +1,15 @@
+{
+ "slug": "music-performing-arts-study",
+ "name": "JAH Music and Performing Arts Signature Study Database",
+ "tagline": "Music, dance, theatre and performance studies \u2014 Signature scholarship.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

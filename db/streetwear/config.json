@@ -1,0 +1,15 @@
+{
+ "slug": "streetwear",
+ "name": "JAH Streetwear Database",
+ "tagline": "Brands, drops, and Signature culture studies from the streets to luxury.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

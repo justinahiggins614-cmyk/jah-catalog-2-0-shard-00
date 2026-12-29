@@ -1,0 +1,15 @@
+{
+ "slug": "rag-corpora",
+ "name": "JAH RAG Corpus Database",
+ "tagline": "Retrieval-augmented generation: chunking, embeddings, retrieval, and evaluation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

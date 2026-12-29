@@ -1,0 +1,15 @@
+{
+ "slug": "future-technology",
+ "name": "Future Technology Database",
+ "tagline": "Signature explorations of future technology",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

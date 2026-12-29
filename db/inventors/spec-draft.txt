@@ -1,0 +1,3 @@
+Spec draft — Inventors Database
+Draft only, not filed. Slug inventors; 70 catalog inventors record records (referenced). AI JAH Inventors Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

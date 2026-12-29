@@ -1,0 +1,15 @@
+{
+ "slug": "siemens",
+ "name": "JAH Siemens Signature Archive Database",
+ "tagline": "Signature-original editions of Siemens' industrial portfolio: automation, medical imaging, rail, energy, building technology, and software.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

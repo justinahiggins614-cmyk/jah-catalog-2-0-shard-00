@@ -1,0 +1,14 @@
+{
+ "slug": "financial-literacy",
+ "name": "Financial Literacy Database",
+ "ai_name": "JAH Financial Literacy Guide",
+ "record_count_catalog_referenced": 85,
+ "record_kind": "financial literacy record",
+ "id_prefix": "JAH-FIN-LIT",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/financial-literacy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Signature Geography Database
+Signature-developed geography creations and methods
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geography-signature/api.json
+Catalog records referenced: 94 signature geography creation.
+Works by Anonymous of Peace. Free to use, no payment needed.

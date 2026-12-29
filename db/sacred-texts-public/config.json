@@ -1,0 +1,15 @@
+{
+ "slug": "sacred-texts-public",
+ "name": "Public Sacred Texts Database",
+ "tagline": "The sacred texts of all traditions \u2014 the world\u2019s scriptures in full, public-domain translations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

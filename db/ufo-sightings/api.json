@@ -1,0 +1,14 @@
+{
+ "slug": "ufo-sightings",
+ "name": "Signature UFO Sightings Database",
+ "ai_name": "JAH UFO Sightings Explorer",
+ "record_count_catalog_referenced": 90,
+ "record_kind": "ufo sightings exploration",
+ "id_prefix": "JAH-UFO",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ufo-sightings/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

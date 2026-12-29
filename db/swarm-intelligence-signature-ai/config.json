@@ -1,0 +1,15 @@
+{
+ "slug": "swarm-intelligence-signature-ai",
+ "name": "Signature Swarm Intelligence Database",
+ "tagline": "Signature AI thinking on swarm intelligence",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

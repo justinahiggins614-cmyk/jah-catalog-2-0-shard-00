@@ -1,0 +1,15 @@
+{
+ "slug": "journalism-study",
+ "name": "JAH Journalism and Reporting Signature Study Database",
+ "tagline": "Signature scholarship on reporting, news craft, and media ethics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

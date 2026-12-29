@@ -1,0 +1,6 @@
+JAH Hotel, Restaurants and Catering Published Archive Database
+Actual published works in hospitality, with sources and Signature links.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-published/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-published/api.json
+Catalog records referenced: 5,002 published work.
+Works by Anonymous of Peace. Free to use, no payment needed.

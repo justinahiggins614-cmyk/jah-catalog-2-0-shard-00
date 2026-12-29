@@ -1,0 +1,6 @@
+Signature Loch Ness Monster Database
+Signature explorations of loch ness monster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loch-ness/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loch-ness/api.json
+Catalog records referenced: 100 loch ness monster exploration.
+Works by Anonymous of Peace. Free to use, no payment needed.

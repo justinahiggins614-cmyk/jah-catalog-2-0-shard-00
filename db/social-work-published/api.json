@@ -1,0 +1,14 @@
+{
+ "slug": "social-work-published",
+ "name": "JAH Social Work and Counselling Published Archive Database",
+ "ai_name": "JAH Social Work Archivist",
+ "record_count_catalog_referenced": 5000,
+ "record_kind": "published work",
+ "id_prefix": "JAH-social-work-published-P-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-published/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

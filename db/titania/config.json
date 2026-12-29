@@ -1,0 +1,15 @@
+{
+ "slug": "titania",
+ "name": "Titania Database",
+ "tagline": "Queen of Uranus' moons \u2014 Titania's canyons and possible ocean.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}
