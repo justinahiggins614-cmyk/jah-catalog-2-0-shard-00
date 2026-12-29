@@ -1,0 +1,14 @@
+{
+ "slug": "gen-random-adventure-wheel",
+ "name": "The Random Adventure Wheel Database",
+ "ai_name": "JAH Random Adventure Wheel Generator",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "adventure",
+ "id_prefix": "JAH-RAW-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

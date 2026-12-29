@@ -1,0 +1,15 @@
+{
+ "slug": "db-memory-showdown-signature",
+ "name": "Signature Memory Showdown Database",
+ "tagline": "The Signature treatment of memory showdowns: 34 packs with Signature recall gauntlets and mind-palace scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

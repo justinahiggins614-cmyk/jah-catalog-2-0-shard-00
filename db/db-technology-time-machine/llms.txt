@@ -1,0 +1,6 @@
+The Technology Time Machine Database
+Technologies compared across past, present, and future: where each invention came from, what it is now, and where it is honestly headed. Every record rides the timeline - the oldest form, the working version, and the speculative horizon - with maturity labeling throughout. Speculative futures are labeled speculative, never established fact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-technology-time-machine/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-technology-time-machine/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

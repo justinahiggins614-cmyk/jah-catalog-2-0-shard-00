@@ -1,0 +1,6 @@
+The Reference Data Registry Signature Database
+Shared codes, controlled vocabularies, units of measure, and classifications: authoritative lists with versioning, deprecation, and supersession.
+34 catalog reference data record records (referenced, not copied here).
+AI: JAH Reference Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-diy-room-transformation",
+ "name": "The DIY Room Transformation Database",
+ "tagline": "Room makeover concepts for real spaces, budgets, and styles \u2014 planned end to end. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

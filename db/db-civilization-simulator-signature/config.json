@@ -1,0 +1,15 @@
+{
+ "slug": "db-civilization-simulator-signature",
+ "name": "The Civilization Simulator Signature Database",
+ "tagline": "His original Signature edition: Simulate how resources, technology, population, and institutions shape fictional societies: every model runnable, every dynamic explorable. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

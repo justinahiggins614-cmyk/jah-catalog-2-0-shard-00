@@ -1,0 +1,6 @@
+The Pocket Workshop Database
+Design an entire workshop that fits in a pocket: tools, materials, and jigs. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/api.json
+Catalog records referenced: 34 pocket workshop plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-toy-design-studio",
+ "name": "The Toy Design Studio",
+ "tagline": "Design original toys from concept to prototype: play value, safety, and build plans. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

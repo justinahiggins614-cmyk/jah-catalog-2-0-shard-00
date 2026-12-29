@@ -1,0 +1,15 @@
+{
+ "slug": "db-global-learning-access",
+ "name": "The Global Learning Access Database",
+ "tagline": "How every person can access learning: schools, connectivity, languages, and libraries - every pathway proven and scalable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-tutorial-content-signature",
+ "name": "The Tutorial Content Database Signature Database",
+ "tagline": "Skills and topics converted into clear lessons and exercises. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

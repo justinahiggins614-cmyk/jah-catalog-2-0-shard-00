@@ -1,0 +1,15 @@
+{
+ "slug": "db-technology-time-machine",
+ "name": "The Technology Time Machine Database",
+ "tagline": "Technologies compared across past, present, and future: where each invention came from, what it is now, and where it is honestly headed. Every record rides the timeline - the oldest form, the working version, and the speculative horizon - with maturity labeling throughout. Speculative futures are labeled speculative, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

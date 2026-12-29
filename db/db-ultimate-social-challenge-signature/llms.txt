@@ -1,0 +1,6 @@
+Signature Ultimate Social Challenge Database
+The Signature treatment: 34 packs with Signature champion-of-champions finals and legend scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-social-challenge-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-social-challenge-signature/api.json
+Catalog records referenced: 34 gauntlet pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

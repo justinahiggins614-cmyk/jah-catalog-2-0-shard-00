@@ -1,0 +1,6 @@
+The Unsolved Archaeology Database
+Thirty-four of archaeology greatest unsolved problems - the human past in material form: undeciphered scripts, lost cities, and the technologies time forgot - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-archaeology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-archaeology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

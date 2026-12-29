@@ -1,0 +1,15 @@
+{
+ "slug": "db-icebreaker-genius",
+ "name": "The Icebreaker Genius Database",
+ "tagline": "34 Icebreaker Genius packs \u2014 actually-fun openers for any group, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

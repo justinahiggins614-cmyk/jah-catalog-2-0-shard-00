@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-cosmology",
+ "name": "The Unsolved Cosmology Database",
+ "tagline": "Thirty-four famous open problems in cosmology, from the Hubble tension to the ultimate fate of the fate: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

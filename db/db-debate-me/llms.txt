@@ -1,0 +1,6 @@
+The Debate Me Database
+34 Debate Me packs — friendly motions with pro/con talking points, fully playable debates.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-me/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-me/api.json
+Catalog records referenced: 34 debate pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

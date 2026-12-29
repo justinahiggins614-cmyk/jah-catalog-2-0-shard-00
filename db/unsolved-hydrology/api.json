@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-hydrology",
+ "name": "The Unsolved Hydrology Database",
+ "ai_name": "JAH Unsolved Hydrology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem record",
+ "id_prefix": "JAH-USHY-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-hydrology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-hydrology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-hydrology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-hydrology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-hydrology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

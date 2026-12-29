@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-celebration",
+ "name": "The Endless Celebration Database",
+ "tagline": "Reasons to gather, endlessly: the engine designs complete celebrations - holidays invented, milestones honored, ordinary Tuesdays made festive - each with its rituals, food, and joy. Every record is a full celebration plan. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

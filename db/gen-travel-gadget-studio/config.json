@@ -1,0 +1,15 @@
+{
+ "slug": "gen-travel-gadget-studio",
+ "name": "The Travel Gadget Studio",
+ "tagline": "Design travel gadgets around real trips: weight, power, and packing constraints. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

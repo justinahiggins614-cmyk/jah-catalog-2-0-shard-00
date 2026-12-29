@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-challenge-creator",
+ "name": "The Infinite Challenge Creator",
+ "tagline": "Tests worth taking, endlessly: the engine designs complete challenges - fitness, skill, creativity, courage - each with levels, rules, and a way to know you won. Every record is a full challenge with honest difficulty and real growth. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

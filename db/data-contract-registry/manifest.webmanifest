@@ -1,0 +1,8 @@
+{
+ "name": "The Data Contract Registry Database",
+ "short_name": "data-contract-registry",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

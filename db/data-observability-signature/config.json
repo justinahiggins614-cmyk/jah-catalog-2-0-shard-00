@@ -1,0 +1,15 @@
+{
+ "slug": "data-observability-signature",
+ "name": "The Data Observability Signature Database",
+ "tagline": "Freshness tracking, distribution-shift detection, missing-value reports, anomaly alerts, pipeline-failure records, and quality trends.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

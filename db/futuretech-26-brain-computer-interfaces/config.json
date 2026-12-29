@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-26-brain-computer-interfaces",
+ "name": "The Brain-Computer Interfaces Future Technology Database",
+ "tagline": "From EEG to implanted neural interfaces: devices allowing people to control computers or prosthetics through neural signals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "telecom-operations",
+ "name": "The Telecom Operations Database",
+ "tagline": "The full telecom industry: mobile networks, fiber and broadband, routing and the internet core, radio access, spectrum coordination, billing and provisioning, service quality, and communications infrastructure - every record a complete operational file taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

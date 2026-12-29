@@ -1,0 +1,15 @@
+{
+ "slug": "db-minute-to-win-it-signature",
+ "name": "Signature Minute-to-Win-It Database",
+ "tagline": "The Signature treatment of Minute to Win It: 34 packs with Signature stunt championships and lightning scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Saraiki Language Database
+Learn Saraiki from the ground up: the language overview, the Shahmukhi Perso-Arabic script, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Saraiki in Shahmukhi script plus transliteration plus English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-saraiki/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-saraiki/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Wildest Animal Abilities Database
+Extraordinary senses, movement, and survival adaptations - the superpowers evolution actually built.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-wildest-animal-abilities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-wildest-animal-abilities/api.json
+Catalog records referenced: 34 animal ability record.
+Works by Anonymous of Peace. Free to use, no payment needed.

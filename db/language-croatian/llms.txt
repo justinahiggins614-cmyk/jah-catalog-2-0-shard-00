@@ -1,0 +1,6 @@
+The Croatian Language Database
+Learn Croatian from the ground up: the language overview, the 30-letter Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Croatian plus romanization plus English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-croatian/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-croatian/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

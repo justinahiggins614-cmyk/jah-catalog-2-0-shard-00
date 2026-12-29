@@ -1,0 +1,15 @@
+{
+ "slug": "db-next-big-community-idea",
+ "name": "The Next Big Community Idea Database Database",
+ "tagline": "Original shared activities and creative formats from community interests. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

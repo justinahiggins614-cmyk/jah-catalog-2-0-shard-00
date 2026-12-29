@@ -1,0 +1,6 @@
+Signature Two Truths and a Lie Database
+The Signature treatment of Two Truths and a Lie: 34 round packs with Signature tell-spotting guides and bluff-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-two-truths-and-a-lie-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-two-truths-and-a-lie-signature/api.json
+Catalog records referenced: 34 round pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

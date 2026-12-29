@@ -1,0 +1,6 @@
+The Autonomous AI Companies Future Technology Database
+From algorithmic trading to agent-run startups: the ladder from automation to businesses where AI agents handle product design, marketing, customer service, software, and operations with minimal human oversight.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-8-autonomous-ai-companies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-8-autonomous-ai-companies/api.json
+Catalog records referenced: 34 autonomous company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

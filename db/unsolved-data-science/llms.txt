@@ -1,0 +1,6 @@
+The Unsolved Data Science Database
+Thirty-four famous open problems in data science, from reproducibility and causation to scaling laws and a unified theory: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

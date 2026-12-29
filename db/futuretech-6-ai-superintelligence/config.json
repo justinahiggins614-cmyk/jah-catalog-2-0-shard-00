@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-6-ai-superintelligence",
+ "name": "The AI Superintelligence Future Technology Database",
+ "tagline": "From the 1950 Turing test to today's frontier models: documented milestones, scaling laws, evaluation science, alignment research, and clearly-labeled speculative projections of machine superintelligence \u2014 AI that could outperform humans across virtually every intellectual field.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

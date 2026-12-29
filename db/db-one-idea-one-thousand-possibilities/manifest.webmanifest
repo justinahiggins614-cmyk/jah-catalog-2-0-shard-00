@@ -1,0 +1,8 @@
+{
+ "name": "The One Idea, One Thousand Possibilities Database",
+ "short_name": "db-one-idea-one-thousand-possibilities",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

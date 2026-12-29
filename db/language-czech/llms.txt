@@ -1,0 +1,6 @@
+The Czech Language Database
+Learn Czech from the ground up: the language overview, the 42-letter alphabet, pronunciation and phonology including the famous ř, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Czech with pronunciation and English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-czech/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-czech/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

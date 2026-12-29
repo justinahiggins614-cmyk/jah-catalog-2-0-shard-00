@@ -1,0 +1,15 @@
+{
+ "slug": "db-friend-group-challenge",
+ "name": "The Friend Group Challenge Database",
+ "tagline": "34 Friend Group Challenge packs \u2014 team dares, missions, and bonding quests, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

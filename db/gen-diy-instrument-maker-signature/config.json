@@ -1,0 +1,15 @@
+{
+ "slug": "gen-diy-instrument-maker-signature",
+ "name": "The DIY Instrument Maker Database (Signature Edition)",
+ "tagline": "Signature edition: Design and build musical instruments from simple materials and real acoustics. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

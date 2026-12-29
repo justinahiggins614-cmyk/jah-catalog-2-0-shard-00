@@ -1,0 +1,14 @@
+{
+ "slug": "reference-data-registry",
+ "name": "The Reference Data Registry Database",
+ "ai_name": "JAH Reference Data Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "reference data record",
+ "id_prefix": "JAH-RDRG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

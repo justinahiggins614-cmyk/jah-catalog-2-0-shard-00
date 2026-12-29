@@ -1,0 +1,15 @@
+{
+ "slug": "db-business-idea-treasure-chest",
+ "name": "The Business Idea Treasure Chest",
+ "tagline": "Business ideas with real analysis: customers, costs, and first steps. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

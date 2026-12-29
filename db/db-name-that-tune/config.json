@@ -1,0 +1,15 @@
+{
+ "slug": "db-name-that-tune",
+ "name": "The Name That Tune Database",
+ "tagline": "34 Name That Tune packs \u2014 hum, clue, and lyric-free guessing rounds, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

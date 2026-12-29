@@ -1,0 +1,15 @@
+{
+ "slug": "db-build-a-civilization-signature",
+ "name": "The Build a Civilization Signature Database",
+ "tagline": "His original Signature edition: Design complete fictional civilizations: resources, infrastructure, governance, culture, and technology - every civilization fully worked, every system connected. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

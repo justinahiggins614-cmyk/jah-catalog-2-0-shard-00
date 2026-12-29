@@ -1,0 +1,15 @@
+{
+ "slug": "db-astonishing-numbers-signature",
+ "name": "The Astonishing Numbers Database Signature Database",
+ "tagline": "His original Signature edition: Huge, tiny, and counterintuitive numbers turned into visual comparisons you can actually picture. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

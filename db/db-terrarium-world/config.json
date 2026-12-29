@@ -1,0 +1,15 @@
+{
+ "slug": "db-terrarium-world",
+ "name": "The Terrarium World Database",
+ "tagline": "Terrariums of every kind: closed, open, and aquatic miniature ecosystems. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

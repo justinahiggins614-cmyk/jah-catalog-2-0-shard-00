@@ -1,0 +1,15 @@
+{
+ "slug": "db-finish-the-sentence",
+ "name": "The Finish the Sentence Database",
+ "tagline": "34 Finish the Sentence story packs \u2014 creative starters with sample endings, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

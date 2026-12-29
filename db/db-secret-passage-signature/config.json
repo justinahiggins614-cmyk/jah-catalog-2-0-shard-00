@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-passage-signature",
+ "name": "The Secret Passage Signature Database",
+ "tagline": "His original Signature edition: Imaginary buildings with hidden rooms, concealed routes, and architectural puzzles: every floor plan hides a way through. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

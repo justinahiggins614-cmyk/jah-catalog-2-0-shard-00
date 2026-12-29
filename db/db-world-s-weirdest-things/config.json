@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-weirdest-things",
+ "name": "The World's Weirdest Things Database",
+ "tagline": "A catalog of the bizarre: strange objects, unusual places, odd traditions, and unexpected phenomena from every corner of the planet.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

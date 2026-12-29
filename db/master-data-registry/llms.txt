@@ -1,0 +1,6 @@
+The Master Data Registry Database
+Canonical master data records: golden-record identity, merge and split history, survivorship rules for people, organizations, products, locations, materials, and assets.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/api.json
+Catalog records referenced: 34 master data record.
+Works by Anonymous of Peace. Free to use, no payment needed.

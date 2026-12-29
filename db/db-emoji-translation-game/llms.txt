@@ -1,0 +1,6 @@
+The Emoji Translation Game Database
+34 emoji-translation puzzle packs — decode the emoji into phrases, fully playable rounds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-emoji-translation-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-emoji-translation-game/api.json
+Catalog records referenced: 34 puzzle pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

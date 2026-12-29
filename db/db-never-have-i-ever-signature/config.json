@@ -1,0 +1,15 @@
+{
+ "slug": "db-never-have-i-ever-signature",
+ "name": "Signature Never Have I Ever Database",
+ "tagline": "The Signature treatment of Never Have I Ever: 34 prompt packs plus Signature lightning twists, comeback scoring, and party-tested variants.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

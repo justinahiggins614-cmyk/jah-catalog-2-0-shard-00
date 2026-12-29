@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-17-humanlike-androids",
+ "name": "The Humanlike Androids Future Technology Database",
+ "tagline": "From animatronics to lifelike androids: robots designed to look and behave like people, raising questions about identity, companionship, work, and trust.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-household-game-night-signature",
+ "name": "Signature Household Game Night Database",
+ "tagline": "The Signature treatment of Household Game Night: 34 packs with Signature finale games and game-night-champion scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

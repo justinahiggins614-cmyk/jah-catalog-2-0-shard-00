@@ -1,0 +1,6 @@
+The Signature Community Creation Database
+Made together: the database celebrates community creations - murals, gardens, festivals, and shared works - each fully told with its people and process. Every record is a complete creation. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-community-creation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-community-creation/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

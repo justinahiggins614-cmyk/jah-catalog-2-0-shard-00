@@ -1,0 +1,15 @@
+{
+ "slug": "language-serbian",
+ "name": "The Serbian Language Database",
+ "tagline": "Learn Serbian from the ground up: the language overview, the dual Cyrillic/Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Serbian in Cyrillic script plus Latin transliteration plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

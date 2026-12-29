@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-materials-science",
+ "name": "The Unsolved Materials Science Database",
+ "ai_name": "JAH Unsolved Materials Science Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem",
+ "id_prefix": "JAH-USMT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-materials-science/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-materials-science/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-materials-science/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-materials-science/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-materials-science/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-flag-creator",
+ "name": "The Personal Flag Creator Database",
+ "tagline": "The Personal Flag Creator \u2014 designs personal flags: colors, emblem, and layout.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

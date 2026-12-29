@@ -1,0 +1,6 @@
+The Smart Home of Tomorrow Database
+The connected home imagined forward: rooms that adapt to their people, energy that manages itself, kitchens that plan, and houses that maintain themselves. Every record is a complete concept - what it does, how it would work, the feasibility read, and the hardest problem it faces. Speculative concepts with feasibility framing, never presented as established fact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-smart-home-of-tomorrow/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-smart-home-of-tomorrow/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

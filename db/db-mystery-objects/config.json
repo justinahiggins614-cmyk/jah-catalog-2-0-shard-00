@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-objects",
+ "name": "The Mystery Objects Database",
+ "tagline": "Can you identify these unfamiliar objects? Each entry gives you the clues - then the verified solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

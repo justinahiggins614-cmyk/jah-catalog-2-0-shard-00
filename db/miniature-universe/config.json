@@ -1,0 +1,15 @@
+{
+ "slug": "miniature-universe",
+ "name": "The Miniature Universe Database",
+ "tagline": "Reimagine any everyday environment as a tiny, fully detailed world: scale math, materials, lighting, and scene-building techniques that turn a kitchen, a bookshop, or a harbor into a miniature universe you can hold in your hands. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

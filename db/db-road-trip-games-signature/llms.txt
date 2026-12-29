@@ -1,0 +1,6 @@
+Signature Road Trip Games Database
+The Signature treatment of Road Trip Games: 34 packs with Signature mile-marker championships and road-warrior scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-games-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-games-signature/api.json
+Catalog records referenced: 34 travel pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

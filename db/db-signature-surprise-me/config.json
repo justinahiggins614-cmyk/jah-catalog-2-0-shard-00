@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-surprise-me",
+ "name": "The Signature Surprise Me Engine",
+ "tagline": "Delight on demand: the engine generates surprises - for yourself, for friends, for ordinary days made extraordinary - each fully planned with its reveal. Every record is a complete surprise. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

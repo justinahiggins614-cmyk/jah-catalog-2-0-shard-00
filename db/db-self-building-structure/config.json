@@ -1,0 +1,15 @@
+{
+ "slug": "db-self-building-structure",
+ "name": "The Self-Building Structure Database",
+ "tagline": "Buildings that build themselves, imagined honestly: swarms that print walls, materials that assemble on command, structures that repair their own cracks. Every record is a complete concept - the system, how it would work, the feasibility read, and the control problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

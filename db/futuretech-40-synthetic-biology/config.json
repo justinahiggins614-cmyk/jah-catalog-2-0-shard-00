@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-40-synthetic-biology",
+ "name": "The Synthetic Biology Future Technology Database",
+ "tagline": "From recombinant DNA to engineering organisms that produce medicines, materials, fuels, and other useful substances.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

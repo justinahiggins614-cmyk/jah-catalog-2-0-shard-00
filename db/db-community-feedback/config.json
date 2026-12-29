@@ -1,0 +1,15 @@
+{
+ "slug": "db-community-feedback",
+ "name": "The Community Feedback Database Database",
+ "tagline": "Suggestions organized, themes identified, follow-ups tracked. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

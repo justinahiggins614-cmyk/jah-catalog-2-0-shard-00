@@ -1,0 +1,15 @@
+{
+ "slug": "gen-creator-mascot",
+ "name": "The Creator Mascot Database Database",
+ "tagline": "Recognizable mascots with designs, personalities, and backstories. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

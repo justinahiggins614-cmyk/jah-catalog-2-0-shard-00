@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-category",
+ "name": "The Secret Category Database",
+ "tagline": "34 Secret Category packs \u2014 guess the hidden link between clues, fully playable rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

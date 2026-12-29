@@ -1,0 +1,6 @@
+The Never-Ending Quest Database
+Adventures that never conclude: the database produces new quests from evolving objectives - each complete with its call, trials, companions, and the next horizon. Every record is a full quest ready to play. Samples of the quest engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-never-ending-quest/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-never-ending-quest/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

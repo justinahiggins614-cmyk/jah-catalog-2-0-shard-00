@@ -1,0 +1,8 @@
+{
+ "name": "The Never-Ending Quest Signature Database",
+ "short_name": "db-never-ending-quest-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

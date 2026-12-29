@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-human-wonders",
+ "name": "The Signature Human Wonders Database",
+ "tagline": "What people can do: the database celebrates verified human achievements - feats of endurance, creativity, kindness, and genius - each fully told with its story and training. Every record is a complete wonder. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-lithuanian",
+ "name": "The Lithuanian Language Database",
+ "tagline": "Learn Lithuanian from the ground up: the language overview, the 32-letter Latin alphabet with diacritics, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Lithuanian in Latin script with diacritics plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

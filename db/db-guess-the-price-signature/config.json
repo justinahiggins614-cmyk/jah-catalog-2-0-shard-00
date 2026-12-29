@@ -1,0 +1,15 @@
+{
+ "slug": "db-guess-the-price-signature",
+ "name": "Signature Guess the Price Database",
+ "tagline": "The Signature treatment of Guess the Price: 34 packs with Signature showcase finals and price-master scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

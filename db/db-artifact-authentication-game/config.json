@@ -1,0 +1,15 @@
+{
+ "slug": "db-artifact-authentication-game",
+ "name": "The Artifact Authentication Game Database",
+ "tagline": "Spot the replica, the altered, and the authentic: a fictional game of connoisseurship where every judgment is checkable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

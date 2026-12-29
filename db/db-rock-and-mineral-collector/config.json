@@ -1,0 +1,15 @@
+{
+ "slug": "db-rock-and-mineral-collector",
+ "name": "The Rock and Mineral Collector Database",
+ "tagline": "Rocks and minerals: identification, collecting ethics, and display. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

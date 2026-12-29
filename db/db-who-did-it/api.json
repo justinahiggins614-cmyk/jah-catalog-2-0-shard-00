@@ -1,0 +1,14 @@
+{
+ "slug": "db-who-did-it",
+ "name": "The Who Did It? Database",
+ "ai_name": "JAH Whodunit Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "whodunit story record",
+ "id_prefix": "JAH-MWDD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

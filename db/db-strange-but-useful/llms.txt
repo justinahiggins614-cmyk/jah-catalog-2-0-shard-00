@@ -1,0 +1,6 @@
+The Strange but Useful Database
+Unusual facts, tools, and techniques with genuine practical applications - weird works.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-but-useful/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-but-useful/api.json
+Catalog records referenced: 34 strange but useful record.
+Works by Anonymous of Peace. Free to use, no payment needed.

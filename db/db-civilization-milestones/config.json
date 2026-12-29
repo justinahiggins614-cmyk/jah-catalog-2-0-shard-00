@@ -1,0 +1,15 @@
+{
+ "slug": "db-civilization-milestones",
+ "name": "The Civilization Milestones Database",
+ "tagline": "The great thresholds humanity has crossed - and the ones ahead: every milestone dated, evidenced, and explained. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

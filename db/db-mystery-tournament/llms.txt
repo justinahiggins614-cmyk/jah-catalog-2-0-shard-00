@@ -1,0 +1,6 @@
+The Mystery Tournament Database
+Multi-stage detective competitions: formats, rounds, and scoring systems that reward evidence-based deduction - every tournament winnable by logic alone. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-tournament/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-tournament/api.json
+Catalog records referenced: 34 mystery tournament record.
+Works by Anonymous of Peace. Free to use, no payment needed.

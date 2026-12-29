@@ -1,0 +1,8 @@
+{
+ "name": "The Infinite Visual Effects Database",
+ "short_name": "gen-infinite-visual-effects",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

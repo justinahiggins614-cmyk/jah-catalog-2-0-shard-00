@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-talent-show",
+ "name": "The Secret Talent Show Database",
+ "tagline": "34 Secret Talent Show packs \u2014 surprise performance challenges with judging rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

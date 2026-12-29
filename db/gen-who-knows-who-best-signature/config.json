@@ -1,0 +1,15 @@
+{
+ "slug": "gen-who-knows-who-best-signature",
+ "name": "Signature Who Knows Who Best Database",
+ "tagline": "The Signature treatment: an expanded Who Knows Who Best generator with deeper question banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

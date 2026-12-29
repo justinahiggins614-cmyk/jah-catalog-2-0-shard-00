@@ -1,0 +1,6 @@
+The Autonomous Ocean Explorers Future Technology Database
+From bathyscaphes to robot fleets mapping the deep sea and searching for new biological and mineral resources.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-24-autonomous-ocean-explorers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-24-autonomous-ocean-explorers/api.json
+Catalog records referenced: 34 ocean explorer record.
+Works by Anonymous of Peace. Free to use, no payment needed.

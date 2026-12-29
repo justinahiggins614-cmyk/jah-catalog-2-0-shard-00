@@ -1,0 +1,6 @@
+The Mega Structure Concept Database
+Design colossal fictional structures: arcologies, space elevators, ocean platforms, and orbital rings - every concept fully engineered on paper. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mega-structure-concept/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mega-structure-concept/api.json
+Catalog records referenced: 34 mega-structure concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

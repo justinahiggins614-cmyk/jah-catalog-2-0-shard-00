@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-29-artificial-vision",
+ "name": "The Artificial Vision Future Technology Database",
+ "tagline": "From Braille to retinal implants, visual prostheses, and brain interfaces intended to restore aspects of sight.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

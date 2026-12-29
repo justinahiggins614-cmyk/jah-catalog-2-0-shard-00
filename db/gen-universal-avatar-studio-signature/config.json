@@ -1,0 +1,15 @@
+{
+ "slug": "gen-universal-avatar-studio-signature",
+ "name": "The Universal Avatar Studio Signature Database",
+ "tagline": "His original Signature edition: every face a sworn identity, every style a covenant of self, every avatar honestly yours Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

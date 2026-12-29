@@ -1,0 +1,15 @@
+{
+ "slug": "db-personal-utility-belt",
+ "name": "The Personal Utility Belt Database",
+ "tagline": "Wearable carry systems: what to carry and how to carry it well. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

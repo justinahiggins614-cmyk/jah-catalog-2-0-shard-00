@@ -1,0 +1,15 @@
+{
+ "slug": "gen-content-calendar-generator-signature",
+ "name": "The Content Calendar Generator Signature Database",
+ "tagline": "Posts, videos, and events organized into a manageable schedule. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

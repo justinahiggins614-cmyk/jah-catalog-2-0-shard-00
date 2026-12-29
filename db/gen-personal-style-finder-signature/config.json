@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-style-finder-signature",
+ "name": "Signature Personal Style Finder Database",
+ "tagline": "The Signature treatment: an expanded style generator with couture-level banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

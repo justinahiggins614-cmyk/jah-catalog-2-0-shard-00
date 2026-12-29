@@ -1,0 +1,8 @@
+{
+ "name": "The One-in-a-Million Database Signature Database",
+ "short_name": "db-one-in-a-million-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

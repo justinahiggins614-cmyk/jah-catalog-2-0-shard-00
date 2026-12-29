@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-bucket-list",
+ "name": "The Infinite Bucket List Database",
+ "tagline": "Dreams with deadlines, endlessly: the engine designs complete life lists - adventures, learnings, makings, givings - each with its why, its how, and its first step. Every record is a dream made actionable. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

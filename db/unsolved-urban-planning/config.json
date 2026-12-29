@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-urban-planning",
+ "name": "The Unsolved Urban Planning Database",
+ "tagline": "Thirty-four of urban planning greatest unsolved problems - cities as human systems: movement, housing, and the plans that shape millions of lives - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

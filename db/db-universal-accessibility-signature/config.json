@@ -1,0 +1,15 @@
+{
+ "slug": "db-universal-accessibility-signature",
+ "name": "The Universal Accessibility Signature Database",
+ "tagline": "His original Signature edition: Design a world usable by everyone: buildings, technology, transport, and services that work for every body and every mind. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-49-full-body-haptic-reality",
+ "name": "The Full-Body Haptic Reality Future Technology Database",
+ "tagline": "From rumble packs to wearables that simulate touch, pressure, vibration, and other physical sensations in games and virtual environments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

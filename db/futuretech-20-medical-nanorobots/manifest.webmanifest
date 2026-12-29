@@ -1,0 +1,8 @@
+{
+ "name": "The Medical Nanorobots Future Technology Database",
+ "short_name": "futuretech-20-medical-nanorobots",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

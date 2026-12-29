@@ -1,0 +1,15 @@
+{
+ "slug": "db-build-a-nation-signature",
+ "name": "The Build a Nation Signature Database",
+ "tagline": "His original Signature edition: Create complete fictional countries: maps, symbols, public services, industries, and laws - every nation fully constituted. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

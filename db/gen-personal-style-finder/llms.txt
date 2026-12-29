@@ -1,0 +1,6 @@
+The Personal Style Finder Database
+The Personal Style Finder — generates style archetypes with palette and signature detail.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-style-finder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-style-finder/api.json
+Catalog records referenced: 34 style profile.
+Works by Anonymous of Peace. Free to use, no payment needed.

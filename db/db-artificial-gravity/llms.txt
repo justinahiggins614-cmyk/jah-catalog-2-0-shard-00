@@ -1,0 +1,6 @@
+The Artificial Gravity Database
+Weight where there is none, imagined honestly: rotating habitats, gravity-graded stations, and the medicine of living under spin. Every record explains the real physics first - rotational habitats and the other proposed methods - then the concept, the feasibility read, and the Coriolis problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-artificial-gravity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-artificial-gravity/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Digital Twin Playground
+Build living virtual replicas of anything - a city block, a machine, a garden, even a day in your life - and run what-if experiments on the twin before touching the real thing. Every record is a complete twin scenario: the thing being mirrored, the live data feeding it, the experiments you can run, and what the twin teaches you. Samples of the engine's output, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-digital-twin-playground/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-digital-twin-playground/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

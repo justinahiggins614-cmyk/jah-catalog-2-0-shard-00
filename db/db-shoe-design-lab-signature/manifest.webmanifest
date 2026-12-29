@@ -1,0 +1,8 @@
+{
+ "name": "The Shoe Design Lab (Signature Edition)",
+ "short_name": "db-shoe-design-lab-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

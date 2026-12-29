@@ -1,0 +1,3 @@
+Spec draft — The Internet Slang Decoder Database
+Draft only, not filed. Slug db-internet-slang-decoder; 34 catalog slang decoder record records (referenced). AI JAH Slang Decoder. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

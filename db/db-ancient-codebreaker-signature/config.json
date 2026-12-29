@@ -1,0 +1,15 @@
+{
+ "slug": "db-ancient-codebreaker-signature",
+ "name": "The Ancient Codebreaker Signature Database",
+ "tagline": "His original Signature edition: Historical scripts and inscriptions with their decipherment histories: how dead writing was brought back to life - and the scripts still waiting. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

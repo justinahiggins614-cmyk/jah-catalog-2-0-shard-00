@@ -1,0 +1,6 @@
+The Greatest Coincidences Database
+Remarkable coincidences examined honestly - documented events separated from embellished stories.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-coincidences/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-coincidences/api.json
+Catalog records referenced: 34 coincidence record.
+Works by Anonymous of Peace. Free to use, no payment needed.

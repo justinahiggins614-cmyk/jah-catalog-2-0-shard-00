@@ -1,0 +1,15 @@
+{
+ "slug": "db-birthday-surprise-signature",
+ "name": "Signature Birthday Surprise Database",
+ "tagline": "The Signature treatment of Birthday Surprise: 34 packs with Signature grand-finale moments and party-planner scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-hot-takes-signature",
+ "name": "Signature Hot Takes Database",
+ "tagline": "The Signature treatment of Hot Takes: 34 packs with Signature take-defense rounds and boldest-take scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

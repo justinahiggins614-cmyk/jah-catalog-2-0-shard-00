@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Finish the Sentence Archivist",
+ "slug": "db-finish-the-sentence",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

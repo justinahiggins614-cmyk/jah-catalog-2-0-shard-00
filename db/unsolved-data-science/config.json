@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-data-science",
+ "name": "The Unsolved Data Science Database",
+ "tagline": "Thirty-four famous open problems in data science, from reproducibility and causation to scaling laws and a unified theory: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

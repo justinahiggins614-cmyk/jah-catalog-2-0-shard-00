@@ -1,0 +1,15 @@
+{
+ "slug": "db-wow-factor",
+ "name": "The Wow Factor Database",
+ "tagline": "A hall of fame of the single most astonishing exemplar in each category: extraordinary discoveries, inventions, natural phenomena, and human achievements.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

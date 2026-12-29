@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-lives-of-everyday-objects",
+ "name": "The Secret Lives of Everyday Objects Database",
+ "tagline": "The surprising engineering and history hiding inside ordinary possessions - what your stuff is really doing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

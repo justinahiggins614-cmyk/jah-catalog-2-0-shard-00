@@ -1,0 +1,15 @@
+{
+ "slug": "gen-marble-run-designer-signature",
+ "name": "The Marble Run Designer Database (Signature Edition)",
+ "tagline": "Signature edition: Design marble runs: tracks, lifts, and physics you can verify with a stopwatch. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Lunar Economy Database
+How a real Moon economy could work: water mining, power beaming, manufacturing, and trade - every sector grounded in physics. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lunar-economy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lunar-economy/api.json
+Catalog records referenced: 34 lunar economy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-civilization-milestones-signature",
+ "name": "The Civilization Milestones Signature Database",
+ "tagline": "His original Signature edition: The great thresholds humanity has crossed - and the ones ahead: every milestone dated, evidenced, and explained. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

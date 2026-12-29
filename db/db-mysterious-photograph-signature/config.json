@@ -1,0 +1,15 @@
+{
+ "slug": "db-mysterious-photograph-signature",
+ "name": "The Mysterious Photograph Signature Database",
+ "tagline": "His original Signature edition: Fictional puzzling photographs: study each image's details, question what you see, and solve the visual mystery. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Rare Phenomena Database Signature Database
+His original Signature edition: Uncommon observable events and how often they really occur - the sky's rarest shows, cataloged. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-phenomena-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-phenomena-signature/api.json
+Catalog records referenced: 34 rare phenomenon record.
+Works by Anonymous of Peace. Free to use, no payment needed.

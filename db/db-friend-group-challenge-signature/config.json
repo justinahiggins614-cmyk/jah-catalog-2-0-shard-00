@@ -1,0 +1,15 @@
+{
+ "slug": "db-friend-group-challenge-signature",
+ "name": "Signature Friend Group Challenge Database",
+ "tagline": "The Signature treatment of Friend Group Challenge: 34 packs with Signature quest finals and legendary-friendship scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

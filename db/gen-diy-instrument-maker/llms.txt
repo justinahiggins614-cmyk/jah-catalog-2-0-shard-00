@@ -1,0 +1,6 @@
+The DIY Instrument Maker Database
+Design and build musical instruments from simple materials and real acoustics. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-diy-instrument-maker/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-diy-instrument-maker/api.json
+Catalog records referenced: 34 instrument build plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

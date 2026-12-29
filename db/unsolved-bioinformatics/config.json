@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-bioinformatics",
+ "name": "The Unsolved Bioinformatics Database",
+ "tagline": "Thirty-four famous open problems in bioinformatics, from sequence alignment to the unified computational biology: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

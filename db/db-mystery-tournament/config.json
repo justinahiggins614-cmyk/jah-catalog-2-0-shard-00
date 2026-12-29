@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-tournament",
+ "name": "The Mystery Tournament Database",
+ "tagline": "Multi-stage detective competitions: formats, rounds, and scoring systems that reward evidence-based deduction - every tournament winnable by logic alone. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

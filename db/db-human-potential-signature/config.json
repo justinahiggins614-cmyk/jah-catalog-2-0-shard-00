@@ -1,0 +1,15 @@
+{
+ "slug": "db-human-potential-signature",
+ "name": "The Human Potential Signature Database",
+ "tagline": "His original Signature edition: Explore what people can become: learning, health, creativity, and flourishing - every dimension grounded in evidence. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

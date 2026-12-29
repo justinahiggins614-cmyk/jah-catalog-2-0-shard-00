@@ -1,0 +1,15 @@
+{
+ "slug": "gen-costume-creator",
+ "name": "The Costume Creator Database",
+ "tagline": "Design complete costumes: character research, patterning, materials, and effects. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

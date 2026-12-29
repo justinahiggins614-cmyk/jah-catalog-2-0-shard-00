@@ -1,0 +1,15 @@
+{
+ "slug": "db-share-worthy-idea",
+ "name": "The Share-Worthy Idea Database",
+ "tagline": "Original concepts people may enjoy sharing - ideas built to travel.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

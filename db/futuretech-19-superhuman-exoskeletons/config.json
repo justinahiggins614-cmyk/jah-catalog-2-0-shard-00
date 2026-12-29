@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-19-superhuman-exoskeletons",
+ "name": "The Superhuman Exoskeletons Future Technology Database",
+ "tagline": "From the 1960s Hardiman to soft exosuits: wearable robotic systems that assist movement, increase endurance, or help people with mobility limitations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

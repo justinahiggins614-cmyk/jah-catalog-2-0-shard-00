@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-dentistry",
+ "name": "The Unsolved Dentistry Database",
+ "tagline": "Thirty-four of dentistry's greatest unsolved problems - stopping caries completely, regenerating periodontal tissue, whole-tooth regeneration, peri-implantitis, TMD etiology - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

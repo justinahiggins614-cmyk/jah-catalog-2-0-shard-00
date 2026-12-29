@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-superpower",
+ "name": "The Personal Superpower Database",
+ "tagline": "The Personal Superpower database \u2014 generates your power, its domain, and its one fun limit.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

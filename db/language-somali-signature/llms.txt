@@ -1,0 +1,6 @@
+The Somali Language Signature Database
+His original Signature Somali Method: every letter a sworn sign, every long vowel a held promise, every proverb a covenant of the community - the full ladder from the language overview through the script, sounds, words, and grammar, through daily-life sentences, to stories, idioms, registers, and conversations, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-somali-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-somali-signature/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

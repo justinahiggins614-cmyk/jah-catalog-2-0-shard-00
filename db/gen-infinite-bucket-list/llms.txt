@@ -1,0 +1,6 @@
+The Infinite Bucket List Database
+Dreams with deadlines, endlessly: the engine designs complete life lists - adventures, learnings, makings, givings - each with its why, its how, and its first step. Every record is a dream made actionable. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-bucket-list/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-bucket-list/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

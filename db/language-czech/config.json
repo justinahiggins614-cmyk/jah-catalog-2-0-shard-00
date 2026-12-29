@@ -1,0 +1,15 @@
+{
+ "slug": "language-czech",
+ "name": "The Czech Language Database",
+ "tagline": "Learn Czech from the ground up: the language overview, the 42-letter alphabet, pronunciation and phonology including the famous \u0159, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Czech with pronunciation and English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

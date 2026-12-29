@@ -1,0 +1,15 @@
+{
+ "slug": "db-global-problem-solver-signature",
+ "name": "The Global Problem Solver Signature Database",
+ "tagline": "His original Signature edition: Work through the world's biggest challenges with real data and tested solutions: every problem stated honestly, every solution evaluated. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

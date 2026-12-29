@@ -1,0 +1,15 @@
+{
+ "slug": "db-viewer-choice-adventure-signature",
+ "name": "The Viewer Choice Adventure Database Signature Database",
+ "tagline": "Stories and activities where audience votes shape the next event. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

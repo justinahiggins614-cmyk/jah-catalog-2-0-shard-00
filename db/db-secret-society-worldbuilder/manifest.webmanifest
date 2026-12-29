@@ -1,0 +1,8 @@
+{
+ "name": "The Secret Society Worldbuilder Database",
+ "short_name": "db-secret-society-worldbuilder",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

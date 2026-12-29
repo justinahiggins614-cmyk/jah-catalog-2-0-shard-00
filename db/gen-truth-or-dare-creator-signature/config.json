@@ -1,0 +1,15 @@
+{
+ "slug": "gen-truth-or-dare-creator-signature",
+ "name": "Signature Truth or Dare Creator",
+ "tagline": "The Signature treatment: an expanded Truth or Dare Creator with legendary-dare banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

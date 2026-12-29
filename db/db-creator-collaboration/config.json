@@ -1,0 +1,15 @@
+{
+ "slug": "db-creator-collaboration",
+ "name": "The Creator Collaboration Database Database",
+ "tagline": "Collaboration formats for complementary skills and audiences. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

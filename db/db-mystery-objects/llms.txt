@@ -1,0 +1,6 @@
+The Mystery Objects Database
+Can you identify these unfamiliar objects? Each entry gives you the clues - then the verified solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-objects/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-objects/api.json
+Catalog records referenced: 34 mystery object record.
+Works by Anonymous of Peace. Free to use, no payment needed.

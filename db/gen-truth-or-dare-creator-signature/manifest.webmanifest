@@ -1,0 +1,8 @@
+{
+ "name": "Signature Truth or Dare Creator",
+ "short_name": "gen-truth-or-dare-creator-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

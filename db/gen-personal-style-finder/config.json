@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-style-finder",
+ "name": "The Personal Style Finder Database",
+ "tagline": "The Personal Style Finder \u2014 generates style archetypes with palette and signature detail.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

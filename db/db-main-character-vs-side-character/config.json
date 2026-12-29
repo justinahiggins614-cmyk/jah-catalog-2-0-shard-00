@@ -1,0 +1,15 @@
+{
+ "slug": "db-main-character-vs-side-character",
+ "name": "The Main Character vs. Side Character Database",
+ "tagline": "Familiar social situations turned into playful archetypes - who is the main character here, and who is just passing through?",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

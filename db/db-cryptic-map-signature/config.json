@@ -1,0 +1,15 @@
+{
+ "slug": "db-cryptic-map-signature",
+ "name": "The Cryptic Map Signature Database",
+ "tagline": "His original Signature edition: Fictional maps full of symbols, hidden routes, and navigational puzzles: every chart hides a way through. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

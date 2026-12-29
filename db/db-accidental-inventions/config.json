@@ -1,0 +1,15 @@
+{
+ "slug": "db-accidental-inventions",
+ "name": "The Accidental Inventions Database",
+ "tagline": "The stories of useful discoveries made unexpectedly - when mistakes, messes, and mishaps changed the world.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

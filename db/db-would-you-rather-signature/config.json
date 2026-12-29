@@ -1,0 +1,15 @@
+{
+ "slug": "db-would-you-rather-signature",
+ "name": "Signature Would You Rather Universe",
+ "tagline": "The Signature treatment of Would You Rather: 34 dilemma packs with Signature stakes, debate scoring, and twist rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

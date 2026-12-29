@@ -1,0 +1,6 @@
+The Cooperative Quest Database
+34 Cooperative Quest packs — team-up adventures where everyone wins together, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cooperative-quest/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cooperative-quest/api.json
+Catalog records referenced: 34 quest pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Kinetic Art Database
+Invent moving sculptures and wind-driven wonders: pendulums, mobiles, wind machines, and motorized marvels — the physics of motion, the engineering of mechanisms, and the choreography that turns sculpture into performance. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kinetic-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/kinetic-art/api.json
+Catalog records referenced: 34 kinetic art concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-13-ai-swarms",
+ "name": "The AI Swarms Future Technology Database",
+ "tagline": "From distributed computing to thousands or millions of cooperating AI agents dividing enormous tasks among themselves. Software-agent swarms \u2014 distinct from physical robot swarms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

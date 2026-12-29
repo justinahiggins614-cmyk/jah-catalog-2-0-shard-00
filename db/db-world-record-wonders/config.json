@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-record-wonders",
+ "name": "The World Record Wonders Database",
+ "tagline": "Verified world records and how they were achieved - the official maximums and minimums of human and natural endeavor.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

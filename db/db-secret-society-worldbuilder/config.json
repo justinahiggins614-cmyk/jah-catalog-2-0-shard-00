@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-society-worldbuilder",
+ "name": "The Secret Society Worldbuilder Database",
+ "tagline": "Invent fictional secret societies with symbols, traditions, histories, and storylines: every society is clearly invented - the craft is real. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

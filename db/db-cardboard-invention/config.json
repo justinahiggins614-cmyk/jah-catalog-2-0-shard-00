@@ -1,0 +1,15 @@
+{
+ "slug": "db-cardboard-invention",
+ "name": "The Cardboard Invention Database",
+ "tagline": "Serious engineering with humble cardboard: furniture, machines, and play structures. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

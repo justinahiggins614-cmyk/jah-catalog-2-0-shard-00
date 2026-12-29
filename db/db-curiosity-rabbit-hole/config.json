@@ -1,0 +1,15 @@
+{
+ "slug": "db-curiosity-rabbit-hole",
+ "name": "The Curiosity Rabbit Hole Database",
+ "tagline": "Connected trails of fascinating discoveries - follow each chain deeper; every answer opens a stranger question.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

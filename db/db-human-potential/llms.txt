@@ -1,0 +1,6 @@
+The Human Potential Database
+Explore what people can become: learning, health, creativity, and flourishing - every dimension grounded in evidence. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-potential/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-potential/api.json
+Catalog records referenced: 34 human potential record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Wrong Answers Only Database
+34 Wrong Answers Only comedy packs — famously easy questions with gloriously wrong answers, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-wrong-answers-only/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-wrong-answers-only/api.json
+Catalog records referenced: 34 comedy pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

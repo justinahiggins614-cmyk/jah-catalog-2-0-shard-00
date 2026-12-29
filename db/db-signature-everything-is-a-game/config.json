@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-everything-is-a-game",
+ "name": "The Signature Everything Is a Game Database",
+ "tagline": "Life, gamified kindly: the database turns anything - chores, learning, habits - into joyful games with rules, points, and wins. Every record is a complete game. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

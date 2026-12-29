@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-nutrition",
+ "name": "The Unsolved Nutrition Database",
+ "tagline": "Thirty-four of nutrition science's greatest unsolved problems - why diets work for some and not others, ultra-processed foods, the microbiome's causal role, personalized nutrition - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

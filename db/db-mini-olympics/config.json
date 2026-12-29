@@ -1,0 +1,15 @@
+{
+ "slug": "db-mini-olympics",
+ "name": "The Mini-Olympics Database",
+ "tagline": "34 Mini-Olympics packs \u2014 backyard-friendly sport challenges with full rules and scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

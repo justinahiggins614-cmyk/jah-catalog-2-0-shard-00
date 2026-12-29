@@ -1,0 +1,15 @@
+{
+ "slug": "db-debate-me",
+ "name": "The Debate Me Database",
+ "tagline": "34 Debate Me packs \u2014 friendly motions with pro/con talking points, fully playable debates.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

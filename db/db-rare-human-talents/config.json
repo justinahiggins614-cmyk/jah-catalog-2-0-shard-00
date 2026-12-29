@@ -1,0 +1,15 @@
+{
+ "slug": "db-rare-human-talents",
+ "name": "The Rare Human Talents Database",
+ "tagline": "Remarkable abilities, specialist skills, and documented exceptional performances - the edges of human capability.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

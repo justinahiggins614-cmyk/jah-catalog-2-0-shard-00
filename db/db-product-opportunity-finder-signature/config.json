@@ -1,0 +1,15 @@
+{
+ "slug": "db-product-opportunity-finder-signature",
+ "name": "The Product Opportunity Finder (Signature Edition)",
+ "tagline": "Signature edition: Finding product opportunities: gaps, jobs-to-be-done, and validation. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

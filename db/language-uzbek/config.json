@@ -1,0 +1,15 @@
+{
+ "slug": "language-uzbek",
+ "name": "The Uzbek to English Database",
+ "tagline": "Learn Uzbek from the ground up: the language overview, the Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Uzbek plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

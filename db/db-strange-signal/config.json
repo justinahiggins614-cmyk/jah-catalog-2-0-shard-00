@@ -1,0 +1,15 @@
+{
+ "slug": "db-strange-signal",
+ "name": "The Strange Signal Database",
+ "tagline": "Unusual recorded signals - from deep space to the deep sea: what was heard, what it turned out to be, and the few that are still unexplained. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

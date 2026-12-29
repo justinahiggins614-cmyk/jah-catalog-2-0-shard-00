@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-theme-song",
+ "name": "The Personal Theme Song Database",
+ "tagline": "The Personal Theme Song generator \u2014 your song title, genre, tempo, and mood, composed fresh.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

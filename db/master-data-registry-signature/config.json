@@ -1,0 +1,15 @@
+{
+ "slug": "master-data-registry-signature",
+ "name": "The Master Data Registry Signature Database",
+ "tagline": "Canonical master data records: golden-record identity, merge and split history, survivorship rules for people, organizations, products, locations, materials, and assets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

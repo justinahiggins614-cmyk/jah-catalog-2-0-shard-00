@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-20-medical-nanorobots",
+ "name": "The Medical Nanorobots Future Technology Database",
+ "tagline": "From targeted drug delivery to the speculative vision of microscopic machines delivering treatments, detecting disease, and performing precise tasks inside the body. Advanced autonomous nanorobots remain speculative.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-archive-adventure",
+ "name": "The Secret Archive Adventure Database",
+ "tagline": "Fictional documents, letters, maps, and photographs organized into a discoverable narrative: explore the archive, connect the papers, and uncover the story. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

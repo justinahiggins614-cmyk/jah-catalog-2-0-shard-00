@@ -1,0 +1,6 @@
+The Unsolved Cosmology Database
+Thirty-four famous open problems in cosmology, from the Hubble tension to the ultimate fate of the fate: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-cosmology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-cosmology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

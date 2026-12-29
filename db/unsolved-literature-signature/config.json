@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-literature-signature",
+ "name": "The Unsolved Literature Signature Database",
+ "tagline": "Thirty-four of literature greatest unsolved problems - the written imagination: authorship, origins, and the texts that still will not give up their secrets - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

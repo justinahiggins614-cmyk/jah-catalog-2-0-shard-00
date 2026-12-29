@@ -1,0 +1,6 @@
+The Personal Superpower Database
+The Personal Superpower database — generates your power, its domain, and its one fun limit.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-superpower/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-superpower/api.json
+Catalog records referenced: 34 superpower.
+Works by Anonymous of Peace. Free to use, no payment needed.

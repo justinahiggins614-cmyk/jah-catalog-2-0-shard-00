@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-curiosity",
+ "name": "The Infinite Curiosity Generator Database",
+ "tagline": "A real working curiosity-chain generator: seeded walks through 72 verified wonder-nodes, each fact opening the next question, endlessly.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

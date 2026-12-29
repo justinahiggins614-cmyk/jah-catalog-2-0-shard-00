@@ -1,0 +1,15 @@
+{
+ "slug": "gen-universal-avatar-studio",
+ "name": "The Universal Avatar Studio",
+ "tagline": "Faces for every you: the engine designs complete avatars - style, features, palette, personality - each a coherent visual identity for games, forums, and dreams. Every record is a full avatar with its look and story. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

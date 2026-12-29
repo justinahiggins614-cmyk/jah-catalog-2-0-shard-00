@@ -1,0 +1,6 @@
+Signature Rapid-Fire Questions Database
+The Signature treatment of rapid-fire questions: 34 packs with Signature deep-dive rounds and connection scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rapid-fire-questions-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rapid-fire-questions-signature/api.json
+Catalog records referenced: 34 question pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

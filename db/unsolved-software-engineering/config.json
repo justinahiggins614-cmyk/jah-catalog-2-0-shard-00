@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-software-engineering",
+ "name": "The Unsolved Software Engineering Database",
+ "tagline": "Thirty-four of software engineering's greatest unsolved problems - proving correctness at scale, the oracle problem, accurate estimation, technical debt measurement, AI-generated code safety - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

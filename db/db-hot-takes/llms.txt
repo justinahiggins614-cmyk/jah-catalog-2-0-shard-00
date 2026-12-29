@@ -1,0 +1,6 @@
+The Hot Takes Database
+34 Hot Takes packs — spicy-but-kind opinions with supporting arguments, fully playable discussion rounds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hot-takes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hot-takes/api.json
+Catalog records referenced: 34 take pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

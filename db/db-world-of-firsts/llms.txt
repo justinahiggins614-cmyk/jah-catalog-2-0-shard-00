@@ -1,0 +1,6 @@
+The World of Firsts Database
+Pioneering discoveries, inventions, records, and historical milestones - the first time humanity did each great thing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-of-firsts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-of-firsts/api.json
+Catalog records referenced: 34 historical first record.
+Works by Anonymous of Peace. Free to use, no payment needed.

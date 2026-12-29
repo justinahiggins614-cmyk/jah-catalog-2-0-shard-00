@@ -1,0 +1,15 @@
+{
+ "slug": "language-swedish",
+ "name": "The Swedish Language Database",
+ "tagline": "Learn Swedish from the ground up: the language overview, the 29-letter alphabet, pronunciation and phonology including pitch accent, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Swedish with pronunciation and English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

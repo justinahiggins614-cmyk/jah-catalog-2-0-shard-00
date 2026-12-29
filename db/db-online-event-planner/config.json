@@ -1,0 +1,15 @@
+{
+ "slug": "db-online-event-planner",
+ "name": "The Online Event Planner Database",
+ "tagline": "Virtual game nights, workshops, competitions, and celebrations. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

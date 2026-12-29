@@ -1,0 +1,6 @@
+The Global Problem Solver Database
+Work through the world's biggest challenges with real data and tested solutions: every problem stated honestly, every solution evaluated. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-global-problem-solver/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-global-problem-solver/api.json
+Catalog records referenced: 34 global problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

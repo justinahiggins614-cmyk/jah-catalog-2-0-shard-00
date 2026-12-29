@@ -1,0 +1,6 @@
+The Content Calendar Generator Database
+Posts, videos, and events organized into a manageable schedule. Real practical records. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-content-calendar-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-content-calendar-generator/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

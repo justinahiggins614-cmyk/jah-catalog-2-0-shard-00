@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-objects-signature",
+ "name": "The Mystery Objects Database Signature Database",
+ "tagline": "His original Signature edition: Can you identify these unfamiliar objects? Each entry gives you the clues - then the verified solution. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

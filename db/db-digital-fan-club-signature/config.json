@@ -1,0 +1,15 @@
+{
+ "slug": "db-digital-fan-club-signature",
+ "name": "The Digital Fan Club Database Signature Database",
+ "tagline": "Community rituals, shared projects, events, and participation systems. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

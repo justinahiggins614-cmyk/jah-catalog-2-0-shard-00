@@ -1,0 +1,6 @@
+The Autonomous Robot Swarms Future Technology Database
+From drone light shows to fleets of physical robots and drones cooperating on construction, exploration, rescue, and environmental monitoring. Physical swarms — distinct from software AI swarms.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-18-autonomous-robot-swarms/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-18-autonomous-robot-swarms/api.json
+Catalog records referenced: 34 robot swarm record.
+Works by Anonymous of Peace. Free to use, no payment needed.

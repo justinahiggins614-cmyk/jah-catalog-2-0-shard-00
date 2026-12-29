@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-21-robot-construction-crews",
+ "name": "The Robot Construction Crews Future Technology Database",
+ "tagline": "From automated bricklaying to robot crews: machines that build houses, roads, factories, and other infrastructure.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

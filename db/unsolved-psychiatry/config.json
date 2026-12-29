@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-psychiatry",
+ "name": "The Unsolved Psychiatry Database",
+ "tagline": "Thirty-four of psychiatry's greatest unsolved problems - what causes schizophrenia and depression, treatment resistance, suicide prediction, valid biomarkers, rapid antidepressants - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

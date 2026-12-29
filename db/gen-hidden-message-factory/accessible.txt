@@ -1,0 +1,6 @@
+The Hidden Message Factory Database
+Encode real hidden messages: acrostics, Caesar shifts, rail-fence ciphers, and every-Nth-letter puzzles - every message genuinely decodable. Property of Justin Addam Higgins.
+34 catalog hidden message record records (referenced, not copied here).
+AI: JAH Message Encoder
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-hidden-message-factory/
+Works by Anonymous of Peace. Free to use, no payment needed.

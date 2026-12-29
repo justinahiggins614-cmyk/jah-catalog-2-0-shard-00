@@ -1,0 +1,6 @@
+The Clockwork Universe Database
+Gears, springs, and escapements: mechanical time and motion, engineered by hand. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-clockwork-universe/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-clockwork-universe/api.json
+Catalog records referenced: 34 clockwork record.
+Works by Anonymous of Peace. Free to use, no payment needed.

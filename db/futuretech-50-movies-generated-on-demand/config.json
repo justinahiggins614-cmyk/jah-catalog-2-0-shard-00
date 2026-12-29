@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-50-movies-generated-on-demand",
+ "name": "The Movies Generated on Demand Future Technology Database",
+ "tagline": "From film reels to AI-generated films with customized characters, settings, dialogue, and storylines that change with the viewer's choices.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

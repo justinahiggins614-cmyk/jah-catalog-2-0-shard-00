@@ -1,0 +1,15 @@
+{
+ "slug": "gen-digital-twin-playground",
+ "name": "The Digital Twin Playground",
+ "tagline": "Build living virtual replicas of anything - a city block, a machine, a garden, even a day in your life - and run what-if experiments on the twin before touching the real thing. Every record is a complete twin scenario: the thing being mirrored, the live data feeding it, the experiments you can run, and what the twin teaches you. Samples of the engine's output, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

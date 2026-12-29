@@ -1,0 +1,15 @@
+{
+ "slug": "db-name-that-tune-signature",
+ "name": "Signature Name That Tune Database",
+ "tagline": "The Signature treatment of Name That Tune: 34 packs with Signature lightning hum-offs and maestro scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

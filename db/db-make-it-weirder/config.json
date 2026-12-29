@@ -1,0 +1,15 @@
+{
+ "slug": "db-make-it-weirder",
+ "name": "The Make-It-Weirder Database",
+ "tagline": "34 Make It Weirder packs \u2014 escalate ordinary things into glorious absurdity, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

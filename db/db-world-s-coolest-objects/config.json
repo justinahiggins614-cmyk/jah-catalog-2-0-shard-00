@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-coolest-objects",
+ "name": "The World's Coolest Objects Database",
+ "tagline": "Remarkable objects and the design thinking that makes them remarkable. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

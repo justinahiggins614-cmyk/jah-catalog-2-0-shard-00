@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-wow-gallery",
+ "name": "The Signature Wow Gallery",
+ "tagline": "Collected amazements: the gallery curates jaw-dropping moments - natural wonders, human feats, and beautiful ideas - each presented to maximize the gasp. Every record is a complete wow with its story. Signature-made samples, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

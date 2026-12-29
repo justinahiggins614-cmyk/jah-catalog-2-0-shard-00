@@ -1,0 +1,15 @@
+{
+ "slug": "gen-alter-ego-creator",
+ "name": "The Alter Ego Creator Database",
+ "tagline": "The Alter Ego Creator \u2014 generates secret identities with trait and origin story.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

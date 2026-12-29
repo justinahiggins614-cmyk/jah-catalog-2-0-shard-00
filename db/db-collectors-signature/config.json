@@ -1,0 +1,15 @@
+{
+ "slug": "db-collectors-signature",
+ "name": "The Collectors' Universe (Signature Edition)",
+ "tagline": "Signature edition: The art and science of collecting: focus, acquisition, care, and community. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

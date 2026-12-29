@@ -1,0 +1,15 @@
+{
+ "slug": "db-universal-skill-challenge",
+ "name": "The Universal Skill Challenge Database",
+ "tagline": "Practice with purpose: the database generates skill challenges - leveled trials for any ability, from juggling to JavaScript - each with its ladder, its drills, and its proof of mastery. Every record is a complete challenge. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fake-news-from-another-universe",
+ "name": "The Fake News from Another Universe Database",
+ "tagline": "Clearly fictional headlines from parallel worlds - every story 100% invented, labeled, and impossible.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

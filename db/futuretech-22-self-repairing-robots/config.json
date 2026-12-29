@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-22-self-repairing-robots",
+ "name": "The Self-Repairing Robots Future Technology Database",
+ "tagline": "From fault-tolerant design to machines that diagnose faults and replace or repair components automatically.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

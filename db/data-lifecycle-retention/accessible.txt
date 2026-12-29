@@ -1,0 +1,6 @@
+The Data Lifecycle Retention Database
+Record lifecycle: creation, revision, expiration, archival, deletion, and legal holds.
+34 catalog data lifecycle record records (referenced, not copied here).
+AI: JAH Data Lifecycle Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lifecycle-retention/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "color-explosion",
+ "name": "The Color Explosion Database",
+ "tagline": "Build striking color palettes that demand attention: real hex values, mood theory, the 60-30-10 rule, and contrast-checked combinations \u2014 from sunset embers to cyberpunk alleys, every palette ready to use. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

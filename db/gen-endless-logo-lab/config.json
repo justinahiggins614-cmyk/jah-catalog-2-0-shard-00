@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-logo-lab",
+ "name": "The Endless Logo Lab",
+ "tagline": "Marks that mean, endlessly: the engine designs complete logos - concept, form, type, color - each a coherent identity for an imagined venture. Every record is a full logo with rationale and usage. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

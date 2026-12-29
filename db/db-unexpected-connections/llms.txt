@@ -1,0 +1,6 @@
+The Unexpected Connections Database
+Surprising relationships between seemingly unrelated subjects - the hidden wiring between distant ideas.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unexpected-connections/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unexpected-connections/api.json
+Catalog records referenced: 34 unexpected connection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

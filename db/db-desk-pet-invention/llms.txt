@@ -1,0 +1,6 @@
+The Desk Pet Invention Database
+Tiny companions for the desk: kinetic, electronic, and wind-up friends. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-desk-pet-invention/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-desk-pet-invention/api.json
+Catalog records referenced: 34 desk pet record.
+Works by Anonymous of Peace. Free to use, no payment needed.

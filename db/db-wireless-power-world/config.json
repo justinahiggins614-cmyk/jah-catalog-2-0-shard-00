@@ -1,0 +1,15 @@
+{
+ "slug": "db-wireless-power-world",
+ "name": "The Wireless Power World Database",
+ "tagline": "Electricity without plugs, imagined honestly: rooms that charge everything inside them, roads that feed cars as they drive, devices that sip power from the air. Every record is a complete concept - the system, how it would work, the feasibility read, and the efficiency wall it must climb. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

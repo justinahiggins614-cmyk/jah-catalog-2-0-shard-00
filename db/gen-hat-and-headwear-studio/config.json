@@ -1,0 +1,15 @@
+{
+ "slug": "gen-hat-and-headwear-studio",
+ "name": "The Hat and Headwear Studio",
+ "tagline": "Design hats and headwear: patterns, sizing, materials, and finishing. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

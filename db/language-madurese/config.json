@@ -1,0 +1,15 @@
+{
+ "slug": "language-madurese",
+ "name": "The Madurese Language Database",
+ "tagline": "Learn Madurese from the ground up: the language overview, the Latin script writing system, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Madurese in Latin script plus transliteration plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

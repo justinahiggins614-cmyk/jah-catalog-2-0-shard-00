@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-data-science",
+ "name": "The Unsolved Data Science Database",
+ "ai_name": "JAH Unsolved Data Science Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem record",
+ "id_prefix": "JAH-USDS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-data-science/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

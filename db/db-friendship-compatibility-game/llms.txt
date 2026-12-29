@@ -1,0 +1,6 @@
+The Friendship Compatibility Game Database
+34 friendship-compatibility packs — how-well-do-you-know-me quizzes with scoring, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friendship-compatibility-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friendship-compatibility-game/api.json
+Catalog records referenced: 34 compatibility pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

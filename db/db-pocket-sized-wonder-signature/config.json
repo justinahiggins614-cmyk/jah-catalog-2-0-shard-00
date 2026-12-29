@@ -1,0 +1,15 @@
+{
+ "slug": "db-pocket-sized-wonder-signature",
+ "name": "The Pocket-Sized Wonder Database (Signature Edition)",
+ "tagline": "Signature edition: Tiny tools that earn their pocket space: miniature engineering done right. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

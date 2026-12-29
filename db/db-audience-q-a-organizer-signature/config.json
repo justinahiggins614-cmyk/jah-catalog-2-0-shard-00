@@ -1,0 +1,15 @@
+{
+ "slug": "db-audience-q-a-organizer-signature",
+ "name": "The Audience Q&amp;A Organizer Signature Database",
+ "tagline": "Audience questions categorized with prepared thoughtful responses. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

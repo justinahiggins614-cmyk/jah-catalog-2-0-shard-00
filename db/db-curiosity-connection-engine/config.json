@@ -1,0 +1,15 @@
+{
+ "slug": "db-curiosity-connection-engine",
+ "name": "The Curiosity Connection Engine",
+ "tagline": "Everything connects to everything: the engine finds the hidden links between topics you love - how beekeeping connects to jazz, how bridges connect to baking. Every record is a complete connection with its thread, its surprises, and new curiosities to follow. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

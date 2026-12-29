@@ -1,0 +1,15 @@
+{
+ "slug": "db-unpopular-opinions-signature",
+ "name": "Signature Unpopular Opinions Database",
+ "tagline": "The Signature treatment of Unpopular Opinions: 34 packs with Signature conviction rounds and boldest-view scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-internet-slang-decoder",
+ "name": "The Internet Slang Decoder Database",
+ "tagline": "Plain-English explanations of online slang, abbreviations, and expressions - the dictionary for the chronically confused.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

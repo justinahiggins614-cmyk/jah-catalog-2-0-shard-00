@@ -1,0 +1,15 @@
+{
+ "slug": "db-fake-luxury-product",
+ "name": "The Fake Luxury Product Database",
+ "tagline": "Absurd premium products with extravagant prices - every item 100% fictional, clearly labeled, and gloriously unnecessary.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

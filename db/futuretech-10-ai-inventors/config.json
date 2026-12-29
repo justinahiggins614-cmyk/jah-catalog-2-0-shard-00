@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-10-ai-inventors",
+ "name": "The AI Inventors Future Technology Database",
+ "tagline": "From generative design to AI-generated patents: systems that independently generate new inventions, engineering designs, and potentially patentable technologies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

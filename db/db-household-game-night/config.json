@@ -1,0 +1,15 @@
+{
+ "slug": "db-household-game-night",
+ "name": "The Household Game Night Database",
+ "tagline": "34 Household Game Night packs \u2014 complete evenings of play using only household items.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

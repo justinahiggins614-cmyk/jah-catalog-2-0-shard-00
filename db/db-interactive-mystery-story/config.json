@@ -1,0 +1,15 @@
+{
+ "slug": "db-interactive-mystery-story",
+ "name": "The Interactive Mystery Story Database",
+ "tagline": "Choose-your-path mysteries where every decision matters: the reader's choices steer the investigation, and every branch is a fair, complete story. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

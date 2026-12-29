@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-curiosity-signature",
+ "name": "The Infinite Curiosity Generator Database Signature Database",
+ "tagline": "His original Signature edition: A real working curiosity-chain generator: seeded walks through 72 verified wonder-nodes, each fact opening the next question, endlessly. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

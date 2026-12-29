@@ -1,0 +1,6 @@
+The Endless Interactive Story Database
+Stories that never end because you steer them: branching tales where every choice matters, every path is written, and the story remembers what you did. Every record is a complete story engine - the premise, the first branch, the choice mechanics, and the memory that carries forward. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-endless-interactive-story/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-endless-interactive-story/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

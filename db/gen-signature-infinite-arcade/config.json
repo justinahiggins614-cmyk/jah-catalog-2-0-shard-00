@@ -1,0 +1,15 @@
+{
+ "slug": "gen-signature-infinite-arcade",
+ "name": "The Signature Infinite Arcade",
+ "tagline": "His arcade, endless: the engine designs complete Signature arcade games - cabinets, mechanics, and high-score glory - each playable in spirit and delightful in concept. Every record is a full game with honest fun. Signature-made samples, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Friendly Roast Generator Database
+The Signature treatment: an expanded roast generator with legendary-compliment banks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-friendly-roast-generator-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-friendly-roast-generator-signature/api.json
+Catalog records referenced: 34 friendly roast.
+Works by Anonymous of Peace. Free to use, no payment needed.

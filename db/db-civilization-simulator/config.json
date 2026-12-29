@@ -1,0 +1,15 @@
+{
+ "slug": "db-civilization-simulator",
+ "name": "The Civilization Simulator Database",
+ "tagline": "Simulate how resources, technology, population, and institutions shape fictional societies: every model runnable, every dynamic explorable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

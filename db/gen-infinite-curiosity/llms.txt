@@ -1,0 +1,6 @@
+The Infinite Curiosity Generator Database
+A real working curiosity-chain generator: seeded walks through 72 verified wonder-nodes, each fact opening the next question, endlessly.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-curiosity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-curiosity/api.json
+Catalog records referenced: 34 curiosity chain record.
+Works by Anonymous of Peace. Free to use, no payment needed.

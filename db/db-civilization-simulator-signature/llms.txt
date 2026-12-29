@@ -1,0 +1,6 @@
+The Civilization Simulator Signature Database
+His original Signature edition: Simulate how resources, technology, population, and institutions shape fictional societies: every model runnable, every dynamic explorable. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-civilization-simulator-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-civilization-simulator-signature/api.json
+Catalog records referenced: 34 civilization simulation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

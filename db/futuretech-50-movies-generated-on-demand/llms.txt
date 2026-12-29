@@ -1,0 +1,6 @@
+The Movies Generated on Demand Future Technology Database
+From film reels to AI-generated films with customized characters, settings, dialogue, and storylines that change with the viewer's choices.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-50-movies-generated-on-demand/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-50-movies-generated-on-demand/api.json
+Catalog records referenced: 34 generated movie record.
+Works by Anonymous of Peace. Free to use, no payment needed.

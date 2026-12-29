@@ -1,0 +1,15 @@
+{
+ "slug": "db-reality-is-stranger",
+ "name": "The Reality Is Stranger Database",
+ "tagline": "True events and discoveries more unbelievable than fiction - each entry is a documented story no novelist would dare invent.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

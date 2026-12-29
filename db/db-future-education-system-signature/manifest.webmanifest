@@ -1,0 +1,8 @@
+{
+ "name": "The Future Education System Signature Database",
+ "short_name": "db-future-education-system-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

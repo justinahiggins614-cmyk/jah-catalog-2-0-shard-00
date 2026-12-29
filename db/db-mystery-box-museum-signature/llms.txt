@@ -1,0 +1,6 @@
+The Mystery Box Museum Signature Database
+His original Signature edition: A fictional museum of mysterious objects: each exhibit is a puzzle - study the clues, weigh the evidence, and identify what the object really is. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-box-museum-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-box-museum-signature/api.json
+Catalog records referenced: 34 mystery box exhibit record.
+Works by Anonymous of Peace. Free to use, no payment needed.

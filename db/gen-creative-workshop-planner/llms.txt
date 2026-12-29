@@ -1,0 +1,6 @@
+The Creative Workshop Planner
+Plan creative workshops: curriculum, materials kits, schedules, and facilitation. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-creative-workshop-planner/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-creative-workshop-planner/api.json
+Catalog records referenced: 34 workshop plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

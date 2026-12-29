@@ -1,0 +1,15 @@
+{
+ "slug": "db-challenge-video",
+ "name": "The Challenge Video Database Database",
+ "tagline": "Original challenge formats with rules, scoring, and safety. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

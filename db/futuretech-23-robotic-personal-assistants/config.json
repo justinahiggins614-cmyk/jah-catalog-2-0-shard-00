@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-23-robotic-personal-assistants",
+ "name": "The Robotic Personal Assistants Future Technology Database",
+ "tagline": "From vacuum robots to physical AI companions that help with chores, accessibility, and everyday activities.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

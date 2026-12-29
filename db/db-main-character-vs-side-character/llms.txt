@@ -1,0 +1,6 @@
+The Main Character vs. Side Character Database
+Familiar social situations turned into playful archetypes - who is the main character here, and who is just passing through?
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-main-character-vs-side-character/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-main-character-vs-side-character/api.json
+Catalog records referenced: 34 character archetype record.
+Works by Anonymous of Peace. Free to use, no payment needed.

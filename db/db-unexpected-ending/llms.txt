@@ -1,0 +1,6 @@
+The Unexpected Ending Database
+Punchline endings for jokes and stories - the twist that lands the laugh.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unexpected-ending/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unexpected-ending/api.json
+Catalog records referenced: 34 punchline ending record.
+Works by Anonymous of Peace. Free to use, no payment needed.

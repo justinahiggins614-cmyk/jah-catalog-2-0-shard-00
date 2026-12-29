@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-39-3d-bioprinted-tissues",
+ "name": "The 3D-Bioprinted Tissues Future Technology Database",
+ "tagline": "From inkjet printers to printing techniques that arrange living cells to create biological structures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

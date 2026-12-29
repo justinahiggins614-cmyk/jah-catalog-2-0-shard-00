@@ -1,0 +1,15 @@
+{
+ "slug": "sports-recreation",
+ "name": "The Sports and Recreation Database",
+ "tagline": "The full sports industry: sports science, rules and officiating, performance statistics, equipment engineering, venues and recreation infrastructure, event operations, and sports business - every record a complete operational file taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

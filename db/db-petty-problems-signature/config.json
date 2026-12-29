@@ -1,0 +1,15 @@
+{
+ "slug": "db-petty-problems-signature",
+ "name": "The Petty Problems Database Signature Database",
+ "tagline": "His original Signature edition: Small inconveniences turned into relatable comedy - the tiny tragedies we all survive. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

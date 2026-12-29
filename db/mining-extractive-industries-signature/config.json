@@ -1,0 +1,15 @@
+{
+ "slug": "mining-extractive-industries-signature",
+ "name": "The Mining and Extractive Industries Signature Database",
+ "tagline": "His original Signature Mining Method: every drill hole a sworn question, every tonne a kept account, every closed mine a healed land - the full ladder from exploration through planning, extraction, and processing to closure, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

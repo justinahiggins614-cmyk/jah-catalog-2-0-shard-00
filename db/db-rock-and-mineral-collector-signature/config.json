@@ -1,0 +1,15 @@
+{
+ "slug": "db-rock-and-mineral-collector-signature",
+ "name": "The Rock and Mineral Collector Database (Signature Edition)",
+ "tagline": "Signature edition: Rocks and minerals: identification, collecting ethics, and display. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

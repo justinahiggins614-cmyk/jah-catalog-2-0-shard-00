@@ -1,0 +1,15 @@
+{
+ "slug": "db-lunar-economy",
+ "name": "The Lunar Economy Database",
+ "tagline": "How a real Moon economy could work: water mining, power beaming, manufacturing, and trade - every sector grounded in physics. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

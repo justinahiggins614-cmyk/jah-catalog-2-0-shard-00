@@ -1,0 +1,15 @@
+{
+ "slug": "db-sleepover-fun-signature",
+ "name": "Signature Sleepover Fun Database",
+ "tagline": "The Signature treatment of Sleepover Fun: 34 packs with Signature midnight championships and dawn awards.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The AI Swarms Future Technology Database
+From distributed computing to thousands or millions of cooperating AI agents dividing enormous tasks among themselves. Software-agent swarms — distinct from physical robot swarms.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-13-ai-swarms/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-13-ai-swarms/api.json
+Catalog records referenced: 34 AI swarm record.
+Works by Anonymous of Peace. Free to use, no payment needed.

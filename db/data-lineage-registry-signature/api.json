@@ -1,0 +1,14 @@
+{
+ "slug": "data-lineage-registry-signature",
+ "name": "The Data Lineage Registry Signature Database",
+ "ai_name": "JAH Data Lineage Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "data lineage record",
+ "id_prefix": "JAH-DLRGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lineage-registry-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lineage-registry-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lineage-registry-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lineage-registry-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lineage-registry-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

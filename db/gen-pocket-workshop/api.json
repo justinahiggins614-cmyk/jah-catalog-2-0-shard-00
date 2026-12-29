@@ -1,0 +1,14 @@
+{
+ "slug": "gen-pocket-workshop",
+ "name": "The Pocket Workshop Database",
+ "ai_name": "JAH Pocket Machinist Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "pocket workshop plan",
+ "id_prefix": "JAH-PW-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-pocket-workshop/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

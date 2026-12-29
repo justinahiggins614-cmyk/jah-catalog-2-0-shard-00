@@ -1,0 +1,15 @@
+{
+ "slug": "gen-diy-instrument-maker",
+ "name": "The DIY Instrument Maker Database",
+ "tagline": "Design and build musical instruments from simple materials and real acoustics. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

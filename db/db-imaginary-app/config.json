@@ -1,0 +1,15 @@
+{
+ "slug": "db-imaginary-app",
+ "name": "The Imaginary App Database",
+ "tagline": "Concepts for apps that solve amusingly specific problems - every app 100% imaginary, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

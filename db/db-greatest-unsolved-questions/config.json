@@ -1,0 +1,15 @@
+{
+ "slug": "db-greatest-unsolved-questions",
+ "name": "The Greatest Unsolved Questions Database",
+ "tagline": "The important open questions of science, history, and philosophy - what humanity does not know yet.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

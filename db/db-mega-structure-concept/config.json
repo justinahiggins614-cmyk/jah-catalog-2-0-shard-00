@@ -1,0 +1,15 @@
+{
+ "slug": "db-mega-structure-concept",
+ "name": "The Mega Structure Concept Database",
+ "tagline": "Design colossal fictional structures: arcologies, space elevators, ocean platforms, and orbital rings - every concept fully engineered on paper. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

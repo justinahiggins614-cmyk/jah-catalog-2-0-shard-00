@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-music-concept",
+ "name": "The Infinite Music Concept Database",
+ "tagline": "Music that was never played, fully imagined: the engine composes concepts - ensembles, rhythms, forms, and the occasions they serve - each with its sound described so vividly you can almost hear it. Every record is a complete musical idea with instrumentation, structure, and feeling. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

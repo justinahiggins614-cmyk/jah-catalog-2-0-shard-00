@@ -1,0 +1,6 @@
+The Curiosity Rabbit Hole Database
+Connected trails of fascinating discoveries - follow each chain deeper; every answer opens a stranger question.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-curiosity-rabbit-hole/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-curiosity-rabbit-hole/api.json
+Catalog records referenced: 34 curiosity trail record.
+Works by Anonymous of Peace. Free to use, no payment needed.

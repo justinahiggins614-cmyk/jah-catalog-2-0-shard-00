@@ -1,0 +1,15 @@
+{
+ "slug": "db-title-and-thumbnail-concept",
+ "name": "The Title and Thumbnail Concept Database Database",
+ "tagline": "Accurate, compelling titles and visual concepts for original content. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

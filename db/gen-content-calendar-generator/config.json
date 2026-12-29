@@ -1,0 +1,15 @@
+{
+ "slug": "gen-content-calendar-generator",
+ "name": "The Content Calendar Generator Database",
+ "tagline": "Posts, videos, and events organized into a manageable schedule. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

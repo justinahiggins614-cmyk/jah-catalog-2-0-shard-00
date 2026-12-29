@@ -1,0 +1,6 @@
+Signature Sound Effect Guessing Database
+The Signature treatment of sound-effect guessing: 34 packs with Signature foley-artist finals and sound-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sound-effect-guessing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sound-effect-guessing-signature/api.json
+Catalog records referenced: 34 sound pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Signature Everything Is a Game Database
+Life, gamified kindly: the database turns anything - chores, learning, habits - into joyful games with rules, points, and wins. Every record is a complete game. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-everything-is-a-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-everything-is-a-game/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

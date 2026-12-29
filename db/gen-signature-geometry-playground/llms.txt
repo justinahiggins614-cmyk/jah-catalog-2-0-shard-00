@@ -1,0 +1,6 @@
+The Signature Geometry Playground
+His playground of shapes: the engine creates visual geometry - patterns, tilings, and impossible objects - each fully described with its construction and beauty. Every record is a complete geometric creation. Signature-made samples, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-signature-geometry-playground/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-signature-geometry-playground/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

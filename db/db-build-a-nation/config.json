@@ -1,0 +1,15 @@
+{
+ "slug": "db-build-a-nation",
+ "name": "The Build a Nation Database",
+ "tagline": "Create complete fictional countries: maps, symbols, public services, industries, and laws - every nation fully constituted. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

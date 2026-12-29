@@ -1,0 +1,8 @@
+{
+ "name": "The Global Problem Solver Database",
+ "short_name": "db-global-problem-solver",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

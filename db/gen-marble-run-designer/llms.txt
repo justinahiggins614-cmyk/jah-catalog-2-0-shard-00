@@ -1,0 +1,6 @@
+The Marble Run Designer Database
+Design marble runs: tracks, lifts, and physics you can verify with a stopwatch. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-marble-run-designer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-marble-run-designer/api.json
+Catalog records referenced: 34 marble run plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

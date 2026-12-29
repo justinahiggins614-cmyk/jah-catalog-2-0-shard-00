@@ -1,0 +1,15 @@
+{
+ "slug": "gen-pocket-workshop-signature",
+ "name": "The Pocket Workshop Database (Signature Edition)",
+ "tagline": "Signature edition: Design an entire workshop that fits in a pocket: tools, materials, and jigs. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

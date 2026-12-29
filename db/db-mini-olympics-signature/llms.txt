@@ -1,0 +1,6 @@
+Signature Mini-Olympics Database
+The Signature treatment of Mini-Olympics: 34 packs with Signature decathlon finals and medal ceremonies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mini-olympics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mini-olympics-signature/api.json
+Catalog records referenced: 34 event pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

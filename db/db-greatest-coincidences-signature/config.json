@@ -1,0 +1,15 @@
+{
+ "slug": "db-greatest-coincidences-signature",
+ "name": "The Greatest Coincidences Database Signature Database",
+ "tagline": "His original Signature edition: Remarkable coincidences examined honestly - documented events separated from embellished stories. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

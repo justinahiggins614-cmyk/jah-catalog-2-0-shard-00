@@ -1,0 +1,15 @@
+{
+ "slug": "db-local-explorer-challenge",
+ "name": "The Local Explorer Challenge Database",
+ "tagline": "Discovering new public places and community experiences close to home. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

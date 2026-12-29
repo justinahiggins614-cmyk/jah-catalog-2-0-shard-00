@@ -1,0 +1,15 @@
+{
+ "slug": "db-avatar-identity",
+ "name": "The Avatar Identity Database",
+ "tagline": "34 Avatar Identity packs \u2014 design digital selves with full build guides, fully creatable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

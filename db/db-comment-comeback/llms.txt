@@ -1,0 +1,6 @@
+The Comment Comeback Database
+Witty, respectful responses for the comments - clever replies that win the thread without wounding anyone.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-comment-comeback/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-comment-comeback/api.json
+Catalog records referenced: 34 comeback record.
+Works by Anonymous of Peace. Free to use, no payment needed.

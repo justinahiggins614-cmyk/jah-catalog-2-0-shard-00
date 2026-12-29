@@ -1,0 +1,15 @@
+{
+ "slug": "db-five-second-challenge",
+ "name": "The Five-Second Challenge Database",
+ "tagline": "34 Five-Second Challenge packs \u2014 name-3-in-5-seconds prompts with timer rules and scoring, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

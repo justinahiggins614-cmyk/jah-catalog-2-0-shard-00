@@ -1,0 +1,15 @@
+{
+ "slug": "db-never-have-i-ever",
+ "name": "The Never Have I Ever Database",
+ "tagline": "34 all-ages Never Have I Ever prompt packs \u2014 every pack fully playable with rules, scoring, and 10 clean prompts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-saraiki",
+ "name": "The Saraiki Language Database",
+ "tagline": "Learn Saraiki from the ground up: the language overview, the Shahmukhi Perso-Arabic script, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Saraiki in Shahmukhi script plus transliteration plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

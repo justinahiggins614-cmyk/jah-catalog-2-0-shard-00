@@ -1,0 +1,15 @@
+{
+ "slug": "db-science-that-sounds-fake",
+ "name": "The Science That Sounds Fake Database",
+ "tagline": "Surprising scientific findings with the explanations and evidence - the peer-reviewed results that read like fiction.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

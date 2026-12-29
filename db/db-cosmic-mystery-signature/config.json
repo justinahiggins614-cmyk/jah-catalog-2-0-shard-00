@@ -1,0 +1,15 @@
+{
+ "slug": "db-cosmic-mystery-signature",
+ "name": "The Cosmic Mystery Signature Database",
+ "tagline": "His original Signature edition: Open questions in astronomy: what the universe hasn't explained yet, and the observations scientists use to investigate. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

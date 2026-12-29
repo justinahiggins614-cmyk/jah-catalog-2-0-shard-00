@@ -1,0 +1,15 @@
+{
+ "slug": "db-greatest-coincidences",
+ "name": "The Greatest Coincidences Database",
+ "tagline": "Remarkable coincidences examined honestly - documented events separated from embellished stories.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-perfect-reaction",
+ "name": "The Perfect Reaction Database",
+ "tagline": "Reaction concepts for expressing exactly what a moment deserves - the right face, gesture, or one-liner for every situation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

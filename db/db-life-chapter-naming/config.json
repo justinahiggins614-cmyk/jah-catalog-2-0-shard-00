@@ -1,0 +1,15 @@
+{
+ "slug": "db-life-chapter-naming",
+ "name": "The Life Chapter Naming Database",
+ "tagline": "34 Life Chapter Naming packs \u2014 title the chapters of your story, fully guided.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

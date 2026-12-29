@@ -1,0 +1,6 @@
+The Retail Commerce Operations Database
+The full retail industry: product catalogs and SKU systems, pricing strategy, inventory management, point-of-sale systems, merchandising, e-commerce and omnichannel fulfillment, returns, loyalty programs, and retail analytics - every record a complete operational file taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-commerce-operations/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-commerce-operations/api.json
+Catalog records referenced: 34 retail operations record.
+Works by Anonymous of Peace. Free to use, no payment needed.

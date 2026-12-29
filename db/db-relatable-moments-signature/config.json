@@ -1,0 +1,15 @@
+{
+ "slug": "db-relatable-moments-signature",
+ "name": "The Relatable Moments Database Signature Database",
+ "tagline": "His original Signature edition: Funny situations everyone recognizes instantly - the shared bloopers of being human. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

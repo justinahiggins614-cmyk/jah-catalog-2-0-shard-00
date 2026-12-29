@@ -1,0 +1,3 @@
+Spec draft — The Road Trip Games Database
+Draft only, not filed. Slug db-road-trip-games; 34 catalog travel pack records (referenced). AI JAH Road Trip Games Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

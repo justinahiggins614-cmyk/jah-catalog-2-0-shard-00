@@ -1,0 +1,15 @@
+{
+ "slug": "db-creator-collaboration-signature",
+ "name": "The Creator Collaboration Database Signature Database",
+ "tagline": "Collaboration formats for complementary skills and audiences. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

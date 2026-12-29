@@ -1,0 +1,6 @@
+The Blind Ranking Game Database
+34 blind-ranking packs — rank 5 mystery items sight-unseen, fully playable with scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-blind-ranking-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-blind-ranking-game/api.json
+Catalog records referenced: 34 ranking pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

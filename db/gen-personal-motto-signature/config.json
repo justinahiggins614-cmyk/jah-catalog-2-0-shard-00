@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-motto-signature",
+ "name": "Signature Personal Motto Database",
+ "tagline": "The Signature treatment: an expanded motto generator with creed-level banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

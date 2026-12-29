@@ -1,0 +1,6 @@
+The Zulu Language Database
+Learn Zulu from the ground up: the language overview, the 26-letter alphabet, pronunciation and phonology including the famous clicks, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Zulu with pronunciation and English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-zulu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-zulu/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

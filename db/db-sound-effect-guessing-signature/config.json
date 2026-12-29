@@ -1,0 +1,15 @@
+{
+ "slug": "db-sound-effect-guessing-signature",
+ "name": "Signature Sound Effect Guessing Database",
+ "tagline": "The Signature treatment of sound-effect guessing: 34 packs with Signature foley-artist finals and sound-master scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Signature Mystery of the Day Database
+One puzzle a day: the database serves daily mysteries - riddles, logic puzzles, and curious cases - each fully solvable with its answer and explanation. Every record is a complete mystery. Samples of the daily, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-mystery-of-the-day/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-mystery-of-the-day/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

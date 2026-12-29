@@ -1,0 +1,15 @@
+{
+ "slug": "dataset-acquisition-licensing",
+ "name": "The Dataset Acquisition Licensing Database",
+ "tagline": "Source registry: collection methods, access conditions, license terms, renewal dates, and redistribution rights.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

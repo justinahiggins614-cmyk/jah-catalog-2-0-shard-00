@@ -1,0 +1,3 @@
+Spec draft — The Unsolved Robotics Signature Database
+Draft only, not filed. Slug unsolved-robotics-signature; 34 catalog unsolved problem records (referenced). AI JAH Unsolved Robotics Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,6 @@
+The Thought-to-Text Communication Future Technology Database
+From locked-in communication research to brain interfaces that translate intended speech or other neural signals into text for suitable users and applications.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-27-thought-to-text-communication/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-27-thought-to-text-communication/api.json
+Catalog records referenced: 34 thought-to-text record.
+Works by Anonymous of Peace. Free to use, no payment needed.

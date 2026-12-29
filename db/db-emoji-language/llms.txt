@@ -1,0 +1,6 @@
+The Emoji Language Database
+Emoji meanings, combinations, and cultural usage - the phrasebook for the world's fastest-growing language.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-emoji-language/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-emoji-language/api.json
+Catalog records referenced: 34 emoji language record.
+Works by Anonymous of Peace. Free to use, no payment needed.

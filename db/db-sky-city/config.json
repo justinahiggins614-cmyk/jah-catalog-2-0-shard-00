@@ -1,0 +1,15 @@
+{
+ "slug": "db-sky-city",
+ "name": "The Sky City Database",
+ "tagline": "Cities above the clouds, imagined honestly: floating districts, aerial transit, sky farms, and the weather between buildings. Every record is a complete concept - the structure or system, how it would work, the feasibility read, and the storm it must survive. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

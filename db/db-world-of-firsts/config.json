@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-of-firsts",
+ "name": "The World of Firsts Database",
+ "tagline": "Pioneering discoveries, inventions, records, and historical milestones - the first time humanity did each great thing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

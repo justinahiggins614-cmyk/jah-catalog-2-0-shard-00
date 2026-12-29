@@ -1,0 +1,3 @@
+Spec draft — The Who Did It? Signature Database
+Draft only, not filed. Slug db-who-did-it-signature; 34 catalog whodunit story record records (referenced). AI JAH Whodunit Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

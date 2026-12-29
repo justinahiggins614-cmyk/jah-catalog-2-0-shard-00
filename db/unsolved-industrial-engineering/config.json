@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-industrial-engineering",
+ "name": "The Unsolved Industrial Engineering Database",
+ "tagline": "Thirty-four famous open problems in industrial engineering, from line balancing to unified human-machine design: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

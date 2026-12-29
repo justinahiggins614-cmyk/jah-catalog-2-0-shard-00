@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-14-universal-ai-translators",
+ "name": "The Universal AI Translators Future Technology Database",
+ "tagline": "From phrasebooks to real-time neural translation across languages and dialects \u2014 and speculative research into animal communication signals.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

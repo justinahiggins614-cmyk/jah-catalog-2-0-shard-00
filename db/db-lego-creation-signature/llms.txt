@@ -1,0 +1,6 @@
+The LEGO Creation Database (Signature Edition)
+Signature edition: Original brick-built creations: techniques, structural tricks, and display builds. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation-signature/api.json
+Catalog records referenced: 34 brick creation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

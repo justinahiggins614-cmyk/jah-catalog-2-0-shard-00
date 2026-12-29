@@ -1,0 +1,15 @@
+{
+ "slug": "db-human-achievement",
+ "name": "The Human Achievement Database",
+ "tagline": "Extraordinary feats of creativity, endurance, discovery, and engineering - what people have actually done.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

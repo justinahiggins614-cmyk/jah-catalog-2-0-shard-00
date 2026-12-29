@@ -1,0 +1,8 @@
+{
+ "name": "The Rapid-Fire Questions Database",
+ "short_name": "db-rapid-fire-questions",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

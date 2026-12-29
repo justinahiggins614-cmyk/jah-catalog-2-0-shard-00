@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-18-autonomous-robot-swarms",
+ "name": "The Autonomous Robot Swarms Future Technology Database",
+ "tagline": "From drone light shows to fleets of physical robots and drones cooperating on construction, exploration, rescue, and environmental monitoring. Physical swarms \u2014 distinct from software AI swarms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

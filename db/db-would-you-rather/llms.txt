@@ -1,0 +1,6 @@
+The Would You Rather Universe
+34 Would You Rather dilemma packs — real choices, real debates, fully playable rounds for any group.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-would-you-rather/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-would-you-rather/api.json
+Catalog records referenced: 34 dilemma pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

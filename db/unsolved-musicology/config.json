@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-musicology",
+ "name": "The Unsolved Musicology Database",
+ "tagline": "Thirty-four of musicology greatest unsolved problems - music as a human phenomenon: where it came from, why it moves us, and how it works - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

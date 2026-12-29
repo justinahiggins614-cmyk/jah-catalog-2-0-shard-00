@@ -1,0 +1,15 @@
+{
+ "slug": "db-forgotten-artifact",
+ "name": "The Forgotten Artifact Database",
+ "tagline": "Fictional artifacts with mysterious origins: unusual features, puzzling purposes, and origins you can actually deduce. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

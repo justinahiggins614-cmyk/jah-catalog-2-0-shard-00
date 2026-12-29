@@ -1,0 +1,15 @@
+{
+ "slug": "gen-signature-catchphrase",
+ "name": "The Signature Catchphrase Database",
+ "tagline": "The Signature Catchphrase generator \u2014 your say-it-everywhere line, composed fresh.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

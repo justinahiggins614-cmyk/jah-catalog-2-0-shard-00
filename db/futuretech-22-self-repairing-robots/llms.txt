@@ -1,0 +1,6 @@
+The Self-Repairing Robots Future Technology Database
+From fault-tolerant design to machines that diagnose faults and replace or repair components automatically.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-22-self-repairing-robots/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-22-self-repairing-robots/api.json
+Catalog records referenced: 34 self-repairing robot record.
+Works by Anonymous of Peace. Free to use, no payment needed.

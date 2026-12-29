@@ -1,0 +1,15 @@
+{
+ "slug": "db-smallest-things-ever",
+ "name": "The Smallest Things Ever Database",
+ "tagline": "The tiniest known structures and the technologies used to observe them - from quarks to dust-seeds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

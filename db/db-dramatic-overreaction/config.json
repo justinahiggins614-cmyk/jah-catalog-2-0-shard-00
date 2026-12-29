@@ -1,0 +1,15 @@
+{
+ "slug": "db-dramatic-overreaction",
+ "name": "The Dramatic Overreaction Database",
+ "tagline": "Minor inconveniences turned into epic tragedies - the theater of small disasters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

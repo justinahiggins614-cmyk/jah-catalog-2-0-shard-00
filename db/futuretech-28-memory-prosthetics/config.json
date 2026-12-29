@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-28-memory-prosthetics",
+ "name": "The Memory Prosthetics Future Technology Database",
+ "tagline": "From hippocampal research to technologies investigating whether neural stimulation can help restore or support specific memory functions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

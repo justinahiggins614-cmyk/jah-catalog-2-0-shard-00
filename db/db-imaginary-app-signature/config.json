@@ -1,0 +1,15 @@
+{
+ "slug": "db-imaginary-app-signature",
+ "name": "The Imaginary App Database Signature Database",
+ "tagline": "His original Signature edition: Concepts for apps that solve amusingly specific problems - every app 100% imaginary, clearly labeled. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

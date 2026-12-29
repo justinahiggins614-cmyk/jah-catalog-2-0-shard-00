@@ -1,0 +1,15 @@
+{
+ "slug": "db-universal-accessibility",
+ "name": "The Universal Accessibility Database",
+ "tagline": "Design a world usable by everyone: buildings, technology, transport, and services that work for every body and every mind. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

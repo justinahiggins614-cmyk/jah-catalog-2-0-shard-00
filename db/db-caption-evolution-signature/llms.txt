@@ -1,0 +1,6 @@
+The Caption Evolution Database Signature Database
+His original Signature edition: How one image or idea produces many captions - the evolution of a joke across its captions. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-caption-evolution-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-caption-evolution-signature/api.json
+Catalog records referenced: 34 caption evolution record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "The Self-Building Structure Database",
+ "short_name": "db-self-building-structure",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

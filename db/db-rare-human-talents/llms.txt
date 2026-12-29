@@ -1,0 +1,6 @@
+The Rare Human Talents Database
+Remarkable abilities, specialist skills, and documented exceptional performances - the edges of human capability.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/api.json
+Catalog records referenced: 34 human talent record.
+Works by Anonymous of Peace. Free to use, no payment needed.

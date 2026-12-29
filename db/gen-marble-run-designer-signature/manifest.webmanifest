@@ -1,0 +1,8 @@
+{
+ "name": "The Marble Run Designer Database (Signature Edition)",
+ "short_name": "gen-marble-run-designer-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

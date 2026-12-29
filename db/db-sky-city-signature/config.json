@@ -1,0 +1,15 @@
+{
+ "slug": "db-sky-city-signature",
+ "name": "The Sky City Signature Database",
+ "tagline": "His original Signature edition: every district a sworn vessel, every skybridge a covenant, every citizen at home in the weather Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

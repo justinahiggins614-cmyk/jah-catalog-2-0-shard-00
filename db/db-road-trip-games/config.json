@@ -1,0 +1,15 @@
+{
+ "slug": "db-road-trip-games",
+ "name": "The Road Trip Games Database",
+ "tagline": "34 Road Trip Games packs \u2014 car-friendly games with zero setup, fully playable on the go.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-radiology",
+ "name": "The Unsolved Radiology Database",
+ "ai_name": "JAH Unsolved Radiology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem",
+ "id_prefix": "JAH-USRA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-radiology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-radiology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-radiology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-radiology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-radiology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

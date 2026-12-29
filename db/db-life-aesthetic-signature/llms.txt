@@ -1,0 +1,6 @@
+Signature Life Aesthetic Database
+The Signature treatment of Life Aesthetic: 34 packs with Signature gallery finals and aesthetic-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-aesthetic-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-aesthetic-signature/api.json
+Catalog records referenced: 34 aesthetic pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

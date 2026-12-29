@@ -1,0 +1,15 @@
+{
+ "slug": "db-friendship-compatibility-game",
+ "name": "The Friendship Compatibility Game Database",
+ "tagline": "34 friendship-compatibility packs \u2014 how-well-do-you-know-me quizzes with scoring, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

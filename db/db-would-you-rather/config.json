@@ -1,0 +1,15 @@
+{
+ "slug": "db-would-you-rather",
+ "name": "The Would You Rather Universe",
+ "tagline": "34 Would You Rather dilemma packs \u2014 real choices, real debates, fully playable rounds for any group.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Blind Ranking Archivist",
+ "slug": "db-blind-ranking-game",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

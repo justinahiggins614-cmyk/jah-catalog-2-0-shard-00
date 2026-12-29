@@ -1,0 +1,6 @@
+The Infinite Name Generator
+Names without end: the engine forges names for characters, places, ships, spells, and startups - each name built from real naming patterns, each with its meaning and music. Every record is a complete naming with its craft. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-name-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-name-generator/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

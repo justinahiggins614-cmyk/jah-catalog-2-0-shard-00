@@ -1,0 +1,15 @@
+{
+ "slug": "db-caption-evolution-signature",
+ "name": "The Caption Evolution Database Signature Database",
+ "tagline": "His original Signature edition: How one image or idea produces many captions - the evolution of a joke across its captions. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

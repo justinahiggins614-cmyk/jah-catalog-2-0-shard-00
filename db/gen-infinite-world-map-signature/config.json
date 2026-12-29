@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-world-map-signature",
+ "name": "The Infinite World Map Signature Database",
+ "tagline": "His original Signature edition: every coastline a sworn shore, every mountain a covenant of stone, every blank space an invitation Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-strange-signal-signature",
+ "name": "The Strange Signal Signature Database",
+ "tagline": "His original Signature edition: Unusual recorded signals - from deep space to the deep sea: what was heard, what it turned out to be, and the few that are still unexplained. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

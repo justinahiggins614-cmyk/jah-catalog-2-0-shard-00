@@ -1,0 +1,15 @@
+{
+ "slug": "db-emoji-translation-game",
+ "name": "The Emoji Translation Game Database",
+ "tagline": "34 emoji-translation puzzle packs \u2014 decode the emoji into phrases, fully playable rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

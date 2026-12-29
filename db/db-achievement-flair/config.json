@@ -1,0 +1,15 @@
+{
+ "slug": "db-achievement-flair",
+ "name": "The Achievement Flair Database Database",
+ "tagline": "Profile decorations celebrating skills and completed challenges. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

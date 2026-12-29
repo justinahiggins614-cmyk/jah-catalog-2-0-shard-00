@@ -1,0 +1,15 @@
+{
+ "slug": "db-cryptic-map",
+ "name": "The Cryptic Map Database",
+ "tagline": "Fictional maps full of symbols, hidden routes, and navigational puzzles: every chart hides a way through. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-never-ending-quest",
+ "name": "The Never-Ending Quest Database",
+ "tagline": "Adventures that never conclude: the database produces new quests from evolving objectives - each complete with its call, trials, companions, and the next horizon. Every record is a full quest ready to play. Samples of the quest engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

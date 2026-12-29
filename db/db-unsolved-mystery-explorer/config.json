@@ -1,0 +1,15 @@
+{
+ "slug": "db-unsolved-mystery-explorer",
+ "name": "The Unsolved Mystery Explorer Database",
+ "tagline": "Documented real-world mysteries with the evidence separated from the theories: vanishings, undeciphered manuscripts, and unexplained events, each with what is established and what is only guessed. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

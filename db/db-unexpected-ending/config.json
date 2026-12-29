@@ -1,0 +1,15 @@
+{
+ "slug": "db-unexpected-ending",
+ "name": "The Unexpected Ending Database",
+ "tagline": "Punchline endings for jokes and stories - the twist that lands the laugh.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

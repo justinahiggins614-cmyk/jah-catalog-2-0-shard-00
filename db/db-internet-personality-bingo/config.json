@@ -1,0 +1,15 @@
+{
+ "slug": "db-internet-personality-bingo",
+ "name": "The Internet Personality Bingo Database",
+ "tagline": "Lighthearted bingo cards for recognizing online archetypes - spot the traits, mark the squares, all in good fun.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

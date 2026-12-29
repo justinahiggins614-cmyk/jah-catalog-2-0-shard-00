@@ -1,0 +1,6 @@
+Signature Secret Talent Show Database
+The Signature treatment of Secret Talent Show: 34 packs with Signature showcase finals and standing-ovation scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-talent-show-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-talent-show-signature/api.json
+Catalog records referenced: 34 talent pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

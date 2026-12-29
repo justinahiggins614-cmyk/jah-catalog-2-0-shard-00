@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-challenge-calendar",
+ "name": "The Personal Challenge Calendar Database",
+ "tagline": "Optional daily or weekly challenges built around user interests. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

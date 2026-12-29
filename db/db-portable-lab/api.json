@@ -1,0 +1,14 @@
+{
+ "slug": "db-portable-lab",
+ "name": "The Portable Lab Database",
+ "ai_name": "JAH Field Scientist Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "portable lab record",
+ "id_prefix": "JAH-PL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-portable-lab/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-portable-lab/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-portable-lab/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-portable-lab/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-portable-lab/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

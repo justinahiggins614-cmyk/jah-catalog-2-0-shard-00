@@ -1,0 +1,6 @@
+The Universal Skill Challenge Database
+Practice with purpose: the database generates skill challenges - leveled trials for any ability, from juggling to JavaScript - each with its ladder, its drills, and its proof of mastery. Every record is a complete challenge. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+34 catalog fun/social generator record records (referenced, not copied here).
+AI: JAH Universal Generator Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-universal-skill-challenge/
+Works by Anonymous of Peace. Free to use, no payment needed.

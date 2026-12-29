@@ -1,0 +1,15 @@
+{
+ "slug": "gen-audience-poll-generator-signature",
+ "name": "The Audience Poll Generator Signature Database",
+ "tagline": "Interesting polls inviting viewer participation in streams and communities. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

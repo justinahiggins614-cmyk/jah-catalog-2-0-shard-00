@@ -1,0 +1,15 @@
+{
+ "slug": "db-live-stream-challenge",
+ "name": "The Live Stream Challenge Database Database",
+ "tagline": "Interactive audience challenges suited to content and boundaries. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

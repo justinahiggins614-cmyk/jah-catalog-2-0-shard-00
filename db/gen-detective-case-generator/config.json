@@ -1,0 +1,15 @@
+{
+ "slug": "gen-detective-case-generator",
+ "name": "The Detective Case Generator Database",
+ "tagline": "Generate complete new detective cases: victims, suspects, motives, clues, and fair alibi-elimination solutions - every case solvable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

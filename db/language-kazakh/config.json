@@ -1,0 +1,15 @@
+{
+ "slug": "language-kazakh",
+ "name": "The Kazakh Language Database",
+ "tagline": "Learn Kazakh from the ground up: the language overview, the 42-letter Cyrillic alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Kazakh with romanization and English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

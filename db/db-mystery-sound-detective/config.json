@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-sound-detective",
+ "name": "The Mystery Sound Detective Database",
+ "tagline": "Unusual sounds and their identifications: ice that sings, skies that boom, and the few sounds still unexplained. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

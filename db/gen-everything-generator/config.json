@@ -1,0 +1,15 @@
+{
+ "slug": "gen-everything-generator",
+ "name": "The Everything Generator Database",
+ "tagline": "The broadest engine in the set: anything, from anywhere, for anyone - objects, experiences, stories, tools, meals, trips, lessons, games. Name a category or let it surprise you; every output is a complete, usable thing with its parts, its steps, and its twist. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

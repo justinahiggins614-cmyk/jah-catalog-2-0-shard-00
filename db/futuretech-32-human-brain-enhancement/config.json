@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-32-human-brain-enhancement",
+ "name": "The Human Brain Enhancement Future Technology Database",
+ "tagline": "From cognitive training research to treatments or interfaces intended to improve particular cognitive functions \u2014 if safety and efficacy can be established.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

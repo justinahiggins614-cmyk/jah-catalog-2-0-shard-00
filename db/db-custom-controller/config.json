@@ -1,0 +1,15 @@
+{
+ "slug": "db-custom-controller",
+ "name": "The Custom Controller Database",
+ "tagline": "Custom input controllers: ergonomics, electronics, and firmware. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-future-market-idea",
+ "name": "The Future Market Idea Database",
+ "tagline": "Markets that do not exist yet: trends, timing, and early positioning. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

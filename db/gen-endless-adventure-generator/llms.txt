@@ -1,0 +1,6 @@
+The Endless Adventure Generator Database
+Generate complete adventure frameworks: hooks, locations, characters, twists, and onward hooks - every adventure playable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-endless-adventure-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-endless-adventure-generator/api.json
+Catalog records referenced: 34 generated adventure framework.
+Works by Anonymous of Peace. Free to use, no payment needed.

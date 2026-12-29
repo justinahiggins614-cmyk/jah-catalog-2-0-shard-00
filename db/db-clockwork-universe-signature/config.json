@@ -1,0 +1,15 @@
+{
+ "slug": "db-clockwork-universe-signature",
+ "name": "The Clockwork Universe Database (Signature Edition)",
+ "tagline": "Signature edition: Gears, springs, and escapements: mechanical time and motion, engineered by hand. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

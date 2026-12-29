@@ -1,0 +1,15 @@
+{
+ "slug": "db-unexpected-connections",
+ "name": "The Unexpected Connections Database",
+ "tagline": "Surprising relationships between seemingly unrelated subjects - the hidden wiring between distant ideas.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

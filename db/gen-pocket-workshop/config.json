@@ -1,0 +1,15 @@
+{
+ "slug": "gen-pocket-workshop",
+ "name": "The Pocket Workshop Database",
+ "tagline": "Design an entire workshop that fits in a pocket: tools, materials, and jigs. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

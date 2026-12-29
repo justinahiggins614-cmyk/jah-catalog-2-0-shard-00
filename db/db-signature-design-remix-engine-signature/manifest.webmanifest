@@ -1,0 +1,8 @@
+{
+ "name": "The Signature Design Remix Engine Signature Database",
+ "short_name": "db-signature-design-remix-engine-signatu",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

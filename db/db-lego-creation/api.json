@@ -1,0 +1,14 @@
+{
+ "slug": "db-lego-creation",
+ "name": "The LEGO Creation Database",
+ "ai_name": "JAH Brick Creator Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "brick creation record",
+ "id_prefix": "JAH-LC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lego-creation/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Creative Workshop Planner (Signature Edition)",
+ "short_name": "gen-creative-workshop-planner-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

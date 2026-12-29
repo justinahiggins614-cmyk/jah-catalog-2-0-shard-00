@@ -1,0 +1,3 @@
+Spec draft — The Bonsai Inspiration Database
+Draft only, not filed. Slug db-bonsai-inspiration; 34 catalog bonsai record records (referenced). AI JAH Bonsai Artist Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,14 @@
+{
+ "slug": "db-human-achievement",
+ "name": "The Human Achievement Database",
+ "ai_name": "JAH Achievement Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "human achievement record",
+ "id_prefix": "JAH-WHAD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-achievement/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-achievement/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-achievement/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-achievement/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-human-achievement/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

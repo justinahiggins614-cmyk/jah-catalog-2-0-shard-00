@@ -1,0 +1,15 @@
+{
+ "slug": "db-wildest-animal-abilities",
+ "name": "The Wildest Animal Abilities Database",
+ "tagline": "Extraordinary senses, movement, and survival adaptations - the superpowers evolution actually built.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

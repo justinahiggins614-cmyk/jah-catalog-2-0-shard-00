@@ -1,0 +1,15 @@
+{
+ "slug": "gen-candle-design-studio",
+ "name": "The Candle Design Studio",
+ "tagline": "Design candles: waxes, scents, vessels, and safe burning performance. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Data Observability Database
+Freshness tracking, distribution-shift detection, missing-value reports, anomaly alerts, pipeline-failure records, and quality trends.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-observability/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-observability/api.json
+Catalog records referenced: 34 data observability record.
+Works by Anonymous of Peace. Free to use, no payment needed.

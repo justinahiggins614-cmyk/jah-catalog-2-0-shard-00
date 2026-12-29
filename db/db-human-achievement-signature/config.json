@@ -1,0 +1,15 @@
+{
+ "slug": "db-human-achievement-signature",
+ "name": "The Human Achievement Database Signature Database",
+ "tagline": "His original Signature edition: Extraordinary feats of creativity, endurance, discovery, and engineering - what people have actually done. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

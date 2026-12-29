@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-47-everyday-ar-glasses",
+ "name": "The Everyday AR Glasses Future Technology Database",
+ "tagline": "From heads-up displays to glasses that overlay directions, messages, translation, navigation, and AI assistance onto the real world.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

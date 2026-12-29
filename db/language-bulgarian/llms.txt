@@ -1,0 +1,6 @@
+The Bulgarian Language Database
+Learn Bulgarian from the ground up: the language overview, the 30-letter Cyrillic alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Bulgarian in Cyrillic script plus transliteration plus English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bulgarian/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bulgarian/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

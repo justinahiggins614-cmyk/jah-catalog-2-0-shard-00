@@ -1,0 +1,15 @@
+{
+ "slug": "db-cryptid-encyclopedia-signature",
+ "name": "The Cryptid Encyclopedia Signature Database",
+ "tagline": "His original Signature edition: Legendary creatures, folklore, reported sightings, and honest evidence ratings: what people report, what the evidence shows, and what remains unknown. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

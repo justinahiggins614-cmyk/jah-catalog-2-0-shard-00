@@ -1,0 +1,6 @@
+The Human Brain Enhancement Future Technology Database
+From cognitive training research to treatments or interfaces intended to improve particular cognitive functions — if safety and efficacy can be established.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-32-human-brain-enhancement/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-32-human-brain-enhancement/api.json
+Catalog records referenced: 34 brain enhancement record.
+Works by Anonymous of Peace. Free to use, no payment needed.

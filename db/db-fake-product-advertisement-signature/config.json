@@ -1,0 +1,15 @@
+{
+ "slug": "db-fake-product-advertisement-signature",
+ "name": "The Fake Product Advertisement Database Signature Database",
+ "tagline": "His original Signature edition: Satirical products with ridiculous claims - every ad 100% fictional, clearly labeled, and absolutely not for sale. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

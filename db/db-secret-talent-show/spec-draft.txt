@@ -1,0 +1,3 @@
+Spec draft — The Secret Talent Show Database
+Draft only, not filed. Slug db-secret-talent-show; 34 catalog talent pack records (referenced). AI JAH Secret Talent Show Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

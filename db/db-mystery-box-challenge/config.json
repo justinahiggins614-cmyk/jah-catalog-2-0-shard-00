@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-box-challenge",
+ "name": "The Mystery Box Challenge Database",
+ "tagline": "34 Mystery Box Challenge packs \u2014 feel, guess, and reveal box challenges, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

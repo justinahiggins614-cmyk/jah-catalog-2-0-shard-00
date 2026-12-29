@@ -1,0 +1,15 @@
+{
+ "slug": "db-cooperative-quest",
+ "name": "The Cooperative Quest Database",
+ "tagline": "34 Cooperative Quest packs \u2014 team-up adventures where everyone wins together, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

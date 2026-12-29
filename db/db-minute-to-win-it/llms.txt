@@ -1,0 +1,6 @@
+The Minute-to-Win-It Database
+34 Minute-to-Win-It packs — 60-second household-item stunts with full rules, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-minute-to-win-it/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-minute-to-win-it/api.json
+Catalog records referenced: 34 stunt pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

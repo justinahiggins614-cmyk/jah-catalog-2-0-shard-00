@@ -1,0 +1,8 @@
+{
+ "name": "The Personalized Gift Generator (Signature Edition)",
+ "short_name": "gen-personalized-gift-generator-signatur",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

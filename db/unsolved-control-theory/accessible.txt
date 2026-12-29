@@ -1,0 +1,6 @@
+The Unsolved Control Theory Database
+Thirty-four famous open problems in control theory, from PID tuning to the unified theory of control: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.
+34 catalog unsolved problem record records (referenced, not copied here).
+AI: JAH Unsolved Control Theory Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-control-theory/
+Works by Anonymous of Peace. Free to use, no payment needed.

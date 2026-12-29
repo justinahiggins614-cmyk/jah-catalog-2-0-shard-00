@@ -1,0 +1,6 @@
+The Road Trip Games Database
+34 Road Trip Games packs — car-friendly games with zero setup, fully playable on the go.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-games/api.json
+Catalog records referenced: 34 travel pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

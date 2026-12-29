@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-9-ai-scientists",
+ "name": "The AI Scientists Future Technology Database",
+ "tagline": "From early expert systems to AlphaFold and robot scientists: AI that develops hypotheses, designs experiments, analyzes results, and discovers new scientific principles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

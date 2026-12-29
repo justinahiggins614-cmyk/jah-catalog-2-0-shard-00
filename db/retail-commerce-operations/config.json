@@ -1,0 +1,15 @@
+{
+ "slug": "retail-commerce-operations",
+ "name": "The Retail Commerce Operations Database",
+ "tagline": "The full retail industry: product catalogs and SKU systems, pricing strategy, inventory management, point-of-sale systems, merchandising, e-commerce and omnichannel fulfillment, returns, loyalty programs, and retail analytics - every record a complete operational file taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

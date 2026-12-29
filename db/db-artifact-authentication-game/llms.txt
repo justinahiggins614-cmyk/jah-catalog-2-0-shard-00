@@ -1,0 +1,6 @@
+The Artifact Authentication Game Database
+Spot the replica, the altered, and the authentic: a fictional game of connoisseurship where every judgment is checkable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-artifact-authentication-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-artifact-authentication-game/api.json
+Catalog records referenced: 34 artifact authentication record.
+Works by Anonymous of Peace. Free to use, no payment needed.

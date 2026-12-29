@@ -1,0 +1,8 @@
+{
+ "name": "Signature Never Have I Ever Database",
+ "short_name": "db-never-have-i-ever-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

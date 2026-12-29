@@ -1,0 +1,6 @@
+The Accidental Inventions Database Signature Database
+His original Signature edition: The stories of useful discoveries made unexpectedly - when mistakes, messes, and mishaps changed the world. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-accidental-inventions-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-accidental-inventions-signature/api.json
+Catalog records referenced: 34 accidental invention record.
+Works by Anonymous of Peace. Free to use, no payment needed.

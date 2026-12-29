@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-atmospheric-science",
+ "name": "The Unsolved Atmospheric Science Database",
+ "tagline": "Thirty-four famous open problems in atmospheric science, from convection and clouds to climate sensitivity and the unified atmosphere: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Online Event Planner Signature Database
+Virtual game nights, workshops, competitions, and celebrations. Signature expanded treatment. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-online-event-planner-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-online-event-planner-signature/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

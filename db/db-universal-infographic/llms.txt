@@ -1,0 +1,6 @@
+The Universal Infographic Database
+Information made visual: the database turns verified information into clear visual stories - layouts, charts, and narratives that make complex things obvious. Every record is a complete infographic concept with its data story. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-universal-infographic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-universal-infographic/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

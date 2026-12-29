@@ -1,0 +1,6 @@
+The Mini-Olympics Database
+34 Mini-Olympics packs — backyard-friendly sport challenges with full rules and scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mini-olympics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mini-olympics/api.json
+Catalog records referenced: 34 event pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

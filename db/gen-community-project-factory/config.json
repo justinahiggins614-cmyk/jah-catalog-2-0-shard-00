@@ -1,0 +1,15 @@
+{
+ "slug": "gen-community-project-factory",
+ "name": "The Community Project Factory Database",
+ "tagline": "Shared interests turned into group art, maps, stories, or resources. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

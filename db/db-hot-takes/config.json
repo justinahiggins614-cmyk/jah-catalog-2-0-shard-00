@@ -1,0 +1,15 @@
+{
+ "slug": "db-hot-takes",
+ "name": "The Hot Takes Database",
+ "tagline": "34 Hot Takes packs \u2014 spicy-but-kind opinions with supporting arguments, fully playable discussion rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

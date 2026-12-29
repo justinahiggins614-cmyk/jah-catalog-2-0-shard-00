@@ -1,0 +1,6 @@
+The Garden Gadget Database (Signature Edition)
+Signature edition: Tools for growers: sensing, watering, and tending, from balcony to field. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-garden-gadget-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-garden-gadget-signature/api.json
+Catalog records referenced: 34 garden gadget record.
+Works by Anonymous of Peace. Free to use, no payment needed.

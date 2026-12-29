@@ -1,0 +1,15 @@
+{
+ "slug": "gen-main-character-energy",
+ "name": "The Main Character Energy Database",
+ "tagline": "Main Character Energy \u2014 generates your starring-role profile: title, scene, and soundtrack.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

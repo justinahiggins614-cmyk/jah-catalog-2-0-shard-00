@@ -1,0 +1,15 @@
+{
+ "slug": "db-wow-factor-signature",
+ "name": "The Wow Factor Database Signature Database",
+ "tagline": "His original Signature edition: A hall of fame of the single most astonishing exemplar in each category: extraordinary discoveries, inventions, natural phenomena, and human achievements. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-tiny-things-that-change-everything",
+ "name": "The Tiny Things That Change Everything Database",
+ "tagline": "Small discoveries with enormous consequences - the transistor, the stirrup, the postage stamp, and other tiny hinges of history.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-product-opportunity-finder",
+ "name": "The Product Opportunity Finder",
+ "tagline": "Finding product opportunities: gaps, jobs-to-be-done, and validation. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

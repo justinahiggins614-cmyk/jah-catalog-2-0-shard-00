@@ -1,0 +1,15 @@
+{
+ "slug": "db-series-idea-signature",
+ "name": "The Series Idea Database Signature Database",
+ "tagline": "Recurring content series with repeatable formats and room to vary. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

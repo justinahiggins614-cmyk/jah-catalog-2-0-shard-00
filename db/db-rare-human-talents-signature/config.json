@@ -1,0 +1,15 @@
+{
+ "slug": "db-rare-human-talents-signature",
+ "name": "The Rare Human Talents Database Signature Database",
+ "tagline": "His original Signature edition: Remarkable abilities, specialist skills, and documented exceptional performances - the edges of human capability. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

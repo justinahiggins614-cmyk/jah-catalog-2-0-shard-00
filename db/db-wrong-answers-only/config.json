@@ -1,0 +1,15 @@
+{
+ "slug": "db-wrong-answers-only",
+ "name": "The Wrong Answers Only Database",
+ "tagline": "34 Wrong Answers Only comedy packs \u2014 famously easy questions with gloriously wrong answers, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

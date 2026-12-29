@@ -1,0 +1,6 @@
+The Catalan Language Database
+Learn Catalan from the ground up: the language overview, the Latin alphabet with ç, ny, and l·l, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Catalan in Latin script plus English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-catalan/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-catalan/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

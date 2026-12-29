@@ -1,0 +1,15 @@
+{
+ "slug": "db-laugh-without-laughing",
+ "name": "The Laugh Without Laughing Database",
+ "tagline": "34 Laugh Without Laughing packs \u2014 clean comedy challenges with straight-face rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

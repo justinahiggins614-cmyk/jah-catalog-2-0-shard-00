@@ -1,0 +1,15 @@
+{
+ "slug": "mining-extractive-industries",
+ "name": "The Mining and Extractive Industries Database",
+ "tagline": "The full mining and extractive industries: exploration, mine planning, drilling and blasting, ore processing, mineral economics, mine safety, tailings, water, and closure - every record a complete operational file taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

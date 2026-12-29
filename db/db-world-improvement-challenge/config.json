@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-improvement-challenge",
+ "name": "The World Improvement Challenge Database",
+ "tagline": "Take on structured challenges to make the world better: each challenge scoped, measurable, and winnable - from neighborhoods to nations. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

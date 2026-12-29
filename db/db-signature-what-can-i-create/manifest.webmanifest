@@ -1,0 +1,8 @@
+{
+ "name": "The Signature What Can I Create Engine",
+ "short_name": "db-signature-what-can-i-create",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

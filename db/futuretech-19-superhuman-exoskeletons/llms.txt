@@ -1,0 +1,6 @@
+The Superhuman Exoskeletons Future Technology Database
+From the 1960s Hardiman to soft exosuits: wearable robotic systems that assist movement, increase endurance, or help people with mobility limitations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-19-superhuman-exoskeletons/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-19-superhuman-exoskeletons/api.json
+Catalog records referenced: 34 exoskeleton record.
+Works by Anonymous of Peace. Free to use, no payment needed.

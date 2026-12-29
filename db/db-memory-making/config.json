@@ -1,0 +1,15 @@
+{
+ "slug": "db-memory-making",
+ "name": "The Memory-Making Database Database",
+ "tagline": "Experiences designed to become memorable stories or photographs. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

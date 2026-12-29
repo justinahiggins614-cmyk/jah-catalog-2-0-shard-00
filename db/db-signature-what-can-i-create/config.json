@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-what-can-i-create",
+ "name": "The Signature What Can I Create Engine",
+ "tagline": "Beyond building - creating: the engine generates creative works matched to your imagination, skills, and moment - stories, art, music, inventions. Every record is a complete creation brief. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

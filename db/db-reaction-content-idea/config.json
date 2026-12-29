@@ -1,0 +1,15 @@
+{
+ "slug": "db-reaction-content-idea",
+ "name": "The Reaction Content Idea Database Database",
+ "tagline": "Commentary concepts centered on analysis, humor, and original perspective. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

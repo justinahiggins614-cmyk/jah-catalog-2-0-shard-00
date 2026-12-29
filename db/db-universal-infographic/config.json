@@ -1,0 +1,15 @@
+{
+ "slug": "db-universal-infographic",
+ "name": "The Universal Infographic Database",
+ "tagline": "Information made visual: the database turns verified information into clear visual stories - layouts, charts, and narratives that make complex things obvious. Every record is a complete infographic concept with its data story. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The DIY Room Transformation Database
+Room makeover concepts for real spaces, budgets, and styles — planned end to end. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-diy-room-transformation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-diy-room-transformation/api.json
+Catalog records referenced: 34 room transformation plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

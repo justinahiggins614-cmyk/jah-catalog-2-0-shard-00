@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-15-ai-powered-personal-reality",
+ "name": "The AI-Powered Personal Reality Future Technology Database",
+ "tagline": "From recommendation feeds to AI-generated personal worlds: customized entertainment, environments, learning experiences, and digital worlds generated on demand.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

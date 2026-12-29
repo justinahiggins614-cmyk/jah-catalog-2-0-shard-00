@@ -1,0 +1,6 @@
+The Character Tier List Database Signature Database
+Customizable rankings for fictional characters with user criteria. Signature expanded treatment. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-tier-list-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-tier-list-signature/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

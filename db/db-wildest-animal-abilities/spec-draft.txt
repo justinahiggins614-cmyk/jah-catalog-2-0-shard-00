@@ -1,0 +1,3 @@
+Spec draft — The Wildest Animal Abilities Database
+Draft only, not filed. Slug db-wildest-animal-abilities; 34 catalog animal ability record records (referenced). AI JAH Animal Ability Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-future-letter",
+ "name": "The Future Letter Database Database",
+ "tagline": "Letters to future selves about hopes, plans, and current experiences. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

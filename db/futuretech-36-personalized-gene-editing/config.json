@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-36-personalized-gene-editing",
+ "name": "The Personalized Gene Editing Future Technology Database",
+ "tagline": "From selective breeding to CRISPR treatments tailored to particular genetic conditions or mutations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

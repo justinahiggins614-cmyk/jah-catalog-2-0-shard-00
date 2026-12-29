@@ -1,0 +1,15 @@
+{
+ "slug": "db-comfort-zone-explorer",
+ "name": "The Comfort Zone Explorer Database",
+ "tagline": "34 Comfort Zone Explorer packs \u2014 gentle stretch challenges with debrief guides, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

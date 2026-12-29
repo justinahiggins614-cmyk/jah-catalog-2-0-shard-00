@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-24-autonomous-ocean-explorers",
+ "name": "The Autonomous Ocean Explorers Future Technology Database",
+ "tagline": "From bathyscaphes to robot fleets mapping the deep sea and searching for new biological and mineral resources.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

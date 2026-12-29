@@ -1,0 +1,6 @@
+The Mobile Creator Studio Database
+Design a creator studio that fits in a bag: capture, edit, and publish anywhere. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-mobile-creator-studio/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-mobile-creator-studio/api.json
+Catalog records referenced: 34 mobile studio plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

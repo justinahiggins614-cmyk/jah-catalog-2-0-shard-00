@@ -1,0 +1,6 @@
+The Rare Human Talents Database Signature Database
+His original Signature edition: Remarkable abilities, specialist skills, and documented exceptional performances - the edges of human capability. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents-signature/api.json
+Catalog records referenced: 34 human talent record.
+Works by Anonymous of Peace. Free to use, no payment needed.

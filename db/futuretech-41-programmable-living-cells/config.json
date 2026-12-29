@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-41-programmable-living-cells",
+ "name": "The Programmable Living Cells Future Technology Database",
+ "tagline": "From genetic circuits to cells engineered to detect specific conditions and respond by producing a desired biological output.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

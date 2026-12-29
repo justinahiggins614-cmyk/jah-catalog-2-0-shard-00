@@ -1,0 +1,6 @@
+The AI-Powered Disaster Rescue Future Technology Database
+From bomb-disposal robots to AI rescuers that enter collapsing buildings, burning structures, and other dangerous environments.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-25-ai-powered-disaster-rescue/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-25-ai-powered-disaster-rescue/api.json
+Catalog records referenced: 34 rescue robot record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "language-ilocano-signature",
+ "name": "The Ilocano Language Signature Database",
+ "tagline": "Learn Ilocano from the ground up: the language overview, the 28-letter Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Ilocano plus romanization plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

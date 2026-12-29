@@ -1,0 +1,15 @@
+{
+ "slug": "db-handmade-gift-signature",
+ "name": "The Handmade Gift Database (Signature Edition)",
+ "tagline": "Signature edition: Handmade gifts for every occasion and recipient, with complete make instructions. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

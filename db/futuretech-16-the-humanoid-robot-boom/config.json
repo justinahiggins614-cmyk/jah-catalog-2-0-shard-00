@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-16-the-humanoid-robot-boom",
+ "name": "The The Humanoid Robot Boom Future Technology Database",
+ "tagline": "From early humanoids to warehouse and household robots: general-purpose humanoid robots helping with factories, warehouses, chores, and everyday work.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

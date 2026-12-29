@@ -1,0 +1,15 @@
+{
+ "slug": "db-sound-effect-guessing",
+ "name": "The Sound Effect Guessing Database",
+ "tagline": "34 sound-effect guessing packs \u2014 make the sound, guess the sound, fully playable rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-life-aesthetic-signature",
+ "name": "Signature Life Aesthetic Database",
+ "tagline": "The Signature treatment of Life Aesthetic: 34 packs with Signature gallery finals and aesthetic-master scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

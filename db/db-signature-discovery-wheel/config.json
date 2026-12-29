@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-discovery-wheel",
+ "name": "The Signature Discovery Wheel",
+ "tagline": "Spin for surprise: the wheel lands you on random wonders - topics, ideas, creations - each spin a doorway to something you didn't know you'd love. Every record is a complete discovery with its wonder and where to go next. Signature-made samples, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

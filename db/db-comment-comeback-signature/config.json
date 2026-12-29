@@ -1,0 +1,15 @@
+{
+ "slug": "db-comment-comeback-signature",
+ "name": "The Comment Comeback Database Signature Database",
+ "tagline": "His original Signature edition: Witty, respectful responses for the comments - clever replies that win the thread without wounding anyone. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

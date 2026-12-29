@@ -1,0 +1,6 @@
+The Swedish Language Database
+Learn Swedish from the ground up: the language overview, the 29-letter alphabet, pronunciation and phonology including pitch accent, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Swedish with pronunciation and English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-swedish/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-swedish/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

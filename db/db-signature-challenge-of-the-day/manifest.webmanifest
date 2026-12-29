@@ -1,0 +1,8 @@
+{
+ "name": "The Signature Challenge of the Day Database",
+ "short_name": "db-signature-challenge-of-the-day",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

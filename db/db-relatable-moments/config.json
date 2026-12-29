@@ -1,0 +1,15 @@
+{
+ "slug": "db-relatable-moments",
+ "name": "The Relatable Moments Database",
+ "tagline": "Funny situations everyone recognizes instantly - the shared bloopers of being human.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

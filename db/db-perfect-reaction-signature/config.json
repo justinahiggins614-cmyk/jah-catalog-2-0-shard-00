@@ -1,0 +1,15 @@
+{
+ "slug": "db-perfect-reaction-signature",
+ "name": "The Perfect Reaction Database Signature Database",
+ "tagline": "His original Signature edition: Reaction concepts for expressing exactly what a moment deserves - the right face, gesture, or one-liner for every situation. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

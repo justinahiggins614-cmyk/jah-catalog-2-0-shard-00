@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-motto",
+ "name": "The Personal Motto Database",
+ "tagline": "The Personal Motto generator \u2014 words to live by, composed fresh from value, action, and resolve.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

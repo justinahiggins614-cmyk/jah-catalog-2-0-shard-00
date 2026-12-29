@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-35-artificial-organs",
+ "name": "The Artificial Organs Future Technology Database",
+ "tagline": "From dialysis machines to engineered or biohybrid organs that could replace failing biological organs. Distinct from lab-grown organs for transplant.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

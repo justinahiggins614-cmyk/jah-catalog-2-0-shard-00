@@ -1,0 +1,8 @@
+{
+ "name": "The Audience Q&amp;A Organizer Signature Database",
+ "short_name": "db-audience-q-a-organizer-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

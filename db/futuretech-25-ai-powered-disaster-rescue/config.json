@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-25-ai-powered-disaster-rescue",
+ "name": "The AI-Powered Disaster Rescue Future Technology Database",
+ "tagline": "From bomb-disposal robots to AI rescuers that enter collapsing buildings, burning structures, and other dangerous environments.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

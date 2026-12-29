@@ -1,0 +1,6 @@
+The Build a Civilization Signature Database
+His original Signature edition: Design complete fictional civilizations: resources, infrastructure, governance, culture, and technology - every civilization fully worked, every system connected. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-build-a-civilization-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-build-a-civilization-signature/api.json
+Catalog records referenced: 34 civilization design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

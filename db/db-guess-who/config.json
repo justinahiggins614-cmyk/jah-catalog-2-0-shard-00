@@ -1,0 +1,15 @@
+{
+ "slug": "db-guess-who",
+ "name": "The Guess Who Database",
+ "tagline": "34 Guess Who mystery packs \u2014 20-questions style person/character rounds, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

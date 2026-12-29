@@ -1,0 +1,3 @@
+Spec draft — The Banknote Art Database
+Draft only, not filed. Slug db-banknote-art; 34 catalog banknote record records (referenced). AI JAH Banknote Curator Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-big-future-ideas-gallery",
+ "name": "The Big Future Ideas Gallery Database",
+ "tagline": "A gallery of the biggest ideas for tomorrow: bold visions, each presented with its promise, its problems, and its path. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

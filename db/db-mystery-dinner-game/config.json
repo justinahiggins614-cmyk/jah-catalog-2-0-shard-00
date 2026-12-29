@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-dinner-game",
+ "name": "The Mystery Dinner Game Database",
+ "tagline": "34 Mystery Dinner packs \u2014 whodunit dinner mysteries with roles and clues, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

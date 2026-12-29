@@ -1,0 +1,6 @@
+The Secret Archive Adventure Database
+Fictional documents, letters, maps, and photographs organized into a discoverable narrative: explore the archive, connect the papers, and uncover the story. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-archive-adventure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-archive-adventure/api.json
+Catalog records referenced: 34 secret archive record.
+Works by Anonymous of Peace. Free to use, no payment needed.

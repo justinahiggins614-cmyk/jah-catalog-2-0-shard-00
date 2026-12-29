@@ -1,0 +1,8 @@
+{
+ "name": "The Who Knows Who Best Database",
+ "short_name": "gen-who-knows-who-best",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

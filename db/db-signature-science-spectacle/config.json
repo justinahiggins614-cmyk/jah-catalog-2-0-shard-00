@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-science-spectacle",
+ "name": "The Signature Science Spectacle Database",
+ "tagline": "Science as showtime: the database stages jaw-dropping demonstrations - experiments, reactions, and revelations - each safe, verified, and explained. Every record is a complete spectacle with its science. Samples of the show, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

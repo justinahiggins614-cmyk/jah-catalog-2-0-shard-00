@@ -1,0 +1,15 @@
+{
+ "slug": "db-mind-blown-moments",
+ "name": "The Mind-Blown Moments Database",
+ "tagline": "Surprising facts that shatter everyday assumptions - each one flips something you thought you knew.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

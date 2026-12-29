@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-talent-show-signature",
+ "name": "Signature Secret Talent Show Database",
+ "tagline": "The Signature treatment of Secret Talent Show: 34 packs with Signature showcase finals and standing-ovation scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

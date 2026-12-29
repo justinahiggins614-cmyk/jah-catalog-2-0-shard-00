@@ -1,0 +1,6 @@
+Signature Hot Takes Database
+The Signature treatment of Hot Takes: 34 packs with Signature take-defense rounds and boldest-take scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hot-takes-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hot-takes-signature/api.json
+Catalog records referenced: 34 take pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

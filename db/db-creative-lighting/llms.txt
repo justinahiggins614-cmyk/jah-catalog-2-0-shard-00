@@ -1,0 +1,6 @@
+The Creative Lighting Database
+Lighting as a craft: fixtures, moods, and light-based art installations. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-creative-lighting/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-creative-lighting/api.json
+Catalog records referenced: 34 creative lighting record.
+Works by Anonymous of Peace. Free to use, no payment needed.

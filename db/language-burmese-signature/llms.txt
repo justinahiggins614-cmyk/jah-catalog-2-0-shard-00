@@ -1,0 +1,6 @@
+The Burmese to English Signature Database
+His original Signature Burmese Method: every tone a temple bell, every particle a bowed head - the full ladder from the language overview through the script, sounds, words, and grammar, through daily-life sentences, to stories, idioms, registers, and conversations, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-burmese-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-burmese-signature/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "language-xhosa",
+ "name": "The Xhosa Language Database",
+ "tagline": "Learn Xhosa from the ground up: the language overview, the Latin alphabet with click consonants writing system, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Xhosa in Latin alphabet with click consonants plus transliteration plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Digital People Technology Database
+Digital people are AI personalities with persistent memories, individual communication styles, relationships, and the ability to work or interact continuously — some becoming hard to distinguish from humans in particular digital settings. Status: early forms exist; full human-level equivalence is not established. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-digital-people/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-digital-people/api.json
+Catalog records referenced: 34 future technology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

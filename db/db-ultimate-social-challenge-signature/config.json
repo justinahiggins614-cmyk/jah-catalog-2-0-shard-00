@@ -1,0 +1,15 @@
+{
+ "slug": "db-ultimate-social-challenge-signature",
+ "name": "Signature Ultimate Social Challenge Database",
+ "tagline": "The Signature treatment: 34 packs with Signature champion-of-champions finals and legend scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

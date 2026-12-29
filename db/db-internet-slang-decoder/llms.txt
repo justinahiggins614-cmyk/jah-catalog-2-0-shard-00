@@ -1,0 +1,6 @@
+The Internet Slang Decoder Database
+Plain-English explanations of online slang, abbreviations, and expressions - the dictionary for the chronically confused.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-internet-slang-decoder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-internet-slang-decoder/api.json
+Catalog records referenced: 34 slang decoder record.
+Works by Anonymous of Peace. Free to use, no payment needed.

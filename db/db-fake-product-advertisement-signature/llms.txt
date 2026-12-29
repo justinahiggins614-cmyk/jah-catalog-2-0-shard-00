@@ -1,0 +1,6 @@
+The Fake Product Advertisement Database Signature Database
+His original Signature edition: Satirical products with ridiculous claims - every ad 100% fictional, clearly labeled, and absolutely not for sale. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement-signature/api.json
+Catalog records referenced: 34 fictional product ad record.
+Works by Anonymous of Peace. Free to use, no payment needed.

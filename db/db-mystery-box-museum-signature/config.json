@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-box-museum-signature",
+ "name": "The Mystery Box Museum Signature Database",
+ "tagline": "His original Signature edition: A fictional museum of mysterious objects: each exhibit is a puzzle - study the clues, weigh the evidence, and identify what the object really is. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

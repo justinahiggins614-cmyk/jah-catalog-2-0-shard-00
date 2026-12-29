@@ -1,0 +1,15 @@
+{
+ "slug": "data-lifecycle-retention-signature",
+ "name": "The Data Lifecycle Retention Signature Database",
+ "tagline": "Record lifecycle: creation, revision, expiration, archival, deletion, and legal holds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

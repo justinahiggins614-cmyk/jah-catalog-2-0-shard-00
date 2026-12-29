@@ -1,0 +1,15 @@
+{
+ "slug": "db-challenge-video-signature",
+ "name": "The Challenge Video Database Signature Database",
+ "tagline": "Original challenge formats with rules, scoring, and safety. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

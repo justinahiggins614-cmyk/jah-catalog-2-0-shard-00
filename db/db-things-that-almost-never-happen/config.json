@@ -1,0 +1,15 @@
+{
+ "slug": "db-things-that-almost-never-happen",
+ "name": "The Things That Almost Never Happen Database",
+ "tagline": "Rare events explained with real probability - the almost-nevers, quantified and storied.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

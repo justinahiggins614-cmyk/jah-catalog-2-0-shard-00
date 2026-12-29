@@ -1,0 +1,15 @@
+{
+ "slug": "db-rapid-fire-questions",
+ "name": "The Rapid-Fire Questions Database",
+ "tagline": "34 rapid-fire question packs \u2014 fast get-to-know-you questions with hosting rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

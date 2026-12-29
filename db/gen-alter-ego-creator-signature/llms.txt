@@ -1,0 +1,6 @@
+Signature Alter Ego Creator Database
+The Signature treatment: an expanded alter-ego generator with legend-tier banks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-alter-ego-creator-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-alter-ego-creator-signature/api.json
+Catalog records referenced: 34 alter ego.
+Works by Anonymous of Peace. Free to use, no payment needed.

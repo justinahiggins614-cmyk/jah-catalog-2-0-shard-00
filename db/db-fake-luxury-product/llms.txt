@@ -1,0 +1,6 @@
+The Fake Luxury Product Database
+Absurd premium products with extravagant prices - every item 100% fictional, clearly labeled, and gloriously unnecessary.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-luxury-product/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-luxury-product/api.json
+Catalog records referenced: 34 fictional luxury product record.
+Works by Anonymous of Peace. Free to use, no payment needed.

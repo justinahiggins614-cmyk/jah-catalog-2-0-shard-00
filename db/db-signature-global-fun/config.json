@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-global-fun",
+ "name": "The Signature Global Fun Database",
+ "tagline": "Joy around the world: the database collects games, festivals, and play traditions from every culture - each fully described with its rules and spirit, respectfully presented. Every record is a complete celebration. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

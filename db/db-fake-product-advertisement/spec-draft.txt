@@ -1,0 +1,3 @@
+Spec draft — The Fake Product Advertisement Database
+Draft only, not filed. Slug db-fake-product-advertisement; 34 catalog fictional product ad record records (referenced). AI JAH Satirical Advertiser. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

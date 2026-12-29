@@ -1,0 +1,15 @@
+{
+ "slug": "db-kitchen-innovation-signature",
+ "name": "The Kitchen Innovation Database (Signature Edition)",
+ "tagline": "Signature edition: Kitchen tools rethought: prep, cooking, storage, and waste. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

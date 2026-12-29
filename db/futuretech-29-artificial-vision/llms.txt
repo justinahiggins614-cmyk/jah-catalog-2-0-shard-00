@@ -1,0 +1,6 @@
+The Artificial Vision Future Technology Database
+From Braille to retinal implants, visual prostheses, and brain interfaces intended to restore aspects of sight.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-29-artificial-vision/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-29-artificial-vision/api.json
+Catalog records referenced: 34 artificial vision record.
+Works by Anonymous of Peace. Free to use, no payment needed.

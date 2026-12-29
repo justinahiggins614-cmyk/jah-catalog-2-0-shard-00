@@ -1,0 +1,15 @@
+{
+ "slug": "gen-universal-creature-creator",
+ "name": "The Universal Creature Creator",
+ "tagline": "Beasts that never existed, built to live: the engine fuses anatomies, habitats, and behaviors into complete creatures - how they move, eat, hide, and sing. Every record is a full natural history of an impossible animal. Samples of the creature engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

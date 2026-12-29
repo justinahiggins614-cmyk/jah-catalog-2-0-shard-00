@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-control-theory",
+ "name": "The Unsolved Control Theory Database",
+ "tagline": "Thirty-four famous open problems in control theory, from PID tuning to the unified theory of control: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

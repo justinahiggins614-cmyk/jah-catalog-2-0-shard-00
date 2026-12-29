@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-42-personalized-cancer-vaccines",
+ "name": "The Personalized Cancer Vaccines Future Technology Database",
+ "tagline": "From Coley's toxins to vaccines designed around features of an individual's cancer to help the immune system recognize it.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

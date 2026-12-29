@@ -1,0 +1,15 @@
+{
+ "slug": "db-everyday-villain",
+ "name": "The Everyday Villain Database",
+ "tagline": "Comedic villains based on universal annoyances - the rogues' gallery of daily life.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

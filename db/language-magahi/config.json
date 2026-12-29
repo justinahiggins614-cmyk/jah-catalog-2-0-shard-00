@@ -1,0 +1,15 @@
+{
+ "slug": "language-magahi",
+ "name": "The Magahi Language Database",
+ "tagline": "Learn Magahi from the ground up: the language overview, the Devanagari script, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Magahi in Devanagari script plus transliteration plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-caption-this-challenge",
+ "name": "The Caption This Challenge Database",
+ "tagline": "34 Caption This packs \u2014 hilarious photo-scenario prompts with judging rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

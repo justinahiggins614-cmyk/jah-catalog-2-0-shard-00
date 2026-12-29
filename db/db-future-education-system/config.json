@@ -1,0 +1,15 @@
+{
+ "slug": "db-future-education-system",
+ "name": "The Future Education System Database",
+ "tagline": "Design complete fictional schools and learning systems: curricula, campuses, methods, and missions - every school fully planned. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fake-product-advertisement",
+ "name": "The Fake Product Advertisement Database",
+ "tagline": "Satirical products with ridiculous claims - every ad 100% fictional, clearly labeled, and absolutely not for sale.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Signature Global Fun Signature Database",
+ "short_name": "db-signature-global-fun-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

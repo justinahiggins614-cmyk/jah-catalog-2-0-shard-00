@@ -1,0 +1,6 @@
+The Unsolved Nutrition Database
+Thirty-four of nutrition science's greatest unsolved problems - why diets work for some and not others, ultra-processed foods, the microbiome's causal role, personalized nutrition - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-nutrition/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-nutrition/api.json
+Catalog records referenced: 34 unsolved problem.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-friendship-game",
+ "name": "The Infinite Friendship Game Database",
+ "tagline": "Games that make friends, endlessly: the engine designs complete social games - conversation games, cooperative quests, kindness challenges - each with rules, moments, and the friendship it builds. Every record is a full game with heart. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

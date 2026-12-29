@@ -1,0 +1,15 @@
+{
+ "slug": "db-rare-phenomena-signature",
+ "name": "The Rare Phenomena Database Signature Database",
+ "tagline": "His original Signature edition: Uncommon observable events and how often they really occur - the sky's rarest shows, cataloged. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-content-hook",
+ "name": "The Content Hook Database",
+ "tagline": "Attention-grabbing openings for posts and videos - the first line that makes people stay.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Build a Civilization Database
+Design complete fictional civilizations: resources, infrastructure, governance, culture, and technology - every civilization fully worked, every system connected. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-build-a-civilization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-build-a-civilization/api.json
+Catalog records referenced: 34 civilization design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

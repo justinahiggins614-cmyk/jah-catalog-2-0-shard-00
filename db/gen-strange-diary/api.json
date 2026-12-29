@@ -1,0 +1,14 @@
+{
+ "slug": "gen-strange-diary",
+ "name": "The Strange Diary Generator Database",
+ "ai_name": "JAH Diary Keeper",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "generated strange diary",
+ "id_prefix": "JAH-MSDG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-strange-diary/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-strange-diary/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-strange-diary/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-strange-diary/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-strange-diary/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

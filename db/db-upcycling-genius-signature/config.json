@@ -1,0 +1,15 @@
+{
+ "slug": "db-upcycling-genius-signature",
+ "name": "The Upcycling Genius Database (Signature Edition)",
+ "tagline": "Signature edition: Turn discarded and unused materials into practical, decorative, and artistic creations. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

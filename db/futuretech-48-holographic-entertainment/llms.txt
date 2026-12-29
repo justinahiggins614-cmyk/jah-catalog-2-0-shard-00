@@ -1,0 +1,6 @@
+The Holographic Entertainment Future Technology Database
+From Pepper's ghost to more convincing three-dimensional displays and remote performances that make digital performers appear physically present.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-48-holographic-entertainment/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-48-holographic-entertainment/api.json
+Catalog records referenced: 34 hologram record.
+Works by Anonymous of Peace. Free to use, no payment needed.

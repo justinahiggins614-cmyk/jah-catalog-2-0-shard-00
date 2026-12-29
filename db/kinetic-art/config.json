@@ -1,0 +1,15 @@
+{
+ "slug": "kinetic-art",
+ "name": "The Kinetic Art Database",
+ "tagline": "Invent moving sculptures and wind-driven wonders: pendulums, mobiles, wind machines, and motorized marvels \u2014 the physics of motion, the engineering of mechanisms, and the choreography that turns sculpture into performance. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

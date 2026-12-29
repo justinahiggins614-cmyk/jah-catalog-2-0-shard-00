@@ -1,0 +1,15 @@
+{
+ "slug": "db-planet-repair-concept",
+ "name": "The Planet Repair Concept Database",
+ "tagline": "Conceptual designs for healing damaged ecosystems: rewilding, ocean restoration, soil regeneration - every concept fully specified. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

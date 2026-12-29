@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-adventure-wheel-signature",
+ "name": "Signature Random Adventure Wheel Database",
+ "tagline": "The Signature treatment: an expanded Adventure Wheel with epic-quest banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

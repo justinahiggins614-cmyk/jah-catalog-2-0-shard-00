@@ -1,0 +1,14 @@
+{
+ "slug": "db-vintage-gadget",
+ "name": "The Vintage Gadget Database",
+ "ai_name": "JAH Vintage Tech Collector Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "vintage gadget record",
+ "id_prefix": "JAH-VG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vintage-gadget/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vintage-gadget/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vintage-gadget/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vintage-gadget/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vintage-gadget/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

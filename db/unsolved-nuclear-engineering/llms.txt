@@ -1,0 +1,6 @@
+The Unsolved Nuclear Engineering Database
+Thirty-four famous open problems in nuclear engineering, from vessel embrittlement to unified nuclear energy systems: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-nuclear-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-nuclear-engineering/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

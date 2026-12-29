@@ -1,0 +1,15 @@
+{
+ "slug": "db-artificial-gravity",
+ "name": "The Artificial Gravity Database",
+ "tagline": "Weight where there is none, imagined honestly: rotating habitats, gravity-graded stations, and the medicine of living under spin. Every record explains the real physics first - rotational habitats and the other proposed methods - then the concept, the feasibility read, and the Coriolis problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

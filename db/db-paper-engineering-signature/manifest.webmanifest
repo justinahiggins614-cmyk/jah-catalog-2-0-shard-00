@@ -1,0 +1,8 @@
+{
+ "name": "The Paper Engineering Database (Signature Edition)",
+ "short_name": "db-paper-engineering-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

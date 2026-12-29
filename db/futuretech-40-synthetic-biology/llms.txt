@@ -1,0 +1,6 @@
+The Synthetic Biology Future Technology Database
+From recombinant DNA to engineering organisms that produce medicines, materials, fuels, and other useful substances.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-40-synthetic-biology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-40-synthetic-biology/api.json
+Catalog records referenced: 34 synthetic biology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

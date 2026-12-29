@@ -1,0 +1,15 @@
+{
+ "slug": "db-positive-community-challenge",
+ "name": "The Positive Community Challenge Database Database",
+ "tagline": "Constructive community goals with transparent rules and inclusion. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

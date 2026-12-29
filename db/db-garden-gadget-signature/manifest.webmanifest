@@ -1,0 +1,8 @@
+{
+ "name": "The Garden Gadget Database (Signature Edition)",
+ "short_name": "db-garden-gadget-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

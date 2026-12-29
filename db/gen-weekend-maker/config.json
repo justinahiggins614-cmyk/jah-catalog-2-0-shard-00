@@ -1,0 +1,15 @@
+{
+ "slug": "gen-weekend-maker",
+ "name": "The Weekend Maker Database",
+ "tagline": "Satisfying projects you can start and finish in a single weekend, matched to your tools, budget, and time. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

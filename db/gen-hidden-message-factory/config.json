@@ -1,0 +1,15 @@
+{
+ "slug": "gen-hidden-message-factory",
+ "name": "The Hidden Message Factory Database",
+ "tagline": "Encode real hidden messages: acrostics, Caesar shifts, rail-fence ciphers, and every-Nth-letter puzzles - every message genuinely decodable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

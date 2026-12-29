@@ -1,0 +1,8 @@
+{
+ "name": "The Missing Object Mystery Database",
+ "short_name": "db-missing-object-mystery",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

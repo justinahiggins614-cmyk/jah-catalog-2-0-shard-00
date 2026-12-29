@@ -1,0 +1,15 @@
+{
+ "slug": "language-croatian",
+ "name": "The Croatian Language Database",
+ "tagline": "Learn Croatian from the ground up: the language overview, the 30-letter Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Croatian plus romanization plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

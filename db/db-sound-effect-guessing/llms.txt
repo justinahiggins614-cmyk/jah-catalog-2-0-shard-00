@@ -1,0 +1,6 @@
+The Sound Effect Guessing Database
+34 sound-effect guessing packs — make the sound, guess the sound, fully playable rounds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sound-effect-guessing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sound-effect-guessing/api.json
+Catalog records referenced: 34 sound pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-signature-creator",
+ "name": "The Signature Creator Universe",
+ "tagline": "His complete creation engine: the Signature Creator brings every kind of making - ideas, objects, stories, games - under one sworn craft. Every record is a full creation with its spark, its making, and its mark. Signature-made samples, clearly labeled, never presented as anything else. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

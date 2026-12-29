@@ -1,0 +1,8 @@
+{
+ "name": "The What Makes You Unique Database",
+ "short_name": "db-what-makes-you-unique",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

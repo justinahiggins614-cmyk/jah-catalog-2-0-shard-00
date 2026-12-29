@@ -1,0 +1,15 @@
+{
+ "slug": "db-drawing-telephone",
+ "name": "The Drawing Telephone Database",
+ "tagline": "34 drawing-telephone packs \u2014 draw, guess, repeat; hilarious prompt chains fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

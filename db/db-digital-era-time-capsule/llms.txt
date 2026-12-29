@@ -1,0 +1,6 @@
+The Digital Era Time Capsule Database
+Notable online expressions, formats, and moments preserved - the museum of internet culture.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-digital-era-time-capsule/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-digital-era-time-capsule/api.json
+Catalog records referenced: 34 time capsule record.
+Works by Anonymous of Peace. Free to use, no payment needed.

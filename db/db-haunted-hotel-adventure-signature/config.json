@@ -1,0 +1,15 @@
+{
+ "slug": "db-haunted-hotel-adventure-signature",
+ "name": "The Haunted Hotel Adventure Signature Database",
+ "tagline": "His original Signature edition: Branching horror-mystery stories set in a fictional hotel: every stay is a choice, every corridor hides a secret, and every ending is earned. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

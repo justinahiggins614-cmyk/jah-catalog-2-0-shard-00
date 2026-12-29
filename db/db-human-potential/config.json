@@ -1,0 +1,15 @@
+{
+ "slug": "db-human-potential",
+ "name": "The Human Potential Database",
+ "tagline": "Explore what people can become: learning, health, creativity, and flourishing - every dimension grounded in evidence. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

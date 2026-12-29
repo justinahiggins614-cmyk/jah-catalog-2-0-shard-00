@@ -1,0 +1,15 @@
+{
+ "slug": "db-story-chain",
+ "name": "The Story Chain Database",
+ "tagline": "34 story-chain packs \u2014 one-sentence-at-a-time collaborative storytelling, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

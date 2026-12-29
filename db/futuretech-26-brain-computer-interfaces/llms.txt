@@ -1,0 +1,6 @@
+The Brain-Computer Interfaces Future Technology Database
+From EEG to implanted neural interfaces: devices allowing people to control computers or prosthetics through neural signals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-26-brain-computer-interfaces/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-26-brain-computer-interfaces/api.json
+Catalog records referenced: 34 brain-computer interface record.
+Works by Anonymous of Peace. Free to use, no payment needed.

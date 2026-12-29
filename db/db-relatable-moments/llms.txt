@@ -1,0 +1,6 @@
+The Relatable Moments Database
+Funny situations everyone recognizes instantly - the shared bloopers of being human.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-relatable-moments/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-relatable-moments/api.json
+Catalog records referenced: 34 relatable moment record.
+Works by Anonymous of Peace. Free to use, no payment needed.

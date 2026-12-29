@@ -1,0 +1,6 @@
+The AI Inventors Future Technology Database
+From generative design to AI-generated patents: systems that independently generate new inventions, engineering designs, and potentially patentable technologies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-10-ai-inventors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-10-ai-inventors/api.json
+Catalog records referenced: 34 AI inventor record.
+Works by Anonymous of Peace. Free to use, no payment needed.

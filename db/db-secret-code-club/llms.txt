@@ -1,0 +1,6 @@
+The Secret Code Club Database
+Learn codebreaking through fictional missions of rising difficulty: real cipher methods, taught the hands-on way - each mission cracks a real code. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-code-club/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-code-club/api.json
+Catalog records referenced: 34 codebreaking mission record.
+Works by Anonymous of Peace. Free to use, no payment needed.

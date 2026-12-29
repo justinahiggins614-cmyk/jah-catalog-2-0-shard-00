@@ -1,0 +1,15 @@
+{
+ "slug": "db-reaction-content-idea-signature",
+ "name": "The Reaction Content Idea Database Signature Database",
+ "tagline": "Commentary concepts centered on analysis, humor, and original perspective. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-creator-analytics-explainer-signature",
+ "name": "The Creator Analytics Explainer Signature Database",
+ "tagline": "Engagement and retention metrics interpreted without hype. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

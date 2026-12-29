@@ -1,0 +1,6 @@
+The Icebreaker Genius Database
+34 Icebreaker Genius packs — actually-fun openers for any group, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-icebreaker-genius/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-icebreaker-genius/api.json
+Catalog records referenced: 34 icebreaker pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

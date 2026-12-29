@@ -1,0 +1,6 @@
+The Friend Group Challenge Database
+34 Friend Group Challenge packs — team dares, missions, and bonding quests, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friend-group-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friend-group-challenge/api.json
+Catalog records referenced: 34 challenge pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

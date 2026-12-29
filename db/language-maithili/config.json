@@ -1,0 +1,15 @@
+{
+ "slug": "language-maithili",
+ "name": "The Maithili Language Database",
+ "tagline": "Learn Maithili from the ground up: the language overview, the Devanagari script (Tirhuta historical), pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Maithili in Devanagari script plus transliteration plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

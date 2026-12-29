@@ -1,0 +1,15 @@
+{
+ "slug": "language-quechua-signature",
+ "name": "The Quechua Language Signature Database",
+ "tagline": "Learn Quechua from the ground up: the language overview, the 28-letter Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Quechua plus romanization plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Signature Personal Style Finder Database",
+ "short_name": "gen-personal-style-finder-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

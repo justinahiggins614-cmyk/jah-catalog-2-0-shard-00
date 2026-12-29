@@ -1,0 +1,15 @@
+{
+ "slug": "gen-miniature-world-builder",
+ "name": "The Miniature World Builder",
+ "tagline": "Design miniature houses, landscapes, rooms, and fictional environments at any scale. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

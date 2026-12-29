@@ -1,0 +1,15 @@
+{
+ "slug": "db-main-character-vs-side-character-signature",
+ "name": "The Main Character vs. Side Character Database Signature Database",
+ "tagline": "His original Signature edition: Familiar social situations turned into playful archetypes - who is the main character here, and who is just passing through? Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

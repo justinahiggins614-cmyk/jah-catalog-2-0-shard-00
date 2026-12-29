@@ -1,0 +1,15 @@
+{
+ "slug": "db-emoji-language",
+ "name": "The Emoji Language Database",
+ "tagline": "Emoji meanings, combinations, and cultural usage - the phrasebook for the world's fastest-growing language.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

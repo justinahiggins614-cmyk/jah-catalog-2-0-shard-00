@@ -1,0 +1,14 @@
+{
+ "slug": "db-fake-product-advertisement",
+ "name": "The Fake Product Advertisement Database",
+ "ai_name": "JAH Satirical Advertiser",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "fictional product ad record",
+ "id_prefix": "JAH-HFPA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fake-product-advertisement/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Life Adventure Generator Database",
+ "short_name": "gen-life-adventure-generator",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

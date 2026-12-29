@@ -1,0 +1,6 @@
+The Tower Challenge Database
+Build tall and build stable: tower engineering from blocks to skyscrapers. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tower-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tower-challenge/api.json
+Catalog records referenced: 34 tower engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

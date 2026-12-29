@@ -1,0 +1,15 @@
+{
+ "slug": "db-midnight-radio-mystery",
+ "name": "The Midnight Radio Mystery Database",
+ "tagline": "Fictional late-night broadcasts that hide clues in static, songs, and dead air: tune in, listen close, and piece the mystery together. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-hidden-pattern-mystery",
+ "name": "The Hidden Pattern Mystery Database",
+ "tagline": "Cases built around repeated symbols, numerical sequences, and concealed relationships: learn to see the pattern hiding inside the noise. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

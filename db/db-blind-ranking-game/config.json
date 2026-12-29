@@ -1,0 +1,15 @@
+{
+ "slug": "db-blind-ranking-game",
+ "name": "The Blind Ranking Game Database",
+ "tagline": "34 blind-ranking packs \u2014 rank 5 mystery items sight-unseen, fully playable with scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

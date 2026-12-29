@@ -1,0 +1,15 @@
+{
+ "slug": "db-road-trip-games-signature",
+ "name": "Signature Road Trip Games Database",
+ "tagline": "The Signature treatment of Road Trip Games: 34 packs with Signature mile-marker championships and road-warrior scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

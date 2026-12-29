@@ -1,0 +1,15 @@
+{
+ "slug": "db-two-truths-and-a-lie",
+ "name": "The Two Truths and a Lie Database",
+ "tagline": "34 Two Truths and a Lie round packs \u2014 real example sets, detection tips, and fully playable rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

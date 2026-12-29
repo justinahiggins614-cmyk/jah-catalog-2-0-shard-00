@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-challenge-calendar-signature",
+ "name": "The Personal Challenge Calendar Signature Database",
+ "tagline": "Optional daily or weekly challenges built around user interests. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

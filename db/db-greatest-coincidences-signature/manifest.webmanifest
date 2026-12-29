@@ -1,0 +1,8 @@
+{
+ "name": "The Greatest Coincidences Database Signature Database",
+ "short_name": "db-greatest-coincidences-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

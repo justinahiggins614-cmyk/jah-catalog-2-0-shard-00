@@ -1,0 +1,6 @@
+The Life Aesthetic Database
+34 Life Aesthetic packs — define and design your personal visual world, fully guided.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-aesthetic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-aesthetic/api.json
+Catalog records referenced: 34 aesthetic pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

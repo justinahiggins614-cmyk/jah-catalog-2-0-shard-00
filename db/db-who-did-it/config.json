@@ -1,0 +1,15 @@
+{
+ "slug": "db-who-did-it",
+ "name": "The Who Did It? Database",
+ "tagline": "Fictional whodunit stories built on fair-play rules: every clue the detective uses is in front of the reader, and every story ends with a worked, checkable solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "reference-data-registry-signature",
+ "name": "The Reference Data Registry Signature Database",
+ "ai_name": "JAH Reference Data Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "reference data record",
+ "id_prefix": "JAH-RDRGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

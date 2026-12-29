@@ -1,0 +1,6 @@
+The Infinite World Map Database
+Cartography without end: the engine draws fictional lands - coastlines, mountains, rivers, cities, and the blank spaces labeled 'here be wonders' - each map a complete geography with its own logic. Every record is a finished map with terrain, waters, settlements, and routes. Samples of the map engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-world-map/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-world-map/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

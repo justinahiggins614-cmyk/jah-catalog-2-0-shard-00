@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-history-of-things",
+ "name": "The Secret History of Things Database",
+ "tagline": "The overlooked origins and evolution of familiar products and technologies - what they were before they were famous.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-38-lab-grown-human-organs",
+ "name": "The Lab-Grown Human Organs Future Technology Database",
+ "tagline": "From cell culture to cultivated tissues and organs intended for transplantation. Distinct from engineered artificial organs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

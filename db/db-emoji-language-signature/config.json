@@ -1,0 +1,15 @@
+{
+ "slug": "db-emoji-language-signature",
+ "name": "The Emoji Language Database Signature Database",
+ "tagline": "His original Signature edition: Emoji meanings, combinations, and cultural usage - the phrasebook for the world's fastest-growing language. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-sleepover-fun",
+ "name": "The Sleepover Fun Database",
+ "tagline": "34 Sleepover Fun packs \u2014 complete overnight programs from dusk to dawn, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

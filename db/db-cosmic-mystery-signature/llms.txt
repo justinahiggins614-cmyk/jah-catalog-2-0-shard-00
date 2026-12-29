@@ -1,0 +1,6 @@
+The Cosmic Mystery Signature Database
+His original Signature edition: Open questions in astronomy: what the universe hasn't explained yet, and the observations scientists use to investigate. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-mystery-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-mystery-signature/api.json
+Catalog records referenced: 34 cosmic mystery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

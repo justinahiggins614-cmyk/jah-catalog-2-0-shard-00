@@ -1,0 +1,6 @@
+Signature Username Universe Database
+The Signature treatment: an expanded username generator with rare-word banks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-username-universe-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-username-universe-signature/api.json
+Catalog records referenced: 34 username.
+Works by Anonymous of Peace. Free to use, no payment needed.

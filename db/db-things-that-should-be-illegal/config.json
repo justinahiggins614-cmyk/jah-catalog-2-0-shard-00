@@ -1,0 +1,15 @@
+{
+ "slug": "db-things-that-should-be-illegal",
+ "name": "The Things That Should Be Illegal Database",
+ "tagline": "Humorous complaints about harmless things - the people's court of petty grievances.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

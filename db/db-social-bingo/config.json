@@ -1,0 +1,15 @@
+{
+ "slug": "db-social-bingo",
+ "name": "The Social Bingo Database",
+ "tagline": "34 Social Bingo packs \u2014 mingle-and-mark bingo cards for any gathering, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

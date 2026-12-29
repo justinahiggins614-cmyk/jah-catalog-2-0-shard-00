@@ -1,0 +1,6 @@
+The Funny Excuse Generator Database
+A real working excuse generator: combinatorial assembly of openers, absurd causes, escalations, and closers - same seed, same excuse.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-funny-excuse-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-funny-excuse-generator/api.json
+Catalog records referenced: 34 generated excuse record.
+Works by Anonymous of Peace. Free to use, no payment needed.

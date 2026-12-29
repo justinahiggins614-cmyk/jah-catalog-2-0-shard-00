@@ -1,0 +1,6 @@
+The Big Future Ideas Gallery Signature Database
+His original Signature edition: A gallery of the biggest ideas for tomorrow: bold visions, each presented with its promise, its problems, and its path. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-big-future-ideas-gallery-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-big-future-ideas-gallery-signature/api.json
+Catalog records referenced: 34 future idea record.
+Works by Anonymous of Peace. Free to use, no payment needed.

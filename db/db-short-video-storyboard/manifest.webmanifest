@@ -1,0 +1,8 @@
+{
+ "name": "The Short-Video Storyboard Database Database",
+ "short_name": "db-short-video-storyboard",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Rock and Mineral Collector Database
+Rocks and minerals: identification, collecting ethics, and display. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rock-and-mineral-collector/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rock-and-mineral-collector/api.json
+Catalog records referenced: 34 mineral collecting record.
+Works by Anonymous of Peace. Free to use, no payment needed.

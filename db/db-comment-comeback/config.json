@@ -1,0 +1,15 @@
+{
+ "slug": "db-comment-comeback",
+ "name": "The Comment Comeback Database",
+ "tagline": "Witty, respectful responses for the comments - clever replies that win the thread without wounding anyone.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

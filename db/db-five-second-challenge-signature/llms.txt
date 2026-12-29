@@ -1,0 +1,6 @@
+Signature Five-Second Challenge Database
+The Signature treatment of the Five-Second Challenge: 34 packs with Signature sudden-death rounds and speed-scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-five-second-challenge-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-five-second-challenge-signature/api.json
+Catalog records referenced: 34 challenge pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

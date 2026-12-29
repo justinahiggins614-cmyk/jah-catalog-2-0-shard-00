@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-33-whole-brain-emulation",
+ "name": "The Whole-Brain Emulation Future Technology Database",
+ "tagline": "From connectome mapping to hypothetical software models reproducing the functioning of an individual brain in sufficient detail.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

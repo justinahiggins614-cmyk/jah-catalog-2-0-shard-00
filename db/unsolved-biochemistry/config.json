@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-biochemistry",
+ "name": "The Unsolved Biochemistry Database",
+ "tagline": "Thirty-four famous open problems in biochemistry, from protein folding to the chemistry of the origin: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

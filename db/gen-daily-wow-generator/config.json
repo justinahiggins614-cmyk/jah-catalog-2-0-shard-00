@@ -1,0 +1,15 @@
+{
+ "slug": "gen-daily-wow-generator",
+ "name": "The Daily Wow Generator",
+ "tagline": "One wonder per day, every day: the engine delivers a fresh marvel - a natural wonder, a human feat, a strange fact, a beautiful idea - each complete with the story behind it and why it matters. Every record is a day's wow, fully told. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

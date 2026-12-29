@@ -1,0 +1,15 @@
+{
+ "slug": "gen-celebration-generator-signature",
+ "name": "The Celebration Generator Signature Database",
+ "tagline": "Reasons, themes, and activities for small celebrations year-round. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

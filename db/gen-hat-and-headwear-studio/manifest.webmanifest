@@ -1,0 +1,8 @@
+{
+ "name": "The Hat and Headwear Studio",
+ "short_name": "gen-hat-and-headwear-studio",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

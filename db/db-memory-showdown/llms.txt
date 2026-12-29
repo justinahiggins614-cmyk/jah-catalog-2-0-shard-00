@@ -1,0 +1,6 @@
+The Memory Showdown Database
+34 memory-showdown packs — memorize-and-recall challenges with timing rules, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-memory-showdown/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-memory-showdown/api.json
+Catalog records referenced: 34 memory pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

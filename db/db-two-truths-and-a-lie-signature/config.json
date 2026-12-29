@@ -1,0 +1,15 @@
+{
+ "slug": "db-two-truths-and-a-lie-signature",
+ "name": "Signature Two Truths and a Lie Database",
+ "tagline": "The Signature treatment of Two Truths and a Lie: 34 round packs with Signature tell-spotting guides and bluff-master scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-adventure-wheel",
+ "name": "The Random Adventure Wheel Database",
+ "tagline": "The Random Adventure Wheel \u2014 spin up real outings with setting, activity, and twist.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

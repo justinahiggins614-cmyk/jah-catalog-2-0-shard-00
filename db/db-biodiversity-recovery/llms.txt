@@ -1,0 +1,6 @@
+The Biodiversity Recovery Database
+Document how species and ecosystems come back: reintroductions, corridors, and recoveries - every comeback grounded in evidence. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-biodiversity-recovery/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-biodiversity-recovery/api.json
+Catalog records referenced: 34 biodiversity recovery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

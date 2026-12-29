@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-adventure-generator-signature",
+ "name": "The Endless Adventure Generator Signature Database",
+ "tagline": "His original Signature edition: Generate complete adventure frameworks: hooks, locations, characters, twists, and onward hooks - every adventure playable. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

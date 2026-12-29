@@ -1,0 +1,15 @@
+{
+ "slug": "db-shoe-design-lab",
+ "name": "The Shoe Design Lab",
+ "tagline": "Shoe design and customization: construction, materials, and decoration. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

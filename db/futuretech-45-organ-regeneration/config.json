@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-45-organ-regeneration",
+ "name": "The Organ Regeneration Future Technology Database",
+ "tagline": "From salamander studies to treatments designed to stimulate the body's own repair mechanisms or regrow damaged tissues.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

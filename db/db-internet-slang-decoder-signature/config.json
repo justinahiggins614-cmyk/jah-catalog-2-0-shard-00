@@ -1,0 +1,15 @@
+{
+ "slug": "db-internet-slang-decoder-signature",
+ "name": "The Internet Slang Decoder Database Signature Database",
+ "tagline": "His original Signature edition: Plain-English explanations of online slang, abbreviations, and expressions - the dictionary for the chronically confused. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

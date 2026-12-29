@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personalized-gift-generator-signature",
+ "name": "The Personalized Gift Generator (Signature Edition)",
+ "tagline": "Signature edition: Personalized gift concepts generated around the recipient: interests, occasion, and budget. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

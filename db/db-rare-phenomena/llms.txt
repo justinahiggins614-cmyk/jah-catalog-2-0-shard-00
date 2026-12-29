@@ -1,0 +1,6 @@
+The Rare Phenomena Database
+Uncommon observable events and how often they really occur - the sky's rarest shows, cataloged.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-phenomena/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-phenomena/api.json
+Catalog records referenced: 34 rare phenomenon record.
+Works by Anonymous of Peace. Free to use, no payment needed.

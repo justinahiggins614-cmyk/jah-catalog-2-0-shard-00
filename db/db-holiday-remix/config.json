@@ -1,0 +1,15 @@
+{
+ "slug": "db-holiday-remix",
+ "name": "The Holiday Remix Database Database",
+ "tagline": "Fresh ways to celebrate familiar holidays and cultural occasions. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-guess-the-price",
+ "name": "The Guess the Price Database",
+ "tagline": "34 Guess the Price packs \u2014 everyday items with real prices to guess, fully playable rounds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

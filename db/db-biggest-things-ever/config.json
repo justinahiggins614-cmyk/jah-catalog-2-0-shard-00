@@ -1,0 +1,15 @@
+{
+ "slug": "db-biggest-things-ever",
+ "name": "The Biggest Things Ever Database",
+ "tagline": "Record-setting structures, creatures, machines, and natural formations - the maximums, compared.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

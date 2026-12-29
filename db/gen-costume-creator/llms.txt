@@ -1,0 +1,6 @@
+The Costume Creator Database
+Design complete costumes: character research, patterning, materials, and effects. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-costume-creator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-costume-creator/api.json
+Catalog records referenced: 34 costume design plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

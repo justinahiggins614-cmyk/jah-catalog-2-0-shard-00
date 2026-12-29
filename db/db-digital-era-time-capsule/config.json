@@ -1,0 +1,15 @@
+{
+ "slug": "db-digital-era-time-capsule",
+ "name": "The Digital Era Time Capsule Database",
+ "tagline": "Notable online expressions, formats, and moments preserved - the museum of internet culture.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

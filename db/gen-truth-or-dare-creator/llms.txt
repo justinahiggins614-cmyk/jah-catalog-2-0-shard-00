@@ -1,0 +1,6 @@
+The Truth or Dare Creator
+The Truth or Dare Creator — clean, opt-in truth and dare cards, generated fresh every time.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-truth-or-dare-creator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-truth-or-dare-creator/api.json
+Catalog records referenced: 34 truth-or-dare card.
+Works by Anonymous of Peace. Free to use, no payment needed.

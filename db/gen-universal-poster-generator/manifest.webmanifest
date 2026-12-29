@@ -1,0 +1,8 @@
+{
+ "name": "The Universal Poster Generator",
+ "short_name": "gen-universal-poster-generator",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fake-luxury-product-signature",
+ "name": "The Fake Luxury Product Database Signature Database",
+ "tagline": "His original Signature edition: Absurd premium products with extravagant prices - every item 100% fictional, clearly labeled, and gloriously unnecessary. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

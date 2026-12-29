@@ -1,0 +1,15 @@
+{
+ "slug": "db-life-aesthetic",
+ "name": "The Life Aesthetic Database",
+ "tagline": "34 Life Aesthetic packs \u2014 define and design your personal visual world, fully guided.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Petty Problems Database
+Small inconveniences turned into relatable comedy - the tiny tragedies we all survive.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-petty-problems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-petty-problems/api.json
+Catalog records referenced: 34 petty problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

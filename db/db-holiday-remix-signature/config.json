@@ -1,0 +1,15 @@
+{
+ "slug": "db-holiday-remix-signature",
+ "name": "The Holiday Remix Database Signature Database",
+ "tagline": "Fresh ways to celebrate familiar holidays and cultural occasions. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

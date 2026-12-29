@@ -1,0 +1,8 @@
+{
+ "name": "The Personal Flag Creator Database",
+ "short_name": "gen-personal-flag-creator",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

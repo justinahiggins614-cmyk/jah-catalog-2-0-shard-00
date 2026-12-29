@@ -1,0 +1,6 @@
+Signature Guess the Price Database
+The Signature treatment of Guess the Price: 34 packs with Signature showcase finals and price-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-guess-the-price-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-guess-the-price-signature/api.json
+Catalog records referenced: 34 pricing pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

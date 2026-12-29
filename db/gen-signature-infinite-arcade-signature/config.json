@@ -1,0 +1,15 @@
+{
+ "slug": "gen-signature-infinite-arcade-signature",
+ "name": "The Signature Infinite Arcade Signature Database",
+ "tagline": "His original Signature edition: every cabinet a sworn arcade, every mechanic a covenant of fun, every high score honestly earned Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

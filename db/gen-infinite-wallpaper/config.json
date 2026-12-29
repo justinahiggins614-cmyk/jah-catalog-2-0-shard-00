@@ -1,0 +1,15 @@
+{
+ "slug": "gen-infinite-wallpaper",
+ "name": "The Infinite Wallpaper Universe",
+ "tagline": "Backgrounds without end: the engine designs complete wallpapers - pattern, palette, mood - each a coherent atmosphere for screens and walls. Every record is a full wallpaper with its design logic. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

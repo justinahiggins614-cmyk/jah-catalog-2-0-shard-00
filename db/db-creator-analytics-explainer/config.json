@@ -1,0 +1,15 @@
+{
+ "slug": "db-creator-analytics-explainer",
+ "name": "The Creator Analytics Explainer Database",
+ "tagline": "Engagement and retention metrics interpreted without hype. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

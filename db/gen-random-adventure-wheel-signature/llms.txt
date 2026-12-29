@@ -1,0 +1,6 @@
+Signature Random Adventure Wheel Database
+The Signature treatment: an expanded Adventure Wheel with epic-quest banks.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-adventure-wheel-signature/api.json
+Catalog records referenced: 34 adventure.
+Works by Anonymous of Peace. Free to use, no payment needed.

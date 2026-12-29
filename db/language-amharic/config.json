@@ -1,0 +1,15 @@
+{
+ "slug": "language-amharic",
+ "name": "The Amharic to English Database",
+ "tagline": "Learn Amharic from the ground up: the language overview, the 33-fidel Geez abugida, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Amharic in Geez script plus romanization plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

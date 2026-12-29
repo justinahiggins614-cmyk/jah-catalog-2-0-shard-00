@@ -1,0 +1,15 @@
+{
+ "slug": "gen-creator-brand-studio",
+ "name": "The Creator Brand Studio Database",
+ "tagline": "Cohesive creator identities: names, visuals, tone, and content. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

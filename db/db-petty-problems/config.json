@@ -1,0 +1,15 @@
+{
+ "slug": "db-petty-problems",
+ "name": "The Petty Problems Database",
+ "tagline": "Small inconveniences turned into relatable comedy - the tiny tragedies we all survive.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

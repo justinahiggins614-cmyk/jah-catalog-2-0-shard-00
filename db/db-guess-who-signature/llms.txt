@@ -1,0 +1,6 @@
+Signature Guess Who Database
+The Signature treatment of Guess Who: 34 packs with Signature detective scoring and master-sleuth finals.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-guess-who-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-guess-who-signature/api.json
+Catalog records referenced: 34 mystery pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-signature-geometry-playground",
+ "name": "The Signature Geometry Playground",
+ "tagline": "His playground of shapes: the engine creates visual geometry - patterns, tilings, and impossible objects - each fully described with its construction and beauty. Every record is a complete geometric creation. Signature-made samples, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

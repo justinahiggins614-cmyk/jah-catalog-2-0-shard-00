@@ -1,0 +1,6 @@
+The Robot Construction Crews Future Technology Database
+From automated bricklaying to robot crews: machines that build houses, roads, factories, and other infrastructure.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-21-robot-construction-crews/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-21-robot-construction-crews/api.json
+Catalog records referenced: 34 construction robot record.
+Works by Anonymous of Peace. Free to use, no payment needed.

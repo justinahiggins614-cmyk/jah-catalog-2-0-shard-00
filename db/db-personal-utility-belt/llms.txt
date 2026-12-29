@@ -1,0 +1,6 @@
+The Personal Utility Belt Database
+Wearable carry systems: what to carry and how to carry it well. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-personal-utility-belt/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-personal-utility-belt/api.json
+Catalog records referenced: 34 utility carry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

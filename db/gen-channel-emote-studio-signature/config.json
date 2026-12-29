@@ -1,0 +1,15 @@
+{
+ "slug": "gen-channel-emote-studio-signature",
+ "name": "The Channel Emote Studio Signature Database",
+ "tagline": "Original emote concepts expressing a creator\u2019s community identity. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

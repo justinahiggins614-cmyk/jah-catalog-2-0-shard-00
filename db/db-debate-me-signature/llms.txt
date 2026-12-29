@@ -1,0 +1,6 @@
+Signature Debate Me Database
+The Signature treatment of Debate Me: 34 packs with Signature rebuttal rounds and debate-champion scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-me-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-me-signature/api.json
+Catalog records referenced: 34 debate pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

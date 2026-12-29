@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-27-thought-to-text-communication",
+ "name": "The Thought-to-Text Communication Future Technology Database",
+ "tagline": "From locked-in communication research to brain interfaces that translate intended speech or other neural signals into text for suitable users and applications.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

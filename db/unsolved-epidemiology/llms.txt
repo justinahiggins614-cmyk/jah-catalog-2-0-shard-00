@@ -1,0 +1,6 @@
+The Unsolved Epidemiology Database
+Thirty-four of epidemiology's greatest unsolved problems - predicting pandemics, spillover forecasting, causal inference from observational data, superspreading, eradication's next targets - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-epidemiology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-epidemiology/api.json
+Catalog records referenced: 34 unsolved problem.
+Works by Anonymous of Peace. Free to use, no payment needed.

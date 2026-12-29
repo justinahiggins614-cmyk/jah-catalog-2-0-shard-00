@@ -1,0 +1,15 @@
+{
+ "slug": "gen-hidden-message-factory-signature",
+ "name": "The Hidden Message Factory Signature Database",
+ "tagline": "His original Signature edition: Encode real hidden messages: acrostics, Caesar shifts, rail-fence ciphers, and every-Nth-letter puzzles - every message genuinely decodable. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

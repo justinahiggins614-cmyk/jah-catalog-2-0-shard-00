@@ -1,0 +1,6 @@
+The World Record Wonders Database Signature Database
+His original Signature edition: Verified world records and how they were achieved - the official maximums and minimums of human and natural endeavor. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-record-wonders-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-record-wonders-signature/api.json
+Catalog records referenced: 34 world record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

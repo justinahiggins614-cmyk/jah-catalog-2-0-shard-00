@@ -1,0 +1,15 @@
+{
+ "slug": "db-five-second-challenge-signature",
+ "name": "Signature Five-Second Challenge Database",
+ "tagline": "The Signature treatment of the Five-Second Challenge: 34 packs with Signature sudden-death rounds and speed-scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-operations-research",
+ "name": "The Unsolved Operations Research Database",
+ "tagline": "Thirty-four famous open problems in operations research, from the traveling salesman to unified optimization under uncertainty: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

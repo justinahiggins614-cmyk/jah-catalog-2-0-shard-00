@@ -1,0 +1,6 @@
+The Internet Slang Decoder Database Signature Database
+His original Signature edition: Plain-English explanations of online slang, abbreviations, and expressions - the dictionary for the chronically confused. Clearly labeled Signature-made.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-internet-slang-decoder-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-internet-slang-decoder-signature/api.json
+Catalog records referenced: 34 slang decoder record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-universal-poster-generator",
+ "name": "The Universal Poster Generator",
+ "tagline": "Walls that speak, endlessly: the engine designs complete posters - message, layout, type, image - each a coherent shout for its cause. Every record is a full poster with concept and craft. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

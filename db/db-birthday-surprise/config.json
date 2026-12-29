@@ -1,0 +1,15 @@
+{
+ "slug": "db-birthday-surprise",
+ "name": "The Birthday Surprise Database",
+ "tagline": "34 Birthday Surprise packs \u2014 complete party plans with games, themes, and timelines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-society-worldbuilder-signature",
+ "name": "The Secret Society Worldbuilder Signature Database",
+ "tagline": "His original Signature edition: Invent fictional secret societies with symbols, traditions, histories, and storylines: every society is clearly invented - the craft is real. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

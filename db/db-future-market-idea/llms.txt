@@ -1,0 +1,6 @@
+The Future Market Idea Database
+Markets that do not exist yet: trends, timing, and early positioning. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-future-market-idea/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-future-market-idea/api.json
+Catalog records referenced: 34 future market record.
+Works by Anonymous of Peace. Free to use, no payment needed.

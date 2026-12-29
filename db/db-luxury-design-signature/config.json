@@ -1,0 +1,15 @@
+{
+ "slug": "db-luxury-design-signature",
+ "name": "The Luxury Design Database (Signature Edition)",
+ "tagline": "Signature edition: Luxury goods: materials, craft, and what quality actually costs. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

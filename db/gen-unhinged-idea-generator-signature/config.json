@@ -1,0 +1,15 @@
+{
+ "slug": "gen-unhinged-idea-generator-signature",
+ "name": "The Unhinged Idea Generator Database Signature Database",
+ "tagline": "His original Signature edition: A real working idea generator: mundane things plus absurd upgrades, fake benefits, and warning labels - wildly imaginative, clean, reproducible. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

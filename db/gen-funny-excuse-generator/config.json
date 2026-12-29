@@ -1,0 +1,15 @@
+{
+ "slug": "gen-funny-excuse-generator",
+ "name": "The Funny Excuse Generator Database",
+ "tagline": "A real working excuse generator: combinatorial assembly of openers, absurd causes, escalations, and closers - same seed, same excuse.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

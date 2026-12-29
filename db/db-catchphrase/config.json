@@ -1,0 +1,15 @@
+{
+ "slug": "db-catchphrase",
+ "name": "The Catchphrase Universe",
+ "tagline": "Phrases that stick: the universe generates distinctive catchphrases for characters, shows, teams, and movements - each memorable, sayable, and true to its owner. Every record is a complete catchphrase with its voice and story. Samples of the phrase engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

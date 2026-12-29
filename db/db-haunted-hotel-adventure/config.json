@@ -1,0 +1,15 @@
+{
+ "slug": "db-haunted-hotel-adventure",
+ "name": "The Haunted Hotel Adventure Database",
+ "tagline": "Branching horror-mystery stories set in a fictional hotel: every stay is a choice, every corridor hides a secret, and every ending is earned. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

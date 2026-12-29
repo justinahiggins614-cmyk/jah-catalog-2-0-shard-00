@@ -1,0 +1,15 @@
+{
+ "slug": "db-clockwork-universe",
+ "name": "The Clockwork Universe Database",
+ "tagline": "Gears, springs, and escapements: mechanical time and motion, engineered by hand. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

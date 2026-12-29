@@ -1,0 +1,15 @@
+{
+ "slug": "gen-discover-your-vibe-signature",
+ "name": "Signature Discover Your Vibe Database",
+ "tagline": "The Signature treatment: an expanded vibe generator with aura-reading banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

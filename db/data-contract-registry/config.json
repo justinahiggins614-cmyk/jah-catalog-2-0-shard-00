@@ -1,0 +1,15 @@
+{
+ "slug": "data-contract-registry",
+ "name": "The Data Contract Registry Database",
+ "tagline": "Producer and consumer data contracts: guaranteed schemas, SLAs, compatibility promises, and schema-evolution histories.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

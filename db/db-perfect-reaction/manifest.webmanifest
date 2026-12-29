@@ -1,0 +1,8 @@
+{
+ "name": "The Perfect Reaction Database",
+ "short_name": "db-perfect-reaction",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

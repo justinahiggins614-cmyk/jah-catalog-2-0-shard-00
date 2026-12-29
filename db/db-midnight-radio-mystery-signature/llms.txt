@@ -1,0 +1,6 @@
+The Midnight Radio Mystery Signature Database
+His original Signature edition: Fictional late-night broadcasts that hide clues in static, songs, and dead air: tune in, listen close, and piece the mystery together. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-midnight-radio-mystery-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-midnight-radio-mystery-signature/api.json
+Catalog records referenced: 34 midnight radio mystery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

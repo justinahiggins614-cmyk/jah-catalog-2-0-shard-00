@@ -1,0 +1,15 @@
+{
+ "slug": "data-sovereignty-jurisdiction-signature",
+ "name": "The Data Sovereignty Jurisdiction Signature Database",
+ "tagline": "Where data can be stored, processed, transferred, and governed: jurisdiction rules, residency requirements, and transfer regimes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

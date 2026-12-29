@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-mystery-of-the-day",
+ "name": "The Signature Mystery of the Day Database",
+ "tagline": "One puzzle a day: the database serves daily mysteries - riddles, logic puzzles, and curious cases - each fully solvable with its answer and explanation. Every record is a complete mystery. Samples of the daily, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

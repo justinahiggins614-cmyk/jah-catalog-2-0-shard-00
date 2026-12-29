@@ -1,0 +1,14 @@
+{
+ "slug": "db-toy-collectors",
+ "name": "The Toy Collectors Database",
+ "ai_name": "JAH Toy Collector Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "toy collecting record",
+ "id_prefix": "JAH-TOCO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-toy-collectors/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-toy-collectors/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-toy-collectors/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-toy-collectors/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-toy-collectors/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

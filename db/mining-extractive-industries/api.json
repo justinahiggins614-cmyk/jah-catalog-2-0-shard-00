@@ -1,0 +1,14 @@
+{
+ "slug": "mining-extractive-industries",
+ "name": "The Mining and Extractive Industries Database",
+ "ai_name": "JAH Mining Industries Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "mining industry record",
+ "id_prefix": "JAH-MNEI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mining-extractive-industries/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mining-extractive-industries/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mining-extractive-industries/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mining-extractive-industries/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mining-extractive-industries/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

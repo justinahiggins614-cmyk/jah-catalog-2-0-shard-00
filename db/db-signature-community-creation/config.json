@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-community-creation",
+ "name": "The Signature Community Creation Database",
+ "tagline": "Made together: the database celebrates community creations - murals, gardens, festivals, and shared works - each fully told with its people and process. Every record is a complete creation. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

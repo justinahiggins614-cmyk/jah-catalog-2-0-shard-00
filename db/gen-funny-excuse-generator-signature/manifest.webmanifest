@@ -1,0 +1,8 @@
+{
+ "name": "The Funny Excuse Generator Database Signature Database",
+ "short_name": "gen-funny-excuse-generator-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

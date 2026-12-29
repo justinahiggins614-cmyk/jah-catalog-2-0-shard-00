@@ -1,0 +1,6 @@
+The Secret Talent Show Database
+34 Secret Talent Show packs — surprise performance challenges with judging rules, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-talent-show/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-talent-show/api.json
+Catalog records referenced: 34 talent pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

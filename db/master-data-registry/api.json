@@ -1,0 +1,14 @@
+{
+ "slug": "master-data-registry",
+ "name": "The Master Data Registry Database",
+ "ai_name": "JAH Master Data Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "master data record",
+ "id_prefix": "JAH-MDRG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/master-data-registry/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

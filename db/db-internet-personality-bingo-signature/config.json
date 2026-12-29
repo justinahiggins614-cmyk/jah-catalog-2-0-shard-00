@@ -1,0 +1,15 @@
+{
+ "slug": "db-internet-personality-bingo-signature",
+ "name": "The Internet Personality Bingo Database Signature Database",
+ "tagline": "His original Signature edition: Lighthearted bingo cards for recognizing online archetypes - spot the traits, mark the squares, all in good fun. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

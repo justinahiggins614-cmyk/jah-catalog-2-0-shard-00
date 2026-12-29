@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-code-club-signature",
+ "name": "The Secret Code Club Signature Database",
+ "tagline": "His original Signature edition: Learn codebreaking through fictional missions of rising difficulty: real cipher methods, taught the hands-on way - each mission cracks a real code. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

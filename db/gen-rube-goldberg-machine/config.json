@@ -1,0 +1,15 @@
+{
+ "slug": "gen-rube-goldberg-machine",
+ "name": "The Rube Goldberg Machine Database",
+ "tagline": "Design chain-reaction machines: energy transfers planned step by step. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

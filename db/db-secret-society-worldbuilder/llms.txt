@@ -1,0 +1,6 @@
+The Secret Society Worldbuilder Database
+Invent fictional secret societies with symbols, traditions, histories, and storylines: every society is clearly invented - the craft is real. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-society-worldbuilder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-society-worldbuilder/api.json
+Catalog records referenced: 34 secret society world record.
+Works by Anonymous of Peace. Free to use, no payment needed.

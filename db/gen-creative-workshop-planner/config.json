@@ -1,0 +1,15 @@
+{
+ "slug": "gen-creative-workshop-planner",
+ "name": "The Creative Workshop Planner",
+ "tagline": "Plan creative workshops: curriculum, materials kits, schedules, and facilitation. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

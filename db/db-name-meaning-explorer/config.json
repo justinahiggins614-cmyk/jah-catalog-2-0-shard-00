@@ -1,0 +1,15 @@
+{
+ "slug": "db-name-meaning-explorer",
+ "name": "The Name Meaning Explorer Database",
+ "tagline": "34 Name Meaning Explorer packs \u2014 name origins, meanings, and stories, fully explorable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

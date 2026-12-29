@@ -1,0 +1,15 @@
+{
+ "slug": "db-vintage-gadget-signature",
+ "name": "The Vintage Gadget Database (Signature Edition)",
+ "tagline": "Signature edition: Vintage technology: identification, restoration, and collecting classic devices. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

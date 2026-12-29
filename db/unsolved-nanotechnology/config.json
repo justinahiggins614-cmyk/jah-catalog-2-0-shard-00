@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-nanotechnology",
+ "name": "The Unsolved Nanotechnology Database",
+ "tagline": "Thirty-four of nanotechnology's greatest unsolved problems - nanotoxicology prediction, the protein corona, atomic precision manufacturing, targeted delivery efficiency, molecular assemblers - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

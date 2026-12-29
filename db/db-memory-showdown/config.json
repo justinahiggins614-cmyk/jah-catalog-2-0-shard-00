@@ -1,0 +1,15 @@
+{
+ "slug": "db-memory-showdown",
+ "name": "The Memory Showdown Database",
+ "tagline": "34 memory-showdown packs \u2014 memorize-and-recall challenges with timing rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

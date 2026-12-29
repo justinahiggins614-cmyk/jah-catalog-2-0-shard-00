@@ -1,0 +1,6 @@
+The Ancient Codebreaker Signature Database
+His original Signature edition: Historical scripts and inscriptions with their decipherment histories: how dead writing was brought back to life - and the scripts still waiting. Clearly labeled Signature-made. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ancient-codebreaker-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ancient-codebreaker-signature/api.json
+Catalog records referenced: 34 ancient script record.
+Works by Anonymous of Peace. Free to use, no payment needed.

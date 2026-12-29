@@ -1,0 +1,15 @@
+{
+ "slug": "db-fossil-collector-signature",
+ "name": "The Fossil Collector Database (Signature Edition)",
+ "tagline": "Signature edition: Fossils: finding, identifying, preparing, and collecting responsibly. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

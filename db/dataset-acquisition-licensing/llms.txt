@@ -1,0 +1,6 @@
+The Dataset Acquisition Licensing Database
+Source registry: collection methods, access conditions, license terms, renewal dates, and redistribution rights.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dataset-acquisition-licensing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dataset-acquisition-licensing/api.json
+Catalog records referenced: 34 data acquisition record.
+Works by Anonymous of Peace. Free to use, no payment needed.

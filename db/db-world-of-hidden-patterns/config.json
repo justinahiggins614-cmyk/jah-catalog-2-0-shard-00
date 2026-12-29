@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-of-hidden-patterns",
+ "name": "The World of Hidden Patterns Database",
+ "tagline": "Patterns hiding in nature, mathematics, architecture, music, and everyday life - once seen, never unseen.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

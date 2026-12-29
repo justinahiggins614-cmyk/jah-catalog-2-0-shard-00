@@ -1,0 +1,6 @@
+The Reference Data Registry Database
+Shared codes, controlled vocabularies, units of measure, and classifications: authoritative lists with versioning, deprecation, and supersession.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-data-registry/api.json
+Catalog records referenced: 34 reference data record.
+Works by Anonymous of Peace. Free to use, no payment needed.

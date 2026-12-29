@@ -1,0 +1,15 @@
+{
+ "slug": "gen-mobile-creator-studio",
+ "name": "The Mobile Creator Studio Database",
+ "tagline": "Design a creator studio that fits in a bag: capture, edit, and publish anywhere. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

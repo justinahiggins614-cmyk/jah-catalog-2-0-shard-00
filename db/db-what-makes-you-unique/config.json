@@ -1,0 +1,15 @@
+{
+ "slug": "db-what-makes-you-unique",
+ "name": "The What Makes You Unique Database",
+ "tagline": "34 What Makes You Unique discovery packs \u2014 prompts that surface your one-of-a-kind traits.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

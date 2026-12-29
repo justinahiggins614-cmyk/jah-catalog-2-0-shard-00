@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-improvement-challenge-signature",
+ "name": "The World Improvement Challenge Signature Database",
+ "tagline": "His original Signature edition: Take on structured challenges to make the world better: each challenge scoped, measurable, and winnable - from neighborhoods to nations. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

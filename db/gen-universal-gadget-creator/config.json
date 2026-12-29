@@ -1,0 +1,15 @@
+{
+ "slug": "gen-universal-gadget-creator",
+ "name": "The Universal Gadget Creator",
+ "tagline": "Inventions on demand: the engine designs complete gadgets - what it does, how it works, what it's made of, and who it's for - each buildable in spirit and delightful in concept. Every record is a full invention brief with mechanism, materials, and the problem it solves. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Infinite Visual Effects Signature Database",
+ "short_name": "gen-infinite-visual-effects-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

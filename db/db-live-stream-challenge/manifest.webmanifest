@@ -1,0 +1,8 @@
+{
+ "name": "The Live Stream Challenge Database Database",
+ "short_name": "db-live-stream-challenge",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

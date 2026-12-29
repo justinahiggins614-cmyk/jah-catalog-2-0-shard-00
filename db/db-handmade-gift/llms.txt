@@ -1,0 +1,6 @@
+The Handmade Gift Database
+Handmade gifts for every occasion and recipient, with complete make instructions. Public records organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-handmade-gift/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-handmade-gift/api.json
+Catalog records referenced: 34 handmade gift record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-discover-your-vibe",
+ "name": "The Discover Your Vibe Database",
+ "tagline": "Discover Your Vibe \u2014 generates personal vibe profiles: color, pace, and social energy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

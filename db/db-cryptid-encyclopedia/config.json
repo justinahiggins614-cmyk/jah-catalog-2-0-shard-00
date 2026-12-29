@@ -1,0 +1,15 @@
+{
+ "slug": "db-cryptid-encyclopedia",
+ "name": "The Cryptid Encyclopedia Database",
+ "tagline": "Legendary creatures, folklore, reported sightings, and honest evidence ratings: what people report, what the evidence shows, and what remains unknown. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-art-collecting-explorer-signature",
+ "name": "The Art Collecting Explorer (Signature Edition)",
+ "tagline": "Signature edition: Collecting art wisely: looking, provenance, and building a meaningful collection. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

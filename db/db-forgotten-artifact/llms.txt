@@ -1,0 +1,6 @@
+The Forgotten Artifact Database
+Fictional artifacts with mysterious origins: unusual features, puzzling purposes, and origins you can actually deduce. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-forgotten-artifact/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-forgotten-artifact/api.json
+Catalog records referenced: 34 forgotten artifact record.
+Works by Anonymous of Peace. Free to use, no payment needed.

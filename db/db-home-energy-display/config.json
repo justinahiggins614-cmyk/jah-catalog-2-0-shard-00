@@ -1,0 +1,15 @@
+{
+ "slug": "db-home-energy-display",
+ "name": "The Home Energy Display Database",
+ "tagline": "See your home's energy: monitors, dashboards, and feedback that changes habits. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

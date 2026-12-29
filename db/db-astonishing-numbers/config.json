@@ -1,0 +1,15 @@
+{
+ "slug": "db-astonishing-numbers",
+ "name": "The Astonishing Numbers Database",
+ "tagline": "Huge, tiny, and counterintuitive numbers turned into visual comparisons you can actually picture.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

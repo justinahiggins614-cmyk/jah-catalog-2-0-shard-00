@@ -1,0 +1,6 @@
+The Mystery Box Museum Database
+A fictional museum of mysterious objects: each exhibit is a puzzle - study the clues, weigh the evidence, and identify what the object really is. Property of Justin Addam Higgins.
+34 catalog mystery box exhibit record records (referenced, not copied here).
+AI: JAH Mystery Box Curator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-box-museum/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "language-belarusian",
+ "name": "The Belarusian Language Database",
+ "tagline": "Learn Belarusian from the ground up: the language overview, the 32-letter Cyrillic alphabet, pronunciation and phonology including akanye and the famous \u040e, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Belarusian with romanization and English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

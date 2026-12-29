@@ -1,0 +1,6 @@
+The Whole-Brain Emulation Future Technology Database
+From connectome mapping to hypothetical software models reproducing the functioning of an individual brain in sufficient detail.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-33-whole-brain-emulation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-33-whole-brain-emulation/api.json
+Catalog records referenced: 34 brain emulation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

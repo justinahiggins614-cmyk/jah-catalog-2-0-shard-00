@@ -1,0 +1,15 @@
+{
+ "slug": "db-positive-community-challenge-signature",
+ "name": "The Positive Community Challenge Database Signature Database",
+ "tagline": "Constructive community goals with transparent rules and inclusion. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

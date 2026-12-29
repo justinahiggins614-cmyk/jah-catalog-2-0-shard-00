@@ -1,0 +1,8 @@
+{
+ "name": "The Future Farm Database",
+ "short_name": "db-future-farm",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

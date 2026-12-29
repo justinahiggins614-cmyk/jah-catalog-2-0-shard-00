@@ -1,0 +1,6 @@
+The Secret Identity Puzzle Database
+Identify fictional characters through interconnected evidence: every puzzle is a person, hiding in plain sight. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-identity-puzzle/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-identity-puzzle/api.json
+Catalog records referenced: 34 secret identity puzzle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

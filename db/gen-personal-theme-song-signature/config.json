@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-theme-song-signature",
+ "name": "Signature Personal Theme Song Database",
+ "tagline": "The Signature treatment: an expanded theme-song generator with anthem-level banks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

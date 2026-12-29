@@ -1,0 +1,6 @@
+The Ultimate Social Challenge Database
+34 Ultimate Social Challenge packs — the grand gauntlet mixing every party game, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-social-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-social-challenge/api.json
+Catalog records referenced: 34 gauntlet pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

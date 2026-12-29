@@ -1,0 +1,6 @@
+Signature Unpopular Opinions Database
+The Signature treatment of Unpopular Opinions: 34 packs with Signature conviction rounds and boldest-view scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unpopular-opinions-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unpopular-opinions-signature/api.json
+Catalog records referenced: 34 opinion pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

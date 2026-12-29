@@ -1,0 +1,6 @@
+The Personalized Cancer Vaccines Future Technology Database
+From Coley's toxins to vaccines designed around features of an individual's cancer to help the immune system recognize it.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-42-personalized-cancer-vaccines/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-42-personalized-cancer-vaccines/api.json
+Catalog records referenced: 34 cancer vaccine record.
+Works by Anonymous of Peace. Free to use, no payment needed.

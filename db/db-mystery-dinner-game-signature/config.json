@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-dinner-game-signature",
+ "name": "Signature Mystery Dinner Game Database",
+ "tagline": "The Signature treatment of Mystery Dinner: 34 packs with Signature plot-twist reveals and detective scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

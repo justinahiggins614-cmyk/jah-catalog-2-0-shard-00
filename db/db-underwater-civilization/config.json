@@ -1,0 +1,15 @@
+{
+ "slug": "db-underwater-civilization",
+ "name": "The Underwater Civilization Database",
+ "tagline": "Human life beneath the waves, imagined honestly: pressure-proof habitats, ocean farming, underwater transit, and the society that grows around them. Every record is a complete concept - the habitat or system, how it would work, the feasibility read, and the crushing problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

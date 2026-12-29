@@ -1,0 +1,15 @@
+{
+ "slug": "db-impossible-but-real",
+ "name": "The Impossible-but-Real Database",
+ "tagline": "Astonishing things that sound fictional but are supported by credible evidence - each entry states the claim, then the proof.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

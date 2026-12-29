@@ -1,0 +1,15 @@
+{
+ "slug": "db-local-explorer-challenge-signature",
+ "name": "The Local Explorer Challenge Signature Database",
+ "tagline": "Discovering new public places and community experiences close to home. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

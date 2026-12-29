@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-collection-creator",
+ "name": "The Endless Collection Creator",
+ "tagline": "Collections without end: the engine designs complete themed collections - what to gather, how to organize, and the joy of the hunt - each with its first ten items and its holy grails. Every record is a full collecting plan with heart. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

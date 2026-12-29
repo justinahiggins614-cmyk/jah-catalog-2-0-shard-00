@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personalized-gift-generator",
+ "name": "The Personalized Gift Generator",
+ "tagline": "Personalized gift concepts generated around the recipient: interests, occasion, and budget. A boundless generator producing genuine complete plans, organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

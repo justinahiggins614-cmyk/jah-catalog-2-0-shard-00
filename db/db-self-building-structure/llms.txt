@@ -1,0 +1,6 @@
+The Self-Building Structure Database
+Buildings that build themselves, imagined honestly: swarms that print walls, materials that assemble on command, structures that repair their own cracks. Every record is a complete concept - the system, how it would work, the feasibility read, and the control problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-self-building-structure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-self-building-structure/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

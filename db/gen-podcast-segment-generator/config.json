@@ -1,0 +1,15 @@
+{
+ "slug": "gen-podcast-segment-generator",
+ "name": "The Podcast Segment Generator Database",
+ "tagline": "Recurring games, questions, discussions, and interactive segments. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

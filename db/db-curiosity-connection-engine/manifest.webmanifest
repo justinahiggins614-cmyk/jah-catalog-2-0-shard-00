@@ -1,0 +1,8 @@
+{
+ "name": "The Curiosity Connection Engine",
+ "short_name": "db-curiosity-connection-engine",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

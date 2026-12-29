@@ -1,0 +1,6 @@
+The Sports and Recreation Database
+The full sports industry: sports science, rules and officiating, performance statistics, equipment engineering, venues and recreation infrastructure, event operations, and sports business - every record a complete operational file taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-recreation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-recreation/api.json
+Catalog records referenced: 34 sports industry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

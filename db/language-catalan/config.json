@@ -1,0 +1,15 @@
+{
+ "slug": "language-catalan",
+ "name": "The Catalan Language Database",
+ "tagline": "Learn Catalan from the ground up: the language overview, the Latin alphabet with \u00e7, ny, and l\u00b7l, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Catalan in Latin script plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

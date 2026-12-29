@@ -1,0 +1,15 @@
+{
+ "slug": "db-ultimate-social-challenge",
+ "name": "The Ultimate Social Challenge Database",
+ "tagline": "34 Ultimate Social Challenge packs \u2014 the grand gauntlet mixing every party game, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Stream Overlay Concept Database Database",
+ "short_name": "db-stream-overlay-concept",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

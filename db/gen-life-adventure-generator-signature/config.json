@@ -1,0 +1,15 @@
+{
+ "slug": "gen-life-adventure-generator-signature",
+ "name": "The Life Adventure Generator Signature Database",
+ "tagline": "Personalized activity plans from time, interests, budget, and location. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

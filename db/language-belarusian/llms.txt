@@ -1,0 +1,6 @@
+The Belarusian Language Database
+Learn Belarusian from the ground up: the language overview, the 32-letter Cyrillic alphabet, pronunciation and phonology including akanye and the famous Ў, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Belarusian with romanization and English translation plus example sentences, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-belarusian/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-belarusian/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

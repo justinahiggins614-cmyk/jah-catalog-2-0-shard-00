@@ -1,0 +1,6 @@
+The Cryptic Map Database
+Fictional maps full of symbols, hidden routes, and navigational puzzles: every chart hides a way through. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cryptic-map/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cryptic-map/api.json
+Catalog records referenced: 34 cryptic map record.
+Works by Anonymous of Peace. Free to use, no payment needed.

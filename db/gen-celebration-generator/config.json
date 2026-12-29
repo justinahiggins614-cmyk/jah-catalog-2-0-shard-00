@@ -1,0 +1,15 @@
+{
+ "slug": "gen-celebration-generator",
+ "name": "The Celebration Generator Database",
+ "tagline": "Reasons, themes, and activities for small celebrations year-round. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

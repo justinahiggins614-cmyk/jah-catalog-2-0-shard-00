@@ -1,0 +1,15 @@
+{
+ "slug": "db-mysterious-photograph",
+ "name": "The Mysterious Photograph Database",
+ "tagline": "Fictional puzzling photographs: study each image's details, question what you see, and solve the visual mystery. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

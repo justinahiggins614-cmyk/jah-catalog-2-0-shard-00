@@ -1,0 +1,6 @@
+The Greatest Unsolved Questions Database
+The important open questions of science, history, and philosophy - what humanity does not know yet.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-unsolved-questions/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-unsolved-questions/api.json
+Catalog records referenced: 34 open question record.
+Works by Anonymous of Peace. Free to use, no payment needed.

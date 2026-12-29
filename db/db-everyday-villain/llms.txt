@@ -1,0 +1,6 @@
+The Everyday Villain Database
+Comedic villains based on universal annoyances - the rogues' gallery of daily life.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-everyday-villain/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-everyday-villain/api.json
+Catalog records referenced: 34 everyday villain record.
+Works by Anonymous of Peace. Free to use, no payment needed.

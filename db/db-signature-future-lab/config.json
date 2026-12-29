@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-future-lab",
+ "name": "The Signature Future Lab",
+ "tagline": "Tomorrow's experiments, today: the lab runs thought experiments on coming technologies - each clearly labeled speculative, each with its feasibility framing and ethical questions. Every record is a complete lab report. Samples of the lab, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

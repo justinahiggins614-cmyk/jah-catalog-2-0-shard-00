@@ -1,0 +1,6 @@
+The Data Lifecycle Retention Database
+Record lifecycle: creation, revision, expiration, archival, deletion, and legal holds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lifecycle-retention/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-lifecycle-retention/api.json
+Catalog records referenced: 34 data lifecycle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-unpopular-opinions",
+ "name": "The Unpopular Opinions Database",
+ "tagline": "34 Unpopular Opinions packs \u2014 contrarian-but-kind views with discussion guides, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

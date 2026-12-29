@@ -1,0 +1,8 @@
+{
+ "name": "The How-Is-That-Possible Database",
+ "short_name": "db-how-is-that-possible",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

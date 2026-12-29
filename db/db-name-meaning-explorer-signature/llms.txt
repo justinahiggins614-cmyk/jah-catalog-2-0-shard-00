@@ -1,0 +1,6 @@
+Signature Name Meaning Explorer Database
+The Signature treatment of Name Meaning Explorer: 34 packs with Signature name-story finals and lore-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-name-meaning-explorer-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-name-meaning-explorer-signature/api.json
+Catalog records referenced: 34 name pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "reference-data-registry",
+ "name": "The Reference Data Registry Database",
+ "tagline": "Shared codes, controlled vocabularies, units of measure, and classifications: authoritative lists with versioning, deprecation, and supersession.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

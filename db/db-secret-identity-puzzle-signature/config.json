@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-identity-puzzle-signature",
+ "name": "The Secret Identity Puzzle Signature Database",
+ "tagline": "His original Signature edition: Identify fictional characters through interconnected evidence: every puzzle is a person, hiding in plain sight. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

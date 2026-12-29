@@ -1,0 +1,6 @@
+The Two Truths and a Lie Database
+34 Two Truths and a Lie round packs — real example sets, detection tips, and fully playable rounds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-two-truths-and-a-lie/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-two-truths-and-a-lie/api.json
+Catalog records referenced: 34 round pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

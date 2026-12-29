@@ -1,0 +1,15 @@
+{
+ "slug": "db-global-problem-solver",
+ "name": "The Global Problem Solver Database",
+ "tagline": "Work through the world's biggest challenges with real data and tested solutions: every problem stated honestly, every solution evaluated. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Social Bingo Database
+34 Social Bingo packs — mingle-and-mark bingo cards for any gathering, fully playable.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-social-bingo/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-social-bingo/api.json
+Catalog records referenced: 34 bingo pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

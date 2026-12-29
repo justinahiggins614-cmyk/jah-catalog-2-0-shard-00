@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-adventure-generator",
+ "name": "The Endless Adventure Generator Database",
+ "tagline": "Generate complete adventure frameworks: hooks, locations, characters, twists, and onward hooks - every adventure playable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

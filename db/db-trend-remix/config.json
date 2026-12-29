@@ -1,0 +1,15 @@
+{
+ "slug": "db-trend-remix",
+ "name": "The Trend Remix Database",
+ "tagline": "Original variations on familiar trends - the remix lab for internet culture.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

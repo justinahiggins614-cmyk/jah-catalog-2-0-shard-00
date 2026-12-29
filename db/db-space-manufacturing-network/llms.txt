@@ -1,0 +1,6 @@
+The Space Manufacturing Network Database
+How industry could work across orbit, the Moon, and asteroids: foundries, supply chains, and logistics - every node grounded in physics. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-space-manufacturing-network/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-space-manufacturing-network/api.json
+Catalog records referenced: 34 space manufacturing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-one-idea-one-thousand-possibilities",
+ "name": "The One Idea, One Thousand Possibilities Database",
+ "tagline": "One seed, a thousand branches: take any single idea and watch it explode into variations - bigger, smaller, reversed, combined, translated across domains. Every record is a complete expansion: the seed idea, the variation engines applied, and the most promising branches. Samples of the expansion engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

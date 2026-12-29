@@ -1,0 +1,6 @@
+The Trend Remix Database
+Original variations on familiar trends - the remix lab for internet culture.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-trend-remix/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-trend-remix/api.json
+Catalog records referenced: 34 trend remix record.
+Works by Anonymous of Peace. Free to use, no payment needed.

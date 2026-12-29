@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-art-history",
+ "name": "The Unsolved Art History Database",
+ "tagline": "Thirty-four of art history greatest unsolved problems - art across the ages: who made it, what it means, and the mysteries still hidden in the frame - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

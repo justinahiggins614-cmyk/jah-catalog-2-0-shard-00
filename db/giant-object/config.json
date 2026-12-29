@@ -1,0 +1,15 @@
+{
+ "slug": "giant-object",
+ "name": "The Giant Object Database",
+ "tagline": "Turn familiar objects into monuments: the art and engineering of giant-scale builds \u2014 from oversized everyday items to public sculptures \u2014 with square-cube physics, structural planning, and the visual tricks that make big feel bigger. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

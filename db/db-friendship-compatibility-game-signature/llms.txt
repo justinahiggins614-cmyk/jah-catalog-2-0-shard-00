@@ -1,0 +1,6 @@
+Signature Friendship Compatibility Game Database
+The Signature treatment: 34 packs with Signature best-friend finals and connection scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friendship-compatibility-game-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-friendship-compatibility-game-signature/api.json
+Catalog records referenced: 34 compatibility pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

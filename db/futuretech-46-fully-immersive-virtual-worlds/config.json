@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-46-fully-immersive-virtual-worlds",
+ "name": "The Fully Immersive Virtual Worlds Future Technology Database",
+ "tagline": "From text adventures to digital environments combining advanced graphics, spatial audio, responsive AI characters, and increasingly realistic interaction.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

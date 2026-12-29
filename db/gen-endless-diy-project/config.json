@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-diy-project",
+ "name": "The Endless DIY Project Database",
+ "tagline": "Make it yourself, endlessly: the engine designs complete do-it-yourself projects - materials, tools, steps, and the skill you'll learn - each finishable in a weekend and useful for years. Every record is a full project plan with honest difficulty and real results. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-space-manufacturing-network",
+ "name": "The Space Manufacturing Network Database",
+ "tagline": "How industry could work across orbit, the Moon, and asteroids: foundries, supply chains, and logistics - every node grounded in physics. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

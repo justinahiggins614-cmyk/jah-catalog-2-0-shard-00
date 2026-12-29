@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-hydrology",
+ "name": "The Unsolved Hydrology Database",
+ "tagline": "Thirty-four famous open problems in hydrology, from ungauged basins to the unified water cycle: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

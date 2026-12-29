@@ -1,0 +1,6 @@
+The Future Farm Database
+Design complete fictional farms of tomorrow: vertical towers, ocean plots, desert blooms, and orbital greenhouses - every farm fully planned. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-future-farm/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-future-farm/api.json
+Catalog records referenced: 34 future farm record.
+Works by Anonymous of Peace. Free to use, no payment needed.

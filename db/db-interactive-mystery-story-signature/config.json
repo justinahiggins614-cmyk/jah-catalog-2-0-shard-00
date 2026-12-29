@@ -1,0 +1,15 @@
+{
+ "slug": "db-interactive-mystery-story-signature",
+ "name": "The Interactive Mystery Story Signature Database",
+ "tagline": "His original Signature edition: Choose-your-path mysteries where every decision matters: the reader's choices steer the investigation, and every branch is a fair, complete story. Clearly labeled Signature-made. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

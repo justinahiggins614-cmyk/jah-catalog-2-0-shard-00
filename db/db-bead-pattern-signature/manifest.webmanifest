@@ -1,0 +1,8 @@
+{
+ "name": "The Bead Pattern Database (Signature Edition)",
+ "short_name": "db-bead-pattern-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

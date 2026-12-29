@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-aerospace-engineering",
+ "name": "The Unsolved Aerospace Engineering Database",
+ "tagline": "Thirty-four of aerospace engineering's greatest unsolved problems - the turbulence closure problem, hypersonic flight, scramjet operation, orbital debris remediation, Mars entry - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

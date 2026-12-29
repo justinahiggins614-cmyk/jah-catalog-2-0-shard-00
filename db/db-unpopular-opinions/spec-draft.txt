@@ -1,0 +1,3 @@
+Spec draft — The Unpopular Opinions Database
+Draft only, not filed. Slug db-unpopular-opinions; 34 catalog opinion pack records (referenced). AI JAH Unpopular Opinions Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

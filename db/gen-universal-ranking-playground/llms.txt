@@ -1,0 +1,6 @@
+The Universal Ranking Playground
+Rank anything, playfully and honestly: the engine builds complete ranked lists - best, worst, most surprising - with criteria you can see and argue with. Every record is a full ranking with its rules, its order, and its honorable mentions. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-universal-ranking-playground/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-universal-ranking-playground/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

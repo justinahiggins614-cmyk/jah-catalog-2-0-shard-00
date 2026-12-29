@@ -1,0 +1,6 @@
+The AI That Runs Entire Cities Future Technology Database
+From traffic lights to sensor-driven city operating systems: AI coordinating traffic, power, waste management, public services, and urban infrastructure.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-11-ai-that-runs-entire-cities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-11-ai-that-runs-entire-cities/api.json
+Catalog records referenced: 34 city AI record.
+Works by Anonymous of Peace. Free to use, no payment needed.

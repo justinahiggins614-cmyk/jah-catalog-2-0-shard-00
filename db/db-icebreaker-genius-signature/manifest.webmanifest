@@ -1,0 +1,8 @@
+{
+ "name": "Signature Icebreaker Genius Database",
+ "short_name": "db-icebreaker-genius-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-travel-gadget-studio-signature",
+ "name": "The Travel Gadget Studio (Signature Edition)",
+ "tagline": "Signature edition: Design travel gadgets around real trips: weight, power, and packing constraints. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

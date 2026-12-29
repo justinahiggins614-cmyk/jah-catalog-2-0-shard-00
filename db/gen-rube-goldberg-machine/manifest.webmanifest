@@ -1,0 +1,8 @@
+{
+ "name": "The Rube Goldberg Machine Database",
+ "short_name": "gen-rube-goldberg-machine",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

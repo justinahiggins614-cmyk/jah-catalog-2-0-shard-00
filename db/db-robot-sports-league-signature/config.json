@@ -1,0 +1,15 @@
+{
+ "slug": "db-robot-sports-league-signature",
+ "name": "The Robot Sports League Signature Database",
+ "tagline": "His original Signature edition: every match a sworn contest, every athlete a covenant of engineering, every victory earned Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

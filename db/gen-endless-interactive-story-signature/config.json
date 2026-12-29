@@ -1,0 +1,15 @@
+{
+ "slug": "gen-endless-interactive-story-signature",
+ "name": "The Endless Interactive Story Signature Database",
+ "tagline": "His original Signature edition: every choice a sworn path, every branch a covenant kept, every reader the story's co-author Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

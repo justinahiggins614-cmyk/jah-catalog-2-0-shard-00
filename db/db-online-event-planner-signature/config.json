@@ -1,0 +1,15 @@
+{
+ "slug": "db-online-event-planner-signature",
+ "name": "The Online Event Planner Signature Database",
+ "tagline": "Virtual game nights, workshops, competitions, and celebrations. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

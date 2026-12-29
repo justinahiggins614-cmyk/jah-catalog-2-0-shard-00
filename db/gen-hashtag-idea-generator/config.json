@@ -1,0 +1,15 @@
+{
+ "slug": "gen-hashtag-idea-generator",
+ "name": "The Hashtag Idea Generator Database",
+ "tagline": "A real working hashtag generator: 8 style transforms, twist suffixes, length validation, and a computed shareability score.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

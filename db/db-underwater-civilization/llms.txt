@@ -1,0 +1,6 @@
+The Underwater Civilization Database
+Human life beneath the waves, imagined honestly: pressure-proof habitats, ocean farming, underwater transit, and the society that grows around them. Every record is a complete concept - the habitat or system, how it would work, the feasibility read, and the crushing problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-underwater-civilization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-underwater-civilization/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

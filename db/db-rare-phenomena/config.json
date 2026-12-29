@@ -1,0 +1,15 @@
+{
+ "slug": "db-rare-phenomena",
+ "name": "The Rare Phenomena Database",
+ "tagline": "Uncommon observable events and how often they really occur - the sky's rarest shows, cataloged.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

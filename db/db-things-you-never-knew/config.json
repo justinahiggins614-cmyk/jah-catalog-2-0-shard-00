@@ -1,0 +1,15 @@
+{
+ "slug": "db-things-you-never-knew",
+ "name": "The Things You Never Knew Database",
+ "tagline": "Bite-sized discoveries about subjects you rarely think to investigate - the hidden backstories of ordinary things.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

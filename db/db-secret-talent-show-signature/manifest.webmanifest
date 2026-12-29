@@ -1,0 +1,8 @@
+{
+ "name": "Signature Secret Talent Show Database",
+ "short_name": "db-secret-talent-show-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

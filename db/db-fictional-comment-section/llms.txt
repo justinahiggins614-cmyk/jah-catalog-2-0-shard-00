@@ -1,0 +1,6 @@
+The Fictional Comment Section Database
+Imaginary reactions to invented posts - every thread 100% fictional, clearly labeled, and funnier than real life.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-comment-section/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-comment-section/api.json
+Catalog records referenced: 34 fictional comment thread record.
+Works by Anonymous of Peace. Free to use, no payment needed.

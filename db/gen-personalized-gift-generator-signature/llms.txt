@@ -1,0 +1,6 @@
+The Personalized Gift Generator (Signature Edition)
+Signature edition: Personalized gift concepts generated around the recipient: interests, occasion, and budget. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personalized-gift-generator-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personalized-gift-generator-signature/api.json
+Catalog records referenced: 34 personalized gift plan.
+Works by Anonymous of Peace. Free to use, no payment needed.

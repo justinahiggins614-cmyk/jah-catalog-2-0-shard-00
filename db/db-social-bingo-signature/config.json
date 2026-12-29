@@ -1,0 +1,15 @@
+{
+ "slug": "db-social-bingo-signature",
+ "name": "Signature Social Bingo Database",
+ "tagline": "The Signature treatment of Social Bingo: 34 packs with Signature blackout championships and mingler scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

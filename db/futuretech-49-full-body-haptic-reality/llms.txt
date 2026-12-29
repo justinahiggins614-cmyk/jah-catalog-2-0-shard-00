@@ -1,0 +1,6 @@
+The Full-Body Haptic Reality Future Technology Database
+From rumble packs to wearables that simulate touch, pressure, vibration, and other physical sensations in games and virtual environments.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-49-full-body-haptic-reality/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-49-full-body-haptic-reality/api.json
+Catalog records referenced: 34 haptic reality record.
+Works by Anonymous of Peace. Free to use, no payment needed.

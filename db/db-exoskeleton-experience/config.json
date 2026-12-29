@@ -1,0 +1,15 @@
+{
+ "slug": "db-exoskeleton-experience",
+ "name": "The Exoskeleton Experience Database",
+ "tagline": "Wearable machines imagined honestly: strength-multiplying frames, mobility-restoring suits, endurance exoskeletons for workers, and the society that learns to wear strength. Every record is a complete concept - the suit, how it would work, the feasibility read, and the human problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

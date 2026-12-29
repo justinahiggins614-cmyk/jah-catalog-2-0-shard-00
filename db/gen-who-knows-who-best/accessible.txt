@@ -1,0 +1,6 @@
+The Who Knows Who Best Database
+The Who Knows Who Best generator — infinite friendship quiz questions, seeded and deterministic.
+34 catalog quiz question records (referenced, not copied here).
+AI: JAH Who Knows Who Best Generator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-who-knows-who-best/
+Works by Anonymous of Peace. Free to use, no payment needed.

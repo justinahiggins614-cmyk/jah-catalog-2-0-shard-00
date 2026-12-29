@@ -1,0 +1,6 @@
+The Infinite Music Concept Database
+Music that was never played, fully imagined: the engine composes concepts - ensembles, rhythms, forms, and the occasions they serve - each with its sound described so vividly you can almost hear it. Every record is a complete musical idea with instrumentation, structure, and feeling. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-music-concept/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-music-concept/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

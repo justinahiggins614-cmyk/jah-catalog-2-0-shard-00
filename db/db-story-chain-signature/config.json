@@ -1,0 +1,15 @@
+{
+ "slug": "db-story-chain-signature",
+ "name": "Signature Story Chain Database",
+ "tagline": "The Signature treatment of story chains: 34 packs with Signature twist-card rounds and storyteller scoring.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

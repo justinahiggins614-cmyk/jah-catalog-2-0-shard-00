@@ -1,0 +1,6 @@
+The Universal Gift Idea Engine
+The perfect gift, found: the engine generates gift ideas from who they are - interests, needs, dreams - matched to your budget and the occasion. Every record is a complete gift idea with why it fits and how to give it. Samples of the engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-universal-gift-idea-engine/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-universal-gift-idea-engine/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

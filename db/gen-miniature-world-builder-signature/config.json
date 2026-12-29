@@ -1,0 +1,15 @@
+{
+ "slug": "gen-miniature-world-builder-signature",
+ "name": "The Miniature World Builder (Signature Edition)",
+ "tagline": "Signature edition: Design miniature houses, landscapes, rooms, and fictional environments at any scale. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

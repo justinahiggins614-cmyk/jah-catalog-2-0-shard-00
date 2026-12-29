@@ -1,0 +1,15 @@
+{
+ "slug": "sensitive-data-classification-signature",
+ "name": "The Sensitive Data Classification Signature Database",
+ "tagline": "Personal, confidential, proprietary, regulated, and public categories: classification criteria, handling rules, and re-classification workflows.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

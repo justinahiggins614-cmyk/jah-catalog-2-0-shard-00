@@ -1,0 +1,8 @@
+{
+ "name": "The Reality Is Stranger Database",
+ "short_name": "db-reality-is-stranger",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

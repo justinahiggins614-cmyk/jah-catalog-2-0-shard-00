@@ -1,0 +1,15 @@
+{
+ "slug": "gen-what-if-machine",
+ "name": "The What If Machine",
+ "tagline": "The engine of alternate realities: change one thing - gravity, history, breakfast - and follow the ripples honestly. Every record is a complete what-if: the change, the first three consequences, the surprise at the end of the chain, and what the real world learns from the mirror. Samples of the machine, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

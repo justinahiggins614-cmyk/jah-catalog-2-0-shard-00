@@ -1,0 +1,6 @@
+The Infinite Story World Database
+Worlds that never end: the engine builds connected story realms - lands, peoples, histories, and the tensions between them - then keeps expanding them forever. Every record is a complete world seed: the land, its people, its history's hinge, and the story waiting inside. Samples of the world-engine, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-story-world/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-story-world/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

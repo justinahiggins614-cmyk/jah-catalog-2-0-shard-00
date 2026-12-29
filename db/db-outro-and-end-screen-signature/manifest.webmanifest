@@ -1,0 +1,8 @@
+{
+ "name": "The Outro and End-Screen Database Signature Database",
+ "short_name": "db-outro-and-end-screen-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

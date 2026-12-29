@@ -1,0 +1,15 @@
+{
+ "slug": "db-minute-to-win-it",
+ "name": "The Minute-to-Win-It Database",
+ "tagline": "34 Minute-to-Win-It packs \u2014 60-second household-item stunts with full rules, fully playable.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

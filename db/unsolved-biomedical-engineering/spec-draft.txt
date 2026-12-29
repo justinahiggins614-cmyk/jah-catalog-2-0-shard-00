@@ -1,0 +1,3 @@
+Spec draft — The Unsolved Biomedical Engineering Database
+Draft only, not filed. Slug unsolved-biomedical-engineering; 34 catalog unsolved problem records (referenced). AI JAH Unsolved Biomedical Engineering Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

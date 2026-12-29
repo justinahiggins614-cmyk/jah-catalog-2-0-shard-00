@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-nature-wonders",
+ "name": "The Signature Nature Wonders Database",
+ "tagline": "The planet's masterpieces: the database celebrates verified natural wonders - landscapes, creatures, and phenomena - each fully described with its science and story. Every record is a complete wonder. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

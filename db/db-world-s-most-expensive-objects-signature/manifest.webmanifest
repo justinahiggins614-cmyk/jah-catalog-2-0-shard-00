@@ -1,0 +1,8 @@
+{
+ "name": "The World's Most Expensive Objects Database (Signature Edition)",
+ "short_name": "db-world-s-most-expensive-objects-signat",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

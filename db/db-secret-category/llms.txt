@@ -1,0 +1,6 @@
+The Secret Category Database
+34 Secret Category packs — guess the hidden link between clues, fully playable rounds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-category/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-category/api.json
+Catalog records referenced: 34 category pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-biodiversity-recovery",
+ "name": "The Biodiversity Recovery Database",
+ "tagline": "Document how species and ecosystems come back: reintroductions, corridors, and recoveries - every comeback grounded in evidence. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

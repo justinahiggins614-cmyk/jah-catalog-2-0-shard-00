@@ -1,0 +1,15 @@
+{
+ "slug": "db-signature-world-explorer",
+ "name": "The Signature World Explorer",
+ "tagline": "The planet as playground: the explorer charts places, cultures, and journeys - each destination fully described with its wonders, flavors, and stories. Every record is a complete expedition. Samples of the explorer, clearly labeled. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

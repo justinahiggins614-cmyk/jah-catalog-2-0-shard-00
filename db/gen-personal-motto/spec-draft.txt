@@ -1,0 +1,3 @@
+Spec draft — The Personal Motto Database
+Draft only, not filed. Slug gen-personal-motto; 34 catalog motto records (referenced). AI JAH Personal Motto Generator. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

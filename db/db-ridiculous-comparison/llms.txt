@@ -1,0 +1,6 @@
+The Ridiculous Comparison Database
+Unrelated things compared through humorous logic - the simile lab where nothing matches and everything fits.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ridiculous-comparison/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ridiculous-comparison/api.json
+Catalog records referenced: 34 ridiculous comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

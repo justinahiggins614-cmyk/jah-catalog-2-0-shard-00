@@ -1,0 +1,15 @@
+{
+ "slug": "db-character-tier-list-signature",
+ "name": "The Character Tier List Database Signature Database",
+ "tagline": "Customizable rankings for fictional characters with user criteria. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

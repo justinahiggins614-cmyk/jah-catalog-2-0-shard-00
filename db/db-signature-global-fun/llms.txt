@@ -1,0 +1,6 @@
+The Signature Global Fun Database
+Joy around the world: the database collects games, festivals, and play traditions from every culture - each fully described with its rules and spirit, respectfully presented. Every record is a complete celebration. Samples of the archive, clearly labeled. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-global-fun/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-signature-global-fun/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

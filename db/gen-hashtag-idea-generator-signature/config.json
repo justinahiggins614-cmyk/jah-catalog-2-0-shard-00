@@ -1,0 +1,15 @@
+{
+ "slug": "gen-hashtag-idea-generator-signature",
+ "name": "The Hashtag Idea Generator Database Signature Database",
+ "tagline": "His original Signature edition: A real working hashtag generator: 8 style transforms, twist suffixes, length validation, and a computed shareability score. Clearly labeled Signature-made.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

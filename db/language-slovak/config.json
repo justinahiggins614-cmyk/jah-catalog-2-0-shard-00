@@ -1,0 +1,15 @@
+{
+ "slug": "language-slovak",
+ "name": "The Slovak Language Database",
+ "tagline": "Learn Slovak from the ground up: the language overview, the 46-letter Latin alphabet, pronunciation and phonology, core vocabulary with sentences, grammar essentials, and themed sentence sets for daily life - every record carrying Slovak plus romanization plus English translation plus example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

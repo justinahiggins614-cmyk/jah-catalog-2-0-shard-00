@@ -1,0 +1,6 @@
+The Who Did It? Database
+Fictional whodunit stories built on fair-play rules: every clue the detective uses is in front of the reader, and every story ends with a worked, checkable solution. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-who-did-it/api.json
+Catalog records referenced: 34 whodunit story record.
+Works by Anonymous of Peace. Free to use, no payment needed.

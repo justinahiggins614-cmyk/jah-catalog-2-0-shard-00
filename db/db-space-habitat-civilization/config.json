@@ -1,0 +1,15 @@
+{
+ "slug": "db-space-habitat-civilization",
+ "name": "The Space Habitat Civilization Database",
+ "tagline": "Design complete societies in orbit, on the Moon, and on Mars: life support, governance, economy, and culture - every habitat a civilization. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

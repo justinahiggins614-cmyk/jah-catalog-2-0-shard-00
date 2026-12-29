@@ -1,0 +1,6 @@
+The Mysterious Photograph Database
+Fictional puzzling photographs: study each image's details, question what you see, and solve the visual mystery. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mysterious-photograph/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mysterious-photograph/api.json
+Catalog records referenced: 34 mysterious photograph record.
+Works by Anonymous of Peace. Free to use, no payment needed.

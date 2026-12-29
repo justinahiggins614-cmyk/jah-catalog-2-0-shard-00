@@ -1,0 +1,6 @@
+The Hashtag Idea Generator Database
+A real working hashtag generator: 8 style transforms, twist suffixes, length validation, and a computed shareability score.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-hashtag-idea-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-hashtag-idea-generator/api.json
+Catalog records referenced: 34 generated hashtag record.
+Works by Anonymous of Peace. Free to use, no payment needed.

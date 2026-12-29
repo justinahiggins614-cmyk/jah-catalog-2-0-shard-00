@@ -1,0 +1,15 @@
+{
+ "slug": "db-product-that-doesn-t-exist-yet",
+ "name": "The Product That Doesn't Exist Yet Database",
+ "tagline": "Concepts for products the market has not built yet \u2014 specified seriously. Public records organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

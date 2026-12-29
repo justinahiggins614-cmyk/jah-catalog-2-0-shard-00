@@ -1,0 +1,15 @@
+{
+ "slug": "db-hidden-world",
+ "name": "The Hidden World Database",
+ "tagline": "The overlooked systems all around you: microscopic worlds, hidden networks, and secret patterns in everyday life.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

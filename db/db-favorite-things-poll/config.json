@@ -1,0 +1,15 @@
+{
+ "slug": "db-favorite-things-poll",
+ "name": "The Favorite Things Poll Database Database",
+ "tagline": "Community votes for games, films, songs, characters, and interests. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

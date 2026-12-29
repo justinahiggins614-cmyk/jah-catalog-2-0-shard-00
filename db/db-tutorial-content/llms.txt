@@ -1,0 +1,6 @@
+The Tutorial Content Database Database
+Skills and topics converted into clear lessons and exercises. Real practical records. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tutorial-content/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tutorial-content/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

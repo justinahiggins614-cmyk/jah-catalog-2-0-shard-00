@@ -1,0 +1,15 @@
+{
+ "slug": "db-robot-sports-league",
+ "name": "The Robot Sports League Database",
+ "tagline": "Competition for machines, imagined honestly: robot athletes with defined classes, sports designed for metal bodies, human-robot teams, and the league that governs them all. Every record is a complete concept - the sport or system, how it would work, the feasibility read, and the fairness problem it must solve. Speculative concepts with feasibility framing, never established fact. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

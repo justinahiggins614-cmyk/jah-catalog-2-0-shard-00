@@ -1,0 +1,15 @@
+{
+ "slug": "data-lineage-registry",
+ "name": "The Data Lineage Registry Database",
+ "tagline": "How raw sources become records: lineage graphs, source nodes, transformation steps, and derivation formulas.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

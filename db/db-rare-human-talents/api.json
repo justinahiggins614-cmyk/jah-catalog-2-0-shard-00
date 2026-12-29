@@ -1,0 +1,14 @@
+{
+ "slug": "db-rare-human-talents",
+ "name": "The Rare Human Talents Database",
+ "ai_name": "JAH Human Talent Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "human talent record",
+ "id_prefix": "JAH-WRHT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rare-human-talents/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

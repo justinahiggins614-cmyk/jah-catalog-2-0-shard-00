@@ -1,0 +1,6 @@
+Signature Blind Ranking Game Database
+The Signature treatment of blind ranking: 34 packs with Signature reveal drama and rank-master scoring.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-blind-ranking-game-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-blind-ranking-game-signature/api.json
+Catalog records referenced: 34 ranking pack.
+Works by Anonymous of Peace. Free to use, no payment needed.

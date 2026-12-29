@@ -1,0 +1,15 @@
+{
+ "slug": "db-garden-gadget-signature",
+ "name": "The Garden Gadget Database (Signature Edition)",
+ "tagline": "Signature edition: Tools for growers: sensing, watering, and tending, from balcony to field. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

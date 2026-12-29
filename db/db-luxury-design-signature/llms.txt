@@ -1,0 +1,6 @@
+The Luxury Design Database (Signature Edition)
+Signature edition: Luxury goods: materials, craft, and what quality actually costs. Original Signature creations organized in the Signature system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-luxury-design-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-luxury-design-signature/api.json
+Catalog records referenced: 34 luxury design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

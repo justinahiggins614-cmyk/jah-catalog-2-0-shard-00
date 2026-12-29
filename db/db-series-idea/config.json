@@ -1,0 +1,15 @@
+{
+ "slug": "db-series-idea",
+ "name": "The Series Idea Database Database",
+ "tagline": "Recurring content series with repeatable formats and room to vary. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}
