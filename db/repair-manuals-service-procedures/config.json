@@ -1,0 +1,15 @@
+{
+ "slug": "repair-manuals-service-procedures",
+ "name": "The Repair Manuals and Service Procedures Database",
+ "tagline": "Diagnostic sequences, disassembly orders, repair procedures, adjustments, and verification tests - full service procedures for keeping equipment running right.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "atmospheric-science",
+ "name": "The Atmospheric Science Database",
+ "ai_name": "JAH Atmospheric Science Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "atmospheric science record",
+ "id_prefix": "JAH-AT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

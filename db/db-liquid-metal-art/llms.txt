@@ -1,0 +1,6 @@
+The Liquid Metal Art Database
+Creates visual concepts featuring reflective, flowing, sculptural metallic forms - 34 fully-formed original sculpture records, each complete with flow, finish, and form.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-liquid-metal-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-liquid-metal-art/api.json
+Catalog records referenced: 34 liquid-metal sculpture record.
+Works by Anonymous of Peace. Free to use, no payment needed.

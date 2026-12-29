@@ -1,0 +1,3 @@
+Spec draft — The History Quiz Database
+Draft only, not filed. Slug quiz-history; 59 catalog quiz record records (referenced). AI JAH History Quizmaster. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

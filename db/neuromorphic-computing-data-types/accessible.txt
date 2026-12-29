@@ -1,0 +1,6 @@
+The Neuromorphic Computing Data Types Database
+Data types, record schemas, and interchange formats for neuromorphic computing systems.
+3 catalog data type record records (referenced, not copied here).
+AI: JAH Neuromorphic Computing Data Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neuromorphic-computing-data-types/
+Works by Anonymous of Peace. Free to use, no payment needed.

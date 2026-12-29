@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Aerospace Databases Archivist",
+ "slug": "aerospace-databases",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 10
+}

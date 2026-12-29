@@ -1,0 +1,15 @@
+{
+ "slug": "combat-crane-kung-fu",
+ "name": "Crane Kung Fu Combat Database",
+ "tagline": "Crane style kung fu (Bai He Quan): crane beak hand, wing blocks, evasion footwork, pecking strikes, crane forms in sequence including White Crane, breathing coordination, and applications. Real, fact-checked traditional crane-style knowledge with Chinese terminology and translations - every record a full technique with step-by-step how-to, taught progressively along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

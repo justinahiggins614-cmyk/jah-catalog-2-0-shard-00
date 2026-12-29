@@ -1,0 +1,14 @@
+{
+ "slug": "nanofluidics",
+ "name": "The Nanofluidics Database",
+ "ai_name": "JAH Nanofluidics Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "nanofluidics record",
+ "id_prefix": "JAH-NFD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

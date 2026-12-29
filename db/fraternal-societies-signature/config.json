@@ -1,0 +1,15 @@
+{
+ "slug": "fraternal-societies-signature",
+ "name": "The Fraternal Societies Signature Database",
+ "tagline": "Fraternal orders and Greek-letter societies: ritual, charity, and brotherhood and sisterhood traditions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

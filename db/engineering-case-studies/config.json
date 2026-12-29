@@ -1,0 +1,15 @@
+{
+ "slug": "engineering-case-studies",
+ "name": "The Engineering Case Studies Database",
+ "tagline": "Real engineering projects documented end to end: constraints, decisions, failures, measurements, and outcomes - what worked, what did not, and why.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

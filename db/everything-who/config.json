@@ -1,0 +1,15 @@
+{
+ "slug": "everything-who",
+ "name": "The Everything WHO Database",
+ "tagline": "The complete World Health Organization archive: the organization, programs, history, and global health work \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-one-hour-project",
+ "name": "The One-Hour Project Database Database",
+ "tagline": "Satisfying creative or practical projects fitting a short window. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

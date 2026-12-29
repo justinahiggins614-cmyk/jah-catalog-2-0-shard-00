@@ -1,0 +1,15 @@
+{
+ "slug": "energy-utilities-data-types-signature",
+ "name": "The Energy Utilities Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for energy utilities systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

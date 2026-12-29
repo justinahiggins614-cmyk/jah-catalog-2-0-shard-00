@@ -1,0 +1,15 @@
+{
+ "slug": "transport-databases",
+ "name": "The Transportation Telemetry Databases Database",
+ "tagline": "Database types for transport in motion: rolling stock, wayside detectors, and fleet telemetry.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

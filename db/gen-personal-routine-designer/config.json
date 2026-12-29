@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-routine-designer",
+ "name": "The Personal Routine Designer Database",
+ "tagline": "Flexible routines built around priorities, available time, and preferences. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

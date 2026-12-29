@@ -1,0 +1,15 @@
+{
+ "slug": "agriculture-food-databases-signature",
+ "name": "The Agriculture, Food System and Toolmaking Signature Databases Database",
+ "tagline": "Database catalogs for feeding humanity: landraces, foraging, preservation, tools, breeds, dyes, and mills.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Unsolved Logic Signature Database
+The Signature system's proposed solution approaches to the 34 great unsolved problems of logic - every solution opened with the exact label 'Signature-generated proposed solution - not established science', laid out step by step with assumptions, reasoning, confirming and refuting evidence, and honest limits. Clearly labeled Signature work, never presented as established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-logic-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-logic-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

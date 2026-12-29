@@ -1,0 +1,15 @@
+{
+ "slug": "volcanology-signature",
+ "name": "The Volcanology Signature Database",
+ "tagline": "His original Signature interpretation of volcanology: the full ladder from magma formation and shield volcanoes to VEI 8 super-eruptions and eruption forecasting, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

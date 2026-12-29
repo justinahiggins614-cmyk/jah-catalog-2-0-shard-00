@@ -1,0 +1,6 @@
+Signature Dispute Resolution Database
+The Signature system's expanded treatment of dispute resolution: the same real resolution knowledge carried forward, plus Signature-built procedure models, enforceability frameworks, and system designs original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution-signature/api.json
+Catalog records referenced: 34 dispute resolution record.
+Works by Anonymous of Peace. Free to use, no payment needed.

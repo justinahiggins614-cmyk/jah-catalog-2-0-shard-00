@@ -1,0 +1,6 @@
+The Healthcare and Clinical Informatics Signature Databases Signature Database
+Database types for clinical care: records, imaging, genomics, trials, and device data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases-signature/api.json
+Catalog records referenced: 5 healthcare database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Universal Build Specifications Database
+Real, fact-checked requirements and systems engineering: how to turn any request into a complete, structured build specification - objectives, deliverables, functional and non-functional requirements, constraints, assumptions and dependencies, acceptance criteria, and verification plans - across software, hardware, devices, and systems, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-build-specifications/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-build-specifications/api.json
+Catalog records referenced: 34 universal build specification record.
+Works by Anonymous of Peace. Free to use, no payment needed.

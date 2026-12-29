@@ -1,0 +1,6 @@
+Hapkido Combat Database
+Korean hapkido, taught step by step: real joint locks, throws, kicks, pressure points, and weapon defenses - every record carrying real Korean terminology with translations and step-by-step body mechanics, from the first stance through the circular-motion principles to advanced weapon work, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hapkido/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hapkido/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

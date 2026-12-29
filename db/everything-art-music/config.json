@@ -1,0 +1,15 @@
+{
+ "slug": "everything-art-music",
+ "name": "The Everything Art and Music Database",
+ "tagline": "The complete art and music archive: visual art fundamentals, art history, music theory, and music history \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

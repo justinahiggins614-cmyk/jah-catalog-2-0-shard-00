@@ -1,0 +1,15 @@
+{
+ "slug": "audio-speech-data",
+ "name": "The Audio Speech Data Database",
+ "tagline": "Audio speech data from the ground up: how sound becomes data, speech corpora with aligned transcripts, speaker diarization and separation, acoustic analysis, feature extraction, and dataset stewardship - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

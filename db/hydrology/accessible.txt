@@ -1,0 +1,6 @@
+The Hydrology Database
+Real, fact-checked hydrology: the water budget, watersheds, precipitation, infiltration, evapotranspiration, streamflow, the rating curve, hydrographs, the unit hydrograph, the vadose zone, Darcy's law, aquifers and wells, recharge, springs, snow, glaciers, lakes, wetlands, flood frequency, drought, water quality, Manning's equation, sediment, urban hydrology, detention, reservoir yield, hydropower, irrigation, groundwater modeling, karst, isotopes, ecohydrology, inundation modeling, forecasting, and frontiers.
+36 catalog hydrology record records (referenced, not copied here).
+AI: JAH Hydrology Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hydrology/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Sundanese to English Database
+Learn Sundanese (Basa Sunda) with English translations: the Aksara Sunda writing system, pronunciation, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Sundanese with romanization and English, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sundanese/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sundanese/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

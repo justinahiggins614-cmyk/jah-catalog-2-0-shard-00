@@ -1,0 +1,6 @@
+The Turbomachinery Database
+Real, fact-checked turbomachinery: the machines that exchange energy with flowing fluids through rotating blades - from the Euler turbine equation and velocity triangles through turbines, compressors, pumps, fans, cavitation, surge, rotordynamics, and the design workflow - taught progressively along the ladder.
+37 catalog turbomachinery record records (referenced, not copied here).
+AI: JAH Turbomachinery Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/
+Works by Anonymous of Peace. Free to use, no payment needed.

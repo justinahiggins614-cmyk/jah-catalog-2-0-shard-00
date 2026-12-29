@@ -1,0 +1,14 @@
+{
+ "slug": "media-entertainment-companies",
+ "name": "Public Media and Entertainment Companies Database",
+ "ai_name": "JAH Media and Entertainment Companies Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "media and entertainment company record",
+ "id_prefix": "JAH-CMED-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

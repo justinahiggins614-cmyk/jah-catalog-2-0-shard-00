@@ -1,0 +1,6 @@
+The Architectural Typology and Spatial Engineering Databases Database
+Database catalogs for built form: vernacular, acoustics, forts, trusses, vaults, alignments, and shelters.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/architectural-typologies-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/architectural-typologies-databases/api.json
+Catalog records referenced: 10 architectural catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

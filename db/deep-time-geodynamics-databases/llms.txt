@@ -1,0 +1,6 @@
+The Deep Time, Geodynamics and Material Science Databases Database
+Database catalogs for deep Earth: core samples, minerals, caves, impacts, soils, vents, and geothermal heat.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-time-geodynamics-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-time-geodynamics-databases/api.json
+Catalog records referenced: 10 deep-time catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

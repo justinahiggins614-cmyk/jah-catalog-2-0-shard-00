@@ -1,0 +1,6 @@
+The Smartphone Sensor and Measurement Tools Database
+Everyday sensor instruments a phone performs through programming: compass, magnetometry, motion, audio, light, and location sensing.
+35 catalog sensor and measurement tool record records (referenced, not copied here).
+AI: JAH Sensor Tool Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-tools/
+Works by Anonymous of Peace. Free to use, no payment needed.

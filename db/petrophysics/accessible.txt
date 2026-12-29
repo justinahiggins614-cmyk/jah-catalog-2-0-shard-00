@@ -1,0 +1,6 @@
+The Petrophysics Database
+Real, fact-checked petrophysics: from porosity, permeability, saturation, reservoir rock types, pore geometry, and fluid properties through Darcy's law, Archie's equation, resistivity/SP/gamma-ray/sonic/density/neutron logging, capillary pressure, wettability, relative permeability, shale volume, quick-look interpretation, crossplots, core analysis, shaly-sand models, SCAL, NMR, borehole imaging, formation testing, saturation-height functions, permeability from logs, net pay, and interpretation workflows - taught progressively along the ladder.
+32 catalog petrophysics record records (referenced, not copied here).
+AI: JAH Petrophysics Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics/
+Works by Anonymous of Peace. Free to use, no payment needed.

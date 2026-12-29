@@ -1,0 +1,15 @@
+{
+ "slug": "combat-kung-fu",
+ "name": "Kung Fu Combat Database",
+ "tagline": "Shaolin kung fu fundamentals taught as a combat system: the five core stances (horse, bow, empty, rest, golden rooster), punches, kicks, blocks and defense, the five animals as combat principles, staff (gun) basics, conditioning, and the key traditional forms in ladder order - every record a full technique with step-by-step body mechanics, real and fact-checked.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

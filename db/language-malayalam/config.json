@@ -1,0 +1,15 @@
+{
+ "slug": "language-malayalam",
+ "name": "The Malayalam to English Database",
+ "tagline": "Learn Malayalam with English translations: the Malayalam script and writing system, pronunciation, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Malayalam with English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

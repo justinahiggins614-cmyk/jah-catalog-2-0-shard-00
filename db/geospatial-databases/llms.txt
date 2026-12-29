@@ -1,0 +1,6 @@
+The Geospatial, Mapping and Environmental Databases Database
+Database types for the planet: GIS, terrain, weather, oceans, and environmental sensing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-databases/api.json
+Catalog records referenced: 12 geospatial database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

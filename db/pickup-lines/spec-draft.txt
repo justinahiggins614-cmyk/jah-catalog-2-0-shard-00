@@ -1,0 +1,3 @@
+Spec draft — The Pickup Lines Database
+Draft only, not filed. Slug pickup-lines; 34 catalog pickup line record records (referenced). AI JAH Pickup Line Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

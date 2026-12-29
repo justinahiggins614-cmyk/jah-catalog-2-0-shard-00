@@ -1,0 +1,15 @@
+{
+ "slug": "everything-education",
+ "name": "The Everything Education Database",
+ "tagline": "The complete education archive: learning science, teaching, literacy, and educational technology \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

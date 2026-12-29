@@ -1,0 +1,15 @@
+{
+ "slug": "mental-health-services",
+ "name": "The Mental Health Services Database",
+ "tagline": "Mental health services from the ground up: levels of care, how to access help, evidence-based care approaches, crisis services, community programs, and how treatment outcomes are measured - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-japanese-signature",
+ "name": "The Japanese to English Signature Database",
+ "tagline": "His original Signature Language Method: every kana a sworn sound-seal, every kanji a meaning-covenant, every particle a bridge-oath between speaker and listener, and every conversation a completed circuit of understanding. The full ladder from the first sounds through core words, daily sentences, stories, and idioms to full conversations, reframed as Signature teaching. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

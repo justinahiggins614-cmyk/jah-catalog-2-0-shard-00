@@ -1,0 +1,15 @@
+{
+ "slug": "personality",
+ "name": "The Personality Database",
+ "tagline": "Understand personality: the major trait models (Big Five, HEXACO), personality types, how traits show up in behavior, and how to understand your own personality and the personalities of others - each record a full entry with behaviors, strengths, growth edges, and how to work with it, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "hobby-clubs",
+ "name": "The Hobby Clubs Database",
+ "tagline": "Hobby and enthusiast clubs: radio, railroads, orchids, astronomy, crafts, and the joy of shared obsession.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

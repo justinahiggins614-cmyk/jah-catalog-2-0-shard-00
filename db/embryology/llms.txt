@@ -1,0 +1,6 @@
+The Embryology Database
+Real, fact-checked embryology: from what embryology is through gametogenesis, spermatogenesis, oogenesis, fertilization, cleavage, blastulation, implantation, the bilaminar and trilaminar discs, and the membranes, through gastrulation, neurulation, body axes, somitogenesis, folding, the placenta, the heart, vessels, skeleton, muscle, skin, and lungs, to the gut, kidneys, genital system, brain, eye and ear, endocrine glands, developmental genetics, teratology, twinning, the fetal timeline, and assisted reproduction - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology/api.json
+Catalog records referenced: 34 embryology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

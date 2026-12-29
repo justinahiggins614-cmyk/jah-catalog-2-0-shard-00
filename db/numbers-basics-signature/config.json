@@ -1,0 +1,15 @@
+{
+ "slug": "numbers-basics-signature",
+ "name": "The Numbers Basics Signature Database",
+ "tagline": "The first-principles number-teaching database: what numbers are, counting, number sense, place value, comparing and ordering, even and odd, fractions as parts, and the first operations - the most basic foundation layer.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

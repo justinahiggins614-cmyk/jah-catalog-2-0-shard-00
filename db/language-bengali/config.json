@@ -1,0 +1,15 @@
+{
+ "slug": "language-bengali",
+ "name": "The Bengali to English Database",
+ "tagline": "Learn Bengali (\u09ac\u09be\u0982\u09b2\u09be) step by step: the script, the sounds, core words, grammar, and real conversations - 34 ladder-ordered records, every line in Bengali script with transliteration and English, each with a working drill program.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

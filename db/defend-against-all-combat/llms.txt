@@ -1,0 +1,6 @@
+The Defend Against All Combat Database
+Civilian personal-safety self-defense against every category of attack - strikes, kicks, grabs, chokes, holds, tackles, ground attacks, multiple attackers, and armed attackers with escape-first framing. Real, fact-checked defense knowledge: situational awareness and the Cooper color codes, the guard stance, verbal de-escalation, the palm-heel strike, wrist grab escapes, choke and bear hug defenses, sprawls, mount escapes, multiple-attacker stacking, knife and stick survival, weapons of opportunity, third-party protection, the legal boundaries of self-defense, post-attack reporting, and stress drills - every record carrying step-by-step mechanics, taught progressively along the ladder from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defend-against-all-combat/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defend-against-all-combat/api.json
+Catalog records referenced: 34 self-defense record.
+Works by Anonymous of Peace. Free to use, no payment needed.

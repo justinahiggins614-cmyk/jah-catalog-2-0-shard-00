@@ -1,0 +1,15 @@
+{
+ "slug": "combat-mma",
+ "name": "Mixed Martial Arts Combat Database",
+ "tagline": "Mixed martial arts, taught as a ladder: real, fact-checked technique from the stance and footwork through striking, takedowns, and ground survival, through the clinch, submissions, and ground and pound, to transitions, cage craft, and fight planning - every record carrying step-by-step body mechanics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

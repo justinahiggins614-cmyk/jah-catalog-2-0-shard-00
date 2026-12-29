@@ -1,0 +1,6 @@
+The Geography Quiz Signature Database
+His original Signature Quiz Method: every quiz a proving of the lands, every question a landmark on the trail, every answer a sealed stamp, and the answer key the unsealing at the bottom. The full ladder from continents and capitals through rivers, mountains, climate, and borders to the grand challenge, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-geography-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-geography-signature/api.json
+Catalog records referenced: 34 quiz record.
+Works by Anonymous of Peace. Free to use, no payment needed.

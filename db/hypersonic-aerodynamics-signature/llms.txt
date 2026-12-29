@@ -1,0 +1,6 @@
+The Hypersonic Aerodynamics Signature Database
+His original Signature interpretation of hypersonic aerodynamics: the full ladder from Mach-number independence and Newtonian theory through real-gas effects, heating, ablation, reentry, scramjets, and integrated design, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypersonic-aerodynamics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypersonic-aerodynamics-signature/api.json
+Catalog records referenced: 33 hypersonic aerodynamics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

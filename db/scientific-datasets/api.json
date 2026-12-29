@@ -1,0 +1,14 @@
+{
+ "slug": "scientific-datasets",
+ "name": "The Scientific Datasets Database",
+ "ai_name": "JAH Dataset Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "scientific dataset record",
+ "id_prefix": "JAH-SCID-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

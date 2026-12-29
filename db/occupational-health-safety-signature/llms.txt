@@ -1,0 +1,6 @@
+Signature Occupational Health and Safety Database
+The Signature system's expanded treatment of occupational health and safety: the same real safety knowledge carried forward, plus Signature-built hazard models, prevention systems, and safety-management frameworks original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/occupational-health-safety-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/occupational-health-safety-signature/api.json
+Catalog records referenced: 34 occupational health and safety record.
+Works by Anonymous of Peace. Free to use, no payment needed.

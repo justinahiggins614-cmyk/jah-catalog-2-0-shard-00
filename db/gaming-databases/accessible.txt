@@ -1,0 +1,6 @@
+The Gaming and Simulation Databases Database
+Database types for play: inventories, matchmaking, physics, NPCs, and economies.
+11 catalog gaming database type record records (referenced, not copied here).
+AI: JAH Gaming Databases Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gaming-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

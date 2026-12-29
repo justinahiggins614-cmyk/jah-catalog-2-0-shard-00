@@ -1,0 +1,6 @@
+The Everything FBI Database
+The historical FBI archive: origins, history, major investigations, and oversight — verified public history in a scholarly tone, plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/api.json
+Catalog records referenced: 12 fbi history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

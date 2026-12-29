@@ -1,0 +1,6 @@
+The Biology, Genetics and Medical Knowledge Databases Database
+Database catalogs for life's code: paleogenomes, HLA, venoms, microbiomes, vectors, and blood groups.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/api.json
+Catalog records referenced: 10 genetics catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

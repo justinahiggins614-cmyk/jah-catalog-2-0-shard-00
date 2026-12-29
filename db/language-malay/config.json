@@ -1,0 +1,15 @@
+{
+ "slug": "language-malay",
+ "name": "The Malay to English Database",
+ "tagline": "Learn Malay from the alphabet to fluent conversation: real, fact-checked Malay linguistics - every record carrying Malay content with English translation and example sentences, taught progressively along the ladder from overview to mastery review.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

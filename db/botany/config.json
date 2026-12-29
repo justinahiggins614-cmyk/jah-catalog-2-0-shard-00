@@ -1,0 +1,15 @@
+{
+ "slug": "botany",
+ "name": "The Botany Database",
+ "tagline": "Real, fact-checked botany: plant anatomy and morphology, photosynthesis, plant physiology, taxonomy and systematics (APG IV), plant ecology, plant genetics, plant pathology, economic botany, bryophytes, ferns, gymnosperms, and angiosperms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

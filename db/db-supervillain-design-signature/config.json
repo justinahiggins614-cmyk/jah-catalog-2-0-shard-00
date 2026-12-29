@@ -1,0 +1,15 @@
+{
+ "slug": "db-supervillain-design-signature",
+ "name": "The Supervillain Design Signature Database",
+ "tagline": "Invents fictional antagonists with motives, signature styles, and memorable story arcs - 34 fully-formed original villain records, each complete with motive, method, and masterplan.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

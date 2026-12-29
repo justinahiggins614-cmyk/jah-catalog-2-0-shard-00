@@ -1,0 +1,6 @@
+The Lethwei Combat Database
+Burmese bareknuckle lethwei, the art of nine limbs: real, fact-checked technique records - punches, kicks, elbows, knees, headbutts, the clinch, and traditional KO-or-draw rules - each record a technique with HOW TO DO IT step-by-step body mechanics, taught progressively along the ladder from stance to advanced traditional bouts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-lethwei/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-lethwei/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

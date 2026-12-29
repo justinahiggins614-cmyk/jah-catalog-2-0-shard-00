@@ -1,0 +1,6 @@
+The Water Distribution Utility Database
+Network hydraulics, leakage management, treatment, demand, and asset condition: how drinking water reaches every tap safely - from sources and treatment through pipes, pumps, and tanks to leakage control, demand forecasting, and main replacement, taught progressively along the ladder.
+34 catalog water utility record records (referenced, not copied here).
+AI: JAH Water Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/water-distribution-utility/
+Works by Anonymous of Peace. Free to use, no payment needed.

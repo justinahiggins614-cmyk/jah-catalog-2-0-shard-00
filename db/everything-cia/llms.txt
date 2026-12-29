@@ -1,0 +1,6 @@
+The Everything CIA Database
+The historical CIA archive: origins, Cold War history, declassified records, and oversight — verified public history in a scholarly tone, plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/api.json
+Catalog records referenced: 12 cia history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

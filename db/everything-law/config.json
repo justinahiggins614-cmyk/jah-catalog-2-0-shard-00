@@ -1,0 +1,15 @@
+{
+ "slug": "everything-law",
+ "name": "The Everything Law Database",
+ "tagline": "The complete law archive: public, criminal, civil law, and legal practice \u2014 plus Signature editions. Educational reference.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

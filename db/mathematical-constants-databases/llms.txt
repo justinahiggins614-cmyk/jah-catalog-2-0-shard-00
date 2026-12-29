@@ -1,0 +1,6 @@
+The Absolute Mathematical Constants Databases Database
+Database types for absolute constants: proof registries, transfinite maps, null states, and axiom registries.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematical-constants-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematical-constants-databases/api.json
+Catalog records referenced: 4 mathematical constant database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "phone-optical-inspection-signature",
+ "name": "The Smartphone Optical and Inspection Tools Signature Database",
+ "tagline": "Camera instruments a phone performs through programming: inspection, OCR, defect detection, tracking, and environmental vision.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

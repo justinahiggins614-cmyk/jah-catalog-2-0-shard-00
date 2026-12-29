@@ -1,0 +1,15 @@
+{
+ "slug": "everything-economics-finance",
+ "name": "The Everything Economics and Finance Database",
+ "tagline": "The complete economics and finance archive: micro, macro, personal finance, investing, banking, and trade \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

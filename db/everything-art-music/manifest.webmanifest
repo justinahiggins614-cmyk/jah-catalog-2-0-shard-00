@@ -1,0 +1,8 @@
+{
+ "name": "The Everything Art and Music Database",
+ "short_name": "everything-art-music",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

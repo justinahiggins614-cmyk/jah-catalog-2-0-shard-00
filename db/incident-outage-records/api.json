@@ -1,0 +1,14 @@
+{
+ "slug": "incident-outage-records",
+ "name": "The Incident and Outage Records Database",
+ "ai_name": "JAH Incident and Outage Records Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "incident and outage record",
+ "id_prefix": "JAH-INC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

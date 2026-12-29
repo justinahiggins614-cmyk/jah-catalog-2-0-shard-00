@@ -1,0 +1,15 @@
+{
+ "slug": "soap-formulation-data-types-signature",
+ "name": "The Soap Formulation Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for soap formulation systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-odia",
+ "name": "The Odia to English Database",
+ "tagline": "Learn Odia with English translations: the Odia script and writing system, pronunciation and phonology, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Odia with English translation and romanization, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

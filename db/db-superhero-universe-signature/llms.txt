@@ -1,0 +1,6 @@
+The Superhero Universe Signature Database
+Creates heroes, origins, powers, weaknesses, costumes, and connected storylines - 34 fully-formed original hero records, each complete with origin, abilities, limits, and lore.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superhero-universe-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superhero-universe-signature/api.json
+Catalog records referenced: 34 superhero record.
+Works by Anonymous of Peace. Free to use, no payment needed.

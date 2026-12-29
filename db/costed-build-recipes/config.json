@@ -1,0 +1,15 @@
+{
+ "slug": "costed-build-recipes",
+ "name": "The Costed Build Recipes Database",
+ "tagline": "Complete build recipes with bills of materials, tools, labor hours, costs, alternatives, and build-specific validation tests - every build priced and proven.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

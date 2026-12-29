@@ -1,0 +1,6 @@
+The Hematology Signature Database
+His original Signature interpretation of blood as the body's freight and supply line: red cells as the oxygen freight fleet, white cells as the patrol fleet, platelets as the rapid-repair crews, plasma as the river they sail, and the marrow as the shipyard that builds them all. The full ladder from what hematology is through blood composition, the CBC, hemoglobin, the marrow, and the clinical encounter, through anemias, clotting disorders, and transfusion medicine, to leukemias, lymphomas, myeloma, stem cell transplantation, and the future of the field, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hematology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hematology-signature/api.json
+Catalog records referenced: 34 hematology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

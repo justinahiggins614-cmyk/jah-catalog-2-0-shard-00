@@ -1,0 +1,14 @@
+{
+ "slug": "volcanology",
+ "name": "The Volcanology Database",
+ "ai_name": "JAH Volcanology Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "volcanology record",
+ "id_prefix": "JAH-VOL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

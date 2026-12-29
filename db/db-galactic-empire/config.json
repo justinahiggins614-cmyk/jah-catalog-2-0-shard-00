@@ -1,0 +1,15 @@
+{
+ "slug": "db-galactic-empire",
+ "name": "The Galactic Empire Database",
+ "tagline": "Designs fictional interstellar civilizations, alliances, conflicts, and trade networks - 34 fully-formed original empire records, each complete with history, politics, and legend.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

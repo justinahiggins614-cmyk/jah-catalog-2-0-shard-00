@@ -1,0 +1,3 @@
+Spec draft — Kung Fu Combat Signature Database
+Draft only, not filed. Slug combat-kung-fu-signature; 34 catalog combat technique record records (referenced). AI JAH Kung Fu Combat Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

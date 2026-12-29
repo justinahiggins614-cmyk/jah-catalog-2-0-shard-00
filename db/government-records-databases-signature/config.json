@@ -1,0 +1,15 @@
+{
+ "slug": "government-records-databases-signature",
+ "name": "The Government Records Signature Databases Signature Database",
+ "tagline": "Database types for public administration: assessment rolls, vehicle registries, and civil records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

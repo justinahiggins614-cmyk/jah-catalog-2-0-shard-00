@@ -1,0 +1,3 @@
+Spec draft — The Mathematics Quiz Database
+Draft only, not filed. Slug quiz-mathematics; 34 catalog mathematics quiz record records (referenced). AI JAH Mathematics Quizmaster. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

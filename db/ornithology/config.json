@@ -1,0 +1,15 @@
+{
+ "slug": "ornithology",
+ "name": "The Ornithology Database",
+ "tagline": "Real, fact-checked ornithology: avian anatomy and physiology, feathers, flight mechanics, migration and navigation, song and communication, breeding systems, foraging ecology, avian taxonomy, conservation ornithology, and field methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

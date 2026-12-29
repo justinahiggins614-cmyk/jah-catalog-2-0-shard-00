@@ -1,0 +1,15 @@
+{
+ "slug": "language-punjabi",
+ "name": "The Punjabi to English Database",
+ "tagline": "Learn Punjabi from the ground up: Gurmukhi script, sounds and tones, core words with sentences, grammar, themed sentence sets, verb tenses, stories, idioms, and full dialogues - every record in Punjabi with transliteration and English, taught step by step along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

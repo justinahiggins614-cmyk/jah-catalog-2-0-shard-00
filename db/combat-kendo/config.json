@@ -1,0 +1,15 @@
+{
+ "slug": "combat-kendo",
+ "name": "Kendo Combat Database",
+ "tagline": "Every strike, step, stance, kata form, referee signal, equipment piece, and etiquette of Japanese kendo - men, kote, do, tsuki, okuri-ashi, the five kamae, Nihon Kendo Kata, shinpan flag signals, bogu armor and the shinai - each record a full technique with step-by-step instruction, taught progressively along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

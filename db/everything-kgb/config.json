@@ -1,0 +1,15 @@
+{
+ "slug": "everything-kgb",
+ "name": "The Everything KGB Database",
+ "tagline": "The historical KGB archive: origins, Cold War history, declassified records, and legacy \u2014 verified public history in a scholarly tone, plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

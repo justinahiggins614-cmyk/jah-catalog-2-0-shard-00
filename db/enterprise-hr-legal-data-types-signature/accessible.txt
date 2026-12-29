@@ -1,0 +1,6 @@
+The Enterprise Hr Legal Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for enterprise hr legal systems.
+2 catalog data type record records (referenced, not copied here).
+AI: JAH Enterprise Hr Legal Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-hr-legal-data-types-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

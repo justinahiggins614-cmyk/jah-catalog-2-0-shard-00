@@ -1,0 +1,15 @@
+{
+ "slug": "topological-math-data-types",
+ "name": "The Topological Math Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for topological math systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

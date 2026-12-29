@@ -1,0 +1,15 @@
+{
+ "slug": "everything-amazon",
+ "name": "The Everything Amazon Database",
+ "tagline": "The complete Amazon archive: the company, retail, cloud, and devices \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

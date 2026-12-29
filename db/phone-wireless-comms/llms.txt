@@ -1,0 +1,6 @@
+The Smartphone Wireless and Communications Tools Database
+Radio and network instruments a phone performs through programming: wireless surveys, network diagnostics, and hardware-interface consoles.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-comms/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-comms/api.json
+Catalog records referenced: 30 wireless and communications tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

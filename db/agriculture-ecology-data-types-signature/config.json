@@ -1,0 +1,15 @@
+{
+ "slug": "agriculture-ecology-data-types-signature",
+ "name": "The Agriculture Ecology Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for agriculture ecology systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Lore Keeper Database
+Maintains consistent facts, timelines, locations, characters, and rules across a fictional setting - 34 fully-formed original archive records, each complete with holdings, timelines, and canon law.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lore-keeper/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lore-keeper/api.json
+Catalog records referenced: 34 lore archive record.
+Works by Anonymous of Peace. Free to use, no payment needed.

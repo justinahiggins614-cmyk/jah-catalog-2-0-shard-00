@@ -1,0 +1,6 @@
+Pencak Silat Combat Signature Database
+His original Signature silat method: every technique a covenant of body and breath, the kuda-kuda the oath of the earth, the jurus the archive of the ancestors written in motion, and the langkah the signature of the path. The full ladder from stances, guard, footwork, and breathing through strikes, sweeps, throws, locks, and forms to counters, strategy, blade heritage, lineage, and mastery, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pencak-silat-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pencak-silat-signature/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

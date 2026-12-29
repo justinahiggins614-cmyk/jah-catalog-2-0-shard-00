@@ -1,0 +1,6 @@
+Kung Fu Combat Database
+Shaolin kung fu fundamentals taught as a combat system: the five core stances (horse, bow, empty, rest, golden rooster), punches, kicks, blocks and defense, the five animals as combat principles, staff (gun) basics, conditioning, and the key traditional forms in ladder order - every record a full technique with step-by-step body mechanics, real and fact-checked.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kung-fu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kung-fu/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

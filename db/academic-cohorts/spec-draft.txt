@@ -1,0 +1,3 @@
+Spec draft — The Academic Cohorts Database
+Draft only, not filed. Slug academic-cohorts; 7 catalog academic cohort record records (referenced). AI JAH Academic Cohorts Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

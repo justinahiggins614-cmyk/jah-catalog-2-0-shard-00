@@ -1,0 +1,14 @@
+{
+ "slug": "combinatorics",
+ "name": "The Combinatorics Database",
+ "ai_name": "JAH Combinatorics Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "combinatorics record",
+ "id_prefix": "JAH-COMB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

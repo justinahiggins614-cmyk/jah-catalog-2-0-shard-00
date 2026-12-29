@@ -1,0 +1,15 @@
+{
+ "slug": "cloud-internet-things",
+ "name": "The Cloud and Internet Things Database",
+ "tagline": "All cloud and internet things: real, fact-checked cloud service and deployment models, virtualization, containers, CDNs, DNS, HTTP and TLS, internet infrastructure, edge computing, and IoT connectivity - taught progressively along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

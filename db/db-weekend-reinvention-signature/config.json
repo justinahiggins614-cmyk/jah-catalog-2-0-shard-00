@@ -1,0 +1,15 @@
+{
+ "slug": "db-weekend-reinvention-signature",
+ "name": "The Weekend Reinvention Database Signature Database",
+ "tagline": "Fresh ways to spend free time through projects, outings, and learning. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

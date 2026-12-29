@@ -1,0 +1,6 @@
+The Everything Amazon Database
+The complete Amazon archive: the company, retail, cloud, and devices — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-amazon/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-amazon/api.json
+Catalog records referenced: 12 amazon record.
+Works by Anonymous of Peace. Free to use, no payment needed.

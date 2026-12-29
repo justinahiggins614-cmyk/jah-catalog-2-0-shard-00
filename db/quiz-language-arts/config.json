@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-language-arts",
+ "name": "The Language Arts Quiz Database",
+ "tagline": "Test yourself across the whole language arts: real, verified quizzes on vocabulary, grammar, spelling and punctuation, literature, wordplay and puzzles, reading and rhetoric, poetry and prosody - every record one complete quiz of ten questions with the answers at the bottom, ladder-ordered from easy to hard.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

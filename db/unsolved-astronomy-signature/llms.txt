@@ -1,0 +1,6 @@
+The Unsolved Astronomy Signature Database
+The same 34 famous unsolved astronomy problems worked through the Signature lens: full Signature-generated proposed solutions, each opening with the exact honesty label, with assumptions, reasoning, confirm and refute conditions, and what is not claimed. Clearly labeled Signature-made, never presented as established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

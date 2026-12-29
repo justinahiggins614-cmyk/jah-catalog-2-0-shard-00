@@ -1,0 +1,15 @@
+{
+ "slug": "everything-roscosmos",
+ "name": "The Everything Roscosmos Database",
+ "tagline": "The complete Roscosmos archive: the agency, launchers, stations, and exploration \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The IT, Cybersecurity and DevOps Signature Databases Signature Database",
+ "short_name": "it-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

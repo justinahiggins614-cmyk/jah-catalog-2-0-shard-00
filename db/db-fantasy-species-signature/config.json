@@ -1,0 +1,15 @@
+{
+ "slug": "db-fantasy-species-signature",
+ "name": "The Fantasy Species Signature Database",
+ "tagline": "Designs original imaginary species with distinctive anatomy, abilities, and habitats - 34 fully-formed species records, each a complete original creation with ecology, behavior, and lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

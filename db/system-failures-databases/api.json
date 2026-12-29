@@ -1,0 +1,14 @@
+{
+ "slug": "system-failures-databases",
+ "name": "The System Failure, Safety and Forensics Databases Database",
+ "ai_name": "JAH Failure Analysis Catalog Archivist",
+ "record_count_catalog_referenced": 9,
+ "record_kind": "failure analysis catalog record",
+ "id_prefix": "JAH-SYFA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

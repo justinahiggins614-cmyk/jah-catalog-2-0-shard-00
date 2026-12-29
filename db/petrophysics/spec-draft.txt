@@ -1,0 +1,3 @@
+Spec draft — The Petrophysics Database
+Draft only, not filed. Slug petrophysics; 32 catalog petrophysics record records (referenced). AI JAH Petrophysics Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

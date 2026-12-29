@@ -1,0 +1,6 @@
+The Biological Signaling, Communication and Sense Databases Database
+Database catalogs for living signals: plant chemistry, pheromones, magnetoreception, song, and quorum sensing.
+10 catalog biological signaling catalog record records (referenced, not copied here).
+AI: JAH Biological Signaling Catalog Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biological-signaling-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-jeet-kune-do",
+ "name": "The Jeet Kune Do Combat Database",
+ "tagline": "Bruce Lee's way of the intercepting fist: real, fact-checked jeet kune do - the bai-jong stance, footwork, the straight lead, the five ways of attack, trapping, stop hits and stop kicks, broken rhythm and economy of motion - every technique taught as a full record with step-by-step body mechanics, progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ephemera-futures-databases-signature",
+ "name": "The Ephemera, Futures and Speculation Signature Databases Database",
+ "tagline": "Database catalogs for the fleeting and the future: time capsules, ruins, conlangs, street art, and meta-indexes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

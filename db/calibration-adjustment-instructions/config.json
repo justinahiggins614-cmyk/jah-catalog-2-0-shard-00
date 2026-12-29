@@ -1,0 +1,15 @@
+{
+ "slug": "calibration-adjustment-instructions",
+ "name": "The Calibration and Adjustment Instructions Database",
+ "tagline": "Reference equipment, step-by-step calibration procedures, tolerances, uncertainty, and pass/fail criteria - keeping every measurement trustworthy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

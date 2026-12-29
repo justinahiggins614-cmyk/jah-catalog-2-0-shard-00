@@ -1,0 +1,15 @@
+{
+ "slug": "professional-associations-signature",
+ "name": "The Professional Associations Signature Database",
+ "tagline": "Professional bodies and trade associations: standards, certification, advocacy, and the professions they organize.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

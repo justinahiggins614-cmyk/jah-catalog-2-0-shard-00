@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-trust",
+ "name": "The Trust Emotion Database",
+ "tagline": "What trust IS, from cautious openness to deep reliance: describe it, feel it from the inside, read it in the body and the face, learn its triggers, watch it in behavior, express it healthily, recognize it in others, blend it with other emotions, and simulate it scene by scene - 34 ladder-ordered records, descriptive and educational.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

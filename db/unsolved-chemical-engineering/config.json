@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-chemical-engineering",
+ "name": "The Unsolved Chemical Engineering Database",
+ "tagline": "Famous unsolved chemical-engineering problems, fact-checked - problem, background, why it matters, and a pointer to the Signature solution approach.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

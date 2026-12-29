@@ -1,0 +1,15 @@
+{
+ "slug": "db-backyard-paradise-signature",
+ "name": "The Backyard Paradise Database Signature Database",
+ "tagline": "Outdoor layouts for gardens, seating, recreation, and relaxation. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

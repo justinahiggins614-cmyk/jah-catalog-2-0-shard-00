@@ -1,0 +1,6 @@
+The Core Computer Science and Signature Database Architecture Signature Databases Signature Database
+Database types for data itself: documents, embeddings, BLOBs, indexes, and write-ahead logs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-databases-signature/api.json
+Catalog records referenced: 4 database architecture record.
+Works by Anonymous of Peace. Free to use, no payment needed.

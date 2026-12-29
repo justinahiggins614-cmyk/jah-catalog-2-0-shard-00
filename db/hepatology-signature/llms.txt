@@ -1,0 +1,6 @@
+The Hepatology Signature Database
+His original Signature interpretation of the liver as the body's chemical refinery and filter works: the full ladder from what hepatology is through liver anatomy, the biliary tree, physiology, bilirubin, testing, and the clinical encounter, through hepatitis, gallstones, pancreatitis, and metabolic liver disease, to cirrhosis, portal hypertension, liver failure, liver cancer, transplantation, and the future of the field, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology-signature/api.json
+Catalog records referenced: 34 hepatology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "volunteer-orgs-signature",
+ "name": "The Volunteer Organizations Signature Database",
+ "tagline": "Volunteer service organizations: disaster relief, mentoring, building, and the logistics of goodwill.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

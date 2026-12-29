@@ -1,0 +1,6 @@
+The Mathematics, Computation and Logical System Signature Databases Database
+Database catalogs for formal systems: primes, automata, complexity, geometries, codes, and game theory.
+10 catalog mathematics catalog record records (referenced, not copied here).
+AI: JAH Mathematics Catalog Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/math-computation-databases-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

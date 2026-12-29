@@ -1,0 +1,8 @@
+{
+ "name": "The Low-Budget Adventure Database Database",
+ "short_name": "db-low-budget-adventure",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

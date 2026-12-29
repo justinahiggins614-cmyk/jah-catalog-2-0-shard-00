@@ -1,0 +1,18 @@
+{
+ "files": [
+  "index.html",
+  "original.html",
+  "phone.html",
+  "accessible.html",
+  "accessible.txt",
+  "generator.html",
+  "spec-draft.txt",
+  "config.json",
+  "api.json",
+  "ai.json",
+  "files.json",
+  "compartment.json",
+  "llms.txt",
+  "manifest.webmanifest"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "embryology",
+ "name": "The Embryology Database",
+ "tagline": "Real, fact-checked embryology: from what embryology is through gametogenesis, spermatogenesis, oogenesis, fertilization, cleavage, blastulation, implantation, the bilaminar and trilaminar discs, and the membranes, through gastrulation, neurulation, body axes, somitogenesis, folding, the placenta, the heart, vessels, skeleton, muscle, skin, and lungs, to the gut, kidneys, genital system, brain, eye and ear, endocrine glands, developmental genetics, teratology, twinning, the fetal timeline, and assisted reproduction - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

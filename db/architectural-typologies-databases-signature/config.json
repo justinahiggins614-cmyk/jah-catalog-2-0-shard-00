@@ -1,0 +1,15 @@
+{
+ "slug": "architectural-typologies-databases-signature",
+ "name": "The Architectural Typology and Spatial Engineering Signature Databases Database",
+ "tagline": "Database catalogs for built form: vernacular, acoustics, forts, trusses, vaults, alignments, and shelters.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

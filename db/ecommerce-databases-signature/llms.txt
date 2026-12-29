@@ -1,0 +1,6 @@
+The E-Commerce, Retail and Consumer Signature Databases Signature Database
+Database types for digital storefronts: catalogs, carts, loyalty, reviews, and pricing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecommerce-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecommerce-databases-signature/api.json
+Catalog records referenced: 7 ecommerce database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

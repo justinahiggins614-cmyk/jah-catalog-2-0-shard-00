@@ -1,0 +1,6 @@
+The Core Computer Science and Database Architecture Databases Database
+Database types for data itself: documents, embeddings, BLOBs, indexes, and write-ahead logs.
+5 catalog database architecture record records (referenced, not copied here).
+AI: JAH Database Architecture Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

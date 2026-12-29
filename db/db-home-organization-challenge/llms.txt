@@ -1,0 +1,6 @@
+The Home Organization Challenge Database
+Turns decluttering and organizing into manageable, room-by-room tasks. Real practical records. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-home-organization-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-home-organization-challenge/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

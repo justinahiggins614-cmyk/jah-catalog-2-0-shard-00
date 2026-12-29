@@ -1,0 +1,6 @@
+The Energy and Utilities Databases Database
+Database types for energy infrastructure: drilling, pipelines, meters, and plant telemetry.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-utilities-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-utilities-databases/api.json
+Catalog records referenced: 2 energy database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "manufacturing-cost",
+ "name": "The Manufacturing Cost Database",
+ "tagline": "What things cost to make vs what they sell for: real, fact-checked cost accounting of manufacture - BOM costing, labor costing, overhead allocation, tooling amortization, economies of scale, should-cost analysis, and margin math from unit cost through wholesale to retail - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

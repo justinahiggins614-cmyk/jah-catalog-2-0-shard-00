@@ -1,0 +1,15 @@
+{
+ "slug": "db-fantasy-ecosystem-signature",
+ "name": "The Fantasy Ecosystem Signature Database",
+ "tagline": "Builds interconnected food webs, habitats, species, and environmental rules for fictional worlds - 34 fully-formed original ecosystem records, each complete with webs, cycles, and lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

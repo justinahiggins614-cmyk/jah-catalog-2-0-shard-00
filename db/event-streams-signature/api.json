@@ -1,0 +1,14 @@
+{
+ "slug": "event-streams-signature",
+ "name": "The Event Streams Signature Database",
+ "ai_name": "JAH Event Streams Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "event stream record",
+ "id_prefix": "JAH-EVSS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

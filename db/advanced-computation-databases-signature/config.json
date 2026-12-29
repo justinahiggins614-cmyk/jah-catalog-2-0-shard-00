@@ -1,0 +1,15 @@
+{
+ "slug": "advanced-computation-databases-signature",
+ "name": "The Advanced Computation Signature Database",
+ "tagline": "Signature-original design catalogs for future computing: reversible logic, photonic chips, neuromorphic hardware, self-rewriting verifiers, and spacetime simulation. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

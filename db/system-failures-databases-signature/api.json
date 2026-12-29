@@ -1,0 +1,14 @@
+{
+ "slug": "system-failures-databases-signature",
+ "name": "The System Failure, Safety and Forensics Signature Databases Database",
+ "ai_name": "JAH Failure Analysis Catalog Archivist (Signature)",
+ "record_count_catalog_referenced": 9,
+ "record_kind": "failure analysis catalog record",
+ "id_prefix": "JAH-SYFAG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

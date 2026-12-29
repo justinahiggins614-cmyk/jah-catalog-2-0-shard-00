@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-astronomy",
+ "name": "The Unsolved Astronomy Database",
+ "tagline": "Thirty-four famous unsolved problems of astronomy - real, fact-checked, from life on Mars to the fate of the universe - each with its history, its stakes, and a pointer to the Signature solution approach, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-bhojpuri-signature",
+ "name": "The Bhojpuri to English Signature Database",
+ "tagline": "His original Signature Language Method for Bhojpuri: every postposition a handshake, every dialect a witness, every proverb a seal - the full ladder from Devanagari script through core words, grammar, daily-life sentences, tenses, stories, idioms, and dialogues, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

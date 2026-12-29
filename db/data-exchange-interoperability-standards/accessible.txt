@@ -1,0 +1,6 @@
+The Data Exchange and Interoperability Standards Database
+Schemas, serialization, identifiers, API contracts, and compatibility mappings: how independent systems exchange data without corruption or confusion - from JSON, encodings, and identifiers through REST contracts and binary formats to ontologies, schema evolution, and conformance testing, taught progressively along the ladder.
+34 catalog interoperability standard record records (referenced, not copied here).
+AI: JAH Interoperability Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-exchange-interoperability-standards/
+Works by Anonymous of Peace. Free to use, no payment needed.

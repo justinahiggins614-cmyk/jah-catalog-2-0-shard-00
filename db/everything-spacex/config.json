@@ -1,0 +1,15 @@
+{
+ "slug": "everything-spacex",
+ "name": "The Everything SpaceX Database",
+ "tagline": "The complete SpaceX archive: the company, launch vehicles, spacecraft, and constellations \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

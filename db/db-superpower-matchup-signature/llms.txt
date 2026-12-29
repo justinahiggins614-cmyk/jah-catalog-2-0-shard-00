@@ -1,0 +1,6 @@
+The Superpower Matchup Signature Database
+Compares fictional abilities under clearly defined imaginary rules - 34 fully-formed matchup records, each a complete bout analysis with rules, turning points, and verdicts.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superpower-matchup-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superpower-matchup-signature/api.json
+Catalog records referenced: 34 superpower matchup record.
+Works by Anonymous of Peace. Free to use, no payment needed.

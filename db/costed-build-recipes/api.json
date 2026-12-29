@@ -1,0 +1,14 @@
+{
+ "slug": "costed-build-recipes",
+ "name": "The Costed Build Recipes Database",
+ "ai_name": "JAH Build Recipes Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "costed build recipe record",
+ "id_prefix": "JAH-CBR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

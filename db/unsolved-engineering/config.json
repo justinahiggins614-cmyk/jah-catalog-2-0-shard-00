@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-engineering",
+ "name": "The Unsolved Engineering Database",
+ "tagline": "The famous unsolved problems of engineering, fact-checked: practical fusion power, room-temperature superconductors, carbon capture at scale, grid-scale storage, hypersonic flight, the energy cost of desalination, space elevators, green steel, green hydrogen, and 25 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

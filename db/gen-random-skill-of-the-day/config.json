@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-skill-of-the-day",
+ "name": "The Random Skill of the Day Database Database",
+ "tagline": "One small skill users can try learning each day. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

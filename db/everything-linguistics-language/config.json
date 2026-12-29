@@ -1,0 +1,15 @@
+{
+ "slug": "everything-linguistics-language",
+ "name": "The Everything Linguistics and Language Database",
+ "tagline": "The complete linguistics archive: phonetics, phonology, morphology, syntax, semantics, acquisition, and sociolinguistics \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

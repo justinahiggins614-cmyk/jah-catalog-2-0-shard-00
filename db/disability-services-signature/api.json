@@ -1,0 +1,14 @@
+{
+ "slug": "disability-services-signature",
+ "name": "Signature Disability Services Database",
+ "ai_name": "JAH Signature Disability Services Creator",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "disability service record",
+ "id_prefix": "JAH-DISAS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "everything-history",
+ "name": "The Everything History Database",
+ "tagline": "The complete history archive: ancient, medieval, early modern, modern, and contemporary eras \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

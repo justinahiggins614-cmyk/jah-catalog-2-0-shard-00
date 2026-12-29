@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-earth-science",
+ "name": "The Unsolved Earth Science Database",
+ "tagline": "Thirty-four famous unsolved problems of earth science, fact-checked and ladder-ordered: from earthquake prediction and sea-level rise through mantle dynamics, the deep carbon cycle, and geomagnetic reversals to the inner core, Snowball Earth, and Earths complete volatile budget.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

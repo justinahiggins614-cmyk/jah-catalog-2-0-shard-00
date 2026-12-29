@@ -1,0 +1,15 @@
+{
+ "slug": "earthquake-resistant-construction",
+ "name": "The Earthquake-Resistant Construction Database",
+ "tagline": "Seismic design, ground motion, structural response, and retrofit methods: how buildings survive earthquakes - from plate tectonics and response spectra through moment frames, shear walls, and ductile detailing to base isolation, dampers, and retrofit, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

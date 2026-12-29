@@ -1,0 +1,6 @@
+The Language Basics Database
+First-principles language teaching: the alphabet, letter sounds and phonics, parts of speech, building sentences, punctuation, and reading basics - real, fact-checked foundational linguistics taught progressively along the ladder, the foundation layer beneath all per-language databases.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-basics/api.json
+Catalog records referenced: 34 language basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

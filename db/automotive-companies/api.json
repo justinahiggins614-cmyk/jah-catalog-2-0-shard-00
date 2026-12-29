@@ -1,0 +1,14 @@
+{
+ "slug": "automotive-companies",
+ "name": "Public Automotive Companies Database",
+ "ai_name": "JAH Automotive Companies Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "automotive company record",
+ "id_prefix": "JAH-CAUT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

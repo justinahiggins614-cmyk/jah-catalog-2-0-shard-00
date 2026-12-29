@@ -1,0 +1,6 @@
+The Tiny Space Genius Database Database
+Creative storage and layout ideas for small homes and rooms. Real practical records. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tiny-space-genius/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tiny-space-genius/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

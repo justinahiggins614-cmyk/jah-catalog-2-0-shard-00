@@ -1,0 +1,15 @@
+{
+ "slug": "db-sunny-day-adventure",
+ "name": "The Sunny Day Adventure Database Database",
+ "tagline": "Outdoor activities suited to weather, location, and available time. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

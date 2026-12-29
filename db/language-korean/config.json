@@ -1,0 +1,15 @@
+{
+ "slug": "language-korean",
+ "name": "Korean Language Database",
+ "tagline": "Learn Korean from the ground up: real, fact-checked Korean linguistic data - Hangul script, pronunciation, core vocabulary with sentences, grammar, verb tenses, idioms, registers, and full bilingual conversations. Every record carries Hangul plus romanization plus English, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

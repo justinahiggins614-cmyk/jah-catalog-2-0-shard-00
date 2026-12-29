@@ -1,0 +1,15 @@
+{
+ "slug": "language-xiang-chinese",
+ "name": "The Xiang Chinese to English Database",
+ "tagline": "Learn Xiang Chinese with English translations: the hanzi writing system, Changsha pronunciation and the six tones, core vocabulary with sentences, grammar essentials, themed sentence sets, verb aspect, stories, idioms, and conversations - every line in Chinese characters with pinyin-style reading and English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

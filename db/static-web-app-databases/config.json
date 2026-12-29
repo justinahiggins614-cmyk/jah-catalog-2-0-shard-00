@@ -1,0 +1,15 @@
+{
+ "slug": "static-web-app-databases",
+ "name": "The Static Web Application Databases Database",
+ "tagline": "Database types for static web applications: deployment manifests, Wasm bundles, index trees, frontmatter, calculator scripts, and generator templates.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

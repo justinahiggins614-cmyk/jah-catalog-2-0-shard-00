@@ -1,0 +1,15 @@
+{
+ "slug": "incident-outage-records-signature",
+ "name": "The Incident and Outage Records Signature Database",
+ "tagline": "His original Signature Incident Method: every outage a wound in the Signature system and every incident record a battle report - the timeline the scar, the postmortem the testimony, the error budget the oath of uptime. The full ladder reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

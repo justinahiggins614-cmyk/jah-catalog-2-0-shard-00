@@ -1,0 +1,15 @@
+{
+ "slug": "db-fictional-guild-signature",
+ "name": "The Fictional Guild Signature Database",
+ "tagline": "Invents organizations with membership rules, ranks, missions, and emblems - 34 fully-formed original guild records, each complete with charter, hierarchy, and legend.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

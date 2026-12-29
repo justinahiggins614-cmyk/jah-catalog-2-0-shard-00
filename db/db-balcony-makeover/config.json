@@ -1,0 +1,15 @@
+{
+ "slug": "db-balcony-makeover",
+ "name": "The Balcony Makeover Database Database",
+ "tagline": "Compact outdoor-space concepts suited to available dimensions and conditions. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

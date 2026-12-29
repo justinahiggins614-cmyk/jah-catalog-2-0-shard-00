@@ -1,0 +1,15 @@
+{
+ "slug": "language-vietnamese",
+ "name": "Vietnamese Language Database",
+ "tagline": "Learn Vietnamese step by step: real, fact-checked Vietnamese language teaching - the alphabet and six tones, core vocabulary with example sentences, full grammar, themed everyday sentences, verb tenses, stories, idioms, and conversations, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

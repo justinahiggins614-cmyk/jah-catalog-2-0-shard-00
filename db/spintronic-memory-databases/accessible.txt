@@ -1,0 +1,6 @@
+The Spintronic and Magnetic Memory Databases Database
+Database types for spin-based memory: skyrmion lattices, racetrack channels, and magnetoresistive readout.
+1 catalog spintronic memory database type record records (referenced, not copied here).
+AI: JAH Spintronic Memory Databases Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spintronic-memory-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

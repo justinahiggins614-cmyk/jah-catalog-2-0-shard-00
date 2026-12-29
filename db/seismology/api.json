@@ -1,0 +1,14 @@
+{
+ "slug": "seismology",
+ "name": "The Seismology Database",
+ "ai_name": "JAH Seismology Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "seismology record",
+ "id_prefix": "JAH-SEI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

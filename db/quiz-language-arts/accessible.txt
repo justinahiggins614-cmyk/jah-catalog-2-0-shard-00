@@ -1,0 +1,6 @@
+The Language Arts Quiz Database
+Test yourself across the whole language arts: real, verified quizzes on vocabulary, grammar, spelling and punctuation, literature, wordplay and puzzles, reading and rhetoric, poetry and prosody - every record one complete quiz of ten questions with the answers at the bottom, ladder-ordered from easy to hard.
+34 catalog quiz record records (referenced, not copied here).
+AI: JAH Language Arts Quizmaster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-language-arts/
+Works by Anonymous of Peace. Free to use, no payment needed.

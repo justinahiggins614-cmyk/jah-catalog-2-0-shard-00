@@ -1,0 +1,6 @@
+The Smartphone Diagnostic and Computing Tools Signature Database
+Bench and computing instruments a phone performs through programming: test-equipment interfaces, cryptography, AI assistance, and the unified multi-tool platform.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-diagnostic-computing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-diagnostic-computing-signature/api.json
+Catalog records referenced: 10 diagnostic and computing tool record.
+Works by Anonymous of Peace. Free to use, no payment needed.

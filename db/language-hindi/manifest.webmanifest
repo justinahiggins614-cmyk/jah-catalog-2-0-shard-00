@@ -1,0 +1,8 @@
+{
+ "name": "The Hindi to English Database",
+ "short_name": "language-hindi",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

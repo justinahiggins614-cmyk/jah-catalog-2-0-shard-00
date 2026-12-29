@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Sensor and Measurement Tools Signature Database",
+ "short_name": "phone-sensor-tools-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

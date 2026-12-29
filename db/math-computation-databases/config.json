@@ -1,0 +1,15 @@
+{
+ "slug": "math-computation-databases",
+ "name": "The Mathematics, Computation and Logical System Databases Database",
+ "tagline": "Database catalogs for formal systems: primes, automata, complexity, geometries, codes, and game theory.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

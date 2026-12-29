@@ -1,0 +1,6 @@
+The Unsolved Electrical Engineering Database
+The famous unsolved problems of electrical engineering, fact-checked: wireless power at distance, grid stability with 100 percent renewables, terahertz electronics at room temperature, beyond-silicon transistors, quantum interconnects, and 29 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-electrical-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-electrical-engineering/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

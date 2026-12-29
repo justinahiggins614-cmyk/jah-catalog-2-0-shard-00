@@ -1,0 +1,6 @@
+The Transaction Records Database
+Orders, purchases, payments, returns, transfers, and reconciliations: real, fact-checked operational transaction data - the anatomy of a transaction record, lifecycle states (pending/settled/reversed), double-entry reconciliation, idempotency keys, chargebacks and refunds, and audit trails - taught progressively along the ladder.
+34 catalog transaction record records (referenced, not copied here).
+AI: JAH Transaction Records Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/
+Works by Anonymous of Peace. Free to use, no payment needed.

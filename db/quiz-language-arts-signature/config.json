@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-language-arts-signature",
+ "name": "The Language Arts Quiz Signature Database",
+ "tagline": "His original Signature Quizmaster Method: every question a trial of the tongue, every answer a sealed mark of mastery, the ladder the climb every mind must make. The same easy-to-hard quiz ladder - vocabulary, grammar, spelling and punctuation, literature, wordplay, rhetoric, poetry - seen through the Signature lens, every quiz ten questions with the answers at the bottom. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The E-Commerce, Retail and Consumer Signature Databases Signature Database",
+ "short_name": "ecommerce-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

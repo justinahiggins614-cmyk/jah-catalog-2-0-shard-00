@@ -1,0 +1,15 @@
+{
+ "slug": "everything-ibm",
+ "name": "The Everything IBM Database",
+ "tagline": "The complete IBM archive: the company, hardware, software, and history \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Nanomechanics Database
+Real, fact-checked nanomechanics: from what nanomechanics is through size effects, stress and strain, the continuum boundary, surface energy and surface forces, and elastic nanobeams, through nanoindentation, the Oliver-Pharr method, AFM force spectroscopy, nanowire tension, Hall-Petch and its breakdown, nanotubes, graphene, nanotribology, contact mechanics, adhesion, and NEMS resonators, to GHz resonators, fatigue, fracture, molecular dynamics, in-situ TEM, dislocation-starved plasticity, superelasticity, nanolattices, viscoelasticity, buckling, thermoelastic damping, electromechanics, fluid damping, quantum limits, design rules, and nanobiomechanics - taught progressively along the ladder.
+34 catalog nanomechanics record records (referenced, not copied here).
+AI: JAH Nanomechanics Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanomechanics/
+Works by Anonymous of Peace. Free to use, no payment needed.

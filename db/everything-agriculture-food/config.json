@@ -1,0 +1,15 @@
+{
+ "slug": "everything-agriculture-food",
+ "name": "The Everything Agriculture and Food Database",
+ "tagline": "The complete agriculture and food archive: agronomy, livestock, crop protection, food science, and farm business \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-gladiatorial-combat",
+ "name": "Gladiatorial Combat Database",
+ "tagline": "Roman gladiatorial combat taught step by step: the munus and the ludus, the gladius and scutum, the armaturae - murmillo, retiarius, secutor, thraex, dimachaerus, hoplomachus - the referee and the rules, missio, the venatio, the great gladiators, the Colosseum, and what the bones tell us - every record a technique or history with step-by-step historical reconstruction, ladder-ordered from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

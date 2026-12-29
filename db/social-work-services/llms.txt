@@ -1,0 +1,6 @@
+The Social Work Services Database
+Social work services from the ground up: what services exist, who is eligible, how care is coordinated across agencies, how community needs are assessed, how referrals flow, and how program outcomes are measured - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/api.json
+Catalog records referenced: 34 social work service record.
+Works by Anonymous of Peace. Free to use, no payment needed.

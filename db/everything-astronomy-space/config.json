@@ -1,0 +1,15 @@
+{
+ "slug": "everything-astronomy-space",
+ "name": "The Everything Astronomy and Space Database",
+ "tagline": "The complete astronomy and space archive: solar system, stars, cosmology, observation, and spaceflight \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

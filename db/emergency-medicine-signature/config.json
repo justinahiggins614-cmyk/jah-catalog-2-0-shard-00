@@ -1,0 +1,15 @@
+{
+ "slug": "emergency-medicine-signature",
+ "name": "Signature Emergency Medicine Database",
+ "tagline": "The Signature system's expanded treatment of emergency medicine: the same real emergency-care knowledge carried forward, plus Signature-built response models, triage systems, and continuity frameworks original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

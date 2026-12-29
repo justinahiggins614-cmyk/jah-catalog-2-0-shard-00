@@ -1,0 +1,15 @@
+{
+ "slug": "combat-kickboxing",
+ "name": "The Kickboxing Combat Database",
+ "tagline": "Kickboxing across the American, K-1, and Dutch rule sets: punches, kicks, knee strikes, combinations, and defense - each record a technique with how to do it taught step by step in plain sentences, ladder-ordered from stance to advanced combinations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

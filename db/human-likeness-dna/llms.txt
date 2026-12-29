@@ -1,0 +1,6 @@
+The Human Likeness DNA Database
+One DNA sequence at a time, deterministically derived: the frozen HLX-1 pipeline turns a synthetic sequence into a trait-parameter vector, a stylized abstract glyph, and a step-by-step derivation. Every representation is a Signature-generated deterministic model, never a real person's appearance.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/api.json
+Catalog records referenced: 34 human likeness record.
+Works by Anonymous of Peace. Free to use, no payment needed.

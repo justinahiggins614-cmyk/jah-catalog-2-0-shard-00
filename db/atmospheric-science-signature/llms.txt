@@ -1,0 +1,6 @@
+The Atmospheric Science Signature Database
+His original Signature interpretation of atmospheric science: the full ladder from lapse rates and cloud physics to CAPE, lightning, and numerical weather prediction, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science-signature/api.json
+Catalog records referenced: 36 atmospheric science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

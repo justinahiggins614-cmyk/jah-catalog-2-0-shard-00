@@ -1,0 +1,6 @@
+The Virology Database
+Real, fact-checked virology: virus structure and classification (Baltimore), replication cycles, bacteriophages, plant/animal/human viruses, emerging viruses, vaccines and antivirals, diagnostic methods, epidemiology of viral disease, and lab techniques.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology/api.json
+Catalog records referenced: 34 virology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

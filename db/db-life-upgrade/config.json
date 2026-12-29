@@ -1,0 +1,15 @@
+{
+ "slug": "db-life-upgrade",
+ "name": "The Life Upgrade Database Database",
+ "tagline": "Practical changes that make routines more enjoyable, organized, and efficient. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Infrastructure, Networks and Built Environment Signature Databases Database
+Database catalogs for built systems: cables, waterworks, rails, utilities, lighthouses, grids, and bridges.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases-signature/api.json
+Catalog records referenced: 10 infrastructure catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

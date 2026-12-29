@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-biology",
+ "name": "The Unsolved Biology Database",
+ "ai_name": "JAH Unsolved Biology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem record",
+ "id_prefix": "JAH-USBI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

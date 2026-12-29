@@ -1,0 +1,6 @@
+The Holistic OTC and Natural Cures Database
+Holistic over-the-counter and natural approaches for sickness and injuries: established OTC products and their documented uses, traditionally-documented natural remedies with honest evidence framing, and wellness practices - taught progressively along the ladder, educational information only, never medical advice.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holistic-otc-natural-cures/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holistic-otc-natural-cures/api.json
+Catalog records referenced: 34 holistic OTC and natural cures record.
+Works by Anonymous of Peace. Free to use, no payment needed.

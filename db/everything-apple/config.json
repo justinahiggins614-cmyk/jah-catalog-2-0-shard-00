@@ -1,0 +1,15 @@
+{
+ "slug": "everything-apple",
+ "name": "The Everything Apple Database",
+ "tagline": "The complete Apple Inc. archive: founding history, landmark products, software and services, retail, and public filings \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

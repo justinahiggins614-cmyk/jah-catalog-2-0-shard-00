@@ -1,0 +1,6 @@
+The Unsolved Genetics Database
+Thirty-four real unsolved problems of genetics - what the non-coding genome does, missing heritability, the genotype-phenotype map, gene-environment interplay, epigenetic inheritance, the evolution of sex, the origin of the genetic code - each fact-checked, each taught progressively along the ladder, each pointing to the Signature proposed solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-genetics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-genetics/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

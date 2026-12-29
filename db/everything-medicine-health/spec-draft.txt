@@ -1,0 +1,3 @@
+Spec draft — The Everything Medicine and Health Database
+Draft only, not filed. Slug everything-medicine-health; 12 catalog medicine and health record records (referenced). AI JAH Everything Medicine and Health Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

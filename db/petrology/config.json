@@ -1,0 +1,15 @@
+{
+ "slug": "petrology",
+ "name": "The Petrology Database",
+ "tagline": "Real, fact-checked petrology: igneous, sedimentary, and metamorphic petrology \u2014 magma genesis, Bowen's reaction series, IUGS/QAP/TAS classification, textures and structures, provenance and diagenesis, carbonate petrology, metamorphic grade/facies/textures, phase equilibria, geothermobarometry, petrographic microscopy, igneous geochemistry, ophiolites, granite petrogenesis, P-T-t paths, and experimental and field petrology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

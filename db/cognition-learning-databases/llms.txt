@@ -1,0 +1,6 @@
+The Cognition, Learning and Psychological Framework Databases Database
+Database catalogs for minds: heuristics, pedagogy, consciousness, therapy, memory, and neurodiversity.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cognition-learning-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cognition-learning-databases/api.json
+Catalog records referenced: 10 cognition catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

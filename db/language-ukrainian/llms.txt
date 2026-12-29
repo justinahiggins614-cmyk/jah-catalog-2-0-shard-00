@@ -1,0 +1,6 @@
+The Ukrainian to English Database
+Learn Ukrainian with English translations: the Cyrillic alphabet and writing system, pronunciation and free stress, core vocabulary with sentences, the seven cases and grammar essentials, themed sentence sets, verb aspect and tenses, stories, idioms, and conversations - every line in Ukrainian with English, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-ukrainian/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-ukrainian/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

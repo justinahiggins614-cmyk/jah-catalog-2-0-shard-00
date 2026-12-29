@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-grief",
+ "name": "The Grief Emotion Database",
+ "tagline": "Grief, described and simulated: what it is, how it feels from the inside, its body signals and facial expressions, its triggers, how it shows in behavior, healthy expression, recognizing it in others, and its related emotions and mixes - 34 ladder-ordered records with working emotion-scenario simulators.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

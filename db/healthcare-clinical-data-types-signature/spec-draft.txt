@@ -1,0 +1,3 @@
+Spec draft — The Healthcare Clinical Data Types Database — Signature Edition
+Draft only, not filed. Slug healthcare-clinical-data-types-signature; 5 catalog data type record records (referenced). AI JAH Healthcare Clinical Data Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

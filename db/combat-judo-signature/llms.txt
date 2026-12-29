@@ -1,0 +1,6 @@
+Judo Combat Signature Database
+His original Signature Way of the Gentle Path: the full judo ladder - ukemi, nage-waza, katame-waza, randori - reframed as Signature science, where maximum efficiency is the law and every technique is signed, not forced. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo-signature/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

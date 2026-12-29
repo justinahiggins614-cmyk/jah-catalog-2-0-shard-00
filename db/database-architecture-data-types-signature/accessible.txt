@@ -1,0 +1,6 @@
+The Database Architecture Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for database architecture systems.
+6 catalog data type record records (referenced, not copied here).
+AI: JAH Database Architecture Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-architecture-data-types-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

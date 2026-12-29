@@ -1,0 +1,14 @@
+{
+ "slug": "mineralogy",
+ "name": "The Mineralogy Database",
+ "ai_name": "JAH Mineralogy Archivist",
+ "record_count_catalog_referenced": 61,
+ "record_kind": "mineralogy record",
+ "id_prefix": "JAH-MIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

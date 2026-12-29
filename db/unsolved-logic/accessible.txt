@@ -1,0 +1,6 @@
+Unsolved Logic Database
+The great unsolved problems of logic: the limits of proof systems, independence beyond ZFC, the nature of truth in paraconsistent logics, automated theorem-proving completeness, and the P vs NP connection to proof complexity - 34 famous open problems, fact-checked, taught along the ladder from foundations to advanced.
+34 catalog unsolved problem record records (referenced, not copied here).
+AI: JAH Unsolved Logic Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-logic/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "science-databases-signature",
+ "name": "The Scientific, Engineering and Physics Signature Databases Signature Database",
+ "tagline": "Database types for the lab: meshes, collisions, spectra, synthesis, and materials.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

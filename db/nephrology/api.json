@@ -1,0 +1,14 @@
+{
+ "slug": "nephrology",
+ "name": "The Nephrology Database",
+ "ai_name": "JAH Nephrology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "nephrology record",
+ "id_prefix": "JAH-NEPH-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

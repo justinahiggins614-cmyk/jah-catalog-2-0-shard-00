@@ -1,0 +1,15 @@
+{
+ "slug": "everything-esa",
+ "name": "The Everything ESA Database",
+ "tagline": "The complete European Space Agency archive: the agency, launchers, science missions, and exploration \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

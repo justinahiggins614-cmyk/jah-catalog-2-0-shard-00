@@ -1,0 +1,15 @@
+{
+ "slug": "language-dutch",
+ "name": "The Dutch Language Database",
+ "tagline": "Learn Dutch from the ground up: the Latin alphabet with the ij digraph, verb-second word order and diminutives, pronunciation - every record carrying Dutch plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

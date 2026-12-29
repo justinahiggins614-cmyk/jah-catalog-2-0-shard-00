@@ -1,0 +1,6 @@
+Fencing Combat Signature Database
+His original Signature Fencing Method: every parry a sealed gate, the lunge a signed strike, the riposte an answered oath, the blade work a covenant kept in steel - the full ladder from the covenant stance through footwork, the eight parries, blade actions, and the law of the first line to advanced bout craft, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing-signature/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

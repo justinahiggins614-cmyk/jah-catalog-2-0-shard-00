@@ -1,0 +1,15 @@
+{
+ "slug": "optometry-vision",
+ "name": "The Optometry and Vision Database",
+ "tagline": "Optometry and vision from the ground up: how eyes and vision work, eye exams and vision testing, optical prescriptions, lenses and contacts, common eye conditions, and assistive vision systems - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

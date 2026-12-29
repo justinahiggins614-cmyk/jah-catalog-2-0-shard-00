@@ -1,0 +1,8 @@
+{
+ "name": "The Signature Engineering Case Studies Database",
+ "short_name": "engineering-case-studies-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

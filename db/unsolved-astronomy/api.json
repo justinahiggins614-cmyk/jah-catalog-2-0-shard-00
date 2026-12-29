@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-astronomy",
+ "name": "The Unsolved Astronomy Database",
+ "ai_name": "JAH Unsolved Astronomy Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem record",
+ "id_prefix": "JAH-USAS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "everything-computer-science",
+ "name": "The Everything Computer Science Database",
+ "tagline": "The complete computer science archive: foundations, algorithms, theory, systems, and security \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

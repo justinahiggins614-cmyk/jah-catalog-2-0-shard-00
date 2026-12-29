@@ -1,0 +1,14 @@
+{
+ "slug": "db-fictional-guild",
+ "name": "The Fictional Guild Database",
+ "ai_name": "JAH Fictional Guild Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "fictional guild record",
+ "id_prefix": "JAH-FG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

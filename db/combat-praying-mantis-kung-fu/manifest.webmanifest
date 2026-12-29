@@ -1,0 +1,8 @@
+{
+ "name": "Praying Mantis Kung Fu Combat Database",
+ "short_name": "combat-praying-mantis-kung-fu",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

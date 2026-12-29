@@ -1,0 +1,15 @@
+{
+ "slug": "mathematical-constants-databases",
+ "name": "The Absolute Mathematical Constants Databases Database",
+ "tagline": "Database types for absolute constants: proof registries, transfinite maps, null states, and axiom registries.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

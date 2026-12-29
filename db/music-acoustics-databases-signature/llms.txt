@@ -1,0 +1,6 @@
+The Music, Acoustics and Sensory Phenomena Signature Databases Database
+Database catalogs for sound and sense: hall acoustics, tunings, sky sounds, pigments, scents, and illusions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-acoustics-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-acoustics-databases-signature/api.json
+Catalog records referenced: 55 acoustics catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

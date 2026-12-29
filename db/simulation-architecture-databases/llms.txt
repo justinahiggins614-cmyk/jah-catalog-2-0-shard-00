@@ -1,0 +1,6 @@
+The Cosmological Simulation and Reality Architecture Databases Database
+Database types for reality architecture: simulation kernels, compactification configs, horizon ledgers, and wormhole logs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-architecture-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-architecture-databases/api.json
+Catalog records referenced: 8 reality architecture database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

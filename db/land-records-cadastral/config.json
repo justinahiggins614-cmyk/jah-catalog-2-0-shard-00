@@ -1,0 +1,15 @@
+{
+ "slug": "land-records-cadastral",
+ "name": "The Land Records Cadastral Database",
+ "tagline": "The complete cadastre: parcel boundaries, survey records, land use, ownership instruments, and mapping - real, fact-checked land-record knowledge taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

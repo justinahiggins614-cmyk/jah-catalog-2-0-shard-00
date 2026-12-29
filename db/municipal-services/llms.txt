@@ -1,0 +1,6 @@
+The Municipal Services Database
+Every city service in one place: permits, waste collection, utilities, zoning, public works, and local service requests - real, fact-checked municipal knowledge taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/municipal-services/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/municipal-services/api.json
+Catalog records referenced: 34 municipal service record.
+Works by Anonymous of Peace. Free to use, no payment needed.

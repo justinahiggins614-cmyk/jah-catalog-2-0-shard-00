@@ -1,0 +1,3 @@
+Spec draft — The Fantasy Academy Database
+Draft only, not filed. Slug db-fantasy-academy; 34 catalog fantasy academy record records (referenced). AI JAH Fantasy Academy Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

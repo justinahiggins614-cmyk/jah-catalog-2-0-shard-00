@@ -1,0 +1,15 @@
+{
+ "slug": "elder-care-signature",
+ "name": "Signature Elder Care Database",
+ "tagline": "The Signature system's expanded treatment of elder care: the same real care knowledge carried forward, plus Signature-built care models, quality systems, and staffing designs original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

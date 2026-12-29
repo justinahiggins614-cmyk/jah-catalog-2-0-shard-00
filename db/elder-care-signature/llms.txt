@@ -1,0 +1,6 @@
+Signature Elder Care Database
+The Signature system's expanded treatment of elder care: the same real care knowledge carried forward, plus Signature-built care models, quality systems, and staffing designs original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care-signature/api.json
+Catalog records referenced: 34 elder care record.
+Works by Anonymous of Peace. Free to use, no payment needed.

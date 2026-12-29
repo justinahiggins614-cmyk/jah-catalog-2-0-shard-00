@@ -1,0 +1,14 @@
+{
+ "slug": "fuel-types",
+ "name": "The Fuel Types Database",
+ "ai_name": "JAH Fuel Types Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "fuel type record",
+ "id_prefix": "JAH-FUEL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

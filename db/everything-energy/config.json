@@ -1,0 +1,15 @@
+{
+ "slug": "everything-energy",
+ "name": "The Everything Energy Database",
+ "tagline": "The complete energy archive: fundamentals, sources, renewables, the grid, and efficiency \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

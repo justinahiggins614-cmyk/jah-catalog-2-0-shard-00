@@ -1,0 +1,15 @@
+{
+ "slug": "education-academic-data-types",
+ "name": "The Education Academic Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for education academic systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

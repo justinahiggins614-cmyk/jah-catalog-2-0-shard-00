@@ -1,0 +1,15 @@
+{
+ "slug": "nanomechanics-signature",
+ "name": "The Nanomechanics Signature Database",
+ "tagline": "His original Signature interpretation of nanomechanics: the full ladder from what nanomechanics is through size effects, stress, surfaces, beams, indentation, wires, tubes, friction, contact, resonators, fracture, simulation, plasticity, lattices, damping, quantum limits, and design, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

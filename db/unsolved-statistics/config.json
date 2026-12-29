@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-statistics",
+ "name": "The Unsolved Statistics Database",
+ "tagline": "Thirty-four famous open problems in statistics, from the problem of induction to the unification of inference: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

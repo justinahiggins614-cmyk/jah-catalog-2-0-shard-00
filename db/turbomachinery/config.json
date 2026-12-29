@@ -1,0 +1,15 @@
+{
+ "slug": "turbomachinery",
+ "name": "The Turbomachinery Database",
+ "tagline": "Real, fact-checked turbomachinery: the machines that exchange energy with flowing fluids through rotating blades - from the Euler turbine equation and velocity triangles through turbines, compressors, pumps, fans, cavitation, surge, rotordynamics, and the design workflow - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

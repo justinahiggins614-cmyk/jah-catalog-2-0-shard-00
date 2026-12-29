@@ -1,0 +1,15 @@
+{
+ "slug": "core-engine-taxonomy-signature",
+ "name": "The Core and Engine Taxonomy Database \u2014 Signature Edition",
+ "tagline": "Taxonomy terms for core and engine \u2014 execution environments, categories, and classification vocabulary.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

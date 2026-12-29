@@ -1,0 +1,6 @@
+The Political Organizations Signature Database
+Parties, committees, think tanks, and civic bodies — described factually and neutrally, never endorsed or attacked.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-organizations-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-organizations-signature/api.json
+Catalog records referenced: 7 political organization record.
+Works by Anonymous of Peace. Free to use, no payment needed.

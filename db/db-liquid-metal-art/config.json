@@ -1,0 +1,15 @@
+{
+ "slug": "db-liquid-metal-art",
+ "name": "The Liquid Metal Art Database",
+ "tagline": "Creates visual concepts featuring reflective, flowing, sculptural metallic forms - 34 fully-formed original sculpture records, each complete with flow, finish, and form.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

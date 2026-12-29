@@ -1,0 +1,8 @@
+{
+ "name": "Public Energy and Industrial Companies Database",
+ "short_name": "energy-industrial-companies",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

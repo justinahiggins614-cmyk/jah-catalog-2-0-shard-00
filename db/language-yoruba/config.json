@@ -1,0 +1,15 @@
+{
+ "slug": "language-yoruba",
+ "name": "The Yoruba to English Database",
+ "tagline": "Learn Yoruba with English translations: the 25-letter alphabet and writing system, pronunciation and the three tones, core vocabulary with sentences, grammar essentials, themed sentence sets, the aspect-marker verb system, stories, idioms, and conversations - every line in Yoruba with English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

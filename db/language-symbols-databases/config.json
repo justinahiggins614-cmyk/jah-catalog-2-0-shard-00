@@ -1,0 +1,15 @@
+{
+ "slug": "language-symbols-databases",
+ "name": "The Language, Symbols and Information System Databases Database",
+ "tagline": "Database catalogs for human codes: scripts, whistled speech, ciphers, isolates, shorthand, and symbology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

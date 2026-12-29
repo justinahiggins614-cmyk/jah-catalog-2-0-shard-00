@@ -1,0 +1,15 @@
+{
+ "slug": "language-marathi",
+ "name": "Marathi Language Database",
+ "tagline": "Learn Marathi from zero to mastery: real, fact-checked Marathi linguistic data - Devanagari script, sounds, core vocabulary, grammar, everyday phrases, stories, idioms, and conversations - every record carrying Marathi script, transliteration, English translation, and example sentences, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

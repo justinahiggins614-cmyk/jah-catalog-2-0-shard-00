@@ -1,0 +1,15 @@
+{
+ "slug": "language-basics",
+ "name": "The Language Basics Database",
+ "tagline": "First-principles language teaching: the alphabet, letter sounds and phonics, parts of speech, building sentences, punctuation, and reading basics - real, fact-checked foundational linguistics taught progressively along the ladder, the foundation layer beneath all per-language databases.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

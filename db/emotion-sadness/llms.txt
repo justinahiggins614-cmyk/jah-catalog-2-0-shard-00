@@ -1,0 +1,6 @@
+The Sadness Emotion Database
+Describe and simulate sadness: what it is, how it feels from the inside, body signals, the sad face, triggers, behavior, healthy expression, reading it in others, related emotions and mixes, and a full trigger-to-resolution simulation - real, fact-checked psychology taught progressively along the ladder, descriptive and educational only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/api.json
+Catalog records referenced: 34 emotion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

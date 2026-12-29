@@ -1,0 +1,15 @@
+{
+ "slug": "combat-bartitsu",
+ "name": "Bartitsu Combat Database",
+ "tagline": "Victorian Bartitsu self-defense: cane fighting, savate, pugilism, and jujutsu combined - 34 ladder-ordered techniques, each with step-by-step body mechanics, from stance and footwork through cuts, throws, and locks to sparring and teaching the art.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

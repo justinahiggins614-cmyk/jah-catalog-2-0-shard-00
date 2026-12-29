@@ -1,0 +1,15 @@
+{
+ "slug": "storage-repository-taxonomy-signature",
+ "name": "The Storage and Repository Taxonomy Database \u2014 Signature Edition",
+ "tagline": "Taxonomy terms for storage and repository \u2014 execution environments, categories, and classification vocabulary.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

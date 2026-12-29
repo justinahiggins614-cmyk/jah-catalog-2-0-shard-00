@@ -1,0 +1,14 @@
+{
+ "slug": "emotion-anger",
+ "name": "The Anger Emotion Database",
+ "ai_name": "JAH Anger Emotion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "emotion record",
+ "id_prefix": "JAH-EMAN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

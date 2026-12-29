@@ -1,0 +1,15 @@
+{
+ "slug": "online-communities-signature",
+ "name": "The Online Communities Signature Database",
+ "tagline": "Digital communities: forums, wikis, open-source collectives, and the norms that govern them.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

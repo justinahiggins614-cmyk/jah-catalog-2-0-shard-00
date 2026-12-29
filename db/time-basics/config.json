@@ -1,0 +1,15 @@
+{
+ "slug": "time-basics",
+ "name": "The Time Basics Database",
+ "tagline": "What time is, units of time, telling time, calendars, and elapsed time: real, fact-checked foundational knowledge from the second to the year, analog and digital clocks, AM and PM, days weeks and months, leap years, time zones, and UTC, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

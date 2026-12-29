@@ -1,0 +1,6 @@
+Signature Optometry and Vision Database
+The Signature system's expanded treatment of optometry and vision: the same real vision knowledge carried forward, plus Signature-built testing models, prescription systems, and assistive vision frameworks original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision-signature/api.json
+Catalog records referenced: 34 optometry and vision record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Manufacturing Cost Database
+What things cost to make vs what they sell for: real, fact-checked cost accounting of manufacture - BOM costing, labor costing, overhead allocation, tooling amortization, economies of scale, should-cost analysis, and margin math from unit cost through wholesale to retail - taught progressively along the ladder.
+34 catalog manufacturing cost record records (referenced, not copied here).
+AI: JAH Manufacturing Cost Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost/
+Works by Anonymous of Peace. Free to use, no payment needed.

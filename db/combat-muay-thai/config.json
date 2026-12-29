@@ -1,0 +1,15 @@
+{
+ "slug": "combat-muay-thai",
+ "name": "Muay Thai Combat Database",
+ "tagline": "The art of eight limbs, taught step by step: real, fact-checked Muay Thai technique knowledge - punches, elbows, knees, kicks, clinch work, sweeps and dumps, and conditioning methods - every record carrying the Thai name with translation and full body mechanics, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

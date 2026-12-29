@@ -1,0 +1,6 @@
+The Hospitality and Event Ticketing Databases Database
+Database types for venues and events: seat maps, pricing tiers, and ticket validation.
+1 catalog hospitality database type record records (referenced, not copied here).
+AI: JAH Hospitality Events Databases Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-events-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Workflow and Case Records Signature Database
+His original Signature Operations Method: every task a sworn charge, every status a witnessed station, every handoff a sealed covenant, every audit trail an unbroken chain of testimony. The full ladder from what a workflow is through tasks, ownership, statuses, deadlines, handoffs, and audit trails, through state machines, patterns, dependencies, BPMN, SLAs, escalation, and triage, to execution semantics, sagas, breach prediction, durable engines, and records at scale, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workflow-case-records-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workflow-case-records-signature/api.json
+Catalog records referenced: 34 workflow and case record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "infrastructure-databases-signature",
+ "name": "The Infrastructure, Networks and Built Environment Signature Databases Database",
+ "tagline": "Database catalogs for built systems: cables, waterworks, rails, utilities, lighthouses, grids, and bridges.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

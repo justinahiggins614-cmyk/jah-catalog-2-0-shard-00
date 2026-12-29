@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-boredom",
+ "name": "The Boredom Emotion Database",
+ "tagline": "Describe and simulate boredom: what it is, how it feels from the inside, body signals, facial expression, triggers, behavior, healthy expression, recognizing it in others, related emotions and mixes, and full behavioral simulation - real, fact-checked psychology, taught progressively along the ladder. Descriptive and educational only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

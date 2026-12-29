@@ -1,0 +1,15 @@
+{
+ "slug": "language-hindi",
+ "name": "The Hindi to English Database",
+ "tagline": "Learn Hindi from first sounds to full conversation: real, fact-checked Hindi teaching with Devanagari script, transliteration, English translation, and example sentences in every record - overview, writing system, pronunciation, core vocabulary, grammar, themed sentence sets, tenses, stories, idioms, dialogues, and a full mastery review, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

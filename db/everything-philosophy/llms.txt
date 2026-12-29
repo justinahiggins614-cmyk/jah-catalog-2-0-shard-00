@@ -1,0 +1,6 @@
+The Everything Philosophy Database
+The complete philosophy archive: logic, ethics, metaphysics, epistemology, and value theory — plus Signature editions. Scholarly throughout.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-philosophy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-philosophy/api.json
+Catalog records referenced: 12 philosophy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

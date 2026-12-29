@@ -1,0 +1,14 @@
+{
+ "slug": "db-fantasy-academy",
+ "name": "The Fantasy Academy Database",
+ "ai_name": "JAH Fantasy Academy Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "fantasy academy record",
+ "id_prefix": "JAH-FA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+Min Nan Chinese Language Database
+Learn Min Nan Chinese (闽南语 / Hokkien): real, fact-checked Southern Min language teaching from first tones to full conversation - every record carrying Chinese characters, POJ-style romanization with tone numbers, and English, taught along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-min-nan-chinese/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-min-nan-chinese/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

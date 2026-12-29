@@ -1,0 +1,6 @@
+The Component and Parts Catalog Database
+Find components, their properties, compatibility, and uses: real, fact-checked component and parts engineering across electronic components, mechanical parts, materials stock, and modules and subassemblies - every record carrying properties, specifications, selection criteria, typical uses, and compatibility notes, taught progressively along the ladder.
+34 catalog component parts catalog record records (referenced, not copied here).
+AI: JAH Component and Parts Catalog Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/component-parts-catalog/
+Works by Anonymous of Peace. Free to use, no payment needed.

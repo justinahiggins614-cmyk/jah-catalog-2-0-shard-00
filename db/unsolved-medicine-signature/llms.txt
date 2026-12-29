@@ -1,0 +1,6 @@
+The Unsolved Medicine Signature Database
+The same 34 famous unsolved medicine problems through the Signature lens: each problem reframed as Signature science and each carrying the full Signature proposed-solution treatment - assumptions, reasoning path, proposed mechanism, confirm-or-kill evidence, and honest limits. Clearly labeled Signature-made, never established science, never medical advice.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-medicine-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-medicine-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

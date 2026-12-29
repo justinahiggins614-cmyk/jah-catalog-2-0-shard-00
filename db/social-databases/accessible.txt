@@ -1,0 +1,6 @@
+The Social Media and Communications Databases Database
+Database types for human connection: graphs, chats, moderation, feeds, and forums.
+84 catalog social database type record records (referenced, not copied here).
+AI: JAH Social Databases Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

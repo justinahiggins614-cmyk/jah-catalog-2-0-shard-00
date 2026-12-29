@@ -1,0 +1,15 @@
+{
+ "slug": "combat-muay-boran",
+ "name": "Muay Boran Combat Database",
+ "tagline": "Ancient Thai battlefield boxing: the nine weapons of Muay Boran, every technique taught step by step from the fighting stance through the compounded weapons to the advanced master tricks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

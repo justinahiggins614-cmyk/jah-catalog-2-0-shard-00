@@ -1,0 +1,15 @@
+{
+ "slug": "everything-engineering",
+ "name": "The Everything Engineering Database",
+ "tagline": "The complete engineering archive: mechanical, electrical, civil, and design practice \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "inventory-warehouse-state",
+ "name": "The Inventory and Warehouse State Database",
+ "ai_name": "JAH Inventory and Warehouse State Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "inventory and warehouse record",
+ "id_prefix": "JAH-INV-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-dream-realm",
+ "name": "The Dream Realm Database",
+ "tagline": "Generates surreal worlds with shifting geography, unusual logic, and dreamlike imagery - 34 fully-formed original dream-realm records, each complete with zones, logic, and wonders.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

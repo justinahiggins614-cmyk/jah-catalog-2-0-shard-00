@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-oceanography-signature",
+ "name": "The Unsolved Oceanography Signature Database",
+ "tagline": "The same 34 famous unsolved oceanography problems through the Signature lens: Signature-generated proposed solution approaches - assumptions, reasoning, proposed mechanisms, confirm-or-kill criteria - clearly labeled as proposals, never as established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

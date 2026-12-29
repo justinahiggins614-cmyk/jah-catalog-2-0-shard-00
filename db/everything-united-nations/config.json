@@ -1,0 +1,15 @@
+{
+ "slug": "everything-united-nations",
+ "name": "The Everything United Nations Database",
+ "tagline": "The complete United Nations archive: the organization, principal organs, agencies, and history \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-mathematics-signature",
+ "name": "The Unsolved Mathematics Signature Database",
+ "tagline": "The same 34 problems through the Signature lens: full step-by-step proposed solution approaches, each opening with the honesty label, Signature-generated and never presented as established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

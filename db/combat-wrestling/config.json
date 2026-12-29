@@ -1,0 +1,15 @@
+{
+ "slug": "combat-wrestling",
+ "name": "The Wrestling Combat Database",
+ "tagline": "Freestyle and Greco-Roman wrestling technique, taught step by step: stance and motion, clinch ties, takedown defense and escapes, shots, clinch attacks, throws, par terre turns, reversals, and combination systems - every record a full technique with how-to body mechanics, ladder-ordered from stance to advanced throws.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

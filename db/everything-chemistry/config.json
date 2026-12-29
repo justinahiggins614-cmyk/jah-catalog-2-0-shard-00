@@ -1,0 +1,15 @@
+{
+ "slug": "everything-chemistry",
+ "name": "The Everything Chemistry Database",
+ "tagline": "The complete chemistry archive: general, organic, physical chemistry, and biochemistry \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

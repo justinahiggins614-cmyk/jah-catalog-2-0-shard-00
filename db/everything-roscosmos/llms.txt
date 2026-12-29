@@ -1,0 +1,6 @@
+The Everything Roscosmos Database
+The complete Roscosmos archive: the agency, launchers, stations, and exploration — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-roscosmos/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-roscosmos/api.json
+Catalog records referenced: 12 roscosmos record.
+Works by Anonymous of Peace. Free to use, no payment needed.

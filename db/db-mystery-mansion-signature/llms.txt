@@ -1,0 +1,6 @@
+The Mystery Mansion Signature Database
+Designs fictional mansions with secret rooms, character relationships, and puzzle trails - 34 fully-formed original mansion records, each complete with grounds, secrets, and grand mysteries.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-mansion-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-mansion-signature/api.json
+Catalog records referenced: 34 mystery mansion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

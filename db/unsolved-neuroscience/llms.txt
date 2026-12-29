@@ -1,0 +1,6 @@
+The Unsolved Neuroscience Database
+Thirty-four of the great unsolved problems of neuroscience, stated as the field knows them: from why we dream and what attention is, through memory, sleep, the neural code, and the rules of plasticity, to the neural correlates of consciousness, the hard problem, and the search for a complete computational theory of the brain. Taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-neuroscience/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-neuroscience/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

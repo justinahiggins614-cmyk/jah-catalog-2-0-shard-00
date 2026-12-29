@@ -1,0 +1,15 @@
+{
+ "slug": "water-distribution-utility-signature",
+ "name": "The Water Distribution Utility Signature Database",
+ "tagline": "Network hydraulics, leakage management, treatment, demand, and asset condition: how drinking water reaches every tap safely - from sources and treatment through pipes, pumps, and tanks to leakage control, demand forecasting, and main replacement, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

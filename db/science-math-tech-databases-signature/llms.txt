@@ -1,0 +1,6 @@
+The Science, Mathematics and Technology Signature Databases Database
+Database catalogs for knowledge itself: constants, elements, hardware, units, medicines, and energy.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases-signature/api.json
+Catalog records referenced: 6 science catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

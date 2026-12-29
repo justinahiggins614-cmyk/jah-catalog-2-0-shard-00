@@ -1,0 +1,6 @@
+Signature Healthcare Companies Database
+Signature-original company analysis for healthcare: business-model studies, product lineage studies, and strategic outlooks — original Signature analysis.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-healthcare-companies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-healthcare-companies/api.json
+Catalog records referenced: 6 signature healthcare company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

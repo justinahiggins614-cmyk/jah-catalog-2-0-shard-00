@@ -1,0 +1,15 @@
+{
+ "slug": "everything-fbi",
+ "name": "The Everything FBI Database",
+ "tagline": "The historical FBI archive: origins, history, major investigations, and oversight \u2014 verified public history in a scholarly tone, plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

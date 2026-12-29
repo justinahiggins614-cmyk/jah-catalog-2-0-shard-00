@@ -1,0 +1,15 @@
+{
+ "slug": "astroengineering-megastructures-databases-signature",
+ "name": "The Astroengineering and Megastructures Signature Database",
+ "tagline": "Signature-original design catalogs for cosmic engineering: Dyson swarms, stellar lifting, Matrioshka brains, habitats, sails, and beacons. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

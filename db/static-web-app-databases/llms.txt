@@ -1,0 +1,6 @@
+The Static Web Application Databases Database
+Database types for static web applications: deployment manifests, Wasm bundles, index trees, frontmatter, calculator scripts, and generator templates.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-app-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-app-databases/api.json
+Catalog records referenced: 6 static web application database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

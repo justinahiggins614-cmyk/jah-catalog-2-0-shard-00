@@ -1,0 +1,15 @@
+{
+ "slug": "language-mandarin-chinese",
+ "name": "The Mandarin Chinese to English Database",
+ "tagline": "Learn Mandarin Chinese from zero to mastery: real simplified characters, pinyin with tone marks, and English on every line - 34 ladder-ordered lessons from the first greeting through tones, grammar, 200 core words, stories, dialogues, and idioms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "hepatology-signature",
+ "name": "The Hepatology Signature Database",
+ "tagline": "His original Signature interpretation of the liver as the body's chemical refinery and filter works: the full ladder from what hepatology is through liver anatomy, the biliary tree, physiology, bilirubin, testing, and the clinical encounter, through hepatitis, gallstones, pancreatitis, and metabolic liver disease, to cirrhosis, portal hypertension, liver failure, liver cancer, transplantation, and the future of the field, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

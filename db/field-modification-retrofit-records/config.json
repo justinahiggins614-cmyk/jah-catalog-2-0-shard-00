@@ -1,0 +1,15 @@
+{
+ "slug": "field-modification-retrofit-records",
+ "name": "The Field Modification and Retrofit Records Database",
+ "tagline": "Documented field modifications and retrofits: change details, compatibility checks, safety assessments, and post-change verification tests.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

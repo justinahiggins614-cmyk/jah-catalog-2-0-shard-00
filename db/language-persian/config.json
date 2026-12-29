@@ -1,0 +1,15 @@
+{
+ "slug": "language-persian",
+ "name": "Persian Language Database",
+ "tagline": "Learn Persian (farsi): real, fact-checked Persian language teaching - 34 ladder-ordered records from the alphabet, sounds, and script through core vocabulary, grammar, and verb tenses to stories, idioms, registers, and conversations. Every record carries Persian script, transliteration, and English with example sentences.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

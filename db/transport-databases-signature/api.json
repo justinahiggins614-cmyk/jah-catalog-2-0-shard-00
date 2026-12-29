@@ -1,0 +1,14 @@
+{
+ "slug": "transport-databases-signature",
+ "name": "The Transportation Telemetry Signature Databases Signature Database",
+ "ai_name": "JAH Transport Databases Archivist (Signature)",
+ "record_count_catalog_referenced": 1,
+ "record_kind": "transport database type record",
+ "id_prefix": "JAH-TDG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

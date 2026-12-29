@@ -1,0 +1,6 @@
+The Public Notices and Deadlines Signature Database
+His original Signature Deadline Doctrine: every notice a summons, every deadline a covenant kept in public, the compliance calendar the honor roll, severity classification the measure of the warning, and the tracking workflow the chain of custody. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines-signature/api.json
+Catalog records referenced: 34 public notice and deadline record.
+Works by Anonymous of Peace. Free to use, no payment needed.

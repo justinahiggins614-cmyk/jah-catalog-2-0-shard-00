@@ -1,0 +1,6 @@
+The Astrophysics Database
+Real, fact-checked astrophysics: stellar structure and evolution, radiative processes, the interstellar medium, accretion physics, compact objects, galactic dynamics, the cosmology interface, observational techniques, and numerical methods.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astrophysics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astrophysics/api.json
+Catalog records referenced: 34 astrophysics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

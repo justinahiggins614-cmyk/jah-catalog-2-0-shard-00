@@ -1,0 +1,15 @@
+{
+ "slug": "language-japanese",
+ "name": "The Japanese to English Database",
+ "tagline": "Learn Japanese step by step: real Japanese with kana, kanji, romaji, and English on every line - from the first sounds and scripts through core words and grammar to daily sentences, stories, idioms, polite registers, and full conversations, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-fencing",
+ "name": "Fencing Combat Database",
+ "tagline": "Sport fencing technique taught step by step: en garde, advance and retreat, the lunge, parries one through eight, riposte, counter-attack, beats, binds, the fleche, right-of-way, and the rules of foil, epee, and sabre - every record a technique with how to do it, in plain body-mechanics language, ladder-ordered from stance to advanced bout craft.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-punjabi-signature",
+ "name": "The Punjabi to English Signature Database",
+ "tagline": "His original Signature Language Method for Punjabi: every tone a signature stroke, every postposition a handshake, every dialect a witness - the full ladder from Gurmukhi script through core words, grammar, daily-life sentences, tenses, stories, idioms, and dialogues, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

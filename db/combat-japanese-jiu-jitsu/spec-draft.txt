@@ -1,0 +1,3 @@
+Spec draft — Japanese Jiu-Jitsu Combat Database
+Draft only, not filed. Slug combat-japanese-jiu-jitsu; 34 catalog combat technique record records (referenced). AI JAH Japanese Jiu-Jitsu Combat Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

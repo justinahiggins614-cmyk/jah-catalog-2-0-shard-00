@@ -1,0 +1,15 @@
+{
+ "slug": "language-min-nan-chinese",
+ "name": "Min Nan Chinese Language Database",
+ "tagline": "Learn Min Nan Chinese (\u95fd\u5357\u8bed / Hokkien): real, fact-checked Southern Min language teaching from first tones to full conversation - every record carrying Chinese characters, POJ-style romanization with tone numbers, and English, taught along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-history-signature",
+ "name": "The History Quiz Signature Database",
+ "tagline": "His original Signature reading of history: every era a signature mark, every quiz a covenant of memory. The full ladder of history quizzes - ancient, medieval, modern, world - reframed as Signature science, answers at the bottom of every record. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

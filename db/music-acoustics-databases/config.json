@@ -1,0 +1,15 @@
+{
+ "slug": "music-acoustics-databases",
+ "name": "The Music, Acoustics and Sensory Phenomena Databases Database",
+ "tagline": "Database catalogs for sound and sense: hall acoustics, tunings, sky sounds, pigments, scents, and illusions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

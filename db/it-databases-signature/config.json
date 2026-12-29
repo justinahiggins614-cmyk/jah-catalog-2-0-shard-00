@@ -1,0 +1,15 @@
+{
+ "slug": "it-databases-signature",
+ "name": "The IT, Cybersecurity and DevOps Signature Databases Signature Database",
+ "tagline": "Database types for infrastructure: tokens, orchestration, pipelines, captures, and traces.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

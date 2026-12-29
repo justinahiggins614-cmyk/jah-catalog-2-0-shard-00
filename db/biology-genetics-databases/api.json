@@ -1,0 +1,14 @@
+{
+ "slug": "biology-genetics-databases",
+ "name": "The Biology, Genetics and Medical Knowledge Databases Database",
+ "ai_name": "JAH Genetics Catalog Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "genetics catalog record",
+ "id_prefix": "JAH-BIOG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

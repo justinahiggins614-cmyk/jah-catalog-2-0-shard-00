@@ -1,0 +1,15 @@
+{
+ "slug": "static-web-apps-data-types",
+ "name": "The Static Web Apps Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for static web apps systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Smartphone Optical and Inspection Tools Database",
+ "short_name": "phone-optical-inspection",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

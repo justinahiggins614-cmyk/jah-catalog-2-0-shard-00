@@ -1,0 +1,6 @@
+The Taxonomy Database
+Real, fact-checked taxonomy science: the Linnaean system, ranks, binomial nomenclature, type specimens, nomenclature codes, synonymy, phylogenetics, cladistics, molecular systematics, DNA barcoding, revisions, and biodiversity informatics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/api.json
+Catalog records referenced: 36 taxonomy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-japanese-jiu-jitsu",
+ "name": "Japanese Jiu-Jitsu Combat Database",
+ "tagline": "Stances, distance, falling, vital points, escapes, strikes, joint locks, throws, pins, and strangles: real, fact-checked Japanese jujutsu - koryu classical schools and modern lineages - every technique taught step by step with body mechanics along the teaching ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

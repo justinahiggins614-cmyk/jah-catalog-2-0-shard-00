@@ -1,0 +1,15 @@
+{
+ "slug": "virology-signature",
+ "name": "The Virology Signature Database",
+ "tagline": "His original Signature interpretation of virology: the full ladder from what a virus is to pandemic preparedness, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

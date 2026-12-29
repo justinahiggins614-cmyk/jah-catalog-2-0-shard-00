@@ -1,0 +1,6 @@
+The Cultural Heritage, Language and Arts Signature Databases Database
+Database catalogs for human culture: languages, crafts, music, monuments, texts, film, food, and textiles.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-heritage-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-heritage-databases-signature/api.json
+Catalog records referenced: 9 cultural heritage catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

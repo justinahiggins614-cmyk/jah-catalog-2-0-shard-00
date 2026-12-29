@@ -1,0 +1,8 @@
+{
+ "name": "The Starship Interior Designer",
+ "short_name": "gen-starship-interior-designer",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

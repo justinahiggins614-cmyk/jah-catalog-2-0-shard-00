@@ -1,0 +1,14 @@
+{
+ "slug": "professional-associations",
+ "name": "The Professional Associations Database",
+ "ai_name": "JAH Professional Associations Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "professional association record",
+ "id_prefix": "JAH-PAF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

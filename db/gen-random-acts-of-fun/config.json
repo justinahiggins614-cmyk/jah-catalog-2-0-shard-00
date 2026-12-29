@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-acts-of-fun",
+ "name": "The Random Acts of Fun Database Database",
+ "tagline": "Spontaneous, low-pressure activities selected by time and budget. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

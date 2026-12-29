@@ -1,0 +1,15 @@
+{
+ "slug": "substrate-computing-databases",
+ "name": "The Biological and Substrate Computing Databases Database",
+ "tagline": "Database types for computing beyond silicon: molecular storage, biological interfaces, and neuromorphic substrates.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

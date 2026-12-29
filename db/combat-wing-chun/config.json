@@ -1,0 +1,15 @@
+{
+ "slug": "combat-wing-chun",
+ "name": "Wing Chun Combat Database",
+ "tagline": "Wing Chun from the ground up: centerline theory, stances, hand techniques, footwork, the three empty-hand forms, chi sao sticking hands, the wooden dummy form, and the traditional weapons - every technique taught step by step with real body mechanics, ladder-ordered from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

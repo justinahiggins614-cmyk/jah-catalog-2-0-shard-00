@@ -1,0 +1,15 @@
+{
+ "slug": "social-groups",
+ "name": "The Social Groups Database",
+ "tagline": "Civic and service clubs, fellowship circles, and social organizations: how groups gather, serve, and endure.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

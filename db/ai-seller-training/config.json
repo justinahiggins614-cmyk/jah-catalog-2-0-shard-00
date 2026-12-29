@@ -1,0 +1,15 @@
+{
+ "slug": "ai-seller-training",
+ "name": "The AI Seller Training Database",
+ "tagline": "Training data so an AI learns to sell: sales conversation corpora (discovery dialogues, objection-handling exchanges, closing conversations), sales personas and playbooks, evaluation rubrics for sales skill, and scenario drills with ideal responses - real, fact-checked, ethical sales practice taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

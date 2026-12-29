@@ -1,0 +1,6 @@
+The Petrology Database
+Real, fact-checked petrology: igneous, sedimentary, and metamorphic petrology — magma genesis, Bowen's reaction series, IUGS/QAP/TAS classification, textures and structures, provenance and diagenesis, carbonate petrology, metamorphic grade/facies/textures, phase equilibria, geothermobarometry, petrographic microscopy, igneous geochemistry, ophiolites, granite petrogenesis, P-T-t paths, and experimental and field petrology.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrology/api.json
+Catalog records referenced: 36 petrology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

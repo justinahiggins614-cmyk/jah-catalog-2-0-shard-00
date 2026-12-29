@@ -1,0 +1,15 @@
+{
+ "slug": "tooling-fixture-designs-signature",
+ "name": "The Tooling and Fixture Designs Signature Database",
+ "tagline": "Jig, fixture, template, and gauge designs with dimensions, setup instructions, and manufacturing constraints - including 3D-printable tooling with real print directions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

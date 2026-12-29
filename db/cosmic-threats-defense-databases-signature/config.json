@@ -1,0 +1,15 @@
+{
+ "slug": "cosmic-threats-defense-databases-signature",
+ "name": "The Cosmic Threats and Planetary Defense Signature Database",
+ "tagline": "Signature-original design catalogs for cosmic risk: deflection, super-flares, GRBs, vacuum decay, Kessler clearing, and pandemic countermeasures. Defensive documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

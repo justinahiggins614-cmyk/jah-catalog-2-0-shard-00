@@ -1,0 +1,6 @@
+The Inventory and Warehouse State Database
+Track actual stock, reservations, lead times, movement, expiry, and replenishment: real, fact-checked inventory theory and warehouse management, from SKU and location data models through cycle counting, FIFO, LIFO, FEFO, ABC analysis, reorder-point math, and safety stock, to slotting, MRP, and the inventory health program, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/api.json
+Catalog records referenced: 34 inventory and warehouse record.
+Works by Anonymous of Peace. Free to use, no payment needed.

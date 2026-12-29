@@ -1,0 +1,15 @@
+{
+ "slug": "db-superhero-universe",
+ "name": "The Superhero Universe Database",
+ "tagline": "Creates heroes, origins, powers, weaknesses, costumes, and connected storylines - 34 fully-formed original hero records, each complete with origin, abilities, limits, and lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

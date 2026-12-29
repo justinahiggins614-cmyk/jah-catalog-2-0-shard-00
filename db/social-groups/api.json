@@ -1,0 +1,14 @@
+{
+ "slug": "social-groups",
+ "name": "The Social Groups Database",
+ "ai_name": "JAH Social Groups Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "social group record",
+ "id_prefix": "JAH-SOG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

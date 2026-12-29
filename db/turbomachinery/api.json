@@ -1,0 +1,14 @@
+{
+ "slug": "turbomachinery",
+ "name": "The Turbomachinery Database",
+ "ai_name": "JAH Turbomachinery Archivist",
+ "record_count_catalog_referenced": 37,
+ "record_kind": "turbomachinery record",
+ "id_prefix": "JAH-TM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

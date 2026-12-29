@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-mansion-signature",
+ "name": "The Mystery Mansion Signature Database",
+ "tagline": "Designs fictional mansions with secret rooms, character relationships, and puzzle trails - 34 fully-formed original mansion records, each complete with grounds, secrets, and grand mysteries.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

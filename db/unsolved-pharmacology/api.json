@@ -1,0 +1,14 @@
+{
+ "slug": "unsolved-pharmacology",
+ "name": "The Unsolved Pharmacology Database",
+ "ai_name": "JAH Unsolved Pharmacology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "unsolved problem record",
+ "id_prefix": "JAH-USPX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

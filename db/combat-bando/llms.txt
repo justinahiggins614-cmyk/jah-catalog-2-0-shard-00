@@ -1,0 +1,6 @@
+The Bando Combat Database
+Burmese bando, the empty-hand complement to the thaing weapon arts: real, fact-checked technique records - stances, strikes, kicks, defenses, aka forms, the nine animal systems, naban grappling, and the 9x9 matrix - each record a technique with HOW TO DO IT step-by-step body mechanics, taught progressively along the ladder from basics to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bando/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bando/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

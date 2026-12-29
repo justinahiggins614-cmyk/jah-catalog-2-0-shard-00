@@ -1,0 +1,15 @@
+{
+ "slug": "crash-data-databases",
+ "name": "The Plane, Jet and Car Crash Investigation Database",
+ "tagline": "Public crash investigation records: aircraft and vehicle occurrences, cause findings, safety outcomes, and recommendations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

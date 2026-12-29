@@ -1,0 +1,15 @@
+{
+ "slug": "language-javanese-signature",
+ "name": "The Javanese to English Signature Database",
+ "tagline": "His original Signature Language Method: the speech levels as sworn covenants of respect, every word choosing its rank, every sentence keeping the peace. The full ladder from the Hanacaraka script and sounds through core vocabulary and grammar to stories, idioms, and conversations, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

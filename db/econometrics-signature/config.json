@@ -1,0 +1,15 @@
+{
+ "slug": "econometrics-signature",
+ "name": "The Econometrics Signature Database",
+ "tagline": "His original Signature interpretation of econometrics: the full ladder from data types and OLS through causal designs, time-series econometrics, and GMM, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

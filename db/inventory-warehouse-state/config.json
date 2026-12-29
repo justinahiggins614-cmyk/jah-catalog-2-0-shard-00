@@ -1,0 +1,15 @@
+{
+ "slug": "inventory-warehouse-state",
+ "name": "The Inventory and Warehouse State Database",
+ "tagline": "Track actual stock, reservations, lead times, movement, expiry, and replenishment: real, fact-checked inventory theory and warehouse management, from SKU and location data models through cycle counting, FIFO, LIFO, FEFO, ABC analysis, reorder-point math, and safety stock, to slotting, MRP, and the inventory health program, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

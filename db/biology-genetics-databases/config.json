@@ -1,0 +1,15 @@
+{
+ "slug": "biology-genetics-databases",
+ "name": "The Biology, Genetics and Medical Knowledge Databases Database",
+ "tagline": "Database catalogs for life's code: paleogenomes, HLA, venoms, microbiomes, vectors, and blood groups.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Magical Artifact Database
+Draft only, not filed. Slug db-magical-artifact; 34 catalog magical artifact record records (referenced). AI JAH Magical Artifact Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

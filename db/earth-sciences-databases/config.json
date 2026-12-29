@@ -1,0 +1,15 @@
+{
+ "slug": "earth-sciences-databases",
+ "name": "The Earth Sciences and Planetary Health Databases Database",
+ "tagline": "Database catalogs for the living planet: glaciers, aquifers, volcanoes, climate, soils, and seismic systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

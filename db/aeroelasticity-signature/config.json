@@ -1,0 +1,15 @@
+{
+ "slug": "aeroelasticity-signature",
+ "name": "The Aeroelasticity Signature Database",
+ "tagline": "His original Signature interpretation of aeroelasticity: the full ladder from Collar's triangle and divergence through unsteady aerodynamics, flutter, tailoring, aeroservoelasticity, testing, and certification, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

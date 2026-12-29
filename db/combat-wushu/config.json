@@ -1,0 +1,15 @@
+{
+ "slug": "combat-wushu",
+ "name": "Wushu Combat Database",
+ "tagline": "Stances, strikes, kicks, changquan, nanquan, taijiquan, jianshu, daoshu, gunshu, qiangshu, jumps and tumbling, competition rules, and training progression of modern wushu: real, fact-checked knowledge with Chinese terminology and translations, every record a full technique with step-by-step instruction, taught progressively along the ladder from basic stances to advanced competition.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

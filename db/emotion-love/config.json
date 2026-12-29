@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-love",
+ "name": "The Love Emotion Database",
+ "tagline": "Understand love completely: what it is, how it feels from the inside, body signals, facial expression, triggers, behavior, healthy expression, recognizing it in others, related emotions and mixes, and a full behavioral simulation. Real, fact-checked psychology, taught progressively along the ladder - descriptive and educational only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

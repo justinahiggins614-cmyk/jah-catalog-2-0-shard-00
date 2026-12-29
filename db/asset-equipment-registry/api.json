@@ -1,0 +1,14 @@
+{
+ "slug": "asset-equipment-registry",
+ "name": "The Asset and Equipment Registry Database",
+ "ai_name": "JAH Asset and Equipment Registry Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "asset and equipment registry record",
+ "id_prefix": "JAH-AREG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

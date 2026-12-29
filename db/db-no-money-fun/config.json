@@ -1,0 +1,15 @@
+{
+ "slug": "db-no-money-fun",
+ "name": "The No-Money Fun Database Database",
+ "tagline": "Free activities using public spaces, household items, and creativity. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "entertainment-arts-data-types-signature",
+ "name": "The Entertainment Arts Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for entertainment arts systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

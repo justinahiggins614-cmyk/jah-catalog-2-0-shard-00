@@ -1,0 +1,15 @@
+{
+ "slug": "legacy-inscription-solver",
+ "name": "The Legacy Inscription Solver Database",
+ "tagline": "Solving legacy inscriptions: real documented decipherment knowledge - Egyptian hieroglyphs, Linear B, cuneiform, Mayan glyphs, Brahmi, Ugaritic and more - readings, translations, and the methods that cracked them, fact-checked, taught along the ladder from the great decipherments to the still-undeciphered.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

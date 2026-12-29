@@ -1,0 +1,6 @@
+The Land Records Cadastral Database
+The complete cadastre: parcel boundaries, survey records, land use, ownership instruments, and mapping - real, fact-checked land-record knowledge taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral/api.json
+Catalog records referenced: 34 land record.
+Works by Anonymous of Peace. Free to use, no payment needed.

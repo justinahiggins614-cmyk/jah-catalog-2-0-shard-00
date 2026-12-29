@@ -1,0 +1,15 @@
+{
+ "slug": "dental-health-signature",
+ "name": "Signature Dental Health Database",
+ "tagline": "The Signature system's expanded treatment of dental health: the same real dental knowledge carried forward, plus Signature-built diagnostic models, treatment-planning frameworks, and outcome systems original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

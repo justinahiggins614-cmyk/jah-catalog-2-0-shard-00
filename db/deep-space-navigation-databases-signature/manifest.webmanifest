@@ -1,0 +1,8 @@
+{
+ "name": "The Deep Space Navigation Signature Database",
+ "short_name": "deep-space-navigation-databases-signatur",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

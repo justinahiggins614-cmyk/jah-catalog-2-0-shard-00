@@ -1,0 +1,15 @@
+{
+ "slug": "software-labs-taxonomy",
+ "name": "The Software Labs Taxonomy Database",
+ "tagline": "Taxonomy terms for software labs \u2014 execution environments, categories, and classification vocabulary.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

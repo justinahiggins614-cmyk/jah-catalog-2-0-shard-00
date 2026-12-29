@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-general-knowledge-signature",
+ "name": "The General Knowledge Quiz Signature Database",
+ "tagline": "His original Signature Quiz Method: the same teaching ladder from easy warm-ups through compounded trials to the grand final, reframed as Signature science - every quiz a covenant between the quizmaster and the taker, every answer a sealed verdict revealed at the bottom. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

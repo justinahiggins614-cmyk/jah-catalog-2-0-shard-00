@@ -1,0 +1,15 @@
+{
+ "slug": "everything-public-schools",
+ "name": "The Everything Public Schools Database",
+ "tagline": "The complete pre-college public-school archive: districts, historic high schools, magnet and specialized schools, and public programs \u2014 fact-checked public data with citations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

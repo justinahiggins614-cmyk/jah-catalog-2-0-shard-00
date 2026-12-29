@@ -1,0 +1,6 @@
+The Unsolved Agriculture Database
+The famous unsolved problems of agriculture - feeding 10 billion sustainably, nitrogen-use efficiency, drought-proof staple crops, soil microbiome management, closing the yield gap without new land, phosphorus, erosion, water, waste, resistance, methane, pollinators, and the rest - each stated honestly as an open problem with its background, why it matters, and a pointer to the Signature proposed solution. Taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-agriculture/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-agriculture/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Relativity Database
+Real, fact-checked relativity: special relativity (time dilation, length contraction, Lorentz transforms, mass-energy equivalence) and general relativity (spacetime curvature, field equations, black holes, gravitational waves, cosmology).
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/api.json
+Catalog records referenced: 32 relativity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

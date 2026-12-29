@@ -1,0 +1,6 @@
+The Public Safety and Forensics Signature Databases Signature Database
+Database types for public safety systems: identification, dispatch, and records — descriptive documentation only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases-signature/api.json
+Catalog records referenced: 4 public safety database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

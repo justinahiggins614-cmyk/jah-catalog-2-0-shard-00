@@ -1,0 +1,14 @@
+{
+ "slug": "aerodynamics-signature",
+ "name": "The Aerodynamics Signature Database",
+ "ai_name": "JAH Aerodynamics Archivist (Signature)",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "aerodynamics record",
+ "id_prefix": "JAH-AES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Unsolved Engineering Database
+The famous unsolved problems of engineering, fact-checked: practical fusion power, room-temperature superconductors, carbon capture at scale, grid-scale storage, hypersonic flight, the energy cost of desalination, space elevators, green steel, green hydrogen, and 25 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-engineering/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

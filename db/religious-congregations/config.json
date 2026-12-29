@@ -1,0 +1,15 @@
+{
+ "slug": "religious-congregations",
+ "name": "The Religious Congregations Database",
+ "tagline": "Congregations and worshipping communities across traditions, described scholarly: structure, practice, and governance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

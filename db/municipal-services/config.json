@@ -1,0 +1,15 @@
+{
+ "slug": "municipal-services",
+ "name": "The Municipal Services Database",
+ "tagline": "Every city service in one place: permits, waste collection, utilities, zoning, public works, and local service requests - real, fact-checked municipal knowledge taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

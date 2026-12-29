@@ -1,0 +1,6 @@
+The Ephemera, Futures and Speculation Databases Database
+Database catalogs for the fleeting and the future: time capsules, ruins, conlangs, street art, and meta-indexes.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ephemera-futures-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ephemera-futures-databases/api.json
+Catalog records referenced: 9 ephemera catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

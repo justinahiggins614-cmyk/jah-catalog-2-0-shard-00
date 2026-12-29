@@ -1,0 +1,8 @@
+{
+ "name": "The Water Distribution Utility Signature Database",
+ "short_name": "water-distribution-utility-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

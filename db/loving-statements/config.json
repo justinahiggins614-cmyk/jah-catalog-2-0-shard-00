@@ -1,0 +1,15 @@
+{
+ "slug": "loving-statements",
+ "name": "The Loving Statements Database",
+ "tagline": "Loving statements for partners, family, and friends: expressions of love, devotion, and appreciation, each record a full statement with when-to-say-it and how-to-personalize guidance - warm and sincere, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

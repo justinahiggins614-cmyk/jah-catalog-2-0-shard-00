@@ -1,0 +1,15 @@
+{
+ "slug": "optometry-vision-signature",
+ "name": "Signature Optometry and Vision Database",
+ "tagline": "The Signature system's expanded treatment of optometry and vision: the same real vision knowledge carried forward, plus Signature-built testing models, prescription systems, and assistive vision frameworks original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

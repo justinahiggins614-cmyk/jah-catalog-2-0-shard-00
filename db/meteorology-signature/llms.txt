@@ -1,0 +1,6 @@
+The Meteorology Signature Database
+His original Signature interpretation of meteorology: the full ladder from surface analysis and Skew-T soundings to ensembles, radar interpretation, and the warning process, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology-signature/api.json
+Catalog records referenced: 36 meteorology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

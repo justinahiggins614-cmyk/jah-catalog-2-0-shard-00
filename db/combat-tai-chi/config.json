@@ -1,0 +1,15 @@
+{
+ "slug": "combat-tai-chi",
+ "name": "Tai Chi Combat Database",
+ "tagline": "Tai Chi Chuan as a martial art from the ground up: stances, silk reeling, the eight gates and five steps, short form postures, push hands, martial applications, and combat breathing - every posture with step-by-step how-to, taught along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

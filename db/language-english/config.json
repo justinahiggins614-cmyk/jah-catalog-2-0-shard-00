@@ -1,0 +1,15 @@
+{
+ "slug": "language-english",
+ "name": "The English to English Database",
+ "tagline": "Learn English in English itself: the alphabet, the 44 sounds, core vocabulary with full example sentences, grammar essentials, themed sentence sets for daily life, tenses, idioms, stories, and full conversations - a complete 34-lesson ladder from first letters to fluent sentences, every lesson with real drills and working demonstration programs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

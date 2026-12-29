@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-mathematics-signature",
+ "name": "The Mathematics Quiz Signature Database",
+ "tagline": "His original Signature Mathematics Method as quizzes: every number a sworn mark, every operation a covenant, every proof a kept oath. The full ladder from skip counting through variables, equations, geometry, and logic to systems, quadratics, grids, and proofs, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-acts-of-fun-signature",
+ "name": "The Random Acts of Fun Database Signature Database",
+ "tagline": "Spontaneous, low-pressure activities selected by time and budget. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

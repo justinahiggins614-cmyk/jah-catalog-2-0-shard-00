@@ -1,0 +1,15 @@
+{
+ "slug": "language-portuguese",
+ "name": "The Portuguese to English Database",
+ "tagline": "Learn Portuguese step by step: real, fact-checked Portuguese teaching - every record carrying Portuguese content with English translation and example sentences, from the alphabet and sounds through core vocabulary and grammar to stories, idioms, and full conversations, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

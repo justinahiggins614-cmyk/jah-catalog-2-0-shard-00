@@ -1,0 +1,8 @@
+{
+ "name": "The Geospatial Operations Database",
+ "short_name": "geospatial-operations",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

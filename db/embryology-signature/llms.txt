@@ -1,0 +1,6 @@
+The Embryology Signature Database
+His original Signature interpretation of prenatal development as the timed construction of the human body: the full ladder from gametes and fertilization through gastrulation, organogenesis, and fetal growth to assisted reproduction, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology-signature/api.json
+Catalog records referenced: 34 embryology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

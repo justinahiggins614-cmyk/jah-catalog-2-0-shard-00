@@ -1,0 +1,6 @@
+The Unsolved Civil Engineering Signature Database
+His original Signature Civil Engineering Method applied to the 34 famous unsolved civil engineering problems: full Signature-generated proposed solutions - assumptions, reasoning paths, proposed mechanisms, confirm-or-kill evidence, and what each approach does not claim. Clearly labeled Signature-made, never presented as established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-civil-engineering-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-civil-engineering-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

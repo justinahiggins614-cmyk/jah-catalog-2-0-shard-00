@@ -1,0 +1,15 @@
+{
+ "slug": "support-groups-signature",
+ "name": "The Support Groups Signature Database",
+ "tagline": "Mutual-aid and support fellowships: recovery, grief, caregiving, and peer-led healing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

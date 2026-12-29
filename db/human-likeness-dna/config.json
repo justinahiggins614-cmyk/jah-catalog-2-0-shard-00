@@ -1,0 +1,15 @@
+{
+ "slug": "human-likeness-dna",
+ "name": "The Human Likeness DNA Database",
+ "tagline": "One DNA sequence at a time, deterministically derived: the frozen HLX-1 pipeline turns a synthetic sequence into a trait-parameter vector, a stylized abstract glyph, and a step-by-step derivation. Every representation is a Signature-generated deterministic model, never a real person's appearance.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

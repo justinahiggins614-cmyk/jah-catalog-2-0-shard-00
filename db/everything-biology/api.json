@@ -1,0 +1,14 @@
+{
+ "slug": "everything-biology",
+ "name": "The Everything Biology Database",
+ "ai_name": "JAH Everything Biology Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "biology record",
+ "id_prefix": "JAH-EVB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

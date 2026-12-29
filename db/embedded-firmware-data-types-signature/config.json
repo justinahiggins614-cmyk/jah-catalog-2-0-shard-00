@@ -1,0 +1,15 @@
+{
+ "slug": "embedded-firmware-data-types-signature",
+ "name": "The Embedded Firmware Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for embedded firmware systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

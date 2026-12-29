@@ -1,0 +1,15 @@
+{
+ "slug": "describing-solves-signature",
+ "name": "The Describing Solves Signature Database",
+ "tagline": "His original Signature craft of solution-describing: his own way of walking a problem from statement to worked-through answer across every type - worked examples, schemas, write-ups, narratives, walkthroughs, presentations, best practices, storytelling. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Fantasy Ecosystem Database
+Builds interconnected food webs, habitats, species, and environmental rules for fictional worlds - 34 fully-formed original ecosystem records, each complete with webs, cycles, and lore.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-ecosystem/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-ecosystem/api.json
+Catalog records referenced: 34 fantasy ecosystem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

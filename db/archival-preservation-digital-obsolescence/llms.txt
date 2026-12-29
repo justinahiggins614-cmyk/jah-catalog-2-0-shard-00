@@ -1,0 +1,6 @@
+The Archival Preservation and Digital Obsolescence Database
+Format-migration plans, checksum manifests, preservation metadata, and recovery procedures: how digital content survives bit rot, dead formats, dead media, and dead institutions - from fixity checks and OAIS packages through migration, emulation, and disaster recovery to the 100-year archive, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archival-preservation-digital-obsolescence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archival-preservation-digital-obsolescence/api.json
+Catalog records referenced: 34 digital preservation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

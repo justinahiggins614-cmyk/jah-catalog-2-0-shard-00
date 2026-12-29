@@ -1,0 +1,15 @@
+{
+ "slug": "aeroelasticity",
+ "name": "The Aeroelasticity Database",
+ "tagline": "Real, fact-checked aeroelasticity: from Collar's triangle, static aeroelasticity, divergence, control reversal, and load redistribution through unsteady aerodynamics, bending-torsion flutter, panel and whirl flutter, buffeting, limit-cycle oscillation, aeroelastic tailoring, aeroservoelasticity, flutter testing, FAR 25.629 certification, and integrated design - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

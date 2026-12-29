@@ -1,0 +1,6 @@
+The Combinatorics Signature Database
+His original Signature interpretation of combinatorics: the full ladder from counting principles and permutations through partitions, generating functions, Ramsey theory, and symmetric functions, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics-signature/api.json
+Catalog records referenced: 36 combinatorics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

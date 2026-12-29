@@ -1,0 +1,6 @@
+The Everything Central Banks Database
+The complete central-banking archive: the system, major institutions, policy tools, and history — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-central-banks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-central-banks/api.json
+Catalog records referenced: 12 central bank record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The AI Seller Training Database
+Training data so an AI learns to sell: sales conversation corpora (discovery dialogues, objection-handling exchanges, closing conversations), sales personas and playbooks, evaluation rubrics for sales skill, and scenario drills with ideal responses - real, fact-checked, ethical sales practice taught progressively along the ladder.
+34 catalog AI seller training record records (referenced, not copied here).
+AI: JAH AI Seller Training Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-seller-training/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "The Professional Associations Signature Database",
+ "short_name": "professional-associations-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

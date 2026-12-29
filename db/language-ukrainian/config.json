@@ -1,0 +1,15 @@
+{
+ "slug": "language-ukrainian",
+ "name": "The Ukrainian to English Database",
+ "tagline": "Learn Ukrainian with English translations: the Cyrillic alphabet and writing system, pronunciation and free stress, core vocabulary with sentences, the seven cases and grammar essentials, themed sentence sets, verb aspect and tenses, stories, idioms, and conversations - every line in Ukrainian with English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

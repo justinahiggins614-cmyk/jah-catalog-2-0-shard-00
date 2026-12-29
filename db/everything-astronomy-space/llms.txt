@@ -1,0 +1,6 @@
+The Everything Astronomy and Space Database
+The complete astronomy and space archive: solar system, stars, cosmology, observation, and spaceflight — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-astronomy-space/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-astronomy-space/api.json
+Catalog records referenced: 12 astronomy and space record.
+Works by Anonymous of Peace. Free to use, no payment needed.

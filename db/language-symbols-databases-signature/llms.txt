@@ -1,0 +1,6 @@
+The Language, Symbols and Information System Signature Databases Database
+Database catalogs for human codes: scripts, whistled speech, ciphers, isolates, shorthand, and symbology.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-symbols-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-symbols-databases-signature/api.json
+Catalog records referenced: 8 language catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

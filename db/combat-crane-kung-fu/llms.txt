@@ -1,0 +1,6 @@
+Crane Kung Fu Combat Database
+Crane style kung fu (Bai He Quan): crane beak hand, wing blocks, evasion footwork, pecking strikes, crane forms in sequence including White Crane, breathing coordination, and applications. Real, fact-checked traditional crane-style knowledge with Chinese terminology and translations - every record a full technique with step-by-step how-to, taught progressively along the ladder from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-crane-kung-fu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-crane-kung-fu/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

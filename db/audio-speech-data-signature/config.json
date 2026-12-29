@@ -1,0 +1,15 @@
+{
+ "slug": "audio-speech-data-signature",
+ "name": "Signature Audio Speech Data Database",
+ "tagline": "The Signature system's expanded treatment of audio speech data: the same real speech-data knowledge carried forward, plus Signature-built corpus pipelines, analysis frameworks, and dataset systems original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

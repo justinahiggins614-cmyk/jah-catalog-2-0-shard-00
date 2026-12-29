@@ -1,0 +1,15 @@
+{
+ "slug": "governance-economics-databases",
+ "name": "The Governance, Economics and Human Organization Databases Database",
+ "tagline": "Database catalogs for organizing society: currencies, commons, taxes, guilds, co-ops, voting, and response.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

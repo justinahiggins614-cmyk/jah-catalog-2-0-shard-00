@@ -1,0 +1,14 @@
+{
+ "slug": "infrastructure-databases",
+ "name": "The Infrastructure, Networks and Built Environment Databases Database",
+ "ai_name": "JAH Infrastructure Catalog Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "infrastructure catalog record",
+ "id_prefix": "JAH-INFR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

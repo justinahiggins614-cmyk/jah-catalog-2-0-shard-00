@@ -1,0 +1,14 @@
+{
+ "slug": "hepatology",
+ "name": "The Hepatology Database",
+ "ai_name": "JAH Hepatology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "hepatology record",
+ "id_prefix": "JAH-HEP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

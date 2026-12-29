@@ -1,0 +1,6 @@
+The Arabic to English Database
+Learn Modern Standard Arabic with English translations: the alphabet and writing system, pronunciation, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Arabic script with transliteration and English, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-arabic/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-arabic/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

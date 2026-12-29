@@ -1,0 +1,15 @@
+{
+ "slug": "db-backyard-paradise",
+ "name": "The Backyard Paradise Database Database",
+ "tagline": "Outdoor layouts for gardens, seating, recreation, and relaxation. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

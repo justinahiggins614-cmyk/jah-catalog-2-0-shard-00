@@ -1,0 +1,3 @@
+Spec draft — The Hematology Database
+Draft only, not filed. Slug hematology; 34 catalog hematology record records (referenced). AI JAH Hematology Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

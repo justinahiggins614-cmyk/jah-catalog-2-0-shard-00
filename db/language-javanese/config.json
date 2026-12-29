@@ -1,0 +1,15 @@
+{
+ "slug": "language-javanese",
+ "name": "The Javanese to English Database",
+ "tagline": "Learn Javanese (Basa Jawa) with English translations: the Hanacaraka writing system, pronunciation, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Javanese with romanization and English, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

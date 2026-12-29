@@ -1,0 +1,15 @@
+{
+ "slug": "petrology-signature",
+ "name": "The Petrology Signature Database",
+ "tagline": "His original Signature interpretation of petrology: the full ladder from the rock cycle to P-T-t paths and experimental petrology, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

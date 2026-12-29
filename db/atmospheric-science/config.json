@@ -1,0 +1,15 @@
+{
+ "slug": "atmospheric-science",
+ "name": "The Atmospheric Science Database",
+ "tagline": "Real, fact-checked atmospheric science: composition, hydrostatic balance, the gas law, potential temperature, humidity, adiabatic lapse rates, stability, cloud physics, precipitation processes, thunderstorms, fronts, cyclones, scattering, optics, CAPE, lightning, atmospheric chemistry, smog, aerosols, air quality, radiative transfer, the polar vortex, gravity waves, air-sea exchange, radar, satellites, NWP, dispersion, and tropical cyclones.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

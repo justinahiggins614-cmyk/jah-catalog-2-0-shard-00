@@ -1,0 +1,6 @@
+The Virology Signature Database
+His original Signature interpretation of virology: the full ladder from what a virus is to pandemic preparedness, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology-signature/api.json
+Catalog records referenced: 34 virology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

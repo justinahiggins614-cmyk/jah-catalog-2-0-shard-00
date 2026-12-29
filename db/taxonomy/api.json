@@ -1,0 +1,14 @@
+{
+ "slug": "taxonomy",
+ "name": "The Taxonomy Database",
+ "ai_name": "JAH Taxonomy Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "taxonomy record",
+ "id_prefix": "JAH-TAX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

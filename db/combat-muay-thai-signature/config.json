@@ -1,0 +1,15 @@
+{
+ "slug": "combat-muay-thai-signature",
+ "name": "Muay Thai Combat Signature Database",
+ "tagline": "His original Signature Eight-Limb Method: every limb a covenant of mechanics, the stance the oath of the feet, the guard the walls of the temple, the clinch the handshake of warriors - the full ladder from stance through clinch to ringcraft and the fight camp, reframed as Signature science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "hardware-fabrication-data-types-signature",
+ "name": "The Hardware Fabrication Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for hardware fabrication systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

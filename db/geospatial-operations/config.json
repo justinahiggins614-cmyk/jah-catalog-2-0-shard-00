@@ -1,0 +1,15 @@
+{
+ "slug": "geospatial-operations",
+ "name": "The Geospatial Operations Database",
+ "tagline": "Routes, coordinates, boundaries, terrain, proximity, spatial joins, and location uncertainty: real, fact-checked operational geospatial computation - map projections, geohashing and spatial indexes, routing algorithms, map-matching, GPS error budgets, coordinate systems, and spatial query patterns - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

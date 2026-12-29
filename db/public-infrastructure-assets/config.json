@@ -1,0 +1,15 @@
+{
+ "slug": "public-infrastructure-assets",
+ "name": "The Public Infrastructure Assets Database",
+ "tagline": "The public asset register: roads, bridges, buildings, utilities, condition ratings, ownership, and maintenance - real, fact-checked infrastructure knowledge taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

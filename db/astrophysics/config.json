@@ -1,0 +1,15 @@
+{
+ "slug": "astrophysics",
+ "name": "The Astrophysics Database",
+ "tagline": "Real, fact-checked astrophysics: stellar structure and evolution, radiative processes, the interstellar medium, accretion physics, compact objects, galactic dynamics, the cosmology interface, observational techniques, and numerical methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

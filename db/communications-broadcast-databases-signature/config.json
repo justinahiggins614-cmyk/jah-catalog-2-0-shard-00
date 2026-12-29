@@ -1,0 +1,15 @@
+{
+ "slug": "communications-broadcast-databases-signature",
+ "name": "The Communications and Broadcast Signature Databases Signature Database",
+ "tagline": "Database types for real-time communications: captioning, playout automation, and telecom billing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

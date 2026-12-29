@@ -1,0 +1,3 @@
+Spec draft — Public Telecom Companies Database
+Draft only, not filed. Slug telecom-companies; 6 catalog telecom company record records (referenced). AI JAH Telecom Companies Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

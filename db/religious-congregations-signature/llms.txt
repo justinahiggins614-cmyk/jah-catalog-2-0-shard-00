@@ -1,0 +1,6 @@
+The Religious Congregations Signature Database
+Congregations and worshipping communities across traditions, described scholarly: structure, practice, and governance.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations-signature/api.json
+Catalog records referenced: 7 religious congregation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

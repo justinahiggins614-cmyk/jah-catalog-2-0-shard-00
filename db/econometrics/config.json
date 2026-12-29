@@ -1,0 +1,15 @@
+{
+ "slug": "econometrics",
+ "name": "The Econometrics Database",
+ "tagline": "Real, fact-checked econometrics: the discipline from data types, correlation vs causation, and OLS through regression diagnostics, causal methods, panel data, time-series econometrics, and advanced estimation - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

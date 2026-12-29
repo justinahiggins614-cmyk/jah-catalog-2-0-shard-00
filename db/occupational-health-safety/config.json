@@ -1,0 +1,15 @@
+{
+ "slug": "occupational-health-safety",
+ "name": "The Occupational Health and Safety Database",
+ "tagline": "Occupational health and safety from the ground up: workplace hazards and exposure, ergonomics and industrial hygiene, the hierarchy of controls, incident reporting and investigation, and prevention systems - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

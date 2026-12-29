@@ -1,0 +1,15 @@
+{
+ "slug": "geospatial-databases",
+ "name": "The Geospatial, Mapping and Environmental Databases Database",
+ "tagline": "Database types for the planet: GIS, terrain, weather, oceans, and environmental sensing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

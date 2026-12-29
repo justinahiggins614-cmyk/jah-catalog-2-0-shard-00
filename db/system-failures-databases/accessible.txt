@@ -1,0 +1,6 @@
+The System Failure, Safety and Forensics Databases Database
+Database catalogs for hard lessons: collapses, disasters, crashes, blackouts, forensics, and near-misses.
+9 catalog failure analysis catalog record records (referenced, not copied here).
+AI: JAH Failure Analysis Catalog Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

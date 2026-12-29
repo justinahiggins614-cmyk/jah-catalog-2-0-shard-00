@@ -1,0 +1,14 @@
+{
+ "slug": "combat-muay-boran",
+ "name": "Muay Boran Combat Database",
+ "ai_name": "JAH Muay Boran Combat Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "combat technique record",
+ "id_prefix": "JAH-CBMB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

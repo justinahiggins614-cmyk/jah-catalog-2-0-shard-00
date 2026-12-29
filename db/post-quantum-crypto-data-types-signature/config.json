@@ -1,0 +1,15 @@
+{
+ "slug": "post-quantum-crypto-data-types-signature",
+ "name": "The Post Quantum Crypto Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for post quantum crypto systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

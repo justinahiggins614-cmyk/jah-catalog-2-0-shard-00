@@ -1,0 +1,15 @@
+{
+ "slug": "db-fantasy-calendar",
+ "name": "The Fantasy Calendar Database",
+ "tagline": "Builds fictional calendars, festivals, seasons, and celestial cycles - 34 fully-formed original calendar records, each complete with structure, holy days, and sky-lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

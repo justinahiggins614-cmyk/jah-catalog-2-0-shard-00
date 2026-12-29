@@ -1,0 +1,8 @@
+{
+ "name": "The Calculus Database",
+ "short_name": "calculus",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

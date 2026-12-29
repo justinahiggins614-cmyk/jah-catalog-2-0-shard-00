@@ -1,0 +1,6 @@
+The Cosmic Threats and Planetary Defense Signature Database
+Signature-original design catalogs for cosmic risk: deflection, super-flares, GRBs, vacuum decay, Kessler clearing, and pandemic countermeasures. Defensive documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmic-threats-defense-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmic-threats-defense-databases-signature/api.json
+Catalog records referenced: 10 cosmic threat catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

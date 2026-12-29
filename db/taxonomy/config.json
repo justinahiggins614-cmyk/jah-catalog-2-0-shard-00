@@ -1,0 +1,15 @@
+{
+ "slug": "taxonomy",
+ "name": "The Taxonomy Database",
+ "tagline": "Real, fact-checked taxonomy science: the Linnaean system, ranks, binomial nomenclature, type specimens, nomenclature codes, synonymy, phylogenetics, cladistics, molecular systematics, DNA barcoding, revisions, and biodiversity informatics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

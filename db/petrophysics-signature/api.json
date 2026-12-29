@@ -1,0 +1,14 @@
+{
+ "slug": "petrophysics-signature",
+ "name": "The Petrophysics Signature Database",
+ "ai_name": "JAH Petrophysics Archivist (Signature)",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "petrophysics record",
+ "id_prefix": "JAH-PPS2-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

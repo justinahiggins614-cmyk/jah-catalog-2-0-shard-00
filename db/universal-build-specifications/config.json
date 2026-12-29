@@ -1,0 +1,15 @@
+{
+ "slug": "universal-build-specifications",
+ "name": "The Universal Build Specifications Database",
+ "tagline": "Real, fact-checked requirements and systems engineering: how to turn any request into a complete, structured build specification - objectives, deliverables, functional and non-functional requirements, constraints, assumptions and dependencies, acceptance criteria, and verification plans - across software, hardware, devices, and systems, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

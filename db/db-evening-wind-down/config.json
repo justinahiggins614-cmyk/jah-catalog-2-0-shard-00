@@ -1,0 +1,15 @@
+{
+ "slug": "db-evening-wind-down",
+ "name": "The Evening Wind-Down Database Database",
+ "tagline": "Customizable activities for a calmer transition into the evening. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

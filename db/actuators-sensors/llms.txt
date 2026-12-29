@@ -1,0 +1,6 @@
+The Actuators and Sensors Database
+Real, fact-checked actuator and sensor engineering: from what actuators and sensors are through the energy families, DC, brushless, and stepper motors, torque/speed/power, servos, transmissions, solenoids, voice coils, hydraulic, pneumatic, piezoelectric, shape-memory, and magnetostrictive actuators, encoders, force, pressure, temperature, proximity, vision, IMU, LIDAR/radar, and tactile sensors to signal conditioning, ADCs/DACs, I2C/SPI/CAN, sensor fusion, sizing, and reliability - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/api.json
+Catalog records referenced: 32 actuators and sensors record.
+Works by Anonymous of Peace. Free to use, no payment needed.

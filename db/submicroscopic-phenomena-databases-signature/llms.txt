@@ -1,0 +1,6 @@
+The Sub-Microscopic, Physical and Chemical Phenomena Signature Databases Database
+Database catalogs for the very small: polymorphs, phase boundaries, superconductors, catalysts, and nanomaterials.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/submicroscopic-phenomena-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/submicroscopic-phenomena-databases-signature/api.json
+Catalog records referenced: 10 sub-microscopic catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

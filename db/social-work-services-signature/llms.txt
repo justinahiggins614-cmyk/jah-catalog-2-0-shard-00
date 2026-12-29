@@ -1,0 +1,6 @@
+Signature Social Work Services Database
+The Signature system's expanded treatment of social work services: the same real service knowledge carried forward, plus Signature-built coordination models, referral-system designs, and outcome frameworks original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services-signature/api.json
+Catalog records referenced: 34 social work service record.
+Works by Anonymous of Peace. Free to use, no payment needed.

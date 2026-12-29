@@ -1,0 +1,3 @@
+Spec draft — HEMA Longsword Combat Database
+Draft only, not filed. Slug combat-hema-longsword; 34 catalog combat technique record records (referenced). AI JAH HEMA Longsword Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

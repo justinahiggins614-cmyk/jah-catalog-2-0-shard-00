@@ -1,0 +1,6 @@
+The Entomology Database
+Real, fact-checked entomology: insect anatomy and morphology, insect orders and taxonomy, metamorphosis, insect physiology, behavior and social insects, pollination ecology, agricultural and medical entomology, pest management, beneficial insects, and collection and identification methods.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology/api.json
+Catalog records referenced: 61 entomology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

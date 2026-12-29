@@ -1,0 +1,6 @@
+The Scientific Datasets Database
+Raw scientific observations: original measurements, experimental conditions, storage formats, and full processing histories - what a dataset is, how honest measurements are recorded, and how data stays trustworthy from instrument to archive, taught progressively along the ladder.
+34 catalog scientific dataset record records (referenced, not copied here).
+AI: JAH Dataset Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/
+Works by Anonymous of Peace. Free to use, no payment needed.

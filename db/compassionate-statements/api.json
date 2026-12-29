@@ -1,0 +1,14 @@
+{
+ "slug": "compassionate-statements",
+ "name": "The Compassionate Statements Database",
+ "ai_name": "JAH Compassionate Statements Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "compassionate statement record",
+ "id_prefix": "JAH-CSTT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

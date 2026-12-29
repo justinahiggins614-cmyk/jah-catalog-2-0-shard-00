@@ -1,0 +1,15 @@
+{
+ "slug": "synthetic-biology-nanotech-databases-signature",
+ "name": "The Synthetic Biology and Nanotech Signature Database",
+ "tagline": "Signature-original design catalogs for engineered life: molecular assemblers, XNA, de novo proteins, nanobots, gene drives, and DNA storage. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

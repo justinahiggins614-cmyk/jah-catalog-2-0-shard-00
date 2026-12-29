@@ -1,0 +1,15 @@
+{
+ "slug": "phone-sensor-tools",
+ "name": "The Smartphone Sensor and Measurement Tools Database",
+ "tagline": "Everyday sensor instruments a phone performs through programming: compass, magnetometry, motion, audio, light, and location sensing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

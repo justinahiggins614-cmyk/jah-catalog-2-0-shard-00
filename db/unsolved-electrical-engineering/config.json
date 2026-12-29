@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-electrical-engineering",
+ "name": "The Unsolved Electrical Engineering Database",
+ "tagline": "The famous unsolved problems of electrical engineering, fact-checked: wireless power at distance, grid stability with 100 percent renewables, terahertz electronics at room temperature, beyond-silicon transistors, quantum interconnects, and 29 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

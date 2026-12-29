@@ -1,0 +1,15 @@
+{
+ "slug": "fuel-types-speculated",
+ "name": "The Speculated Fuel Types Database",
+ "tagline": "Speculative and theoretical fuel concepts - metallic hydrogen, antimatter, fusion fuel cycles, Bussard ramjets, black-hole power, quark matter, zero-point schemes, warp-drive requirements and more - documented as speculation: who proposed each concept, the physics claims, and why it is unproven. Nothing here is real, working, or validated technology.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

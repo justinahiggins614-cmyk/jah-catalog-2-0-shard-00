@@ -1,0 +1,6 @@
+The Enterprise, HR and Legal Databases Database
+Database types for organizations: personnel, payroll, contracts, filings, and dockets.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-databases/api.json
+Catalog records referenced: 8 enterprise database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

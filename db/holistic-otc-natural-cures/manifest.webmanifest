@@ -1,0 +1,8 @@
+{
+ "name": "The Holistic OTC and Natural Cures Database",
+ "short_name": "holistic-otc-natural-cures",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

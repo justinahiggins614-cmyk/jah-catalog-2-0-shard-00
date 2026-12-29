@@ -1,0 +1,15 @@
+{
+ "slug": "combat-pencak-silat",
+ "name": "Pencak Silat Combat Database",
+ "tagline": "Indonesian pencak silat - jurus forms, sweeps, joint locks, and blade heritage: kuda-kuda stances, sikap guard, langkah footwork, punches, kicks, blocks, evasions, catches, sapuan sweeps, bantingan throws, kuncian locks, guntingan scissors, jurus forms, kembangan flow, tanding sport rules, and the toya, golok, karambit, and keris heritage - each record a full technique with step-by-step body mechanics, taught progressively along the ladder from foundations to mastery.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

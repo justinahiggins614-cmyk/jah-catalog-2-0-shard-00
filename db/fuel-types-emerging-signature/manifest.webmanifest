@@ -1,0 +1,8 @@
+{
+ "name": "The Emerging Fuel Types Signature Database",
+ "short_name": "fuel-types-emerging-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

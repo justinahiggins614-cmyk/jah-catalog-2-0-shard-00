@@ -1,0 +1,6 @@
+The Governance, Economics and Human Organization Signature Databases Database
+Database catalogs for organizing society: currencies, commons, taxes, guilds, co-ops, voting, and response.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/governance-economics-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/governance-economics-databases-signature/api.json
+Catalog records referenced: 10 governance catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

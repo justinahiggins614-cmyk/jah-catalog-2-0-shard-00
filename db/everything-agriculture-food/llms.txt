@@ -1,0 +1,6 @@
+The Everything Agriculture and Food Database
+The complete agriculture and food archive: agronomy, livestock, crop protection, food science, and farm business — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-agriculture-food/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-agriculture-food/api.json
+Catalog records referenced: 12 agriculture and food record.
+Works by Anonymous of Peace. Free to use, no payment needed.

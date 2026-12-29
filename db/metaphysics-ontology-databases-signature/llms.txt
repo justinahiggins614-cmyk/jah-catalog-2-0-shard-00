@@ -1,0 +1,6 @@
+The Metaphysics and Ontology Signature Database
+Signature-original design catalogs for ultimate questions: holographic bounds, causal loops, Solomonoff limits, IIT, fine-tuning, and simulation signatures. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaphysics-ontology-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaphysics-ontology-databases-signature/api.json
+Catalog records referenced: 10 metaphysics catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

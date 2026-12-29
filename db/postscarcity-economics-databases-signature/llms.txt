@@ -1,0 +1,6 @@
+The Post-Scarcity Economics Signature Database
+Signature-original design catalogs for abundance economics: zero-g refining, closed-loop life support, sequestration, transmutation, and automated supply webs. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postscarcity-economics-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postscarcity-economics-databases-signature/api.json
+Catalog records referenced: 59 post-scarcity economics catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

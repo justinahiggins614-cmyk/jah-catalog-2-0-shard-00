@@ -1,0 +1,6 @@
+Tamil Language Database
+Learn Tamil from first greeting to full conversation: real, fact-checked Tamil linguistics - தமிழ், a Dravidian language - every record carrying Tamil script with transliteration and English translation plus example sentences, taught progressively along the teaching ladder from overview to mastery review.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-tamil/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-tamil/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

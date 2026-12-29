@@ -1,0 +1,15 @@
+{
+ "slug": "phone-diagnostic-computing-signature",
+ "name": "The Smartphone Diagnostic and Computing Tools Signature Database",
+ "tagline": "Bench and computing instruments a phone performs through programming: test-equipment interfaces, cryptography, AI assistance, and the unified multi-tool platform.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

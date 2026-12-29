@@ -1,0 +1,14 @@
+{
+ "slug": "public-grants-funding",
+ "name": "The Public Grants Funding Database",
+ "ai_name": "JAH Grants Funding Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "grant funding record",
+ "id_prefix": "JAH-GRANTFUND-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "volunteer-orgs",
+ "name": "The Volunteer Organizations Database",
+ "ai_name": "JAH Volunteer Organizations Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "volunteer organization record",
+ "id_prefix": "JAH-VLO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-semi-contact",
+ "name": "Semi-Contact Combat Database",
+ "tagline": "Every scoring technique, blitz attack, counter-fighting method, footwork pattern, feint, rule set, and training drill of semi-contact point fighting - each record a full technique with step-by-step instruction, taught progressively along the ladder from the bounce step to advanced competition craft.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

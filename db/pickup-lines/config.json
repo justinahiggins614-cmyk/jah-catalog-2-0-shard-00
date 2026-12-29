@@ -1,0 +1,15 @@
+{
+ "slug": "pickup-lines",
+ "name": "The Pickup Lines Database",
+ "tagline": "Clean, clever, wholesome pickup lines - bookish, science-themed, kind, funny - each record a pickup line WITH context notes on when it works, why it works, and delivery tips. Wholesome and respectful only: clever and kind, never crude, never objectifying, nothing profane.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-oceanography",
+ "name": "The Unsolved Oceanography Database",
+ "tagline": "Thirty-four famous unsolved problems of oceanography, fact-checked and ladder-ordered: from rogue wave prediction, the missing ocean plastic, and the deep-sea species census through vent origins of life, the biological carbon pump, and deep-ocean mixing to ocean eddies, carbon removal, and turbulence closure.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

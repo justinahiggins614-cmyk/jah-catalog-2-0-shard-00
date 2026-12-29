@@ -1,0 +1,15 @@
+{
+ "slug": "land-records-cadastral-signature",
+ "name": "The Land Records Cadastral Signature Database",
+ "tagline": "His original Signature land interpretation: every parcel, monument, and deed reframed through the Signature land system - sworn measures and covenants of the ground. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

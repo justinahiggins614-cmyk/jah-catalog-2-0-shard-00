@@ -1,0 +1,8 @@
+{
+ "name": "The Metaphysics and Ontology Signature Database",
+ "short_name": "metaphysics-ontology-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

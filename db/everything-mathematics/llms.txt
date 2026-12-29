@@ -1,0 +1,6 @@
+The Everything Mathematics Database
+The complete mathematics archive: foundations, algebra, geometry, calculus, probability, and number theory — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mathematics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mathematics/api.json
+Catalog records referenced: 12 mathematics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

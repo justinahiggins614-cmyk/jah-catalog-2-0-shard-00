@@ -1,0 +1,6 @@
+The Hakka Chinese to English Database
+Learn Hakka Chinese with English translations: characters and romanizations, pronunciation and the six tones, core vocabulary with sentences, grammar essentials, themed sentence sets, aspect and tense, stories, idioms, and conversations - every line in Hakka with English, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hakka-chinese/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hakka-chinese/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

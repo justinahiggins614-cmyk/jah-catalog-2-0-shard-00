@@ -1,0 +1,15 @@
+{
+ "slug": "municipal-services-signature",
+ "name": "The Municipal Services Signature Database",
+ "tagline": "His original Signature civic interpretation of municipal services: every permit, truck route, and inspection reframed as a sworn service of the Signature city. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

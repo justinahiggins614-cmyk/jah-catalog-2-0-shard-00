@@ -1,0 +1,15 @@
+{
+ "slug": "geological-subsurface-data-signature",
+ "name": "Signature Geological Subsurface Data Database",
+ "tagline": "The Signature system's expanded treatment of geological subsurface data: the same real subsurface knowledge carried forward, plus Signature-built modeling pipelines, survey frameworks, and data systems original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

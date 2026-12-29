@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-general-knowledge",
+ "name": "The General Knowledge Quiz Database",
+ "tagline": "Test yourself: real, fact-checked general-knowledge quizzes, every record one complete 10-question quiz with the answers at the bottom, taught progressively along the ladder from easy warm-ups through compounded trials to the ultimate final.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Hobby Clubs Database
+Draft only, not filed. Slug hobby-clubs; 132 catalog hobby club record records (referenced). AI JAH Hobby Clubs Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

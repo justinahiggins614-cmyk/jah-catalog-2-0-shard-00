@@ -1,0 +1,6 @@
+The Holographic Design Database
+Explores iridescent, layered, luminous visual identities and futuristic interfaces - 34 fully-formed original design records, each complete with layers, light, and logic.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-holographic-design/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-holographic-design/api.json
+Catalog records referenced: 34 holographic design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

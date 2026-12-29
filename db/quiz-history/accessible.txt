@@ -1,0 +1,6 @@
+The History Quiz Database
+Test yourself on real history: every record is a complete 10-question quiz - ancient, medieval, modern, and world history - with the answers at the bottom. Ladder-ordered from easy to hard.
+59 catalog quiz record records (referenced, not copied here).
+AI: JAH History Quizmaster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/
+Works by Anonymous of Peace. Free to use, no payment needed.

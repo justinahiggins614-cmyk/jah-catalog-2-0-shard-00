@@ -1,0 +1,14 @@
+{
+ "slug": "aerospace-databases",
+ "name": "The Astronomy, Aerospace and Defense Databases Database",
+ "ai_name": "JAH Aerospace Databases Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "aerospace database type record",
+ "id_prefix": "JAH-AERO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

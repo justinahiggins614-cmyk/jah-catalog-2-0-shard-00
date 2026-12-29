@@ -1,0 +1,15 @@
+{
+ "slug": "everything-nasa",
+ "name": "The Everything NASA Database",
+ "tagline": "The complete NASA archive: programs, landmark missions, field centers, astronauts, and science results \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "installation-commissioning-procedures-signature",
+ "name": "The Installation and Commissioning Procedures Signature Database",
+ "tagline": "Site preparation, mechanical and electrical installation, configuration, startup sequences, and acceptance testing - from delivery day to signed-off operation.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "seismology",
+ "name": "The Seismology Database",
+ "tagline": "Real, fact-checked seismology: seismic wave types, earthquake mechanics and elastic rebound, fault systems, seismometers and seismogram reading, earthquake location, Richter/moment-magnitude/Mercalli scales, seismic networks, focal mechanisms, aftershocks, tsunamis, hazard maps, early warning, tomography, reflection, refraction, induced seismicity, slow slip, source spectra, stress drop, ground motion prediction, site response, paleoseismology, recurrence, PSHA, anisotropy, receiver functions, interferometry, deep Earth structure, forecasting, and seismic building codes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Hepatology Database
+Draft only, not filed. Slug hepatology; 34 catalog hepatology record records (referenced). AI JAH Hepatology Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

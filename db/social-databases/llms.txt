@@ -1,0 +1,6 @@
+The Social Media and Communications Databases Database
+Database types for human connection: graphs, chats, moderation, feeds, and forums.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-databases/api.json
+Catalog records referenced: 84 social database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

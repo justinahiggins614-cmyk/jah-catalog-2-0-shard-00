@@ -1,0 +1,14 @@
+{
+ "slug": "metrology-calibration-laboratory",
+ "name": "The Metrology and Calibration Laboratory Database",
+ "ai_name": "JAH Metrology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "metrology record",
+ "id_prefix": "JAH-MCL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

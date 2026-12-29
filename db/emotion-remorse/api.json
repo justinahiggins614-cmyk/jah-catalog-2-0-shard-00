@@ -1,0 +1,14 @@
+{
+ "slug": "emotion-remorse",
+ "name": "The Remorse Emotion Database",
+ "ai_name": "JAH Remorse Emotion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "emotion record",
+ "id_prefix": "JAH-EMRM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

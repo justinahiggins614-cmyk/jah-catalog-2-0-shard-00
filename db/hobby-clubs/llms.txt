@@ -1,0 +1,6 @@
+The Hobby Clubs Database
+Hobby and enthusiast clubs: radio, railroads, orchids, astronomy, crafts, and the joy of shared obsession.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/api.json
+Catalog records referenced: 132 hobby club record.
+Works by Anonymous of Peace. Free to use, no payment needed.

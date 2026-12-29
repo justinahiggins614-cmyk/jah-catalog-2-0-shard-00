@@ -1,0 +1,15 @@
+{
+ "slug": "everything-physics",
+ "name": "The Everything Physics Database",
+ "tagline": "The complete physics archive: mechanics, electromagnetism, thermodynamics, relativity, quantum physics, and fluids \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

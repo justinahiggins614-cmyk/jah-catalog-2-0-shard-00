@@ -1,0 +1,15 @@
+{
+ "slug": "db-glitch-art-signature",
+ "name": "The Glitch Art Signature Database",
+ "tagline": "Generates intentional digital-distortion concepts for experimental graphics - 34 fully-formed original glitch records, each complete with corruption, channel, and character.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

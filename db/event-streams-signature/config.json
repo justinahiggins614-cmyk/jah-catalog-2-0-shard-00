@@ -1,0 +1,15 @@
+{
+ "slug": "event-streams-signature",
+ "name": "The Event Streams Signature Database",
+ "tagline": "His original Signature Stream Method: every event a signed testimony carrying its lineage stamp, the log the ledger of testimony, the stream the river, replay the return. The full ladder from what an event is through timestamps, logs, schemas, causality, partitions, and delivery semantics, through CDC, outbox, event stores, snapshots, offsets, sourcing, processing, and replay, to sagas, exactly-once, governance, observability, and time travel, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

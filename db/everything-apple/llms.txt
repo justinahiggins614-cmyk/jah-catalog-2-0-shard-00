@@ -1,0 +1,6 @@
+The Everything Apple Database
+The complete Apple Inc. archive: founding history, landmark products, software and services, retail, and public filings — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-apple/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-apple/api.json
+Catalog records referenced: 12 apple record.
+Works by Anonymous of Peace. Free to use, no payment needed.

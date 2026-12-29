@@ -1,0 +1,15 @@
+{
+ "slug": "db-low-budget-adventure",
+ "name": "The Low-Budget Adventure Database Database",
+ "tagline": "Enjoyable experiences planned around a specific spending limit. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

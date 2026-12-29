@@ -1,0 +1,14 @@
+{
+ "slug": "db-magical-artifact",
+ "name": "The Magical Artifact Database",
+ "ai_name": "JAH Magical Artifact Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "magical artifact record",
+ "id_prefix": "JAH-MGA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

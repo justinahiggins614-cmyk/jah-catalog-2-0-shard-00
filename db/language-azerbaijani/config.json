@@ -1,0 +1,15 @@
+{
+ "slug": "language-azerbaijani",
+ "name": "The Azerbaijani Language Database",
+ "tagline": "Learn Azerbaijani from the ground up: the 32-letter Latin alphabet of Azerbaijan (with \u018f, \u011e, I, \u00d6, \u00dc, \u00c7, \u015e), vowel harmony and agglutination, pronunciation - every record carrying Azerbaijani plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

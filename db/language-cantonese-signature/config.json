@@ -1,0 +1,15 @@
+{
+ "slug": "language-cantonese-signature",
+ "name": "The Cantonese Language Signature Database",
+ "tagline": "His original Signature Word Method applied to Cantonese: every word a signed instrument of meaning, grammar the covenant binding words into truth, the learners tongue the seal. The full ladder from tones and Jyutping through words and grammar to stories, idioms, and conversations, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

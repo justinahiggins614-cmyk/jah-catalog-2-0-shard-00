@@ -1,0 +1,6 @@
+The Spanish to English Database
+Learn Spanish from the alphabet to fluent conversation: real, fact-checked Spanish linguistics - every record carrying Spanish content with English translation and example sentences, taught progressively along the ladder from overview to mastery review.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-spanish/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-spanish/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

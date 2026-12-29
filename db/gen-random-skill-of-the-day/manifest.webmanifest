@@ -1,0 +1,8 @@
+{
+ "name": "The Random Skill of the Day Database Database",
+ "short_name": "gen-random-skill-of-the-day",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

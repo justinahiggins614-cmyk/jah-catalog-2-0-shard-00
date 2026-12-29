@@ -1,0 +1,6 @@
+The Inventory and Warehouse State Signature Database
+His original Signature Stock Method: every SKU a stamped note of state, every location a fixed address in the system, every movement a witnessed passage, stock states the truth of the shelf, safety stock the honor margin, replenishment the heartbeat. The full ladder from what inventory is through the SKU, stock states, locations, and issuing rules, through counting, reorder math, and warehouse operations, to multi-echelon planning, MRP, and the health program, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state-signature/api.json
+Catalog records referenced: 34 inventory and warehouse record.
+Works by Anonymous of Peace. Free to use, no payment needed.

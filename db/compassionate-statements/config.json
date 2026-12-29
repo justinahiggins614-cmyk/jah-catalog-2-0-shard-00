@@ -1,0 +1,15 @@
+{
+ "slug": "compassionate-statements",
+ "name": "The Compassionate Statements Database",
+ "tagline": "Words of comfort, empathy, and support for grief, hardship, illness, and struggle: real, generatable compassionate statements, each with guidance on when and how to say it genuinely. Tender and sincere, never platitudes, never minimizing - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

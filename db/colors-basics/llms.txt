@@ -1,0 +1,6 @@
+The Colors Basics Database
+Learn color from the ground up: real, fact-checked foundational color knowledge - color families, primary secondary and tertiary colors, color mixing, the color wheel, shades tints and tones, color names, and how eyes see color - taught progressively along the ladder from simple foundations to compounded families to advanced codes and harmonies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/colors-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/colors-basics/api.json
+Catalog records referenced: 34 colors basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

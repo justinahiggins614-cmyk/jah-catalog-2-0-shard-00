@@ -1,0 +1,15 @@
+{
+ "slug": "finance-companies",
+ "name": "Public Finance Companies Database",
+ "tagline": "The public company archive for finance: per-company histories, products and services, reported financials, leadership, and public records \u2014 fact-checked public records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

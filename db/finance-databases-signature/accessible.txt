@@ -1,0 +1,6 @@
+The Finance, Banking and Fintech Signature Databases Signature Database
+Database types for money in motion: ledgers, ticks, books, transfers, and market data.
+9 catalog finance database type record records (referenced, not copied here).
+AI: JAH Finance Databases Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-databases-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "incident-outage-records",
+ "name": "The Incident and Outage Records Database",
+ "tagline": "Fault timelines, affected systems, impact, restoration, and root-cause analysis: real, fact-checked incident management and site reliability engineering - from what an incident is through command, triage, mitigation, and blameless postmortems, to error budgets, chaos engineering, DORA benchmarks, and the great outage case studies - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

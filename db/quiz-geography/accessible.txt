@@ -1,0 +1,6 @@
+The Geography Quiz Database
+Test yourself with complete geography quizzes: ten fact-checked questions on countries, capitals, landforms, rivers, and maps in every record, with the full answer key at the bottom. Taught along the ladder from easy starters to the grand challenge.
+34 catalog quiz record records (referenced, not copied here).
+AI: JAH Geography Quizmaster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-geography/
+Works by Anonymous of Peace. Free to use, no payment needed.

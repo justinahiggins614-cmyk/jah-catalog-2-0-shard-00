@@ -1,0 +1,6 @@
+The Hardware and Fabrication Taxonomy Database
+Taxonomy terms for hardware and fabrication — execution environments, categories, and classification vocabulary.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-taxonomy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-taxonomy/api.json
+Catalog records referenced: 48 taxonomy term record.
+Works by Anonymous of Peace. Free to use, no payment needed.

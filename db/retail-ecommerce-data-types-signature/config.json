@@ -1,0 +1,15 @@
+{
+ "slug": "retail-ecommerce-data-types-signature",
+ "name": "The Retail Ecommerce Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for retail ecommerce systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

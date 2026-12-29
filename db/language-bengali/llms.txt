@@ -1,0 +1,6 @@
+The Bengali to English Database
+Learn Bengali (বাংলা) step by step: the script, the sounds, core words, grammar, and real conversations - 34 ladder-ordered records, every line in Bengali script with transliteration and English, each with a working drill program.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bengali/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bengali/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

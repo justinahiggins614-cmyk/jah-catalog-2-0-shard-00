@@ -1,0 +1,14 @@
+{
+ "slug": "human-likeness-dna",
+ "name": "The Human Likeness DNA Database",
+ "ai_name": "JAH Human Likeness Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "human likeness record",
+ "id_prefix": "JAH-HLDN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

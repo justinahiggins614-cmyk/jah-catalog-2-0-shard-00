@@ -1,0 +1,6 @@
+The Dental Health Database
+Dental health from the ground up: tooth anatomy, diagnostics and imaging, restorative materials, procedures from fillings to implants, dental equipment, and oral health outcomes - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dental-health/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dental-health/api.json
+Catalog records referenced: 34 dental health record.
+Works by Anonymous of Peace. Free to use, no payment needed.

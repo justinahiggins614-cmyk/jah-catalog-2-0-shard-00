@@ -1,0 +1,8 @@
+{
+ "name": "The Calibration and Adjustment Instructions Signature Database",
+ "short_name": "calibration-adjustment-instructions-sign",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Deep Space Navigation Signature Database
+Signature-original design catalogs for navigating the void: pulsar grids, gravitational lenses, biosignatures, dust erosion, and ocean-world drills. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-space-navigation-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-space-navigation-databases-signature/api.json
+Catalog records referenced: 10 deep-space navigation catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

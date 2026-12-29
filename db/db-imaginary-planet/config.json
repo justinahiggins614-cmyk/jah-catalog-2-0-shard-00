@@ -1,0 +1,15 @@
+{
+ "slug": "db-imaginary-planet",
+ "name": "The Imaginary Planet Database",
+ "tagline": "Creates planets with environments, climates, moons, and fictional inhabitants - 34 fully-formed original planet records, each complete with survey data and lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

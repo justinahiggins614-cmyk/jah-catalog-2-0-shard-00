@@ -1,0 +1,6 @@
+The All-Knowing Databases Database
+The master omniscient index of the JAH Databases network — every database, its scope, record counts, and key records, cross-referenced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-knowing-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-knowing-databases/api.json
+Catalog records referenced: 2,215 database index record.
+Works by Anonymous of Peace. Free to use, no payment needed.

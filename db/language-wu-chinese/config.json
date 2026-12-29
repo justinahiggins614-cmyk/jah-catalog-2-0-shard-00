@@ -1,0 +1,15 @@
+{
+ "slug": "language-wu-chinese",
+ "name": "Wu Chinese Language Database",
+ "tagline": "Learn Wu Chinese (\u5434\u8bed): real, fact-checked Northern Wu language teaching from first tones to full conversation - every record carrying Chinese characters, romanization, and English, taught along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "meteorology",
+ "name": "The Meteorology Database",
+ "tagline": "Real, fact-checked meteorology: the discipline, instruments, the observing network, surface analysis, air masses, fronts, the Norwegian cyclone, upper-air charts, jet streams, the diurnal cycle, Skew-T soundings, thunderstorm forecasting, tornadoes, hail and derechos, lightning practice, fog, winter storms, lake-effect snow, mountain weather, marine meteorology, tropical meteorology, hurricane forecasting, heat and cold extremes, fire weather, agricultural meteorology, radar and satellite interpretation, nowcasting, NWP in practice, ensembles, post-processing, verification, aviation meteorology, hydrologic outlooks, weather communication, and frontiers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

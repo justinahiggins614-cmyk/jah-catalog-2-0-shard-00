@@ -1,0 +1,6 @@
+Sumo Combat Database
+Japanese sumo, taught step by step: shiko and basic training, the stance, footwork, and belt grips, and the 82 kimarite winning techniques - pushes, thrusts, throws, and leg trips - every record a full technique with how to do it, ordered along the teaching ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sumo/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sumo/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

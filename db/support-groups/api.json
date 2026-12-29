@@ -1,0 +1,14 @@
+{
+ "slug": "support-groups",
+ "name": "The Support Groups Database",
+ "ai_name": "JAH Support Groups Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "support group record",
+ "id_prefix": "JAH-SPG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

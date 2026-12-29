@@ -1,0 +1,6 @@
+The Communications and Broadcast Databases Database
+Database types for real-time communications: captioning, playout automation, and telecom billing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/communications-broadcast-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/communications-broadcast-databases/api.json
+Catalog records referenced: 3 communications database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

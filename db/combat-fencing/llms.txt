@@ -1,0 +1,6 @@
+Fencing Combat Database
+Sport fencing technique taught step by step: en garde, advance and retreat, the lunge, parries one through eight, riposte, counter-attack, beats, binds, the fleche, right-of-way, and the rules of foil, epee, and sabre - every record a technique with how to do it, in plain body-mechanics language, ladder-ordered from stance to advanced bout craft.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

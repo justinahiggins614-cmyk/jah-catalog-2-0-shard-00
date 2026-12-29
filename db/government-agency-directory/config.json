@@ -1,0 +1,15 @@
+{
+ "slug": "government-agency-directory",
+ "name": "The Government Agency Directory Database",
+ "tagline": "Every US federal agency in one directory: mission, history, responsibilities, jurisdictions, offices, services, leadership, and how each agency serves the public - real, fact-checked agency records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

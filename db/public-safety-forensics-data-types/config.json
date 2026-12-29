@@ -1,0 +1,15 @@
+{
+ "slug": "public-safety-forensics-data-types",
+ "name": "The Public Safety Forensics Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for public safety forensics systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

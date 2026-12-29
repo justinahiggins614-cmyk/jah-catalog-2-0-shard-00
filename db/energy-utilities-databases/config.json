@@ -1,0 +1,15 @@
+{
+ "slug": "energy-utilities-databases",
+ "name": "The Energy and Utilities Databases Database",
+ "tagline": "Database types for energy infrastructure: drilling, pipelines, meters, and plant telemetry.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

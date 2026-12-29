@@ -1,0 +1,14 @@
+{
+ "slug": "everything-spacex",
+ "name": "The Everything SpaceX Database",
+ "ai_name": "JAH Everything SpaceX Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "spacex record",
+ "id_prefix": "JAH-EVSX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

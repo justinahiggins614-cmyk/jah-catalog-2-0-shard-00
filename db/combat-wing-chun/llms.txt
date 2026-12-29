@@ -1,0 +1,6 @@
+Wing Chun Combat Database
+Wing Chun from the ground up: centerline theory, stances, hand techniques, footwork, the three empty-hand forms, chi sao sticking hands, the wooden dummy form, and the traditional weapons - every technique taught step by step with real body mechanics, ladder-ordered from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wing-chun/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wing-chun/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Signature Geological Subsurface Data Database
+The Signature system's expanded treatment of geological subsurface data: the same real subsurface knowledge carried forward, plus Signature-built modeling pipelines, survey frameworks, and data systems original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data-signature/api.json
+Catalog records referenced: 34 geological subsurface data record.
+Works by Anonymous of Peace. Free to use, no payment needed.

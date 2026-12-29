@@ -1,0 +1,6 @@
+The Mineralogy Database
+Real, fact-checked mineralogy: crystal systems and symmetry, Dana and Nickel-Strunz classification, physical properties, optical mineralogy, X-ray crystallography, formation environments, rock-forming and ore minerals, gemstones, and identification methods.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/api.json
+Catalog records referenced: 61 mineralogy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

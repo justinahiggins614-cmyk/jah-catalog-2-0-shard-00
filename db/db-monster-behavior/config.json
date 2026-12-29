@@ -1,0 +1,15 @@
+{
+ "slug": "db-monster-behavior",
+ "name": "The Monster Behavior Database",
+ "tagline": "Gives fictional monsters habits, habitats, motives, and distinctive encounter patterns - 34 fully-formed original monster records, each complete with behavior, ecology, and lore.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

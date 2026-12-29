@@ -1,0 +1,6 @@
+The Assamese Language Database
+Learn Assamese from the ground up: the Assamese script (with its distinctive ৰ ৱ ক্ষ letters), pronunciation, subject-object-verb grammar with classifiers and honorific levels - every record carrying Assamese plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-assamese/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-assamese/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

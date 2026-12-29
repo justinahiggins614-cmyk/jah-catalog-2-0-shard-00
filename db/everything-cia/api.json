@@ -1,0 +1,14 @@
+{
+ "slug": "everything-cia",
+ "name": "The Everything CIA Database",
+ "ai_name": "JAH Everything CIA Historian",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "cia history record",
+ "id_prefix": "JAH-EVCIA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

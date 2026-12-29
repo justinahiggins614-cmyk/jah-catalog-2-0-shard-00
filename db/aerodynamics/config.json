@@ -1,0 +1,15 @@
+{
+ "slug": "aerodynamics",
+ "name": "The Aerodynamics Database",
+ "tagline": "Real, fact-checked aerodynamics: from the four forces, Bernoulli, and the boundary layer through airfoil theory, compressibility, shock waves, transonic and supersonic flight, stability and control, helicopter rotors, wind tunnels, CFD, aeroelasticity, and aircraft design - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

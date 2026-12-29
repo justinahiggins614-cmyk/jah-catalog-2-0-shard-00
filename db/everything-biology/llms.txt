@@ -1,0 +1,6 @@
+The Everything Biology Database
+The complete biology archive: cells, genetics, evolution, ecology, human biology, microbiology, and botany — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/api.json
+Catalog records referenced: 12 biology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

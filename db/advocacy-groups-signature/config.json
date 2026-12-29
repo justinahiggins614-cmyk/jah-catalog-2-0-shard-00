@@ -1,0 +1,15 @@
+{
+ "slug": "advocacy-groups-signature",
+ "name": "The Advocacy Groups Signature Database",
+ "tagline": "Advocacy and cause organizations across the spectrum \u2014 described factually and neutrally.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

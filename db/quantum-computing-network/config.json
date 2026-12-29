@@ -1,0 +1,15 @@
+{
+ "slug": "quantum-computing-network",
+ "name": "The Quantum Computing Network Database",
+ "tagline": "The network layer of quantum computing: real, fact-checked quantum networking - quantum internet, distributed quantum computing, entanglement distribution, quantum repeaters, QKD networks, protocols, topologies, memory nodes, swapping, teleportation networking, and network stacks - taught progressively along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

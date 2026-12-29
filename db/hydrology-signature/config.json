@@ -1,0 +1,15 @@
+{
+ "slug": "hydrology-signature",
+ "name": "The Hydrology Signature Database",
+ "tagline": "His original Signature interpretation of hydrology: the full ladder from water budgets and hydrographs to Darcy's law, Manning's equation, and flood forecasting, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

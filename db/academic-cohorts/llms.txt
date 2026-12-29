@@ -1,0 +1,6 @@
+The Academic Cohorts Database
+Scholarship cohorts, graduating classes, and academic honor groups: how cohorts form and what they become.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/api.json
+Catalog records referenced: 7 academic cohort record.
+Works by Anonymous of Peace. Free to use, no payment needed.

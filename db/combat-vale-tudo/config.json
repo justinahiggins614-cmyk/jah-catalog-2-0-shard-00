@@ -1,0 +1,15 @@
+{
+ "slug": "combat-vale-tudo",
+ "name": "Vale Tudo Combat Database",
+ "tagline": "Brazilian vale tudo - the anything-goes challenge-fighting roots of modern MMA - every record a technique with how to do it in step-by-step body mechanics, ladder-ordered from stance and breakfalls through strikes, clinch, takedowns, ground control, and submissions to heritage, combinations, strategy, and the code of the art.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Everything NASA Database
+The complete NASA archive: programs, landmark missions, field centers, astronauts, and science results — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/api.json
+Catalog records referenced: 12 nasa record.
+Works by Anonymous of Peace. Free to use, no payment needed.

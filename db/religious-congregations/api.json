@@ -1,0 +1,14 @@
+{
+ "slug": "religious-congregations",
+ "name": "The Religious Congregations Database",
+ "ai_name": "JAH Religious Congregations Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "religious congregation record",
+ "id_prefix": "JAH-RLC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

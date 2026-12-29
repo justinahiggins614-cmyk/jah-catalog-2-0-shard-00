@@ -1,0 +1,6 @@
+The Hindi to English Signature Database
+His original Signature language method: the same real Hindi re-taught as his own language instrument - every lesson framed through the Signature lens, from first sounds through the Devanagari script, vocabulary, grammar, and themed sentences, to tenses, stories, idioms, dialogues, and full mastery. Clearly labeled Signature-made, never presented as an outside authority text.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hindi-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hindi-signature/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Krav Maga Combat Database
+Simultaneous defense and attack, defenses against grabs, chokes, and weapon threats, striking, and ground survival: real, fact-checked Israeli krav maga taught step by step from the fighting stance to advanced defenses along the teaching ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-krav-maga/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-krav-maga/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

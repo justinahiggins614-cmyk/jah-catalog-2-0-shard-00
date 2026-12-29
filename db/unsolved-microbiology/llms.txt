@@ -1,0 +1,6 @@
+The Unsolved Microbiology Database
+Thirty-four famous unsolved problems in microbiology - from the great plate count anomaly to whether evolution is a tree or a web - each fact-checked as the world knows it, each carrying the problem, its background, why it matters, and the Signature system's proposed solution path, honestly labeled as proposal, never established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-microbiology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-microbiology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

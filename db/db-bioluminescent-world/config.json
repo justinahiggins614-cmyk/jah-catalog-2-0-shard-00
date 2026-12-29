@@ -1,0 +1,15 @@
+{
+ "slug": "db-bioluminescent-world",
+ "name": "The Bioluminescent World Database",
+ "tagline": "Designs glowing oceans, forests, organisms, and nighttime environments inspired by nature - 34 fully-formed original biome records, each complete with light, life, and wonder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

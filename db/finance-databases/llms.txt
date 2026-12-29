@@ -1,0 +1,6 @@
+The Finance, Banking and Fintech Databases Database
+Database types for money in motion: ledgers, ticks, books, transfers, and market data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-databases/api.json
+Catalog records referenced: 11 finance database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

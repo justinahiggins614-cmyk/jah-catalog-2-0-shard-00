@@ -1,0 +1,15 @@
+{
+ "slug": "language-english-signature",
+ "name": "The English to English Signature Database",
+ "tagline": "His original Signature learner's method: the same 34-lesson ladder through the Signature lens - the alphabet as raw stock, verbs as engines, grammar as the frame of the workshop, idioms as shop shorthand, stories as finished pieces, conversations as field jobs. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

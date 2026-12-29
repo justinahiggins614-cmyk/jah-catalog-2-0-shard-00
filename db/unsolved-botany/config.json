@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-botany",
+ "name": "The Unsolved Botany Database",
+ "tagline": "Thirty-four famous unsolved problems of botany - real, fact-checked, from autumn leaf color to plant consciousness - each with its history, its stakes, and a pointer to the Signature solution approach, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Nanocomposites Database
+Real, fact-checked nanocomposites: from what nanocomposites are through the nanoscale advantage, filler dimensions, matrices, the rule of mixtures, fractions, dispersion, and the interface, through Halpin-Tsai, aspect ratio, percolation, nanotubes, graphene, clay, nanocellulose, metal-matrix and ceramic-matrix systems, processing, characterization, coatings, and electrospun mats, to toughness, EMI shielding, thermal conductivity, barrier, flame retardancy, 3D printing, biomedical uses, self-healing, magnetic systems, modeling, sustainability, safety, and design rules - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanocomposites/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanocomposites/api.json
+Catalog records referenced: 59 nanocomposites record.
+Works by Anonymous of Peace. Free to use, no payment needed.

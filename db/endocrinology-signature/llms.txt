@@ -1,0 +1,6 @@
+The Endocrinology Signature Database
+His original Signature interpretation of the hormone system as the chemical command network of the body: the full ladder from what endocrinology is through the axes, glands, feedback loops, and disorders to therapeutic hormones and the future of hormone medicine, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/endocrinology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/endocrinology-signature/api.json
+Catalog records referenced: 34 endocrinology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

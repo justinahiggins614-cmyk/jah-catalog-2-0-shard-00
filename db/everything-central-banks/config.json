@@ -1,0 +1,15 @@
+{
+ "slug": "everything-central-banks",
+ "name": "The Everything Central Banks Database",
+ "tagline": "The complete central-banking archive: the system, major institutions, policy tools, and history \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "virology",
+ "name": "The Virology Database",
+ "tagline": "Real, fact-checked virology: virus structure and classification (Baltimore), replication cycles, bacteriophages, plant/animal/human viruses, emerging viruses, vaccines and antivirals, diagnostic methods, epidemiology of viral disease, and lab techniques.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

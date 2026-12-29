@@ -1,0 +1,15 @@
+{
+ "slug": "legacy-inscription-solver-signature",
+ "name": "The Legacy Inscription Solver Signature Database",
+ "tagline": "The Signature system proposed readings for legacy and undeciphered inscriptions - Linear A, the Indus script, Rongorongo, Proto-Elamite, the Phaistos Disc and more - every reading opened with the exact label Signature-generated proposed reading - not established scholarship, laid out step by step with assumptions, reasoning, confirming and refuting evidence, and honest limits. Clearly labeled Signature work, never presented as real decipherment.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

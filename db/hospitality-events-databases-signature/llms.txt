@@ -1,0 +1,6 @@
+The Hospitality and Event Ticketing Signature Databases Signature Database
+Database types for venues and events: seat maps, pricing tiers, and ticket validation.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-events-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-events-databases-signature/api.json
+Catalog records referenced: 1 hospitality database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

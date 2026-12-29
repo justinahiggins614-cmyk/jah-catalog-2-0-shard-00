@@ -1,0 +1,15 @@
+{
+ "slug": "marginalia-lost-knowledge-databases-signature",
+ "name": "The Marginalia, Micro-History and Lost Knowledge Signature Databases Database",
+ "tagline": "Database catalogs for the overlooked: marginalia, mysteries, phantom islands, zines, ruins, and web relics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

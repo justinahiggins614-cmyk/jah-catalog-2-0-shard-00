@@ -1,0 +1,6 @@
+The Describing Solves Database
+All types of describing solves: how problems and their solutions are described and worked through, across every type - worked examples, solution schemas and templates, proof and explanation write-ups, diagnostic narratives, repair walkthroughs, how-to-describe methods, and solution presentations for math, science, engineering, craft, and everyday problems. Real, documented knowledge, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/describing-solves/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/describing-solves/api.json
+Catalog records referenced: 34 solution-description record.
+Works by Anonymous of Peace. Free to use, no payment needed.

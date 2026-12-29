@@ -1,0 +1,6 @@
+The Transportation Telemetry Signature Databases Signature Database
+Database types for transport in motion: rolling stock, wayside detectors, and fleet telemetry.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/api.json
+Catalog records referenced: 1 transport database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

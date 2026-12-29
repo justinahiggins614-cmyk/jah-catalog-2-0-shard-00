@@ -1,0 +1,15 @@
+{
+ "slug": "occupational-health-safety-signature",
+ "name": "Signature Occupational Health and Safety Database",
+ "tagline": "The Signature system's expanded treatment of occupational health and safety: the same real safety knowledge carried forward, plus Signature-built hazard models, prevention systems, and safety-management frameworks original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

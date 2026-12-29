@@ -1,0 +1,6 @@
+The Everything Chemistry Database
+The complete chemistry archive: general, organic, physical chemistry, and biochemistry — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-chemistry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-chemistry/api.json
+Catalog records referenced: 12 chemistry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

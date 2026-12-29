@@ -1,0 +1,15 @@
+{
+ "slug": "network-interconnect-taxonomy",
+ "name": "The Network and Interconnect Taxonomy Database",
+ "tagline": "Taxonomy terms for network and interconnect \u2014 execution environments, categories, and classification vocabulary.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

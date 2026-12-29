@@ -1,0 +1,6 @@
+The Tunneling Signature Database
+His original Signature interpretation of tunneling engineering: the full ladder from what tunneling is through ground classification, rock support, TBMs, ventilation, lining design, and economics, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tunneling-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tunneling-signature/api.json
+Catalog records referenced: 49 tunneling record.
+Works by Anonymous of Peace. Free to use, no payment needed.

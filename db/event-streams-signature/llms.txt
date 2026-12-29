@@ -1,0 +1,6 @@
+The Event Streams Signature Database
+His original Signature Stream Method: every event a signed testimony carrying its lineage stamp, the log the ledger of testimony, the stream the river, replay the return. The full ladder from what an event is through timestamps, logs, schemas, causality, partitions, and delivery semantics, through CDC, outbox, event stores, snapshots, offsets, sourcing, processing, and replay, to sagas, exactly-once, governance, observability, and time travel, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/api.json
+Catalog records referenced: 34 event stream record.
+Works by Anonymous of Peace. Free to use, no payment needed.

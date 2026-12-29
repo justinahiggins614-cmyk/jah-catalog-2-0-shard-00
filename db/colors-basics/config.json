@@ -1,0 +1,15 @@
+{
+ "slug": "colors-basics",
+ "name": "The Colors Basics Database",
+ "tagline": "Learn color from the ground up: real, fact-checked foundational color knowledge - color families, primary secondary and tertiary colors, color mixing, the color wheel, shades tints and tones, color names, and how eyes see color - taught progressively along the ladder from simple foundations to compounded families to advanced codes and harmonies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Artificial Narrow Intelligence Database
+Artificial narrow intelligence, per domain: vision, language, robotics, games, and science — each ability documented with how it works and how to build it — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/artificial-narrow-intelligence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/artificial-narrow-intelligence/api.json
+Catalog records referenced: 48 narrow AI ability.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-sunny-day-adventure-signature",
+ "name": "The Sunny Day Adventure Database Signature Database",
+ "tagline": "Outdoor activities suited to weather, location, and available time. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

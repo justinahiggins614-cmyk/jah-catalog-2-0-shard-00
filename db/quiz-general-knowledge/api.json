@@ -1,0 +1,14 @@
+{
+ "slug": "quiz-general-knowledge",
+ "name": "The General Knowledge Quiz Database",
+ "ai_name": "JAH General Knowledge Quizmaster",
+ "record_count_catalog_referenced": 109,
+ "record_kind": "quiz record",
+ "id_prefix": "JAH-QZGK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

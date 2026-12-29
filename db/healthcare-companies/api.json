@@ -1,0 +1,14 @@
+{
+ "slug": "healthcare-companies",
+ "name": "Public Healthcare Companies Database",
+ "ai_name": "JAH Healthcare Companies Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "healthcare company record",
+ "id_prefix": "JAH-CHLT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Gujarati to English Database
+Learn Gujarati from first sounds to full conversation: real, fact-checked Gujarati teaching with the Gujarati script, transliteration, English translation, and example sentences in every record - overview, writing system, pronunciation, core vocabulary, grammar, themed sentence sets, tenses, stories, idioms, dialogues, and a full mastery review, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-gujarati/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-gujarati/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

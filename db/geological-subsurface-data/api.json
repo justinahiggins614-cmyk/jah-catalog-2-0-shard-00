@@ -1,0 +1,14 @@
+{
+ "slug": "geological-subsurface-data",
+ "name": "The Geological Subsurface Data Database",
+ "ai_name": "JAH Geological Subsurface Data Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "geological subsurface data record",
+ "id_prefix": "JAH-SUBG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

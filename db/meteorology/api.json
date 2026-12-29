@@ -1,0 +1,14 @@
+{
+ "slug": "meteorology",
+ "name": "The Meteorology Database",
+ "ai_name": "JAH Meteorology Archivist",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "meteorology record",
+ "id_prefix": "JAH-MET-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

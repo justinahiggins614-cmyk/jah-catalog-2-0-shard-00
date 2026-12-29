@@ -1,0 +1,6 @@
+The Econometrics Database
+Real, fact-checked econometrics: the discipline from data types, correlation vs causation, and OLS through regression diagnostics, causal methods, panel data, time-series econometrics, and advanced estimation - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/econometrics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/econometrics/api.json
+Catalog records referenced: 36 econometrics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

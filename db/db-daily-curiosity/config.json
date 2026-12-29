@@ -1,0 +1,15 @@
+{
+ "slug": "db-daily-curiosity",
+ "name": "The Daily Curiosity Database Database",
+ "tagline": "A new discovery, question, or experiment for everyday exploration. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

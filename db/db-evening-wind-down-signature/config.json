@@ -1,0 +1,15 @@
+{
+ "slug": "db-evening-wind-down-signature",
+ "name": "The Evening Wind-Down Database Signature Database",
+ "tagline": "Customizable activities for a calmer transition into the evening. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

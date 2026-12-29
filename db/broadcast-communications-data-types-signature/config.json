@@ -1,0 +1,15 @@
+{
+ "slug": "broadcast-communications-data-types-signature",
+ "name": "The Broadcast Communications Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for broadcast communications systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

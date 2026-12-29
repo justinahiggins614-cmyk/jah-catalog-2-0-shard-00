@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-genetics",
+ "name": "The Unsolved Genetics Database",
+ "tagline": "Thirty-four real unsolved problems of genetics - what the non-coding genome does, missing heritability, the genotype-phenotype map, gene-environment interplay, epigenetic inheritance, the evolution of sex, the origin of the genetic code - each fact-checked, each taught progressively along the ladder, each pointing to the Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

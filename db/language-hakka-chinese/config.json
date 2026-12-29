@@ -1,0 +1,15 @@
+{
+ "slug": "language-hakka-chinese",
+ "name": "The Hakka Chinese to English Database",
+ "tagline": "Learn Hakka Chinese with English translations: characters and romanizations, pronunciation and the six tones, core vocabulary with sentences, grammar essentials, themed sentence sets, aspect and tense, stories, idioms, and conversations - every line in Hakka with English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Spintronic and Magnetic Memory Signature Databases Signature Database
+Database types for spin-based memory: skyrmion lattices, racetrack channels, and magnetoresistive readout.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spintronic-memory-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spintronic-memory-databases-signature/api.json
+Catalog records referenced: 1 spintronic memory database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

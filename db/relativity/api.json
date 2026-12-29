@@ -1,0 +1,14 @@
+{
+ "slug": "relativity",
+ "name": "The Relativity Database",
+ "ai_name": "JAH Relativity Archivist",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "relativity record",
+ "id_prefix": "JAH-REL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

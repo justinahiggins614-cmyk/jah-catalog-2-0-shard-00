@@ -1,0 +1,15 @@
+{
+ "slug": "fuel-types",
+ "name": "The Fuel Types Database",
+ "tagline": "Established fuel types: the real, fact-checked properties, production, uses, handling and safety, and energy density of every established fuel - from wood, coal, and kerosene through gasoline, diesel, natural gas, biofuels, jet fuel, and hydrogen to uranium and the refinery systems that make them - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

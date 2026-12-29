@@ -1,0 +1,15 @@
+{
+ "slug": "price-profit-tracking",
+ "name": "The Price and Profit Tracking Database",
+ "tagline": "Know what things are worth across time: real, fact-checked price and profit records - price anatomy, time-series tracking of gold, oil, housing, and equities, inflation adjustment, depreciation and appreciation, the three valuation approaches, ballpark-estimation heuristics for new things, and profit margins by category - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

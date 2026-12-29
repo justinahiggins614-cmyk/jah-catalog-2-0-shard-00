@@ -1,0 +1,6 @@
+The Everything Linguistics and Language Database
+The complete linguistics archive: phonetics, phonology, morphology, syntax, semantics, acquisition, and sociolinguistics — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-linguistics-language/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-linguistics-language/api.json
+Catalog records referenced: 12 linguistics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

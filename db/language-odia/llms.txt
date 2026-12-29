@@ -1,0 +1,6 @@
+The Odia to English Database
+Learn Odia with English translations: the Odia script and writing system, pronunciation and phonology, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses, stories, idioms, and conversations - every line in Odia with English translation and romanization, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-odia/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-odia/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

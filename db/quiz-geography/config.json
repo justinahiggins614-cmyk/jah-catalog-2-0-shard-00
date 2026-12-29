@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-geography",
+ "name": "The Geography Quiz Database",
+ "tagline": "Test yourself with complete geography quizzes: ten fact-checked questions on countries, capitals, landforms, rivers, and maps in every record, with the full answer key at the bottom. Taught along the ladder from easy starters to the grand challenge.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

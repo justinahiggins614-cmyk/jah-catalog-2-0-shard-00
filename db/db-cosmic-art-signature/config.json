@@ -1,0 +1,15 @@
+{
+ "slug": "db-cosmic-art-signature",
+ "name": "The Cosmic Art Signature Database",
+ "tagline": "Generates concepts for galaxies, nebulae, alien skies, and spectacular space imagery - 34 fully-formed original cosmic records, each complete with composition, palette, and wonder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

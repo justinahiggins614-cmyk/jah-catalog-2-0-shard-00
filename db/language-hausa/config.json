@@ -1,0 +1,15 @@
+{
+ "slug": "language-hausa",
+ "name": "The Hausa to English Database",
+ "tagline": "Learn Hausa with English translations: the Boko alphabet and writing system, pronunciation and tone, core vocabulary with sentences, grammar essentials, themed sentence sets, the TAM verb system, stories, idioms, and conversations - every line in Hausa with English, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "end-of-life-disposal-procedures",
+ "name": "The End-of-Life Disposal Procedures Database",
+ "tagline": "Disassembly sequences, hazardous-material handling, recycling streams, reuse options, and compliant disposal procedures for retired equipment.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

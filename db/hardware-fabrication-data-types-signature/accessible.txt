@@ -1,0 +1,6 @@
+The Hardware Fabrication Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for hardware fabrication systems.
+7 catalog data type record records (referenced, not copied here).
+AI: JAH Hardware Fabrication Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-data-types-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

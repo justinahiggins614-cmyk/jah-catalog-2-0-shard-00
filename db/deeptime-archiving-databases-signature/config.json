@@ -1,0 +1,15 @@
+{
+ "slug": "deeptime-archiving-databases-signature",
+ "name": "The Deep-Time Archiving Signature Database",
+ "tagline": "Signature-original design catalogs for eternity: nuclear clocks, first-contact primers, granite vaults, beacons, genetic re-boot packages, and the Grand Unified Catalog. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

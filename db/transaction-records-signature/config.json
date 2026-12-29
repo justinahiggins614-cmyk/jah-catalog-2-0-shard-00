@@ -1,0 +1,15 @@
+{
+ "slug": "transaction-records-signature",
+ "name": "The Transaction Records Signature Database",
+ "tagline": "His original Signature Transaction Method: every transaction a sealed covenant between parties, the ledger the book of covenants, reconciliation the truth-telling, the idempotency seal that cannot be double-stamped, and the audit trail the unbroken chain of witness. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

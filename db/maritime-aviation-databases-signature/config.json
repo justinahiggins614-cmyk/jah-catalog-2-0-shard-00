@@ -1,0 +1,15 @@
+{
+ "slug": "maritime-aviation-databases-signature",
+ "name": "The Maritime, Aviation and Transportation History Signature Databases Database",
+ "tagline": "Database catalogs for movement: watercraft, wayfinding, aircraft, trade winds, locomotives, and logbooks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

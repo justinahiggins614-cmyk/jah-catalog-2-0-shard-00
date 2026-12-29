@@ -1,0 +1,15 @@
+{
+ "slug": "nanofluidics-signature",
+ "name": "The Nanofluidics Signature Database",
+ "tagline": "His original Signature interpretation of nanofluidics: the full ladder from what nanofluidics is through scale, charge, slip, and fabrication to selectivity, power, sensing, and ionic circuits, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

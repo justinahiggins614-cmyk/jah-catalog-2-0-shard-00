@@ -1,0 +1,15 @@
+{
+ "slug": "db-lore-keeper-signature",
+ "name": "The Lore Keeper Signature Database",
+ "tagline": "Maintains consistent facts, timelines, locations, characters, and rules across a fictional setting - 34 fully-formed original archive records, each complete with holdings, timelines, and canon law.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Loving Statements Database
+Loving statements for partners, family, and friends: expressions of love, devotion, and appreciation, each record a full statement with when-to-say-it and how-to-personalize guidance - warm and sincere, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loving-statements/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loving-statements/api.json
+Catalog records referenced: 59 loving statement record.
+Works by Anonymous of Peace. Free to use, no payment needed.

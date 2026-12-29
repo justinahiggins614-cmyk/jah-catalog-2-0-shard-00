@@ -1,0 +1,15 @@
+{
+ "slug": "db-fractal-worlds-signature",
+ "name": "The Fractal Worlds Signature Database",
+ "tagline": "Explores intricate repeating patterns and creates ideas for mesmerizing mathematical art - 34 fully-formed original fractal records, each complete with structure, depth, and wonder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

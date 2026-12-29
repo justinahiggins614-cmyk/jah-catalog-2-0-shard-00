@@ -1,0 +1,6 @@
+The Manufacturing Cost Signature Database
+His original Signature Cost Method: every unit cost a sworn accounting, the BOM a covenant of parts, margin the honor earned between maker and buyer, scale the discipline that turns cents into abundance. The full ladder from what a manufacturing cost is through the BOM, labor, overhead, tooling, and scale, to margin math, break-even, lifecycle, and the 20-cent lesson, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-signature/api.json
+Catalog records referenced: 34 manufacturing cost record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Yoruba to English Database
+Learn Yoruba with English translations: the 25-letter alphabet and writing system, pronunciation and the three tones, core vocabulary with sentences, grammar essentials, themed sentence sets, the aspect-marker verb system, stories, idioms, and conversations - every line in Yoruba with English, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-yoruba/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-yoruba/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

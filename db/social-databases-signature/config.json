@@ -1,0 +1,15 @@
+{
+ "slug": "social-databases-signature",
+ "name": "The Social Media and Communications Signature Databases Signature Database",
+ "tagline": "Database types for human connection: graphs, chats, moderation, feeds, and forums.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

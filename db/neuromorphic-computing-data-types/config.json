@@ -1,0 +1,15 @@
+{
+ "slug": "neuromorphic-computing-data-types",
+ "name": "The Neuromorphic Computing Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for neuromorphic computing systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "combat-boxing",
+ "name": "Boxing Combat Database",
+ "ai_name": "JAH Boxing Combat Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "combat technique record",
+ "id_prefix": "JAH-CBBOX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

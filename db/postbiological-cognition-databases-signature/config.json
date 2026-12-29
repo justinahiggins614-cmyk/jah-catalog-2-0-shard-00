@@ -1,0 +1,15 @@
+{
+ "slug": "postbiological-cognition-databases-signature",
+ "name": "The Post-Biological Cognition Signature Database",
+ "tagline": "Signature-original design catalogs for mind futures: connectomes, mind-transfer validation, qualia, brain-to-brain protocols, and AGI alignment. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

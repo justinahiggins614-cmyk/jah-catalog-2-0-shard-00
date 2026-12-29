@@ -1,0 +1,14 @@
+{
+ "slug": "metrology-measurement-databases",
+ "name": "The Specialized Data, Measurement and Metrology Databases Database",
+ "ai_name": "JAH Metrology Catalog Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "metrology catalog record",
+ "id_prefix": "JAH-METR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

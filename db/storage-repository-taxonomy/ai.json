@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Storage and Repository Taxonomist",
+ "slug": "storage-repository-taxonomy",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 28
+}

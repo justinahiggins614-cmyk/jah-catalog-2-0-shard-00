@@ -1,0 +1,6 @@
+The Meteorology Database
+Real, fact-checked meteorology: the discipline, instruments, the observing network, surface analysis, air masses, fronts, the Norwegian cyclone, upper-air charts, jet streams, the diurnal cycle, Skew-T soundings, thunderstorm forecasting, tornadoes, hail and derechos, lightning practice, fog, winter storms, lake-effect snow, mountain weather, marine meteorology, tropical meteorology, hurricane forecasting, heat and cold extremes, fire weather, agricultural meteorology, radar and satellite interpretation, nowcasting, NWP in practice, ensembles, post-processing, verification, aviation meteorology, hydrologic outlooks, weather communication, and frontiers.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/api.json
+Catalog records referenced: 36 meteorology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

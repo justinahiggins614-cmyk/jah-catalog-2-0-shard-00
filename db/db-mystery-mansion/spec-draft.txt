@@ -1,0 +1,3 @@
+Spec draft — The Mystery Mansion Database
+Draft only, not filed. Slug db-mystery-mansion; 34 catalog mystery mansion record records (referenced). AI JAH Mystery Mansion Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,14 @@
+{
+ "slug": "technology-companies",
+ "name": "Public Technology Companies Database",
+ "ai_name": "JAH Technology Companies Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "technology company record",
+ "id_prefix": "JAH-CTEC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

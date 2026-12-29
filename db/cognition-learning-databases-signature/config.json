@@ -1,0 +1,15 @@
+{
+ "slug": "cognition-learning-databases-signature",
+ "name": "The Cognition, Learning and Psychological Framework Signature Databases Database",
+ "tagline": "Database catalogs for minds: heuristics, pedagogy, consciousness, therapy, memory, and neurodiversity.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

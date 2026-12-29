@@ -1,0 +1,8 @@
+{
+ "name": "The Everything Earth Science Database",
+ "short_name": "everything-earth-science",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

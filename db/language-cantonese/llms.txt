@@ -1,0 +1,6 @@
+The Cantonese Language Database
+Learn Cantonese: real, fact-checked 粵語 linguistics - every record carrying Chinese characters, Jyutping romanization, and English translation with example sentences, taught progressively along the ladder from tones and sounds through words and grammar to stories, idioms, and conversations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cantonese/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cantonese/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

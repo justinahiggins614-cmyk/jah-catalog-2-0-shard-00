@@ -1,0 +1,15 @@
+{
+ "slug": "gen-dream-bedroom-studio",
+ "name": "The Dream Bedroom Studio Database",
+ "tagline": "Bedroom themes balancing visual appeal, comfort, space, and budget. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

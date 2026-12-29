@@ -1,0 +1,6 @@
+The Workflow and Case Records Database
+Tasks, ownership, status transitions, deadlines, dependencies, and outcomes: real, fact-checked operational workflow and case data - workflow patterns, state machines, BPMN 2.0, case-management lifecycles, SLA tracking, escalation paths, handoffs, and audit trails of status changes - taught progressively along the ladder.
+34 catalog workflow and case record records (referenced, not copied here).
+AI: JAH Workflow and Case Records Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workflow-case-records/
+Works by Anonymous of Peace. Free to use, no payment needed.

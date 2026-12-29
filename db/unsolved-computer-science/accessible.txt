@@ -1,0 +1,6 @@
+The Unsolved Computer Science Database
+The great unsolved problems of computer science: real, fact-checked, famous open problems - P vs NP, quantum limits, crypto foundations, halting-problem relatives, sorting and matrix bounds, proof complexity, AI alignment and interpretability - taught progressively along the ladder.
+34 catalog unsolved problem record records (referenced, not copied here).
+AI: JAH Unsolved Computer Science Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-computer-science/
+Works by Anonymous of Peace. Free to use, no payment needed.

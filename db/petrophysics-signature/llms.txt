@@ -1,0 +1,6 @@
+The Petrophysics Signature Database
+His original Signature interpretation of petrophysics: the full ladder from porosity, permeability, and saturation through Archie's equation, well logging, capillary pressure, NMR, formation testing, and reservoir characterization, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/api.json
+Catalog records referenced: 32 petrophysics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

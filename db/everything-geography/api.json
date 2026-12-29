@@ -1,0 +1,14 @@
+{
+ "slug": "everything-geography",
+ "name": "The Everything Geography Database",
+ "ai_name": "JAH Everything Geography Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "geography record",
+ "id_prefix": "JAH-EVG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

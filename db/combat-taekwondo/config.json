@@ -1,0 +1,15 @@
+{
+ "slug": "combat-taekwondo",
+ "name": "The Taekwondo Combat Database",
+ "tagline": "Korean taekwondo, taught step by step: stances, hand techniques, the full kicking arsenal, poomsae and tul forms, sparring principles - real fact-checked technique with real Korean names and translations, every record carrying how to do it, key points, requirements, standards, and citations, ladder-ordered from basic stances to advanced forms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

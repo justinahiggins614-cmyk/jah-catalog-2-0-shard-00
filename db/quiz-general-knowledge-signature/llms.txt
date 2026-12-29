@@ -1,0 +1,6 @@
+The General Knowledge Quiz Signature Database
+His original Signature Quiz Method: the same teaching ladder from easy warm-ups through compounded trials to the grand final, reframed as Signature science - every quiz a covenant between the quizmaster and the taker, every answer a sealed verdict revealed at the bottom. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge-signature/api.json
+Catalog records referenced: 79 quiz record.
+Works by Anonymous of Peace. Free to use, no payment needed.

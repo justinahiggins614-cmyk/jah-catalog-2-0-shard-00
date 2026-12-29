@@ -1,0 +1,6 @@
+Muay Thai Combat Database
+The art of eight limbs, taught step by step: real, fact-checked Muay Thai technique knowledge - punches, elbows, knees, kicks, clinch work, sweeps and dumps, and conditioning methods - every record carrying the Thai name with translation and full body mechanics, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

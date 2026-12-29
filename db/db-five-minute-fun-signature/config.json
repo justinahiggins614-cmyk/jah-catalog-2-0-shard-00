@@ -1,0 +1,15 @@
+{
+ "slug": "db-five-minute-fun-signature",
+ "name": "The Five-Minute Fun Database Signature Database",
+ "tagline": "Quick puzzles, creative prompts, and mini activities for brief breaks. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

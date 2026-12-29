@@ -1,0 +1,15 @@
+{
+ "slug": "everything-mathematics",
+ "name": "The Everything Mathematics Database",
+ "tagline": "The complete mathematics archive: foundations, algebra, geometry, calculus, probability, and number theory \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Audio Speech Data Database
+Audio speech data from the ground up: how sound becomes data, speech corpora with aligned transcripts, speaker diarization and separation, acoustic analysis, feature extraction, and dataset stewardship - every record carrying the full entry taught progressively along the ladder.
+34 catalog audio speech data record records (referenced, not copied here).
+AI: JAH Audio Speech Data Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-data/
+Works by Anonymous of Peace. Free to use, no payment needed.

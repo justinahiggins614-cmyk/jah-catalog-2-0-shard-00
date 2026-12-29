@@ -1,0 +1,14 @@
+{
+ "slug": "metrology-calibration-laboratory-signature",
+ "name": "The Metrology and Calibration Laboratory Signature Database",
+ "ai_name": "JAH Metrology Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "metrology record",
+ "id_prefix": "JAH-MCLS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

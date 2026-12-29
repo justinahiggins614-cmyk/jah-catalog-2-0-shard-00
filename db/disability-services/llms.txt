@@ -1,0 +1,6 @@
+The Disability Services Database
+Disability services from the ground up: rights and accommodations, assistive products, independent living, accessibility requirements, and support services - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/api.json
+Catalog records referenced: 34 disability service record.
+Works by Anonymous of Peace. Free to use, no payment needed.

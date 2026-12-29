@@ -1,0 +1,8 @@
+{
+ "name": "The JAH Signature Number Line Database",
+ "short_name": "jah-number-line",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

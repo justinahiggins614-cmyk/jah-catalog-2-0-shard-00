@@ -1,0 +1,3 @@
+Spec draft — The Actuators and Sensors Database
+Draft only, not filed. Slug actuators-sensors; 32 catalog actuators and sensors record records (referenced). AI JAH Actuators Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "everything-earth-science",
+ "name": "The Everything Earth Science Database",
+ "tagline": "The complete earth science archive: geology, meteorology, hydrology, oceanography, and hazards \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "nanocomposites",
+ "name": "The Nanocomposites Database",
+ "tagline": "Real, fact-checked nanocomposites: from what nanocomposites are through the nanoscale advantage, filler dimensions, matrices, the rule of mixtures, fractions, dispersion, and the interface, through Halpin-Tsai, aspect ratio, percolation, nanotubes, graphene, clay, nanocellulose, metal-matrix and ceramic-matrix systems, processing, characterization, coatings, and electrospun mats, to toughness, EMI shielding, thermal conductivity, barrier, flame retardancy, 3D printing, biomedical uses, self-healing, magnetic systems, modeling, sustainability, safety, and design rules - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

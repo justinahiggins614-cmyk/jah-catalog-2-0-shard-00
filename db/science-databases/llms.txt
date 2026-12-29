@@ -1,0 +1,6 @@
+The Scientific, Engineering and Physics Databases Database
+Database types for the lab: meshes, collisions, spectra, synthesis, and materials.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-databases/api.json
+Catalog records referenced: 10 science database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

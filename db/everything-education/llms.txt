@@ -1,0 +1,6 @@
+The Everything Education Database
+The complete education archive: learning science, teaching, literacy, and educational technology — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-education/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-education/api.json
+Catalog records referenced: 12 education record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Media Communications Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for media communications systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-communications-data-types-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-communications-data-types-signature/api.json
+Catalog records referenced: 1 data type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

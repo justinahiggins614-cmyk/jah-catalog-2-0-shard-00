@@ -1,0 +1,6 @@
+The English to English Database
+Learn English in English itself: the alphabet, the 44 sounds, core vocabulary with full example sentences, grammar essentials, themed sentence sets for daily life, tenses, idioms, stories, and full conversations - a complete 34-lesson ladder from first letters to fluent sentences, every lesson with real drills and working demonstration programs.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-english/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-english/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

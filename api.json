@@ -1,12 +1,14 @@
 {
  "name": "Catalog 2.0 shard-00 API",
- "homes_live": 1999,
+ "homes_live": 2997,
  "shard_total": 5000,
  "catalog_total_databases": 88336,
- "records_catalog_sum_referenced": 10676321,
+ "records_catalog_sum_referenced": 10710057,
  "registry": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/registry.json",
  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
  "held_boundary": [
-  "laser-weapons (held in earlier range)"
+  "laser-weapons (held in earlier range)",
+  "db-fantasy-weapon-design (boundary-held wave7)",
+  "db-fantasy-weapon-design-signature (boundary-held wave7)"
  ]
 }

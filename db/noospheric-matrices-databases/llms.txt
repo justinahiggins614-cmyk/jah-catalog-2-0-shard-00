@@ -1,0 +1,6 @@
+The Metaphysical and Noospheric Matrices Databases Database
+Database types for consciousness matrices: noospheric caches, karmic ledgers, archetype templates, and qualia tables.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-databases/api.json
+Catalog records referenced: 6 noospheric matrix database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

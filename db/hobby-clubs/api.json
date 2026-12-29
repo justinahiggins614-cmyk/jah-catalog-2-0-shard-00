@@ -1,0 +1,14 @@
+{
+ "slug": "hobby-clubs",
+ "name": "The Hobby Clubs Database",
+ "ai_name": "JAH Hobby Clubs Archivist",
+ "record_count_catalog_referenced": 132,
+ "record_kind": "hobby club record",
+ "id_prefix": "JAH-HBC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

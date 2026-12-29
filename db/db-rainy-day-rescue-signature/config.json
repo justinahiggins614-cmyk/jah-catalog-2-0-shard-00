@@ -1,0 +1,15 @@
+{
+ "slug": "db-rainy-day-rescue-signature",
+ "name": "The Rainy Day Rescue Database Signature Database",
+ "tagline": "Indoor projects, games, crafts, and entertainment for wet weather. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

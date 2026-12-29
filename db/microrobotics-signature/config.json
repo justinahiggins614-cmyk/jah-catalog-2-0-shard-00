@@ -1,0 +1,15 @@
+{
+ "slug": "microrobotics-signature",
+ "name": "The Microrobotics Signature Database",
+ "tagline": "His original Signature interpretation of microrobotics: the full ladder from what microrobotics is through scaling laws, MEMS, actuation, sensing, power, locomotion, control, swarms, medical microrobots, self-assembly, reliability, and the economics roadmap, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

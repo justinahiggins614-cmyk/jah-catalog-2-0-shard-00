@@ -1,0 +1,15 @@
+{
+ "slug": "geological-subsurface-data",
+ "name": "The Geological Subsurface Data Database",
+ "tagline": "Geological subsurface data from the ground up: borehole logs, strata columns, geophysical surveys, 3D geological models, and subsurface stewardship - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

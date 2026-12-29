@@ -1,0 +1,14 @@
+{
+ "slug": "corrosion-degradation-science",
+ "name": "The Corrosion and Degradation Science Database",
+ "ai_name": "JAH Corrosion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "corrosion science record",
+ "id_prefix": "JAH-CDS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

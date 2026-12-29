@@ -1,0 +1,6 @@
+The Taxonomy Signature Database
+His original Signature interpretation of taxonomy: the full ladder from reading a scientific name to phylogenomics and the PhyloCode, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy-signature/api.json
+Catalog records referenced: 36 taxonomy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

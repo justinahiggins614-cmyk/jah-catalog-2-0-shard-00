@@ -1,0 +1,14 @@
+{
+ "slug": "combat-karate",
+ "name": "Karate Combat Database",
+ "ai_name": "JAH Karate Combat Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "combat technique record",
+ "id_prefix": "JAH-CBK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

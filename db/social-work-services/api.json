@@ -1,0 +1,14 @@
+{
+ "slug": "social-work-services",
+ "name": "The Social Work Services Database",
+ "ai_name": "JAH Social Work Services Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "social work service record",
+ "id_prefix": "JAH-SWS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

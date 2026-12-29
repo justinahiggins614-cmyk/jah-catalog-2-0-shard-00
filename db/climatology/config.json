@@ -1,0 +1,15 @@
+{
+ "slug": "climatology",
+ "name": "The Climatology Database",
+ "tagline": "Real, fact-checked climatology: Earth's energy balance, the greenhouse effect, albedo, seasons, atmospheric layers, the water cycle, winds and the Coriolis effect, the general circulation, jet streams, ocean heat transport, the Koeppen classification, monsoons, ENSO, teleconnections, forcings, feedbacks, climate sensitivity, the carbon cycle, the ozone layer, urban heat islands, tree rings, ice cores, climate models, ice ages, Milankovitch cycles, the thermohaline circulation, attribution, tipping points, sea level rise, geoengineering, and frontiers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

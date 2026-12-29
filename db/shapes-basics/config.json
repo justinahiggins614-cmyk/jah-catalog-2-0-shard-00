@@ -1,0 +1,15 @@
+{
+ "slug": "shapes-basics",
+ "name": "The Shapes Basics Database",
+ "tagline": "Names, properties, sides, vertices, faces, real-world examples, and symmetry for 2D shapes (circle, triangle, square, rectangle, polygons) and 3D shapes (cube, sphere, cylinder, cone, pyramid) - real, fact-checked foundational geometry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

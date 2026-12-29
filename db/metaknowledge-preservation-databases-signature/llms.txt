@@ -1,0 +1,6 @@
+The Metaknowledge, Preservation and Future Archiving Signature Databases Database
+Database catalogs for memory itself: media durability, warnings, primers, vaults, schemas, and error taxonomies.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaknowledge-preservation-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaknowledge-preservation-databases-signature/api.json
+Catalog records referenced: 10 metaknowledge catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Everything Free Market Database
+The complete free-market archive: mechanisms, history, participants, and data — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-free-market/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-free-market/api.json
+Catalog records referenced: 12 free market record.
+Works by Anonymous of Peace. Free to use, no payment needed.

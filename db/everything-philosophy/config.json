@@ -1,0 +1,15 @@
+{
+ "slug": "everything-philosophy",
+ "name": "The Everything Philosophy Database",
+ "tagline": "The complete philosophy archive: logic, ethics, metaphysics, epistemology, and value theory \u2014 plus Signature editions. Scholarly throughout.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

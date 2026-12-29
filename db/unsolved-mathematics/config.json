@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-mathematics",
+ "name": "The Unsolved Mathematics Database",
+ "tagline": "Thirty-four famous unsolved mathematics problems, from Goldbach to the Yang-Mills mass gap: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

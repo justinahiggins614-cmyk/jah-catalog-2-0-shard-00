@@ -1,0 +1,6 @@
+The Seismology Database
+Real, fact-checked seismology: seismic wave types, earthquake mechanics and elastic rebound, fault systems, seismometers and seismogram reading, earthquake location, Richter/moment-magnitude/Mercalli scales, seismic networks, focal mechanisms, aftershocks, tsunamis, hazard maps, early warning, tomography, reflection, refraction, induced seismicity, slow slip, source spectra, stress drop, ground motion prediction, site response, paleoseismology, recurrence, PSHA, anisotropy, receiver functions, interferometry, deep Earth structure, forecasting, and seismic building codes.
+36 catalog seismology record records (referenced, not copied here).
+AI: JAH Seismology Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/
+Works by Anonymous of Peace. Free to use, no payment needed.

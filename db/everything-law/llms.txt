@@ -1,0 +1,6 @@
+The Everything Law Database
+The complete law archive: public, criminal, civil law, and legal practice — plus Signature editions. Educational reference.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-law/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-law/api.json
+Catalog records referenced: 12 law record.
+Works by Anonymous of Peace. Free to use, no payment needed.

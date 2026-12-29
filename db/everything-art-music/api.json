@@ -1,0 +1,14 @@
+{
+ "slug": "everything-art-music",
+ "name": "The Everything Art and Music Database",
+ "ai_name": "JAH Everything Art and Music Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "art and music record",
+ "id_prefix": "JAH-EVAM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

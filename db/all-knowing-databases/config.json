@@ -1,0 +1,15 @@
+{
+ "slug": "all-knowing-databases",
+ "name": "The All-Knowing Databases Database",
+ "tagline": "The master omniscient index of the JAH Databases network \u2014 every database, its scope, record counts, and key records, cross-referenced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

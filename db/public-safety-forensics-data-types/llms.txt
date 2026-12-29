@@ -1,0 +1,6 @@
+The Public Safety Forensics Data Types Database
+Data types, record schemas, and interchange formats for public safety forensics systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-forensics-data-types/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-forensics-data-types/api.json
+Catalog records referenced: 4 data type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

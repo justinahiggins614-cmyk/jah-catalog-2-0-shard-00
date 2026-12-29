@@ -1,0 +1,8 @@
+{
+ "name": "The Urdu to English Database",
+ "short_name": "language-urdu",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

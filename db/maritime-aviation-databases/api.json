@@ -1,0 +1,14 @@
+{
+ "slug": "maritime-aviation-databases",
+ "name": "The Maritime, Aviation and Transportation History Databases Database",
+ "ai_name": "JAH Transport History Catalog Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "transport history catalog record",
+ "id_prefix": "JAH-MAVA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

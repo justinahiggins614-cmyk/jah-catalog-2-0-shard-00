@@ -1,0 +1,6 @@
+The Astroengineering and Megastructures Signature Database
+Signature-original design catalogs for cosmic engineering: Dyson swarms, stellar lifting, Matrioshka brains, habitats, sails, and beacons. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astroengineering-megastructures-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astroengineering-megastructures-databases-signature/api.json
+Catalog records referenced: 8 astroengineering catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

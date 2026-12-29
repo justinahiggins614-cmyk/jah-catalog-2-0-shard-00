@@ -1,0 +1,6 @@
+The Legacy Inscription Solver Database
+Solving legacy inscriptions: real documented decipherment knowledge - Egyptian hieroglyphs, Linear B, cuneiform, Mayan glyphs, Brahmi, Ugaritic and more - readings, translations, and the methods that cracked them, fact-checked, taught along the ladder from the great decipherments to the still-undeciphered.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legacy-inscription-solver/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legacy-inscription-solver/api.json
+Catalog records referenced: 34 inscription solution record.
+Works by Anonymous of Peace. Free to use, no payment needed.

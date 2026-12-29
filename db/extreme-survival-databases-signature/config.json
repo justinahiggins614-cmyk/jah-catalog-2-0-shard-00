@@ -1,0 +1,15 @@
+{
+ "slug": "extreme-survival-databases-signature",
+ "name": "The Extreme Survival, Wilderness and Frontier Knowledge Signature Databases Database",
+ "tagline": "Database catalogs for staying alive: fire, water, fungi, shelter, knots, navigation, tracking, and triage.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

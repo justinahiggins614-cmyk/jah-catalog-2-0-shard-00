@@ -1,0 +1,14 @@
+{
+ "slug": "combat-jeet-kune-do",
+ "name": "The Jeet Kune Do Combat Database",
+ "ai_name": "JAH Jeet Kune Do Combat Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "combat technique record",
+ "id_prefix": "JAH-CBJKD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

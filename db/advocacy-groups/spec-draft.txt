@@ -1,0 +1,3 @@
+Spec draft — The Advocacy Groups Database
+Draft only, not filed. Slug advocacy-groups; 7 catalog advocacy group record records (referenced). AI JAH Advocacy Groups Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

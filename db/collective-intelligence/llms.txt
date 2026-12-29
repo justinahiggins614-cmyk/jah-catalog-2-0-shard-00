@@ -1,0 +1,6 @@
+The Collective & Swarm Intelligence Database
+Collective and swarm intelligence: hive minds, markets, scientific collaboration, and crowds — how groups become smarter than individuals — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/collective-intelligence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/collective-intelligence/api.json
+Catalog records referenced: 20 collective intelligence ability.
+Works by Anonymous of Peace. Free to use, no payment needed.

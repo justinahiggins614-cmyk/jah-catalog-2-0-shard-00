@@ -1,0 +1,15 @@
+{
+ "slug": "elder-care",
+ "name": "The Elder Care Database",
+ "tagline": "Elder care from the ground up: care models and settings, choosing and paying for care, mobility and safety, staffing, service quality, and support for family caregivers - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

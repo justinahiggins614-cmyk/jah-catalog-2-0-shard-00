@@ -1,0 +1,15 @@
+{
+ "slug": "history-conflict-databases-signature",
+ "name": "The History, Conflict and Social Structure Signature Databases Database",
+ "tagline": "Database catalogs for the human past: treaties, rights, money, maps, plagues, movements, wrecks, and emblems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Imaginary Planet Database
+Draft only, not filed. Slug db-imaginary-planet; 34 catalog imaginary planet record records (referenced). AI JAH Imaginary Planet Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "language-vietnamese-signature",
+ "name": "Vietnamese Language Signature Database",
+ "tagline": "His original Signature reading of Vietnamese: the language as a covenant between voices, the six tones as six seals on every syllable, each lesson an oath sworn and kept. The full ladder from the alphabet through grammar and everyday speech to stories, idioms, and conversation, reframed as Signature teaching. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

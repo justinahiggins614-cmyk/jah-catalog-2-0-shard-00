@@ -1,0 +1,6 @@
+The Khmer Language Database
+Learn Khmer from the ground up: the Khmer abugida script (the largest alphabet in the world), pronunciation, subject-verb-object grammar and politeness particles - every record carrying Khmer plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-khmer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-khmer/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

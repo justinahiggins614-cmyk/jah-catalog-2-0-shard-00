@@ -1,0 +1,15 @@
+{
+ "slug": "tribology-lubrication",
+ "name": "The Tribology and Lubrication Database",
+ "tagline": "Friction, wear, lubrication systems, surface interactions, and lifetime: the science of surfaces in contact - from friction laws and the Stribeck curve through hydrodynamic and elastohydrodynamic lubrication, wear mechanisms, and bearings to film thickness, oil analysis, and lifetime prediction, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

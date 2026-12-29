@@ -1,0 +1,6 @@
+The Schedules and Resource Calendars Database
+Appointments, equipment, shifts, facilities, and maintenance windows: real, fact-checked scheduling science - calendar data models, recurrence rules, time-zone handling, scheduling algorithms, shift-rotation rules, constraint satisfaction, and resource conflict resolution - taught progressively along the ladder.
+34 catalog schedule and calendar record records (referenced, not copied here).
+AI: JAH Schedules and Resource Calendars Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/schedules-resource-calendars/
+Works by Anonymous of Peace. Free to use, no payment needed.

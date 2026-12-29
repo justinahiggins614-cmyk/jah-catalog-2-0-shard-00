@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-philosophy",
+ "name": "The Unsolved Philosophy Database",
+ "tagline": "The great unsolved problems of philosophy - real, famous, fact-checked open problems across ethics, metaphysics, epistemology, philosophy of mind, logic, aesthetics, political philosophy, and philosophy of science - every record carrying the problem, its background, why it matters, and a pointer to the Signature proposed solution, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

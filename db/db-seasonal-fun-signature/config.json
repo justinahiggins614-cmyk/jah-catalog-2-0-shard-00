@@ -1,0 +1,15 @@
+{
+ "slug": "db-seasonal-fun-signature",
+ "name": "The Seasonal Fun Database Signature Database",
+ "tagline": "Activities, recipes, decorations, and outings suited to each season. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

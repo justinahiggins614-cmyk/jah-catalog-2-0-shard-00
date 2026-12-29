@@ -1,0 +1,6 @@
+The Dieselpunk Universe Signature Database
+Develops retro-industrial visual concepts with dramatic machinery and alternative history - 34 fully-formed original setting records, each complete with machines, mood, and story.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dieselpunk-universe-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dieselpunk-universe-signature/api.json
+Catalog records referenced: 34 dieselpunk setting record.
+Works by Anonymous of Peace. Free to use, no payment needed.

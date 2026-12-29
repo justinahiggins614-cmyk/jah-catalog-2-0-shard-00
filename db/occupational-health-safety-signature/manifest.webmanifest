@@ -1,0 +1,8 @@
+{
+ "name": "Signature Occupational Health and Safety Database",
+ "short_name": "occupational-health-safety-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

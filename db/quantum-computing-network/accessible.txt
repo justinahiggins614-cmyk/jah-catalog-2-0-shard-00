@@ -1,0 +1,6 @@
+The Quantum Computing Network Database
+The network layer of quantum computing: real, fact-checked quantum networking - quantum internet, distributed quantum computing, entanglement distribution, quantum repeaters, QKD networks, protocols, topologies, memory nodes, swapping, teleportation networking, and network stacks - taught progressively along the ladder from foundations to advanced.
+34 catalog quantum network record records (referenced, not copied here).
+AI: JAH Quantum Network Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quantum-computing-network/
+Works by Anonymous of Peace. Free to use, no payment needed.

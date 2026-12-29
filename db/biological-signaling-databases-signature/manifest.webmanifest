@@ -1,0 +1,8 @@
+{
+ "name": "The Biological Signaling, Communication and Sense Signature Databases Database",
+ "short_name": "biological-signaling-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

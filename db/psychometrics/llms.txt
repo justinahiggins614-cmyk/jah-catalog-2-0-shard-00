@@ -1,0 +1,6 @@
+The Psychometrics Database
+Real, fact-checked psychometrics: the science of psychological measurement, from measurement scales and the true-score model through reliability, validity, item analysis, factor analysis, item response theory, fairness, and the professional test-construction workflow - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics/api.json
+Catalog records referenced: 37 psychometrics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

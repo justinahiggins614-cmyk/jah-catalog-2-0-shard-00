@@ -1,0 +1,14 @@
+{
+ "slug": "emotion-sadness",
+ "name": "The Sadness Emotion Database",
+ "ai_name": "JAH Sadness Emotion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "emotion record",
+ "id_prefix": "JAH-EMSA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

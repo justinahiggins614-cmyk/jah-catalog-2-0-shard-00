@@ -1,0 +1,15 @@
+{
+ "slug": "fire-science-fire-protection-signature",
+ "name": "The Fire Science and Fire Protection Signature Database",
+ "tagline": "Combustion, detection, suppression, compartmentation, and evacuation: how fires behave and how buildings defeat them - from the fire tetrahedron and heat release rate through detectors, sprinklers, and compartmentation to smoke modeling, special suppression, and performance-based design, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

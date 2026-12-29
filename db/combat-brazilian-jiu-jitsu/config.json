@@ -1,0 +1,15 @@
+{
+ "slug": "combat-brazilian-jiu-jitsu",
+ "name": "The Brazilian Jiu-Jitsu Combat Database",
+ "tagline": "Positions, escapes, guard passes, sweeps, joint locks, chokes, and takedowns: real, fact-checked Brazilian jiu-jitsu technique taught step by step from breakfalls to advanced submissions along the teaching ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

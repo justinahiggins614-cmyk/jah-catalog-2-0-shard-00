@@ -1,0 +1,15 @@
+{
+ "slug": "animal-intelligence",
+ "name": "The Animal & Biological Intelligence Database",
+ "tagline": "Animal and biological intelligence: instinct, tool use, social cognition, and the minds of crows, whales, and octopuses \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

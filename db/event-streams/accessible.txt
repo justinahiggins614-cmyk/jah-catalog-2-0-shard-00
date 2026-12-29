@@ -1,0 +1,6 @@
+The Event Streams Database
+Sequences of events, their timestamps, processing state, and replay: real, fact-checked event-stream engineering across events, logs, schemas, ordering and causality, partitioning, delivery semantics, change data capture, event stores, snapshots, offsets, event sourcing, stream processing, replay, and recovery - every record carrying description, how it works, key points, requirements, standards, citations, and a working demonstration program, taught progressively along the ladder.
+34 catalog event stream record records (referenced, not copied here).
+AI: JAH Event Streams Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams/
+Works by Anonymous of Peace. Free to use, no payment needed.

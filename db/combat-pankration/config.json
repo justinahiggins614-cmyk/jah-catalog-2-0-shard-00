@@ -1,0 +1,15 @@
+{
+ "slug": "combat-pankration",
+ "name": "Pankration Combat Database",
+ "tagline": "Ancient Greek all-force fighting taught step by step: Olympic history from 648 BC, the two halves of pygme and pale, stance, guard, footwork, kicks, close strikes, throws, the clinch, ground fighting, submissions, counters, strategy, the great champions, and the modern revival - every record a technique with how to do it, in plain body-mechanics language, ladder-ordered from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

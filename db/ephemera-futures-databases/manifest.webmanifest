@@ -1,0 +1,8 @@
+{
+ "name": "The Ephemera, Futures and Speculation Databases Database",
+ "short_name": "ephemera-futures-databases",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-dream-bedroom-studio-signature",
+ "name": "The Dream Bedroom Studio Signature Database",
+ "tagline": "Bedroom themes balancing visual appeal, comfort, space, and budget. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

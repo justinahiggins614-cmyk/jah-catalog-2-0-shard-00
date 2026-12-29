@@ -1,0 +1,14 @@
+{
+ "slug": "combat-muay-thai",
+ "name": "Muay Thai Combat Database",
+ "ai_name": "JAH Muay Thai Combat Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "combat technique record",
+ "id_prefix": "JAH-CBMT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "combat-hema-longsword",
+ "name": "HEMA Longsword Combat Database",
+ "tagline": "Historical European Martial Arts longsword: the guards, the five master cuts, winding, thrusting, and grappling at the sword from the German fight books - 34 ladder-ordered techniques, each with step-by-step instruction, from stance and footwork through the master cuts to free play and teaching the art.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

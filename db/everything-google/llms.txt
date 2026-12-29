@@ -1,0 +1,6 @@
+The Everything Google Database
+The complete Google archive: the company, search, products, and history — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-google/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-google/api.json
+Catalog records referenced: 12 google record.
+Works by Anonymous of Peace. Free to use, no payment needed.

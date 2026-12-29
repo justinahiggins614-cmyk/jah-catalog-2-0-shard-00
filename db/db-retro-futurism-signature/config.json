@@ -1,0 +1,15 @@
+{
+ "slug": "db-retro-futurism-signature",
+ "name": "The Retro-Futurism Signature Database",
+ "tagline": "Reimagines the future through the visual styles of earlier eras - 34 fully-formed original vision records, each complete with era, gadgetry, and optimism.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

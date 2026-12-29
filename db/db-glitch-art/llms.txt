@@ -1,0 +1,6 @@
+The Glitch Art Database
+Generates intentional digital-distortion concepts for experimental graphics - 34 fully-formed original glitch records, each complete with corruption, channel, and character.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-glitch-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-glitch-art/api.json
+Catalog records referenced: 34 glitch composition record.
+Works by Anonymous of Peace. Free to use, no payment needed.

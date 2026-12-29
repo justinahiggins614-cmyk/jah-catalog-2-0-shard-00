@@ -1,0 +1,15 @@
+{
+ "slug": "combat-judo",
+ "name": "Judo Combat Database",
+ "tagline": "Kodokan judo from the ground up: ukemi breakfalls, the throwing families, pins, chokes, armlocks, and randori principles - every technique with real Japanese terminology and step-by-step body mechanics, taught along the ladder from foundations to advanced.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "metaknowledge-preservation-databases",
+ "name": "The Metaknowledge, Preservation and Future Archiving Databases Database",
+ "tagline": "Database catalogs for memory itself: media durability, warnings, primers, vaults, schemas, and error taxonomies.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "seismology-signature",
+ "name": "The Seismology Signature Database",
+ "tagline": "His original Signature interpretation of seismology: the full ladder from P-waves and elastic rebound to tomography, PSHA, and seismic building codes, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

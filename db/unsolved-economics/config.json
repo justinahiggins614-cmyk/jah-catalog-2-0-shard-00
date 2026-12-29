@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-economics",
+ "name": "The Unsolved Economics Database",
+ "tagline": "Famous unsolved problems of economics, fact-checked: growth, business cycles, asset pricing puzzles, labor, money, international economics, policy, behavior, climate, and expectations - each with its history, its stakes, and a labeled pointer to the Signature proposal, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

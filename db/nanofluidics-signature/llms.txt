@@ -1,0 +1,6 @@
+The Nanofluidics Signature Database
+His original Signature interpretation of nanofluidics: the full ladder from what nanofluidics is through scale, charge, slip, and fabrication to selectivity, power, sensing, and ionic circuits, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics-signature/api.json
+Catalog records referenced: 34 nanofluidics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

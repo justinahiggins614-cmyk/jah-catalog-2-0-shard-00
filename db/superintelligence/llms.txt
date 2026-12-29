@@ -1,0 +1,6 @@
+The Superintelligence Database
+Superintelligence scales: recursive self-improvement, whole-brain emulation scenarios, and alignment frameworks — descriptive, scholarly, plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/superintelligence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/superintelligence/api.json
+Catalog records referenced: 20 superintelligence ability.
+Works by Anonymous of Peace. Free to use, no payment needed.

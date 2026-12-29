@@ -1,0 +1,15 @@
+{
+ "slug": "everything-biology",
+ "name": "The Everything Biology Database",
+ "tagline": "The complete biology archive: cells, genetics, evolution, ecology, human biology, microbiology, and botany \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Jeet Kune Do Combat Database
+Bruce Lee's way of the intercepting fist: real, fact-checked jeet kune do - the bai-jong stance, footwork, the straight lead, the five ways of attack, trapping, stop hits and stop kicks, broken rhythm and economy of motion - every technique taught as a full record with step-by-step body mechanics, progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "transport-databases",
+ "name": "The Transportation Telemetry Databases Database",
+ "ai_name": "JAH Transport Databases Archivist",
+ "record_count_catalog_referenced": 1,
+ "record_kind": "transport database type record",
+ "id_prefix": "JAH-TD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

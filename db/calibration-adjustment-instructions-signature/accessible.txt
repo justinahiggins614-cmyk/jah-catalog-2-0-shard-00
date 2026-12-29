@@ -1,0 +1,6 @@
+The Calibration and Adjustment Instructions Signature Database
+Reference equipment, step-by-step calibration procedures, tolerances, uncertainty, and pass/fail criteria - keeping every measurement trustworthy.
+34 catalog calibration instruction record records (referenced, not copied here).
+AI: JAH Calibration Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calibration-adjustment-instructions-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

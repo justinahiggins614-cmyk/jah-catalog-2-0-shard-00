@@ -1,0 +1,6 @@
+Judo Combat Database
+Kodokan judo from the ground up: ukemi breakfalls, the throwing families, pins, chokes, armlocks, and randori principles - every technique with real Japanese terminology and step-by-step body mechanics, taught along the ladder from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

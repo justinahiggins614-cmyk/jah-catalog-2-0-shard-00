@@ -1,0 +1,15 @@
+{
+ "slug": "scientific-method",
+ "name": "The Scientific Method Basics Database",
+ "tagline": "Learn the scientific method from first principles: real, fact-checked foundational science from observation and testable questions through hypotheses, fair experiments, variables, data, and conclusions, through measurement, error, design, statistics, correlation, models, and peer review, to theories, ethics, the great case studies, and everyday application - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

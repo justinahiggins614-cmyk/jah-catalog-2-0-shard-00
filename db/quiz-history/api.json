@@ -1,0 +1,14 @@
+{
+ "slug": "quiz-history",
+ "name": "The History Quiz Database",
+ "ai_name": "JAH History Quizmaster",
+ "record_count_catalog_referenced": 59,
+ "record_kind": "quiz record",
+ "id_prefix": "JAH-QZHI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

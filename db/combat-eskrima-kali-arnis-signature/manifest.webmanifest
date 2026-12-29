@@ -1,0 +1,8 @@
+{
+ "name": "The Eskrima Kali Arnis Combat Signature Database",
+ "short_name": "combat-eskrima-kali-arnis-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

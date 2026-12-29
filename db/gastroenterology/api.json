@@ -1,0 +1,14 @@
+{
+ "slug": "gastroenterology",
+ "name": "The Gastroenterology Database",
+ "ai_name": "JAH Gastroenterology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "gastroenterology record",
+ "id_prefix": "JAH-GAS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

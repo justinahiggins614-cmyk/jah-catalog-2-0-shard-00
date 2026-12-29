@@ -1,0 +1,15 @@
+{
+ "slug": "transdimensional-topology-databases",
+ "name": "The Trans-Dimensional Topology Databases Database",
+ "tagline": "Database types for higher-dimensional topology: brane logs, mirror matrices, manifold charts, and void registers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

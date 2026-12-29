@@ -1,0 +1,15 @@
+{
+ "slug": "db-fantasy-academy",
+ "name": "The Fantasy Academy Database",
+ "tagline": "Builds training programs for fictional adventurers, inventors, wizards, or explorers - 34 fully-formed original academy records, each complete with disciplines, trials, and legends.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

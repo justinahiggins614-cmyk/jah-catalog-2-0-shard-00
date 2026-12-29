@@ -1,0 +1,6 @@
+The Capoeira Combat Database
+Learn real Brazilian capoeira technique by technique: the ginga, the esquivas, the kicks (martelo, queixada, armada, rabo de arraia), ground flow, and roda strategy - every record a full technique with HOW TO DO IT step-by-step body mechanics, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-capoeira/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-capoeira/api.json
+Catalog records referenced: 34 capoeira combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

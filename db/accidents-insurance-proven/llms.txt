@@ -1,0 +1,6 @@
+The All Accidents Insurance-Proven Documentation Database
+Accident records with verified documentation only — every record carries its verification level.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accidents-insurance-proven/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accidents-insurance-proven/api.json
+Catalog records referenced: 50 verified accident record.
+Works by Anonymous of Peace. Free to use, no payment needed.

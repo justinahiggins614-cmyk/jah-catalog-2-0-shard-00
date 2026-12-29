@@ -1,0 +1,15 @@
+{
+ "slug": "accidents-insurance-proven",
+ "name": "The All Accidents Insurance-Proven Documentation Database",
+ "tagline": "Accident records with verified documentation only \u2014 every record carries its verification level.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "public-grants-funding",
+ "name": "The Public Grants Funding Database",
+ "tagline": "The complete grants guide: eligibility, application requirements, funding periods, awards, and reporting - real, fact-checked grants knowledge taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

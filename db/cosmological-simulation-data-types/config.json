@@ -1,0 +1,15 @@
+{
+ "slug": "cosmological-simulation-data-types",
+ "name": "The Cosmological Simulation Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for cosmological simulation systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "telecom-companies",
+ "name": "Public Telecom Companies Database",
+ "ai_name": "JAH Telecom Companies Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "telecom company record",
+ "id_prefix": "JAH-CTEL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

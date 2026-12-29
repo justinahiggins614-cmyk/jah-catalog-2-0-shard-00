@@ -1,0 +1,6 @@
+The Retail Ecommerce Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for retail ecommerce systems.
+3 catalog data type record records (referenced, not copied here).
+AI: JAH Retail Ecommerce Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-ecommerce-data-types-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "emotion-nostalgia",
+ "name": "The Nostalgia Emotion Database",
+ "ai_name": "JAH Nostalgia Emotion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "emotion record",
+ "id_prefix": "JAH-EMNO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

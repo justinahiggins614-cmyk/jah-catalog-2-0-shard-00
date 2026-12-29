@@ -1,0 +1,15 @@
+{
+ "slug": "cultural-heritage-databases",
+ "name": "The Cultural Heritage, Language and Arts Databases Database",
+ "tagline": "Database catalogs for human culture: languages, crafts, music, monuments, texts, film, food, and textiles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

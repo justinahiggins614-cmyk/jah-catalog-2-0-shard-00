@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-zoology",
+ "name": "The Unsolved Zoology Database",
+ "tagline": "Thirty-four famous unsolved zoology problems, from giraffe necks to the last common ancestor of animals: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

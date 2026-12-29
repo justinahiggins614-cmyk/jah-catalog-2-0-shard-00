@@ -1,0 +1,14 @@
+{
+ "slug": "volunteer-orgs-signature",
+ "name": "The Volunteer Organizations Signature Database",
+ "ai_name": "JAH Volunteer Organizations Archivist (Signature)",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "volunteer organization record",
+ "id_prefix": "JAH-VLOG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "everything-medicine-health",
+ "name": "The Everything Medicine and Health Database",
+ "tagline": "The complete medicine and health archive: anatomy, physiology, clinical knowledge, wellness, and public health \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

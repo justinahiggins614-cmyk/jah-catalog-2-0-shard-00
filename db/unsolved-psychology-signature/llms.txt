@@ -1,0 +1,6 @@
+The Unsolved Psychology Signature Database
+His original Signature reading of psychology's open problems: the same 34 unsolved problems seen through the Signature lens, each with a full proposed solution approach - assumptions, reasoning path, confirm and refute lines. Clearly labeled Signature-made, never presented as authentic public record, never established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-psychology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-psychology-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

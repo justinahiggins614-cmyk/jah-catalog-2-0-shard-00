@@ -1,0 +1,14 @@
+{
+ "slug": "everything-fbi",
+ "name": "The Everything FBI Database",
+ "ai_name": "JAH Everything FBI Historian",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "fbi history record",
+ "id_prefix": "JAH-EVFBI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

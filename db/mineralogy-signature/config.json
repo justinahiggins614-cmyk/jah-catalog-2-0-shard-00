@@ -1,0 +1,15 @@
+{
+ "slug": "mineralogy-signature",
+ "name": "The Mineralogy Signature Database",
+ "tagline": "His original Signature interpretation of mineralogy: the full ladder from the Mohs scale to X-ray structure determination, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

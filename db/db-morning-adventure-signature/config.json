@@ -1,0 +1,15 @@
+{
+ "slug": "db-morning-adventure-signature",
+ "name": "The Morning Adventure Database Signature Database",
+ "tagline": "Enjoyable morning activities beyond the usual routine. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

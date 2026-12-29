@@ -1,0 +1,15 @@
+{
+ "slug": "space-cosmology-databases",
+ "name": "The Space, Astronomy and Cosmology Databases Database",
+ "tagline": "Database catalogs for the universe: asteroids, exoplanets, stars, galaxies, debris, probes, and worlds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Public Media and Entertainment Companies Database
+The public company archive for media and entertainment: per-company histories, products and services, reported financials, leadership, and public records — fact-checked public records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/api.json
+Catalog records referenced: 6 media and entertainment company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

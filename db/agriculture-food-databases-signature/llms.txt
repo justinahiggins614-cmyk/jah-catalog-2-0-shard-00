@@ -1,0 +1,6 @@
+The Agriculture, Food System and Toolmaking Signature Databases Database
+Database catalogs for feeding humanity: landraces, foraging, preservation, tools, breeds, dyes, and mills.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases-signature/api.json
+Catalog records referenced: 10 agriculture catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

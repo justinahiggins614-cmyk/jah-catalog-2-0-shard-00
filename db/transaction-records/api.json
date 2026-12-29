@@ -1,0 +1,14 @@
+{
+ "slug": "transaction-records",
+ "name": "The Transaction Records Database",
+ "ai_name": "JAH Transaction Records Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "transaction record",
+ "id_prefix": "JAH-TRX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

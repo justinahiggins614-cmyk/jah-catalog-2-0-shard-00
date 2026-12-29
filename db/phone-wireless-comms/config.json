@@ -1,0 +1,15 @@
+{
+ "slug": "phone-wireless-comms",
+ "name": "The Smartphone Wireless and Communications Tools Database",
+ "tagline": "Radio and network instruments a phone performs through programming: wireless surveys, network diagnostics, and hardware-interface consoles.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

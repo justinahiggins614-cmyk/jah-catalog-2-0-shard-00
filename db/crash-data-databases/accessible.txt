@@ -1,0 +1,6 @@
+The Plane, Jet and Car Crash Investigation Database
+Public crash investigation records: aircraft and vehicle occurrences, cause findings, safety outcomes, and recommendations.
+50 catalog crash investigation record records (referenced, not copied here).
+AI: JAH Crash Investigation Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crash-data-databases/
+Works by Anonymous of Peace. Free to use, no payment needed.

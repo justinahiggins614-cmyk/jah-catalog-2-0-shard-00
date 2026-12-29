@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Ephemera Catalog Archivist",
+ "slug": "ephemera-futures-databases",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 9
+}

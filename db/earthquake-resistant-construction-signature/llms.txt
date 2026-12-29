@@ -1,0 +1,6 @@
+The Earthquake-Resistant Construction Signature Database
+Seismic design, ground motion, structural response, and retrofit methods: how buildings survive earthquakes - from plate tectonics and response spectra through moment frames, shear walls, and ductile detailing to base isolation, dampers, and retrofit, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-resistant-construction-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-resistant-construction-signature/api.json
+Catalog records referenced: 34 seismic construction record.
+Works by Anonymous of Peace. Free to use, no payment needed.

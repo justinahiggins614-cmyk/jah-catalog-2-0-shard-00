@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-envy",
+ "name": "The Envy Emotion Database",
+ "tagline": "Describe and simulate the emotion of envy: what it is, how it differs from jealousy, benign vs malicious envy, what it feels like from the inside, body signals, the face of envy, triggers, behavior, healthy expression, reading it in others, related emotions and mixes, and a full behavioral simulation - real, fact-checked psychology taught progressively along the ladder, descriptive and educational only, never diagnosing real people.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

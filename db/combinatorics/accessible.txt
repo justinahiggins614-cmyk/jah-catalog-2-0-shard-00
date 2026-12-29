@@ -1,0 +1,6 @@
+The Combinatorics Database
+Real, fact-checked combinatorics: the discipline from counting principles, permutations and combinations through partitions, recurrences, generating functions, graph counting, Ramsey theory, designs, and symmetric functions - taught progressively along the ladder.
+36 catalog combinatorics record records (referenced, not copied here).
+AI: JAH Combinatorics Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/
+Works by Anonymous of Peace. Free to use, no payment needed.

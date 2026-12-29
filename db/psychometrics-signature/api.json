@@ -1,0 +1,14 @@
+{
+ "slug": "psychometrics-signature",
+ "name": "The Psychometrics Signature Database",
+ "ai_name": "JAH Psychometrics Archivist (Signature)",
+ "record_count_catalog_referenced": 37,
+ "record_kind": "psychometrics record",
+ "id_prefix": "JAH-PSYS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

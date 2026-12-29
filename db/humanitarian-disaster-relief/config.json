@@ -1,0 +1,15 @@
+{
+ "slug": "humanitarian-disaster-relief",
+ "name": "The Humanitarian Disaster Relief Database",
+ "tagline": "The complete relief guide: aid logistics, shelter, resource coordination, recovery, and needs assessment - real, fact-checked humanitarian knowledge taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

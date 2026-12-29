@@ -1,0 +1,6 @@
+Medieval Wrestling Combat Database
+Medieval European wrestling taught step by step: the Ringen tradition of the fight books, grips and ties, stance and footwork, falling, throws, trips, hooks, locks and counters, training progression, festival customs, and the living traditions - every record a technique with how to do it, in plain body-mechanics language, ladder-ordered from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-medieval-wrestling/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-medieval-wrestling/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

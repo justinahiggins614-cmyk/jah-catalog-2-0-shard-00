@@ -1,0 +1,8 @@
+{
+ "name": "Tai Chi Combat Database",
+ "short_name": "combat-tai-chi",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

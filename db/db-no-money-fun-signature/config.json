@@ -1,0 +1,15 @@
+{
+ "slug": "db-no-money-fun-signature",
+ "name": "The No-Money Fun Database Signature Database",
+ "tagline": "Free activities using public spaces, household items, and creativity. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

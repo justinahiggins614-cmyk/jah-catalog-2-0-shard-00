@@ -1,0 +1,6 @@
+The Human Intelligence Database
+Human intelligence scales: IQ bands, multiple intelligences, emotional intelligence, savant abilities, and genius-level creativity — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-intelligence/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-intelligence/api.json
+Catalog records referenced: 24 human intelligence ability.
+Works by Anonymous of Peace. Free to use, no payment needed.

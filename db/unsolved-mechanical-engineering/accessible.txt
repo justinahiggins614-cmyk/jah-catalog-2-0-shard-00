@@ -1,0 +1,6 @@
+The Unsolved Mechanical Engineering Database
+The famous unsolved problems of mechanical engineering, fact-checked: turbulence control, friction and wear prediction, metamaterial manufacturing at scale, soft robotics control, energy-harvesting efficiency limits, and 29 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.
+34 catalog unsolved problem record records (referenced, not copied here).
+AI: JAH Unsolved Mechanical Engineering Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mechanical-engineering/
+Works by Anonymous of Peace. Free to use, no payment needed.

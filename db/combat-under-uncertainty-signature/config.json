@@ -1,0 +1,15 @@
+{
+ "slug": "combat-under-uncertainty-signature",
+ "name": "Combat Under Uncertainty Signature Database",
+ "tagline": "His original Signature doctrine for unscripted confrontation: the Uncertainty Covenant, the Sealed-Box Doctrine, the Signature Loop, the Twelve-Line Map, and the full ladder from the Quiet Guard to the Aftermath File. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-random-skill-of-the-day-signature",
+ "name": "The Random Skill of the Day Database Signature Database",
+ "tagline": "One small skill users can try learning each day. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Labor Unions and Trade Guilds Database",
+ "short_name": "unions-guilds",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

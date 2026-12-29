@@ -1,0 +1,6 @@
+The Botany Signature Database
+His original Signature interpretation of botany: the full ladder from what a plant is to plant breeding, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/botany-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/botany-signature/api.json
+Catalog records referenced: 36 botany record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Everything Public Schools Database
+The complete pre-college public-school archive: districts, historic high schools, magnet and specialized schools, and public programs — fact-checked public data with citations.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-public-schools/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-public-schools/api.json
+Catalog records referenced: 48 public school record.
+Works by Anonymous of Peace. Free to use, no payment needed.

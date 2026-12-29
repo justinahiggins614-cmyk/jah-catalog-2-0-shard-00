@@ -1,0 +1,15 @@
+{
+ "slug": "histology-signature",
+ "name": "The Histology Signature Database",
+ "tagline": "His original Signature interpretation of histology as the microscopic reading of the body: the full ladder from tissues and staining through organ histology to measurement and digital imaging, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

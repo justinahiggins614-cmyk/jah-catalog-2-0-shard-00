@@ -1,0 +1,15 @@
+{
+ "slug": "public-safety-databases",
+ "name": "The Public Safety and Forensics Databases Database",
+ "tagline": "Database types for public safety systems: identification, dispatch, and records \u2014 descriptive documentation only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

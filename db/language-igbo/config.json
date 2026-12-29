@@ -1,0 +1,15 @@
+{
+ "slug": "language-igbo",
+ "name": "The Igbo Language Database",
+ "tagline": "Learn Igbo from the ground up: the Latin-based Igbo alphabet with its distinctive digraphs (gb, kp, nw, ny, ch, sh, gh) and dotted vowels (\u1ecb, \u1ecd, \u1ee5), pronunciation and tones - every record carrying Igbo plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-impossible-shape",
+ "name": "The Impossible Shape Database",
+ "tagline": "Explores geometric forms that appear paradoxical or impossible to construct as drawn - 34 fully-formed original shape records, each complete with geometry, paradox, and viewpoint.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

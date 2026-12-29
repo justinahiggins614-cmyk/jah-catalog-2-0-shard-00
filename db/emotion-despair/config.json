@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-despair",
+ "name": "The Despair Emotion Database",
+ "tagline": "Describe and simulate despair: what it is, how it feels from the inside, body signals, the despair face, triggers, behavior, healthy expression, reading it in others, related emotions and mixes, and a full trigger-to-resolution simulation - real, fact-checked psychology taught progressively along the ladder, descriptive and educational only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

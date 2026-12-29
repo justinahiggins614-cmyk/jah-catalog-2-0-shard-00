@@ -1,0 +1,3 @@
+Spec draft — The Geography Quiz Signature Database
+Draft only, not filed. Slug quiz-geography-signature; 34 catalog quiz record records (referenced). AI JAH Geography Quizmaster (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

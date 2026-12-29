@@ -1,0 +1,6 @@
+Kalaripayattu Combat Database
+Every stance, weapon form, and empty-hand technique of kalaripayattu, the Indian martial art of Kerala - the eight ashtavadivu animal postures, chuvadukal footwork, meippayattu body forms, kolthari wooden weapons, angathari metal weapons, verumkai empty-hand combat, and the marma body knowledge taught as traditional heritage - each record a full technique with step-by-step body mechanics, taught progressively along the ladder from the salutation to the full arsenal.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kalaripayattu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kalaripayattu/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

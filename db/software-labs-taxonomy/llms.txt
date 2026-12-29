@@ -1,0 +1,6 @@
+The Software Labs Taxonomy Database
+Taxonomy terms for software labs — execution environments, categories, and classification vocabulary.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-labs-taxonomy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-labs-taxonomy/api.json
+Catalog records referenced: 51 taxonomy term record.
+Works by Anonymous of Peace. Free to use, no payment needed.

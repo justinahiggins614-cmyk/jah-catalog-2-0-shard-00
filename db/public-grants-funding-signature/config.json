@@ -1,0 +1,15 @@
+{
+ "slug": "public-grants-funding-signature",
+ "name": "The Public Grants Funding Signature Database",
+ "tagline": "His original Signature funding interpretation: every grant rule reframed as a sworn covenant of public investment. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

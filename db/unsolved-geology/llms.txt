@@ -1,0 +1,6 @@
+The Unsolved Geology Database
+Thirty-four famous unsolved problems of geology, fact-checked and ladder-ordered: from the onset of plate tectonics and the exact core composition through supercontinent cycle mechanics, mass-extinction triggers beyond impacts, and the deep water cycle to true polar wander and super-eruption clustering.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-geology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-geology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

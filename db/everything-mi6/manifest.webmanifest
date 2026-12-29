@@ -1,0 +1,8 @@
+{
+ "name": "The Everything MI6 Database",
+ "short_name": "everything-mi6",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

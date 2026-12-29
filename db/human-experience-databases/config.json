@@ -1,0 +1,15 @@
+{
+ "slug": "human-experience-databases",
+ "name": "The Human Experience, Health and Psychology Databases Database",
+ "tagline": "Database catalogs for inner life: dreams, emotion, archetypes, senses, memory, grief, humor, and art.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

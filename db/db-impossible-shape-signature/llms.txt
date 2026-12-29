@@ -1,0 +1,6 @@
+The Impossible Shape Signature Database
+Explores geometric forms that appear paradoxical or impossible to construct as drawn - 34 fully-formed original shape records, each complete with geometry, paradox, and viewpoint.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-shape-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-shape-signature/api.json
+Catalog records referenced: 34 impossible shape record.
+Works by Anonymous of Peace. Free to use, no payment needed.

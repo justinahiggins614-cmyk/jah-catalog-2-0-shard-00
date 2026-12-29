@@ -1,0 +1,6 @@
+The Unsolved Oceanography Database
+Thirty-four famous unsolved problems of oceanography, fact-checked and ladder-ordered: from rogue wave prediction, the missing ocean plastic, and the deep-sea species census through vent origins of life, the biological carbon pump, and deep-ocean mixing to ocean eddies, carbon removal, and turbulence closure.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-oceanography/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-oceanography/api.json
+Catalog records referenced: 109 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

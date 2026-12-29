@@ -1,0 +1,14 @@
+{
+ "slug": "optometry-vision",
+ "name": "The Optometry and Vision Database",
+ "ai_name": "JAH Optometry and Vision Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "optometry and vision record",
+ "id_prefix": "JAH-OPTO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

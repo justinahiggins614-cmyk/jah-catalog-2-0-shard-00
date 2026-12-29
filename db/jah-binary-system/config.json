@@ -1,0 +1,15 @@
+{
+ "slug": "jah-binary-system",
+ "name": "The JAH Signature Binary System Database",
+ "tagline": "Bits, binary arithmetic, logic gates, and encodings: real, fact-checked computing from the bit to the adder to the machine, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

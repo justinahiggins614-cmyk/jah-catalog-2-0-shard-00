@@ -1,0 +1,15 @@
+{
+ "slug": "human-intelligence",
+ "name": "The Human Intelligence Database",
+ "tagline": "Human intelligence scales: IQ bands, multiple intelligences, emotional intelligence, savant abilities, and genius-level creativity \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

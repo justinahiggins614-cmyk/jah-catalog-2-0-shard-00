@@ -1,0 +1,14 @@
+{
+ "slug": "disability-services",
+ "name": "The Disability Services Database",
+ "ai_name": "JAH Disability Services Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "disability service record",
+ "id_prefix": "JAH-DISA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

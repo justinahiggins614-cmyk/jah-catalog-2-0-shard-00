@@ -1,0 +1,6 @@
+Japanese Jiu-Jitsu Combat Database
+Stances, distance, falling, vital points, escapes, strikes, joint locks, throws, pins, and strangles: real, fact-checked Japanese jujutsu - koryu classical schools and modern lineages - every technique taught step by step with body mechanics along the teaching ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-japanese-jiu-jitsu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-japanese-jiu-jitsu/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

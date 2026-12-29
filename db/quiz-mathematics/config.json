@@ -1,0 +1,15 @@
+{
+ "slug": "quiz-mathematics",
+ "name": "The Mathematics Quiz Database",
+ "tagline": "Test yourself on real mathematics: 34 complete quizzes from skip counting to proofs - arithmetic, algebra, geometry, logic puzzles, and number patterns - every quiz ten questions with the answers at the bottom, every answer machine-verified, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

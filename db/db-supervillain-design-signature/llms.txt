@@ -1,0 +1,6 @@
+The Supervillain Design Signature Database
+Invents fictional antagonists with motives, signature styles, and memorable story arcs - 34 fully-formed original villain records, each complete with motive, method, and masterplan.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-supervillain-design-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-supervillain-design-signature/api.json
+Catalog records referenced: 34 supervillain record.
+Works by Anonymous of Peace. Free to use, no payment needed.

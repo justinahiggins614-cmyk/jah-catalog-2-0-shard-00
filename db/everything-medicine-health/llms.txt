@@ -1,0 +1,6 @@
+The Everything Medicine and Health Database
+The complete medicine and health archive: anatomy, physiology, clinical knowledge, wellness, and public health — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-medicine-health/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-medicine-health/api.json
+Catalog records referenced: 12 medicine and health record.
+Works by Anonymous of Peace. Free to use, no payment needed.

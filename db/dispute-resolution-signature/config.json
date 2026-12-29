@@ -1,0 +1,15 @@
+{
+ "slug": "dispute-resolution-signature",
+ "name": "Signature Dispute Resolution Database",
+ "tagline": "The Signature system's expanded treatment of dispute resolution: the same real resolution knowledge carried forward, plus Signature-built procedure models, enforceability frameworks, and system designs original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Geospatial Operations Signature Database
+His original Signature Survey Method: every coordinate a sworn witness, the map the testimony, the route the sworn path, and uncertainty the honest margin. The full ladder from what a coordinate is through datums, projections, and terrain, through proximity, routing, and map-matching, to uncertainty, Kalman filtering, ITRF, and the operations playbook, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-operations-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-operations-signature/api.json
+Catalog records referenced: 34 geospatial operations record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "language-bhojpuri",
+ "name": "The Bhojpuri to English Database",
+ "tagline": "Learn Bhojpuri from the ground up: Devanagari and Kaithi scripts, sounds, core words with sentences, grammar, themed sentence sets, verb tenses, stories, idioms, and full dialogues - every record in Bhojpuri with transliteration and English, taught step by step along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Supply Chain, Logistics and Transport Signature Databases Signature Database",
+ "short_name": "logistics-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "repair-manuals-service-procedures",
+ "name": "The Repair Manuals and Service Procedures Database",
+ "ai_name": "JAH Service Procedures Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "service procedure record",
+ "id_prefix": "JAH-RMSP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

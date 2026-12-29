@@ -1,0 +1,6 @@
+The Science Quiz Database
+Test yourself in real science: complete 10-question quizzes across physics, chemistry, biology, earth science, and astronomy - every quiz with the answer key at the bottom of the record, so you answer before you check. Fact-checked questions, ladder-ordered from first steps to relativity and cosmology.
+59 catalog quiz record records (referenced, not copied here).
+AI: JAH Science Quizmaster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-science/
+Works by Anonymous of Peace. Free to use, no payment needed.

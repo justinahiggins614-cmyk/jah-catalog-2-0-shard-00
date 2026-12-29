@@ -1,0 +1,6 @@
+The Costed Build Recipes Database
+Complete build recipes with bills of materials, tools, labor hours, costs, alternatives, and build-specific validation tests - every build priced and proven.
+34 catalog costed build recipe record records (referenced, not copied here).
+AI: JAH Build Recipes Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Drunken Monkey Kung Fu Combat Database
+Drunken Monkey kung fu (Zui Hou): stumbling footwork, falling and rolling techniques, deceptive monkey hand strikes, ground techniques, classic forms in sequence, and conditioning for safe falls. Real, fact-checked traditional martial arts knowledge with Chinese terminology and translations. Every record is a full technique with step-by-step how-to, taught progressively along the ladder from basic stances to advanced conditioning.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-drunken-monkey-kung-fu/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-drunken-monkey-kung-fu/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

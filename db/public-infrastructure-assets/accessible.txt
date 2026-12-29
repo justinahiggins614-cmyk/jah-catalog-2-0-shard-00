@@ -1,0 +1,6 @@
+The Public Infrastructure Assets Database
+The public asset register: roads, bridges, buildings, utilities, condition ratings, ownership, and maintenance - real, fact-checked infrastructure knowledge taught progressively along the ladder.
+34 catalog infrastructure asset record records (referenced, not copied here).
+AI: JAH Infrastructure Asset Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets/
+Works by Anonymous of Peace. Free to use, no payment needed.

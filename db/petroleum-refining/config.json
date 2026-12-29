@@ -1,0 +1,15 @@
+{
+ "slug": "petroleum-refining",
+ "name": "The Petroleum Refining Database",
+ "tagline": "Real, fact-checked petroleum refining: from crude oil composition and assays through atmospheric and vacuum distillation, catalytic cracking, hydrocracking, reforming, alkylation, isomerization, coking, hydrotreating, blending, product specifications, safety, economics, and environmental controls - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

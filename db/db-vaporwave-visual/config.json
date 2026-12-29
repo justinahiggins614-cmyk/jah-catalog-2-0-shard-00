@@ -1,0 +1,15 @@
+{
+ "slug": "db-vaporwave-visual",
+ "name": "The Vaporwave Visual Database",
+ "tagline": "Generates surreal retro-digital concepts using nostalgic colors, geometry, and imagery - 34 fully-formed original scene records, each complete with palette, motif, and mood.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Everything Colleges Database
+The complete college archive: per-institution public records — history, campuses over time, publications, courses, admissions, and public data — fact-checked from public sources.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-colleges/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-colleges/api.json
+Catalog records referenced: 50 college record.
+Works by Anonymous of Peace. Free to use, no payment needed.

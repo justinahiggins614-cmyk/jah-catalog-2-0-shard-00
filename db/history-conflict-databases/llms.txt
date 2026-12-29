@@ -1,0 +1,6 @@
+The History, Conflict and Social Structure Databases Database
+Database catalogs for the human past: treaties, rights, money, maps, plagues, movements, wrecks, and emblems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-conflict-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-conflict-databases/api.json
+Catalog records referenced: 10 history catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

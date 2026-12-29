@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-psychology",
+ "name": "The Unsolved Psychology Database",
+ "tagline": "The great open questions of psychology - dream function, the binding problem, free will, memory, intelligence, the replication crisis, consciousness - 34 real, fact-checked unsolved problems, each with the Signature system's proposed solution approach, clearly labeled as proposal, never established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

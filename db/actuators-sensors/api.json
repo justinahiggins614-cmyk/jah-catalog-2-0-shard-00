@@ -1,0 +1,14 @@
+{
+ "slug": "actuators-sensors",
+ "name": "The Actuators and Sensors Database",
+ "ai_name": "JAH Actuators Archivist",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "actuators and sensors record",
+ "id_prefix": "JAH-ACT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Aeroelasticity Database
+Real, fact-checked aeroelasticity: from Collar's triangle, static aeroelasticity, divergence, control reversal, and load redistribution through unsteady aerodynamics, bending-torsion flutter, panel and whirl flutter, buffeting, limit-cycle oscillation, aeroelastic tailoring, aeroservoelasticity, flutter testing, FAR 25.629 certification, and integrated design - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity/api.json
+Catalog records referenced: 33 aeroelasticity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

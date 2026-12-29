@@ -1,0 +1,6 @@
+The Unsolved Zoology Database
+Thirty-four famous unsolved zoology problems, from giraffe necks to the last common ancestor of animals: real, fact-checked, each with its full story and a clearly labeled Signature proposed solution.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-zoology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-zoology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Electromagnetics Database
+Real, fact-checked electromagnetics: the fields that fill space - from Coulomb's law and Maxwell's equations through waves, polarization, transmission lines, the Smith chart, S-parameters, waveguides, antennas, radar, EMC, and computational electromagnetics - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetics/api.json
+Catalog records referenced: 37 electromagnetics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

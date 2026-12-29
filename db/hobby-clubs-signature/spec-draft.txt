@@ -1,0 +1,3 @@
+Spec draft — The Hobby Clubs Signature Database
+Draft only, not filed. Slug hobby-clubs-signature; 82 catalog hobby club record records (referenced). AI JAH Hobby Clubs Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

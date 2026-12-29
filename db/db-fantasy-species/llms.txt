@@ -1,0 +1,6 @@
+The Fantasy Species Database
+Designs original imaginary species with distinctive anatomy, abilities, and habitats - 34 fully-formed species records, each a complete original creation with ecology, behavior, and lore.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-species/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-species/api.json
+Catalog records referenced: 34 fantasy species record.
+Works by Anonymous of Peace. Free to use, no payment needed.

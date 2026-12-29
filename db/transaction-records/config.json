@@ -1,0 +1,15 @@
+{
+ "slug": "transaction-records",
+ "name": "The Transaction Records Database",
+ "tagline": "Orders, purchases, payments, returns, transfers, and reconciliations: real, fact-checked operational transaction data - the anatomy of a transaction record, lifecycle states (pending/settled/reversed), double-entry reconciliation, idempotency keys, chargebacks and refunds, and audit trails - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

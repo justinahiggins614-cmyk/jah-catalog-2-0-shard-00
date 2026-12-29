@@ -1,0 +1,6 @@
+The Cloud and Internet Things Database
+All cloud and internet things: real, fact-checked cloud service and deployment models, virtualization, containers, CDNs, DNS, HTTP and TLS, internet infrastructure, edge computing, and IoT connectivity - taught progressively along the ladder from foundations to advanced.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cloud-internet-things/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cloud-internet-things/api.json
+Catalog records referenced: 59 cloud and internet record.
+Works by Anonymous of Peace. Free to use, no payment needed.

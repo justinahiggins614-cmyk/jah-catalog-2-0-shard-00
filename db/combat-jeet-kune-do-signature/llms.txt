@@ -1,0 +1,6 @@
+The Jeet Kune Do Combat Signature Database
+His original Signature combat method: every technique a covenant of body and breath, the stance the oath of the ground, the intercepting fist the signature of the reader of motion, trapping the handshake that never lets go. The full ladder from bai-jong through the five ways of attack and trapping to interception mastery, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do-signature/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

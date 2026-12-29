@@ -1,0 +1,15 @@
+{
+ "slug": "language-tamil",
+ "name": "Tamil Language Database",
+ "tagline": "Learn Tamil from first greeting to full conversation: real, fact-checked Tamil linguistics - \u0ba4\u0bae\u0bbf\u0bb4\u0bcd, a Dravidian language - every record carrying Tamil script with transliteration and English translation plus example sentences, taught progressively along the teaching ladder from overview to mastery review.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

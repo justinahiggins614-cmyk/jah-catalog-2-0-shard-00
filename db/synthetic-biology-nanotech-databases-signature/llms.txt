@@ -1,0 +1,6 @@
+The Synthetic Biology and Nanotech Signature Database
+Signature-original design catalogs for engineered life: molecular assemblers, XNA, de novo proteins, nanobots, gene drives, and DNA storage. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-biology-nanotech-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-biology-nanotech-databases-signature/api.json
+Catalog records referenced: 10 synthetic biology catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

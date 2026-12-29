@@ -1,0 +1,15 @@
+{
+ "slug": "workflow-case-records",
+ "name": "The Workflow and Case Records Database",
+ "tagline": "Tasks, ownership, status transitions, deadlines, dependencies, and outcomes: real, fact-checked operational workflow and case data - workflow patterns, state machines, BPMN 2.0, case-management lifecycles, SLA tracking, escalation paths, handoffs, and audit trails of status changes - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

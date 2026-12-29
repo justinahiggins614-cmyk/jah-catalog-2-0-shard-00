@@ -1,0 +1,6 @@
+The Everything Engineering Database
+The complete engineering archive: mechanical, electrical, civil, and design practice — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-engineering/api.json
+Catalog records referenced: 12 engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "The Static Web Application Signature Databases Signature Database",
+ "short_name": "static-web-app-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

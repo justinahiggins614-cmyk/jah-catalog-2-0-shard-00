@@ -1,0 +1,15 @@
+{
+ "slug": "everything-geography",
+ "name": "The Everything Geography Database",
+ "tagline": "The complete geography archive: physical and human geography, cartography, and biogeography \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

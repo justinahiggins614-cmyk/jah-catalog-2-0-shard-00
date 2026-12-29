@@ -1,0 +1,6 @@
+The Post-Biological Cognition Signature Database
+Signature-original design catalogs for mind futures: connectomes, mind-transfer validation, qualia, brain-to-brain protocols, and AGI alignment. Theoretical documentation, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postbiological-cognition-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postbiological-cognition-databases-signature/api.json
+Catalog records referenced: 10 post-biological cognition catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "troubleshooting-decision-trees",
+ "name": "The Troubleshooting Decision Trees Database",
+ "tagline": "Executable symptom-to-cause decision trees: observations, diagnostic tests, candidate causes, and corrective actions for real faults across electrical, mechanical, thermal, and control systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

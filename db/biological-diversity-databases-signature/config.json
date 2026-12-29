@@ -1,0 +1,15 @@
+{
+ "slug": "biological-diversity-databases-signature",
+ "name": "The Biological Diversity and Ecology Signature Databases Database",
+ "tagline": "Database catalogs for life on Earth: endangered species, pollinators, forests, microbiomes, and reefs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

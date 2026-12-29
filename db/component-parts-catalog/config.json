@@ -1,0 +1,15 @@
+{
+ "slug": "component-parts-catalog",
+ "name": "The Component and Parts Catalog Database",
+ "tagline": "Find components, their properties, compatibility, and uses: real, fact-checked component and parts engineering across electronic components, mechanical parts, materials stock, and modules and subassemblies - every record carrying properties, specifications, selection criteria, typical uses, and compatibility notes, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

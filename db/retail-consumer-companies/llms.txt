@@ -1,0 +1,6 @@
+Public Retail and Consumer Companies Database
+The public company archive for retail and consumer: per-company histories, products and services, reported financials, leadership, and public records — fact-checked public records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-consumer-companies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-consumer-companies/api.json
+Catalog records referenced: 6 retail and consumer company record.
+Works by Anonymous of Peace. Free to use, no payment needed.

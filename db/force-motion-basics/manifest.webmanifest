@@ -1,0 +1,8 @@
+{
+ "name": "The Force and Motion Basics Database",
+ "short_name": "force-motion-basics",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

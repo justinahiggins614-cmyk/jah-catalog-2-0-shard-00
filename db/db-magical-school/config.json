@@ -1,0 +1,15 @@
+{
+ "slug": "db-magical-school",
+ "name": "The Magical School Database",
+ "tagline": "Creates fictional schools with courses, clubs, houses, traditions, and magical curricula - 34 fully-formed original school records, each complete with campus life and legend.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

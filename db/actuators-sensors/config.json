@@ -1,0 +1,15 @@
+{
+ "slug": "actuators-sensors",
+ "name": "The Actuators and Sensors Database",
+ "tagline": "Real, fact-checked actuator and sensor engineering: from what actuators and sensors are through the energy families, DC, brushless, and stepper motors, torque/speed/power, servos, transmissions, solenoids, voice coils, hydraulic, pneumatic, piezoelectric, shape-memory, and magnetostrictive actuators, encoders, force, pressure, temperature, proximity, vision, IMU, LIDAR/radar, and tactile sensors to signal conditioning, ADCs/DACs, I2C/SPI/CAN, sensor fusion, sizing, and reliability - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

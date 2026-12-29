@@ -1,0 +1,15 @@
+{
+ "slug": "electromagnetics",
+ "name": "The Electromagnetics Database",
+ "tagline": "Real, fact-checked electromagnetics: the fields that fill space - from Coulomb's law and Maxwell's equations through waves, polarization, transmission lines, the Smith chart, S-parameters, waveguides, antennas, radar, EMC, and computational electromagnetics - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

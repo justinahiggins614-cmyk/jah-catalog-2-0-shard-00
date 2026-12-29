@@ -1,0 +1,3 @@
+Spec draft — The Science Quiz Signature Database
+Draft only, not filed. Slug quiz-science-signature; 49 catalog quiz record records (referenced). AI JAH Science Quizmaster (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

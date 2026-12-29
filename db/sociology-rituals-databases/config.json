@@ -1,0 +1,15 @@
+{
+ "slug": "sociology-rituals-databases",
+ "name": "The Sociology, Group Dynamic and Ritual Databases Database",
+ "tagline": "Database catalogs for groups: de-escalation, crowds, taboos, gift economies, subcultures, and councils.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

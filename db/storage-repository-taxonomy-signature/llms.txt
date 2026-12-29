@@ -1,0 +1,6 @@
+The Storage and Repository Taxonomy Database — Signature Edition
+Taxonomy terms for storage and repository — execution environments, categories, and classification vocabulary.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/storage-repository-taxonomy-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/storage-repository-taxonomy-signature/api.json
+Catalog records referenced: 52 taxonomy term record.
+Works by Anonymous of Peace. Free to use, no payment needed.

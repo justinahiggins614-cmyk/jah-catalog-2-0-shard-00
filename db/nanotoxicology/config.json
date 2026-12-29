@@ -1,0 +1,15 @@
+{
+ "slug": "nanotoxicology",
+ "name": "The Nanotoxicology Database",
+ "tagline": "Real, fact-checked nanotoxicology: from what nanotoxicology is through dose metrics, exposure routes, translocation, oxidative stress, titanium dioxide, silver, zinc oxide, quantum dots, and nanoplastics, through carbon nanotubes, graphene, the protein corona, in vitro screening, assay interference, in vivo testing, clearance, genotoxicity, immune response, and dermal and oral exposure, to biomarkers, NIOSH CIB 65, OECD guidelines, REACH, EPA TSCA, control banding, safer by design, surface chemistry, exposure modeling, PPE, lifecycle thinking, risk assessment, and new approach methods - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

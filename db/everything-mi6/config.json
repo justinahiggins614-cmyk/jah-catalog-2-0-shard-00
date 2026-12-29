@@ -1,0 +1,15 @@
+{
+ "slug": "everything-mi6",
+ "name": "The Everything MI6 Database",
+ "tagline": "The historical MI6 archive: origins, history, declassified records, and legacy \u2014 verified public history in a scholarly tone, plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

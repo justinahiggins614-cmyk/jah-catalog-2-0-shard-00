@@ -1,0 +1,15 @@
+{
+ "slug": "insurance-compliance-data-types-signature",
+ "name": "The Insurance Compliance Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for insurance compliance systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

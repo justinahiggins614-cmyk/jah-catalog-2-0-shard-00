@@ -1,0 +1,6 @@
+The Time Basics Database
+What time is, units of time, telling time, calendars, and elapsed time: real, fact-checked foundational knowledge from the second to the year, analog and digital clocks, AM and PM, days weeks and months, leap years, time zones, and UTC, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-basics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-basics/api.json
+Catalog records referenced: 34 time basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

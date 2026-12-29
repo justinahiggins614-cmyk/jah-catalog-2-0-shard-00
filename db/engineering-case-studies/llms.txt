@@ -1,0 +1,6 @@
+The Engineering Case Studies Database
+Real engineering projects documented end to end: constraints, decisions, failures, measurements, and outcomes - what worked, what did not, and why.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/api.json
+Catalog records referenced: 34 engineering case study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "microrobotics",
+ "name": "The Microrobotics Database",
+ "ai_name": "JAH Microrobotics Archivist",
+ "record_count_catalog_referenced": 32,
+ "record_kind": "microrobotics record",
+ "id_prefix": "JAH-MRO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

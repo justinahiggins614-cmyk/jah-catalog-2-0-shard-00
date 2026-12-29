@@ -1,0 +1,15 @@
+{
+ "slug": "db-superpower-matchup",
+ "name": "The Superpower Matchup Database",
+ "tagline": "Compares fictional abilities under clearly defined imaginary rules - 34 fully-formed matchup records, each a complete bout analysis with rules, turning points, and verdicts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

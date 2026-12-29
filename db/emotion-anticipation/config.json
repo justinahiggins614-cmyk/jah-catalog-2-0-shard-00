@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-anticipation",
+ "name": "The Anticipation Emotion Database",
+ "tagline": "Understand anticipation completely: real, fact-checked emotion psychology covering what anticipation is, how it feels from the inside, body signals, facial expression, triggers, behavior, healthy expression, recognition in others, related emotions and blends, and full behavioral simulation - taught progressively along the ladder, descriptive and educational only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

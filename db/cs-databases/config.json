@@ -1,0 +1,15 @@
+{
+ "slug": "cs-databases",
+ "name": "The Core Computer Science and Database Architecture Databases Database",
+ "tagline": "Database types for data itself: documents, embeddings, BLOBs, indexes, and write-ahead logs.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

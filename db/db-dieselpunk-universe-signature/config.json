@@ -1,0 +1,15 @@
+{
+ "slug": "db-dieselpunk-universe-signature",
+ "name": "The Dieselpunk Universe Signature Database",
+ "tagline": "Develops retro-industrial visual concepts with dramatic machinery and alternative history - 34 fully-formed original setting records, each complete with machines, mood, and story.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

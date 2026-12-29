@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-botany-signature",
+ "name": "The Unsolved Botany Signature Database",
+ "tagline": "The same 34 famous unsolved botany problems worked through the Signature lens: full Signature-generated proposed solutions, each opening with the exact honesty label, with assumptions, reasoning, confirm and refute conditions, and what is not claimed. Clearly labeled Signature-made, never presented as established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-philosophy-signature",
+ "name": "The Unsolved Philosophy Signature Database",
+ "tagline": "His original Signature Resolution Method applied to the great unsolved problems of philosophy: fix each problem in exact record form, enumerate the live candidate resolutions, score each by explanatory coverage, predictive grip, and consistency, stress the winner against its strongest objection, and publish the scorecard with the assumptions visible. Clearly labeled Signature-made, every solution a labeled proposal, never presented as established positions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

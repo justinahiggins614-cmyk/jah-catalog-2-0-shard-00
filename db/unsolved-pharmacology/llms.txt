@@ -1,0 +1,6 @@
+The Unsolved Pharmacology Database
+Thirty-four of pharmacology's greatest unsolved problems - the placebo mechanism, why drugs fail late-stage, personalized dosing, the blood-brain barrier's selectivity, designing resistance-proof antibiotics - each a fact-checked public record, each explored through a labeled Signature-generated proposed solution, taught in ladder order from the approachable to the profound.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

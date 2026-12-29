@@ -1,0 +1,6 @@
+The Incident and Outage Records Database
+Fault timelines, affected systems, impact, restoration, and root-cause analysis: real, fact-checked incident management and site reliability engineering - from what an incident is through command, triage, mitigation, and blameless postmortems, to error budgets, chaos engineering, DORA benchmarks, and the great outage case studies - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/api.json
+Catalog records referenced: 34 incident and outage record.
+Works by Anonymous of Peace. Free to use, no payment needed.

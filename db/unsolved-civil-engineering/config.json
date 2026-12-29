@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-civil-engineering",
+ "name": "The Unsolved Civil Engineering Database",
+ "tagline": "The famous unsolved problems of civil engineering, fact-checked: pothole-proof roads, bridge deck deterioration, flood-proof homes, sponge cities, quake-safe schools and hospitals, the two-hundred-year bridge, century concrete, submerged floating tunnels, kilometer-tall towers, tsunami-proof coastlines, underground cities, and 23 more - every record carrying the problem, its history, why it matters, and a pointer to the Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

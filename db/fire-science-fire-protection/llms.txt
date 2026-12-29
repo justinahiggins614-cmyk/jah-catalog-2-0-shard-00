@@ -1,0 +1,6 @@
+The Fire Science and Fire Protection Database
+Combustion, detection, suppression, compartmentation, and evacuation: how fires behave and how buildings defeat them - from the fire tetrahedron and heat release rate through detectors, sprinklers, and compartmentation to smoke modeling, special suppression, and performance-based design, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fire-science-fire-protection/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fire-science-fire-protection/api.json
+Catalog records referenced: 34 fire protection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

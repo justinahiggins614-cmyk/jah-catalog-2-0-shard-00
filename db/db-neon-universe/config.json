@@ -1,0 +1,15 @@
+{
+ "slug": "db-neon-universe",
+ "name": "The Neon Universe Database",
+ "tagline": "Creates vivid neon-themed visual concepts for posters, avatars, scenes, and digital environments - 34 fully-formed original neon records, each complete with palette, composition, and mood.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

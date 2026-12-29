@@ -1,0 +1,15 @@
+{
+ "slug": "combat-sambo",
+ "name": "Sambo Combat Database",
+ "tagline": "Sambo Combat Database: Russian sambo throws, leg locks, ground control, and combat sambo strikes - every technique with HOW TO DO IT step-by-step body mechanics, ladder-ordered from fundamentals to advanced; civilian training scope only.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

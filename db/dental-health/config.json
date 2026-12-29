@@ -1,0 +1,15 @@
+{
+ "slug": "dental-health",
+ "name": "The Dental Health Database",
+ "tagline": "Dental health from the ground up: tooth anatomy, diagnostics and imaging, restorative materials, procedures from fillings to implants, dental equipment, and oral health outcomes - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "event-streams",
+ "name": "The Event Streams Database",
+ "tagline": "Sequences of events, their timestamps, processing state, and replay: real, fact-checked event-stream engineering across events, logs, schemas, ordering and causality, partitioning, delivery semantics, change data capture, event stores, snapshots, offsets, event sourcing, stream processing, replay, and recovery - every record carrying description, how it works, key points, requirements, standards, citations, and a working demonstration program, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

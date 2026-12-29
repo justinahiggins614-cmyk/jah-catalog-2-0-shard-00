@@ -1,0 +1,6 @@
+The Unsolved Mathematics Signature Database
+The same 34 problems through the Signature lens: full step-by-step proposed solution approaches, each opening with the honesty label, Signature-generated and never presented as established science.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mathematics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mathematics-signature/api.json
+Catalog records referenced: 34 unsolved problem record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "everything-university",
+ "name": "The Everything University Database",
+ "tagline": "The complete university-system archive: major institutions, admissions, curricula, research, and campus life \u2014 per-institution public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

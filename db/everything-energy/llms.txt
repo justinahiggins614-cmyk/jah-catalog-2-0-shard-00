@@ -1,0 +1,6 @@
+The Everything Energy Database
+The complete energy archive: fundamentals, sources, renewables, the grid, and efficiency — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-energy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-energy/api.json
+Catalog records referenced: 12 energy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

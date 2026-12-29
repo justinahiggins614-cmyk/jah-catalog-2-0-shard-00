@@ -1,0 +1,14 @@
+{
+ "slug": "public-notices-deadlines",
+ "name": "The Public Notices and Deadlines Database",
+ "ai_name": "JAH Public Notices and Deadlines Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "public notice and deadline record",
+ "id_prefix": "JAH-PNDT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

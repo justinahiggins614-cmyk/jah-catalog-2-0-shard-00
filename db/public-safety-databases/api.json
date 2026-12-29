@@ -1,0 +1,14 @@
+{
+ "slug": "public-safety-databases",
+ "name": "The Public Safety and Forensics Databases Database",
+ "ai_name": "JAH Public Safety Databases Archivist",
+ "record_count_catalog_referenced": 4,
+ "record_kind": "public safety database type record",
+ "id_prefix": "JAH-PSAF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

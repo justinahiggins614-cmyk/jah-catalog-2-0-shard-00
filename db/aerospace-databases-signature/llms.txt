@@ -1,0 +1,6 @@
+The Astronomy, Aerospace and Defense Signature Databases Signature Database
+Database types for sky and space: catalogs, orbits, telemetry, and tracking data.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases-signature/api.json
+Catalog records referenced: 10 aerospace database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

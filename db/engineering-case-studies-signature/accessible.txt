@@ -1,0 +1,6 @@
+The Signature Engineering Case Studies Database
+Real engineering projects documented end to end: constraints, decisions, failures, measurements, and outcomes - what worked, what did not, and why.
+34 catalog engineering case study record records (referenced, not copied here).
+AI: JAH Engineering Case Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

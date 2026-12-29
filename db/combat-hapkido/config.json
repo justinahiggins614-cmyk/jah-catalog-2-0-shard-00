@@ -1,0 +1,15 @@
+{
+ "slug": "combat-hapkido",
+ "name": "Hapkido Combat Database",
+ "tagline": "Korean hapkido, taught step by step: real joint locks, throws, kicks, pressure points, and weapon defenses - every record carrying real Korean terminology with translations and step-by-step body mechanics, from the first stance through the circular-motion principles to advanced weapon work, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "woodworking-finishing-data-types-signature",
+ "name": "The Woodworking Finishing Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for woodworking finishing systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

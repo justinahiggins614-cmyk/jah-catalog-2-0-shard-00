@@ -1,0 +1,15 @@
+{
+ "slug": "humanitarian-disaster-relief-signature",
+ "name": "The Humanitarian Disaster Relief Signature Database",
+ "tagline": "His original Signature relief interpretation: every rescue, shelter, and supply line reframed as a sworn covenant of humanity. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

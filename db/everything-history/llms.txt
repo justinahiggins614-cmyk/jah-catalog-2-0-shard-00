@@ -1,0 +1,6 @@
+The Everything History Database
+The complete history archive: ancient, medieval, early modern, modern, and contemporary eras — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-history/api.json
+Catalog records referenced: 62 history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

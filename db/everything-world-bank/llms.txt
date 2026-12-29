@@ -1,0 +1,6 @@
+The Everything World Bank Database
+The complete World Bank archive: the organization, history, lending, and development work — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/api.json
+Catalog records referenced: 12 world bank record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,5 +1,5 @@
 Catalog 2.0 — Shard 00
-1999 of 5,000 homes live.
+2997 of 5,000 homes live.
 Signature Universal Paradox Immune Calculator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/equations/
 Globally Rejustered Patent Catalog Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/patents/
 Signature Spec Catalog Pending Patents Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/specs/
@@ -1999,4 +1999,1002 @@ The Smartphone Compound Systems Signature Database — https://justinahiggins614
 The Beyond-250 Compound Applications Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-beyond-250/
 The Beyond-250 Compound Applications Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-beyond-250-signature/
 The Healthcare and Clinical Informatics Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases/
+The Healthcare and Clinical Informatics Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-databases-signature/
+The Finance, Banking and Fintech Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-databases/
+The Finance, Banking and Fintech Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-databases-signature/
+The E-Commerce, Retail and Consumer Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecommerce-databases/
+The E-Commerce, Retail and Consumer Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ecommerce-databases-signature/
+The Supply Chain, Logistics and Transport Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logistics-databases/
+The Supply Chain, Logistics and Transport Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logistics-databases-signature/
+The Geospatial, Mapping and Environmental Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-databases/
+The Geospatial, Mapping and Environmental Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-databases-signature/
+The Scientific, Engineering and Physics Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-databases/
+The Scientific, Engineering and Physics Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-databases-signature/
+The Astronomy, Aerospace and Defense Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases/
+The Astronomy, Aerospace and Defense Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerospace-databases-signature/
+The Enterprise, HR and Legal Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-databases/
+The Enterprise, HR and Legal Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-databases-signature/
+The IT, Cybersecurity and DevOps Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/it-databases/
+The IT, Cybersecurity and DevOps Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/it-databases-signature/
+The Social Media and Communications Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-databases/
+The Social Media and Communications Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-databases-signature/
+The Gaming and Simulation Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gaming-databases/
+The Gaming and Simulation Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gaming-databases-signature/
+The Core Computer Science and Database Architecture Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-databases/
+The Core Computer Science and Signature Database Architecture Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-databases-signature/
+The Energy and Utilities Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-utilities-databases/
+The Energy and Utilities Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-utilities-databases-signature/
+The Transportation Telemetry Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases/
+The Transportation Telemetry Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-databases-signature/
+The Government Records Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/government-records-databases/
+The Government Records Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/government-records-databases-signature/
+The Everything Mathematics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mathematics/
+The Everything Physics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-physics/
+The Everything Chemistry Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-chemistry/
+The Everything Biology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-biology/
+The Everything Computer Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-computer-science/
+The Everything Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-engineering/
+The Everything Medicine and Health Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-medicine-health/
+The Everything Earth Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-earth-science/
+The Everything Astronomy and Space Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-astronomy-space/
+The Everything Economics and Finance Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-economics-finance/
+The Everything Psychology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-psychology/
+The Everything History Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-history/
+The Everything Geography Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/
+The Everything Law Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-law/
+The Everything Philosophy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-philosophy/
+The Everything Linguistics and Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-linguistics-language/
+The Everything Art and Music Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/
+The Everything Education Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-education/
+The Everything Agriculture and Food Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-agriculture-food/
+The Everything Energy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-energy/
+The Everything Apple Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-apple/
+The Everything NASA Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/
+The Everything KGB Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-kgb/
+The Everything University Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-university/
+The Everything Free Market Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-free-market/
+The Everything ESA Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-esa/
+The Everything SpaceX Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-spacex/
+The Everything Roscosmos Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-roscosmos/
+The Everything Microsoft Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-microsoft/
+The Everything Google Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-google/
+The Everything Meta Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-meta/
+The Everything Amazon Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-amazon/
+The Everything IBM Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-ibm/
+The Everything CIA Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-cia/
+The Everything FBI Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-fbi/
+The Everything MI6 Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/
+The Everything United Nations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-united-nations/
+The Everything WHO Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-who/
+The Everything World Bank Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/
+The Everything Central Banks Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-central-banks/
+The Hospitality and Event Ticketing Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-events-databases/
+The Hospitality and Event Ticketing Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-events-databases-signature/
+The Public Safety and Forensics Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/
+The Public Safety and Forensics Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases-signature/
+The Communications and Broadcast Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/communications-broadcast-databases/
+The Communications and Broadcast Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/communications-broadcast-databases-signature/
+The Biological and Substrate Computing Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/substrate-computing-databases/
+The Biological and Substrate Computing Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/substrate-computing-databases-signature/
+The Spintronic and Magnetic Memory Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spintronic-memory-databases/
+The Spintronic and Magnetic Memory Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/spintronic-memory-databases-signature/
+The Omniversal and Cosmic-Scale Data Structures Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/omniversal-databases/
+The Omniversal and Cosmic-Scale Data Structures Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/omniversal-databases-signature/
+The Cosmological Simulation and Reality Architecture Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-architecture-databases/
+The Cosmological Simulation and Reality Architecture Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-architecture-databases-signature/
+The Metaphysical and Noospheric Matrices Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-databases/
+The Metaphysical and Noospheric Matrices Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-databases-signature/
+The Trans-Dimensional Topology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transdimensional-topology-databases/
+The Trans-Dimensional Topology Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transdimensional-topology-databases-signature/
+The Causality and Temporal Control Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/temporal-causality-databases/
+The Causality and Temporal Control Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/temporal-causality-databases-signature/
+The Absolute Mathematical Constants Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematical-constants-databases/
+The Absolute Mathematical Constants Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mathematical-constants-databases-signature/
+The Static Web Application Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-app-databases/
+The Static Web Application Signature Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-app-databases-signature/
+The Social Groups Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups/
+The Social Groups Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-groups-signature/
+The Professional Associations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations/
+The Professional Associations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/professional-associations-signature/
+The Hobby Clubs Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs/
+The Hobby Clubs Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hobby-clubs-signature/
+The Religious Congregations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations/
+The Religious Congregations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/religious-congregations-signature/
+The Sports Teams Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-teams/
+The Sports Teams Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-teams-signature/
+The Academic Cohorts Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/
+The Academic Cohorts Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts-signature/
+The Online Communities Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/online-communities/
+The Online Communities Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/online-communities-signature/
+The Support Groups Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups/
+The Support Groups Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/support-groups-signature/
+The Political Organizations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-organizations/
+The Political Organizations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/political-organizations-signature/
+The Volunteer Organizations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs/
+The Volunteer Organizations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteer-orgs-signature/
+The Labor Unions and Trade Guilds Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unions-guilds/
+The Labor Unions and Trade Guilds Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unions-guilds-signature/
+The Fraternal Societies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraternal-societies/
+The Fraternal Societies Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraternal-societies-signature/
+The Neighborhood Associations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neighborhood-associations/
+The Neighborhood Associations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neighborhood-associations-signature/
+The Advocacy Groups Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advocacy-groups/
+The Advocacy Groups Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advocacy-groups-signature/
+The Everything Colleges Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-colleges/
+The Everything Public Schools Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-public-schools/
+Public Technology Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/technology-companies/
+Signature Technology Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-technology-companies/
+Public Finance Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/finance-companies/
+Signature Finance Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-finance-companies/
+Public Automotive Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/automotive-companies/
+Signature Automotive Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-automotive-companies/
+Public Healthcare Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-companies/
+Signature Healthcare Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-healthcare-companies/
+Public Retail and Consumer Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-consumer-companies/
+Signature Retail and Consumer Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-retail-consumer-companies/
+Public Energy and Industrial Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-industrial-companies/
+Signature Energy and Industrial Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-energy-industrial-companies/
+Public Media and Entertainment Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-entertainment-companies/
+Signature Media and Entertainment Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-media-entertainment-companies/
+Public Telecom Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-companies/
+Signature Telecom Companies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/signature-telecom-companies/
+The Biological Diversity and Ecology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biological-diversity-databases/
+The Biological Diversity and Ecology Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biological-diversity-databases-signature/
+The Earth Sciences and Planetary Health Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earth-sciences-databases/
+The Earth Sciences and Planetary Health Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earth-sciences-databases-signature/
+The Cultural Heritage, Language and Arts Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-heritage-databases/
+The Cultural Heritage, Language and Arts Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-heritage-databases-signature/
+The Science, Mathematics and Technology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/
+The Science, Mathematics and Technology Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases-signature/
+The Space, Astronomy and Cosmology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-cosmology-databases/
+The Space, Astronomy and Cosmology Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-cosmology-databases-signature/
+The History, Conflict and Social Structure Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-conflict-databases/
+The History, Conflict and Social Structure Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/history-conflict-databases-signature/
+The Philosophy, Ethics and Human Thought Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-ethics-databases/
+The Philosophy, Ethics and Human Thought Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/philosophy-ethics-databases-signature/
+The Material Culture, Design and Industry Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/material-culture-databases/
+The Material Culture, Design and Industry Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/material-culture-databases-signature/
+The Human Experience, Health and Psychology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-experience-databases/
+The Human Experience, Health and Psychology Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-experience-databases-signature/
+The Ephemera, Futures and Speculation Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ephemera-futures-databases/
+The Ephemera, Futures and Speculation Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ephemera-futures-databases-signature/
+The Deep Time, Geodynamics and Material Science Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-time-geodynamics-databases/
+The Deep Time, Geodynamics and Material Science Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-time-geodynamics-databases-signature/
+The Infrastructure, Networks and Built Environment Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases/
+The Infrastructure, Networks and Built Environment Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-databases-signature/
+The Language, Symbols and Information System Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-symbols-databases/
+The Language, Symbols and Information System Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-symbols-databases-signature/
+The Mathematics, Computation and Logical System Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/math-computation-databases/
+The Mathematics, Computation and Logical System Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/math-computation-databases-signature/
+The Biology, Genetics and Medical Knowledge Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases/
+The Biology, Genetics and Medical Knowledge Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biology-genetics-databases-signature/
+The Agriculture, Food System and Toolmaking Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/
+The Agriculture, Food System and Toolmaking Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases-signature/
+The Music, Acoustics and Sensory Phenomena Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-acoustics-databases/
+The Music, Acoustics and Sensory Phenomena Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-acoustics-databases-signature/
+The Governance, Economics and Human Organization Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/governance-economics-databases/
+The Governance, Economics and Human Organization Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/governance-economics-databases-signature/
+The Maritime, Aviation and Transportation History Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases/
+The Maritime, Aviation and Transportation History Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maritime-aviation-databases-signature/
+The Marginalia, Micro-History and Lost Knowledge Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marginalia-lost-knowledge-databases/
+The Marginalia, Micro-History and Lost Knowledge Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marginalia-lost-knowledge-databases-signature/
+The Sub-Microscopic, Physical and Chemical Phenomena Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/submicroscopic-phenomena-databases/
+The Sub-Microscopic, Physical and Chemical Phenomena Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/submicroscopic-phenomena-databases-signature/
+The Extreme Survival, Wilderness and Frontier Knowledge Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/extreme-survival-databases/
+The Extreme Survival, Wilderness and Frontier Knowledge Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/extreme-survival-databases-signature/
+The System Failure, Safety and Forensics Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases/
+The System Failure, Safety and Forensics Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/system-failures-databases-signature/
+The Niche Craft, Material Processing and Artisan Skill Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/niche-crafts-databases/
+The Niche Craft, Material Processing and Artisan Skill Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/niche-crafts-databases-signature/
+The Cognition, Learning and Psychological Framework Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cognition-learning-databases/
+The Cognition, Learning and Psychological Framework Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cognition-learning-databases-signature/
+The Biological Signaling, Communication and Sense Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biological-signaling-databases/
+The Biological Signaling, Communication and Sense Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biological-signaling-databases-signature/
+The Architectural Typology and Spatial Engineering Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/architectural-typologies-databases/
+The Architectural Typology and Spatial Engineering Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/architectural-typologies-databases-signature/
+The Specialized Data, Measurement and Metrology Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases/
+The Specialized Data, Measurement and Metrology Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-measurement-databases-signature/
+The Sociology, Group Dynamic and Ritual Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-rituals-databases/
+The Sociology, Group Dynamic and Ritual Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sociology-rituals-databases-signature/
+The Metaknowledge, Preservation and Future Archiving Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaknowledge-preservation-databases/
+The Metaknowledge, Preservation and Future Archiving Signature Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaknowledge-preservation-databases-signature/
+The Quantum Field Theory Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quantum-field-theory-databases-signature/
+The Post-Biological Cognition Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postbiological-cognition-databases-signature/
+The Astroengineering and Megastructures Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astroengineering-megastructures-databases-signature/
+The Synthetic Biology and Nanotech Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/synthetic-biology-nanotech-databases-signature/
+The Advanced Computation Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/advanced-computation-databases-signature/
+The Deep Space Navigation Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deep-space-navigation-databases-signature/
+The Post-Scarcity Economics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/postscarcity-economics-databases-signature/
+The Metaphysics and Ontology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metaphysics-ontology-databases-signature/
+The Cosmic Threats and Planetary Defense Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmic-threats-defense-databases-signature/
+The Deep-Time Archiving Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/deeptime-archiving-databases-signature/
+The Plane, Jet and Car Crash Investigation Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crash-data-databases/
+The Plane, Jet and Car Crash Investigation Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/crash-data-databases-signature/
+The All Accidents Insurance-Proven Documentation Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accidents-insurance-proven/
+The All Accidents Insurance-Proven Documentation Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accidents-insurance-proven-signature/
+The All-Knowing Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-knowing-databases/
+The All-Knowing Databases Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/all-knowing-databases-signature/
+The Animal & Biological Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/animal-intelligence/
+The Human Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-intelligence/
+The Artificial Narrow Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/artificial-narrow-intelligence/
+The Artificial General Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/artificial-general-intelligence/
+The Superintelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/superintelligence/
+The Collective & Swarm Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/collective-intelligence/
+The Cosmic & God-Mode Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmic-godmode-intelligence/
+The Super Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/super-intelligence/
+Signature Super Intelligence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/super-intelligence-signature/
+The Smartphone Sensor and Measurement Tools Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-tools/
+The Smartphone Sensor and Measurement Tools Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-sensor-tools-signature/
+The Smartphone Optical and Inspection Tools Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-optical-inspection/
+The Smartphone Optical and Inspection Tools Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-optical-inspection-signature/
+The Smartphone Wireless and Communications Tools Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-comms/
+The Smartphone Wireless and Communications Tools Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-wireless-comms-signature/
+The Smartphone Diagnostic and Computing Tools Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-diagnostic-computing/
+The Smartphone Diagnostic and Computing Tools Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/phone-diagnostic-computing-signature/
+The Production Databases Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/production-databases/
+The Production Databases Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/production-databases-signature/
+The Agent Architectures Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-architectures-data-types/
+The Agent Architectures Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agent-architectures-data-types-signature/
+The Agriculture Ecology Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-ecology-data-types-signature/
+The Brane Topology Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brane-topology-data-types/
+The Brane Topology Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brane-topology-data-types-signature/
+The Broadcast Communications Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/broadcast-communications-data-types/
+The Broadcast Communications Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/broadcast-communications-data-types-signature/
+The Cosmological Simulation Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmological-simulation-data-types/
+The Cosmological Simulation Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cosmological-simulation-data-types-signature/
+The Cs Engine Primitives Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-engine-primitives-data-types/
+The Cs Engine Primitives Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cs-engine-primitives-data-types-signature/
+The Cybersecurity Devops Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-devops-data-types-signature/
+The Database Architecture Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-architecture-data-types-signature/
+The Education Academic Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-academic-data-types/
+The Education Academic Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/education-academic-data-types-signature/
+The Embedded Firmware Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-firmware-data-types/
+The Embedded Firmware Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embedded-firmware-data-types-signature/
+The Energy Utilities Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/energy-utilities-data-types-signature/
+The Enterprise Hr Legal Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/enterprise-hr-legal-data-types-signature/
+The Entertainment Arts Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entertainment-arts-data-types-signature/
+The Fintech Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fintech-data-types-signature/
+The Government Demographics Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/government-demographics-data-types-signature/
+The Hardware Fabrication Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-data-types/
+The Hardware Fabrication Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-data-types-signature/
+The Healthcare Clinical Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/healthcare-clinical-data-types-signature/
+The Holographic Storage Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holographic-storage-data-types/
+The Holographic Storage Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holographic-storage-data-types-signature/
+The Hospitality Travel Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-travel-data-types/
+The Hospitality Travel Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-travel-data-types-signature/
+The Insurance Compliance Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/insurance-compliance-data-types-signature/
+The Manufacturing Robotics Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-robotics-data-types-signature/
+The Media Communications Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/media-communications-data-types-signature/
+The Neuromorphic Computing Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neuromorphic-computing-data-types/
+The Neuromorphic Computing Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neuromorphic-computing-data-types-signature/
+The Noospheric Matrices Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-data-types/
+The Noospheric Matrices Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/noospheric-matrices-data-types-signature/
+The Ontological Constants Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ontological-constants-data-types/
+The Ontological Constants Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ontological-constants-data-types-signature/
+The Post Quantum Crypto Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/post-quantum-crypto-data-types/
+The Post Quantum Crypto Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/post-quantum-crypto-data-types-signature/
+The Public Safety Forensics Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-forensics-data-types/
+The Public Safety Forensics Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-forensics-data-types-signature/
+The Real Estate Construction Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/real-estate-construction-data-types-signature/
+The Retail Ecommerce Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/retail-ecommerce-data-types-signature/
+The Soap Formulation Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/soap-formulation-data-types/
+The Soap Formulation Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/soap-formulation-data-types-signature/
+The Static Web Apps Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-apps-data-types/
+The Static Web Apps Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/static-web-apps-data-types-signature/
+The Telecom Network Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/telecom-network-data-types-signature/
+The Temporal Control Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/temporal-control-data-types/
+The Temporal Control Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/temporal-control-data-types-signature/
+The Topological Math Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/topological-math-data-types/
+The Topological Math Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/topological-math-data-types-signature/
+The Transport Maritime Aviation Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transport-maritime-aviation-data-types-signature/
+The Woodworking Finishing Data Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-finishing-data-types/
+The Woodworking Finishing Data Types Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/woodworking-finishing-data-types-signature/
+The Bizarre Software Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bizarre-software/
+The Bizarre Software Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/bizarre-software-signature/
+The Software Labs Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-labs-taxonomy/
+The Software Labs Taxonomy Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-labs-taxonomy-signature/
+The Core and Engine Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/core-engine-taxonomy/
+The Core and Engine Taxonomy Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/core-engine-taxonomy-signature/
+The Storage and Repository Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/storage-repository-taxonomy/
+The Storage and Repository Taxonomy Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/storage-repository-taxonomy-signature/
+The Network and Interconnect Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/network-interconnect-taxonomy/
+The Network and Interconnect Taxonomy Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/network-interconnect-taxonomy-signature/
+The Hardware and Fabrication Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-taxonomy/
+The Hardware and Fabrication Taxonomy Database — Signature Edition — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hardware-fabrication-taxonomy-signature/
+The Relativity Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity/
+The Relativity Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/relativity-signature/
+The Astrophysics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astrophysics/
+The Astrophysics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/astrophysics-signature/
+The Virology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology/
+The Virology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/virology-signature/
+The Botany Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/botany/
+The Botany Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/botany-signature/
+The Entomology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology/
+The Entomology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology-signature/
+The Ornithology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology/
+The Ornithology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/
+The Taxonomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy/
+The Taxonomy Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/taxonomy-signature/
+The Mineralogy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy/
+The Mineralogy Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/
+The Petrology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrology/
+The Petrology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrology-signature/
+The Seismology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology/
+The Seismology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology-signature/
+The Volcanology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology/
+The Volcanology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volcanology-signature/
+The Climatology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/climatology/
+The Climatology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/climatology-signature/
+The Atmospheric Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science/
+The Atmospheric Science Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/atmospheric-science-signature/
+The Hydrology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hydrology/
+The Hydrology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hydrology-signature/
+The Meteorology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology/
+The Meteorology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meteorology-signature/
+The Calculus Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculus/
+The Calculus Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculus-signature/
+The Combinatorics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics/
+The Combinatorics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combinatorics-signature/
+The Econometrics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/econometrics/
+The Econometrics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/econometrics-signature/
+The Psychometrics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics/
+The Psychometrics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/psychometrics-signature/
+The Turbomachinery Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery/
+The Turbomachinery Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/turbomachinery-signature/
+The Electromagnetics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetics/
+The Electromagnetics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electromagnetics-signature/
+The Petroleum Refining Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petroleum-refining/
+The Petroleum Refining Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petroleum-refining-signature/
+The Aerodynamics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics/
+The Aerodynamics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics-signature/
+The Hypersonic Aerodynamics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypersonic-aerodynamics/
+The Hypersonic Aerodynamics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypersonic-aerodynamics-signature/
+The Aeroelasticity Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity/
+The Aeroelasticity Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity-signature/
+The Petrophysics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics/
+The Petrophysics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petrophysics-signature/
+The Tunneling Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tunneling/
+The Tunneling Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tunneling-signature/
+The Microrobotics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/
+The Microrobotics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics-signature/
+The Actuators and Sensors Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors/
+The Actuators and Sensors Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/actuators-sensors-signature/
+The Nanophotonics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanophotonics/
+The Nanophotonics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanophotonics-signature/
+The Nanomechanics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanomechanics/
+The Nanomechanics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanomechanics-signature/
+The Nanocomposites Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanocomposites/
+The Nanocomposites Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanocomposites-signature/
+The Nanofluidics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/
+The Nanofluidics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics-signature/
+The Nanotoxicology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanotoxicology/
+The Nanotoxicology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanotoxicology-signature/
+The Histology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/histology/
+The Histology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/histology-signature/
+The Embryology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology/
+The Embryology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/embryology-signature/
+The Endocrinology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/endocrinology/
+The Endocrinology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/endocrinology-signature/
+The Gastroenterology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology/
+The Gastroenterology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gastroenterology-signature/
+The Hepatology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology/
+The Hepatology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hepatology-signature/
+The Hematology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hematology/
+The Hematology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hematology-signature/
+The Nephrology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology/
+The Nephrology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nephrology-signature/
+The Universal Build Specifications Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-build-specifications/
+The Universal Build Specifications Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-build-specifications-signature/
+The Component and Parts Catalog Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/component-parts-catalog/
+The Component and Parts Catalog Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/component-parts-catalog-signature/
+The Component Compatibility Matrix Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/component-compatibility-matrix/
+The Component Compatibility Matrix Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/component-compatibility-matrix-signature/
+The Asset and Equipment Registry Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/
+The Asset and Equipment Registry Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry-signature/
+The Customer Relationship and Service History Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-relationship-service-history/
+The Customer Relationship and Service History Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-relationship-service-history-signature/
+The Event Streams Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams/
+The Event Streams Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/event-streams-signature/
+The Geospatial Operations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-operations/
+The Geospatial Operations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geospatial-operations-signature/
+The Incident and Outage Records Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records/
+The Incident and Outage Records Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/incident-outage-records-signature/
+The Inventory and Warehouse State Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state/
+The Inventory and Warehouse State Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/inventory-warehouse-state-signature/
+The Public Notices and Deadlines Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines/
+The Public Notices and Deadlines Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-notices-deadlines-signature/
+The Schedules and Resource Calendars Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/schedules-resource-calendars/
+The Schedules and Resource Calendars Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/schedules-resource-calendars-signature/
+The Transaction Records Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records/
+The Transaction Records Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/transaction-records-signature/
+The Workflow and Case Records Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workflow-case-records/
+The Workflow and Case Records Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workflow-case-records-signature/
+The AI Seller Training Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-seller-training/
+The AI Seller Training Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-seller-training-signature/
+The Cloud and Internet Things Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cloud-internet-things/
+The Cloud and Internet Things Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cloud-internet-things-signature/
+Boxing Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing/
+Boxing Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-boxing-signature/
+The Brazilian Jiu-Jitsu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-brazilian-jiu-jitsu/
+The Brazilian Jiu-Jitsu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-brazilian-jiu-jitsu-signature/
+The Capoeira Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-capoeira/
+The Capoeira Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-capoeira-signature/
+Karate Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate/
+Karate Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-karate-signature/
+The Kickboxing Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kickboxing/
+The Kickboxing Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kickboxing-signature/
+The Lethwei Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-lethwei/
+The Lethwei Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-lethwei-signature/
+Muay Thai Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai/
+Muay Thai Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-thai-signature/
+The Savate Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-savate/
+The Savate Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-savate-signature/
+The Taekwondo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-taekwondo/
+The Taekwondo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-taekwondo-signature/
+The JAH Signature Binary System Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-binary-system/
+The JAH Signature Binary System Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-binary-system-signature/
+The JAH Signature Number Line Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-number-line/
+The JAH Signature Number Line Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-number-line-signature/
+The JAH Signature Cloud Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-signature-cloud/
+The JAH Signature Cloud Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/jah-signature-cloud-signature/
+The Manufacturing Cost Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost/
+The Manufacturing Cost Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-signature/
+The Selling Tactics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/selling-tactics/
+The Selling Tactics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/selling-tactics-signature/
+Judo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo/
+Judo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-judo-signature/
+Hapkido Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hapkido/
+Hapkido Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hapkido-signature/
+Sambo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sambo/
+Sambo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sambo-signature/
+The Jeet Kune Do Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do/
+The Jeet Kune Do Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-jeet-kune-do-signature/
+The Colors Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/colors-basics/
+The Colors Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/colors-basics-signature/
+The Shapes Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/shapes-basics/
+The Shapes Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/shapes-basics-signature/
+The Numbers Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numbers-basics/
+The Numbers Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numbers-basics-signature/
+The Scientific Method Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-method/
+The Scientific Method Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-method-signature/
+The Force and Motion Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/force-motion-basics/
+The Force and Motion Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/force-motion-basics-signature/
+The Time Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-basics/
+The Time Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/time-basics-signature/
+The English to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-english/
+The English to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-english-signature/
+The Price and Profit Tracking Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/price-profit-tracking/
+The Price and Profit Tracking Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/price-profit-tracking-signature/
+The Wrestling Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wrestling/
+The Wrestling Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wrestling-signature/
+The Aikido Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-aikido/
+The Aikido Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-aikido-signature/
+The Eskrima Kali Arnis Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-eskrima-kali-arnis/
+The Eskrima Kali Arnis Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-eskrima-kali-arnis-signature/
+Japanese Jiu-Jitsu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-japanese-jiu-jitsu/
+Japanese Jiu-Jitsu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-japanese-jiu-jitsu-signature/
+Mixed Martial Arts Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-mma/
+Mixed Martial Arts Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-mma-signature/
+Sumo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sumo/
+Sumo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sumo-signature/
+Krav Maga Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-krav-maga/
+Krav Maga Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-krav-maga-signature/
+The Mandarin Chinese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-mandarin-chinese/
+The Mandarin Chinese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-mandarin-chinese-signature/
+The Japanese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-japanese/
+The Japanese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-japanese-signature/
+The Bengali to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bengali/
+The Bengali to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bengali-signature/
+The Hindi to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hindi/
+The Hindi to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hindi-signature/
+The General Knowledge Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/
+The General Knowledge Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge-signature/
+The Science Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-science/
+The Science Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-science-signature/
+The Geography Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-geography/
+The Geography Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-geography-signature/
+The History Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history/
+The History Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-history-signature/
+The Language Arts Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-language-arts/
+The Language Arts Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-language-arts-signature/
+The Loving Statements Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loving-statements/
+The Loving Statements Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/loving-statements-signature/
+The Pickup Lines Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pickup-lines/
+The Pickup Lines Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pickup-lines-signature/
+The Anger Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger/
+The Anger Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anger-signature/
+The Bando Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bando/
+The Bando Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bando-signature/
+Bartitsu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bartitsu/
+Bartitsu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-bartitsu-signature/
+Catch Wrestling Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-catch-wrestling/
+Catch Wrestling Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-catch-wrestling-signature/
+Muay Boran Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran/
+Muay Boran Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-muay-boran-signature/
+Pankration Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pankration/
+Pankration Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pankration-signature/
+Pencak Silat Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pencak-silat/
+Pencak Silat Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-pencak-silat-signature/
+Shaolin Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-shaolin-kung-fu/
+Shaolin Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-shaolin-kung-fu-signature/
+Vale Tudo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-vale-tudo/
+Vale Tudo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-vale-tudo-signature/
+Wing Chun Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wing-chun/
+Wing Chun Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wing-chun-signature/
+The Compassionate Statements Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements/
+The Compassionate Statements Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compassionate-statements-signature/
+The Compliments Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliments/
+The Compliments Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compliments-signature/
+The Anticipation Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anticipation/
+The Anticipation Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anticipation-signature/
+The Disgust Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-disgust/
+The Disgust Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-disgust-signature/
+The Fear Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-fear/
+The Fear Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-fear-signature/
+The Joy Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-joy/
+The Joy Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-joy-signature/
+The Love Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-love/
+The Love Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-love-signature/
+The Sadness Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness/
+The Sadness Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-sadness-signature/
+The Human Likeness DNA Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna/
+The Human Likeness DNA Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-likeness-dna-signature/
+The Arabic to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-arabic/
+The Arabic to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-arabic-signature/
+The Language Basics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-basics/
+The Language Basics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-basics-signature/
+The Cantonese Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cantonese/
+The Cantonese Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cantonese-signature/
+The French Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-french/
+The French Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-french-signature/
+German Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-german/
+German Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-german-signature/
+Korean Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-korean/
+Korean Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-korean-signature/
+Persian Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-persian/
+Persian Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-persian-signature/
+The Portuguese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-portuguese/
+The Portuguese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-portuguese-signature/
+The Punjabi to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-punjabi/
+The Punjabi to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-punjabi-signature/
+The Russian to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-russian/
+The Russian to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-russian-signature/
+Tamil Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-tamil/
+Tamil Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-tamil-signature/
+Telugu Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-telugu/
+Telugu Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-telugu-signature/
+Vietnamese Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-vietnamese/
+Vietnamese Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-vietnamese-signature/
+The Personality Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personality/
+The Personality Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personality-signature/
+The Mathematics Quiz Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-mathematics/
+The Mathematics Quiz Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-mathematics-signature/
+The Unsolved Psychology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-psychology/
+The Unsolved Psychology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-psychology-signature/
+Marathi Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-marathi/
+Marathi Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-marathi-signature/
+Wu Chinese Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-wu-chinese/
+Wu Chinese Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-wu-chinese-signature/
+The Unsolved Astronomy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy/
+The Unsolved Astronomy Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-astronomy-signature/
+The Unsolved Climate Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-climate-science/
+The Unsolved Climate Science Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-climate-science-signature/
+The Spanish to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-spanish/
+The Spanish to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-spanish-signature/
+The Grief Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-grief/
+The Grief Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-grief-signature/
+The Unsolved Neuroscience Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-neuroscience/
+The Unsolved Neuroscience Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-neuroscience-signature/
+The Unsolved Biology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology/
+The Unsolved Biology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-biology-signature/
+The Trust Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-trust/
+The Trust Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-trust-signature/
+The Unsolved Medicine Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-medicine/
+The Unsolved Medicine Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-medicine-signature/
+The Unsolved Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-engineering/
+The Unsolved Engineering Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-engineering-signature/
+The Unsolved Chemistry Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-chemistry/
+The Unsolved Chemistry Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-chemistry-signature/
+The Unsolved Earth Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-earth-science/
+The Unsolved Earth Science Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-earth-science-signature/
+The Unsolved Computer Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-computer-science/
+The Unsolved Computer Science Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-computer-science-signature/
+The Unsolved Economics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-economics/
+The Unsolved Economics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-economics-signature/
+Fencing Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing/
+Fencing Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-fencing-signature/
+The Baguazhang Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-baguazhang/
+The Baguazhang Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-baguazhang-signature/
+Crane Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-crane-kung-fu/
+Crane Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-crane-kung-fu-signature/
+Praying Mantis Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-praying-mantis-kung-fu/
+Praying Mantis Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-praying-mantis-kung-fu-signature/
+The Green Beret Combatives Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-green-beret-combatives/
+The Green Beret Combatives Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-green-beret-combatives-signature/
+Combat Under Uncertainty Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-under-uncertainty/
+Combat Under Uncertainty Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-under-uncertainty-signature/
+The Defend Against All Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defend-against-all-combat/
+The Defend Against All Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/defend-against-all-combat-signature/
+Kendo Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kendo/
+Kendo Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kendo-signature/
+Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kung-fu/
+Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kung-fu-signature/
+Drunken Monkey Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-drunken-monkey-kung-fu/
+Drunken Monkey Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-drunken-monkey-kung-fu-signature/
+Tiger Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-tiger-kung-fu/
+Tiger Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-tiger-kung-fu-signature/
+Snake Kung Fu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-snake-kung-fu/
+Snake Kung Fu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-snake-kung-fu-signature/
+Tai Chi Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-tai-chi/
+Tai Chi Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-tai-chi-signature/
+Semi-Contact Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-semi-contact/
+Semi-Contact Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-semi-contact-signature/
+Medieval Wrestling Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-medieval-wrestling/
+Medieval Wrestling Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-medieval-wrestling-signature/
+Wushu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wushu/
+Wushu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-wushu-signature/
+Gladiatorial Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-gladiatorial-combat/
+Gladiatorial Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-gladiatorial-combat-signature/
+Kalaripayattu Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kalaripayattu/
+Kalaripayattu Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-kalaripayattu-signature/
+The Unsolved Genetics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-genetics/
+The Unsolved Genetics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-genetics-signature/
+The Unsolved Philosophy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-philosophy/
+The Unsolved Philosophy Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-philosophy-signature/
+The Shame Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-shame/
+The Shame Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-shame-signature/
+The Envy Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-envy/
+The Envy Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-envy-signature/
+The Despair Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-despair/
+The Despair Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-despair-signature/
+The Boredom Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-boredom/
+The Boredom Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-boredom-signature/
+The Contempt Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-contempt/
+The Contempt Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-contempt-signature/
+The Embarrassment Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-embarrassment/
+The Embarrassment Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-embarrassment-signature/
+The Anxiety Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anxiety/
+The Anxiety Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anxiety-signature/
+The Hope Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-hope/
+The Hope Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-hope-signature/
+The Loneliness Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-loneliness/
+The Loneliness Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-loneliness-signature/
+The Nostalgia Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia/
+The Nostalgia Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-nostalgia-signature/
+The Jealousy Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-jealousy/
+The Jealousy Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-jealousy-signature/
+The Curiosity Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-curiosity/
+The Curiosity Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-curiosity-signature/
+The Gratitude Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-gratitude/
+The Gratitude Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-gratitude-signature/
+The Calm Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/
+The Calm Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm-signature/
+The Pride Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-pride/
+The Pride Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-pride-signature/
+The Guilt Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-guilt/
+The Guilt Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-guilt-signature/
+The Remorse Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse/
+The Remorse Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-remorse-signature/
+The Gujarati to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-gujarati/
+The Gujarati to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-gujarati-signature/
+Min Nan Chinese Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-min-nan-chinese/
+Min Nan Chinese Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-min-nan-chinese-signature/
+Kannada Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-kannada/
+Kannada Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-kannada-signature/
+The Urdu to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-urdu/
+The Urdu to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-urdu-signature/
+The Italian Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-italian/
+The Italian Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-italian-signature/
+The Bhojpuri to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bhojpuri/
+The Bhojpuri to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-bhojpuri-signature/
+Unsolved Logic Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-logic/
+Unsolved Logic Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-logic-signature/
+The Unsolved Electrical Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-electrical-engineering/
+The Unsolved Electrical Engineering Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-electrical-engineering-signature/
+The Unsolved Ecology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-ecology/
+The Unsolved Ecology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-ecology-signature/
+The Unsolved Oceanography Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-oceanography/
+The Unsolved Oceanography Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-oceanography-signature/
+The Unsolved Geology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-geology/
+The Unsolved Geology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-geology-signature/
+The Unsolved Microbiology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-microbiology/
+The Unsolved Microbiology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-microbiology-signature/
+The Unsolved Public Health Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-public-health/
+The Unsolved Public Health Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-public-health-signature/
+The Unsolved Pharmacology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology/
+The Unsolved Pharmacology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-pharmacology-signature/
+The Unsolved Civil Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-civil-engineering/
+The Unsolved Civil Engineering Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-civil-engineering-signature/
+The Unsolved Botany Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-botany/
+The Unsolved Botany Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-botany-signature/
+The Unsolved Chemical Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-chemical-engineering/
+The Unsolved Chemical Engineering Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-chemical-engineering-signature/
+The Unsolved Agriculture Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-agriculture/
+The Unsolved Agriculture Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-agriculture-signature/
+The Describing Solves Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/describing-solves/
+The Describing Solves Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/describing-solves-signature/
+The Quantum Computing Network Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quantum-computing-network/
+The Quantum Computing Network Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quantum-computing-network-signature/
+The Fuel Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/
+The Fuel Types Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types-signature/
+The Emerging Fuel Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types-emerging/
+The Emerging Fuel Types Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types-emerging-signature/
+The Speculated Fuel Types Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types-speculated/
+The Speculated Fuel Types Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types-speculated-signature/
+The Holistic OTC and Natural Cures Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holistic-otc-natural-cures/
+The Holistic OTC and Natural Cures Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/holistic-otc-natural-cures-signature/
+HEMA Longsword Combat Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hema-longsword/
+HEMA Longsword Combat Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-hema-longsword-signature/
+The Unsolved Mathematics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mathematics/
+The Unsolved Mathematics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mathematics-signature/
+The Unsolved Statistics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-statistics/
+The Unsolved Statistics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-statistics-signature/
+The Unsolved Zoology Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-zoology/
+The Unsolved Zoology Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-zoology-signature/
+The Awe Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-awe/
+The Awe Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-awe-signature/
+The Pashto Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-pashto/
+The Pashto Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-pashto-signature/
+The Javanese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-javanese/
+The Javanese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-javanese-signature/
+The Hausa to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hausa/
+The Hausa to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hausa-signature/
+The Malay to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malay/
+The Malay to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malay-signature/
+The Legacy Inscription Solver Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legacy-inscription-solver/
+The Legacy Inscription Solver Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legacy-inscription-solver-signature/
+The Unsolved Mechanical Engineering Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mechanical-engineering/
+The Unsolved Mechanical Engineering Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-mechanical-engineering-signature/
+The Surprise Emotion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-surprise/
+The Surprise Emotion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-surprise-signature/
+The Unsolved Physics Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-physics/
+The Unsolved Physics Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/unsolved-physics-signature/
+The Hakka Chinese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hakka-chinese/
+The Hakka Chinese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hakka-chinese-signature/
+The Yoruba to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-yoruba/
+The Yoruba to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-yoruba-signature/
+The Polish to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-polish/
+The Polish to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-polish-signature/
+The Jin Chinese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-jin-chinese/
+The Jin Chinese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-jin-chinese-signature/
+The Indonesian to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-indonesian/
+The Indonesian to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-indonesian-signature/
+The Sundanese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sundanese/
+The Sundanese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sundanese-signature/
+The Ukrainian to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-ukrainian/
+The Ukrainian to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-ukrainian-signature/
+The Xiang Chinese to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-xiang-chinese/
+The Xiang Chinese to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-xiang-chinese-signature/
+The Malayalam to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malayalam/
+The Malayalam to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malayalam-signature/
+The Odia to English Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-odia/
+The Odia to English Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-odia-signature/
+The Government Agency Directory Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/government-agency-directory/
+The Government Agency Directory Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/government-agency-directory-signature/
+The Land Records Cadastral Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral/
+The Land Records Cadastral Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral-signature/
+The Public Infrastructure Assets Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets/
+The Public Infrastructure Assets Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/
+The Municipal Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/municipal-services/
+The Municipal Services Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/municipal-services-signature/
+The Public Grants Funding Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding/
+The Public Grants Funding Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding-signature/
+The Humanitarian Disaster Relief Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/
+The Humanitarian Disaster Relief Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief-signature/
+The Social Work Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services/
+Signature Social Work Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/social-work-services-signature/
+The Mental Health Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health-services/
+Signature Mental Health Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mental-health-services-signature/
+The Disability Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services/
+Signature Disability Services Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/
+The Elder Care Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/
+Signature Elder Care Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care-signature/
+The Emergency Medicine Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-medicine/
+Signature Emergency Medicine Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emergency-medicine-signature/
+The Dental Health Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dental-health/
+Signature Dental Health Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dental-health-signature/
+The Optometry and Vision Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision/
+Signature Optometry and Vision Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/optometry-vision-signature/
+The Occupational Health and Safety Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/occupational-health-safety/
+Signature Occupational Health and Safety Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/occupational-health-safety-signature/
+The Legal Practice Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-practice/
+Signature Legal Practice Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-practice-signature/
+The Dispute Resolution Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution/
+Signature Dispute Resolution Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution-signature/
+The Audio Speech Data Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-data/
+Signature Audio Speech Data Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-data-signature/
+The Geological Subsurface Data Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/
+Signature Geological Subsurface Data Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data-signature/
+The Igbo Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-igbo/
+The Igbo Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-igbo-signature/
+The Azerbaijani Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-azerbaijani/
+The Azerbaijani Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-azerbaijani-signature/
+The Cebuano Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cebuano/
+The Cebuano Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-cebuano-signature/
+The Dutch Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-dutch/
+The Dutch Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-dutch-signature/
+The Kurdish Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-kurdish/
+The Kurdish Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-kurdish-signature/
+The Sinhala Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sinhala/
+The Sinhala Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-sinhala-signature/
+The Malagasy Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malagasy/
+The Malagasy Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-malagasy-signature/
+The Khmer Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-khmer/
+The Khmer Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-khmer-signature/
+The Nepali Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-nepali/
+The Nepali Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-nepali-signature/
+The Assamese Language Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-assamese/
+The Assamese Language Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-assamese-signature/
+The Repair Manuals and Service Procedures Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures/
+The Repair Manuals and Service Procedures Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/repair-manuals-service-procedures-signature/
+The Installation and Commissioning Procedures Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/installation-commissioning-procedures/
+The Installation and Commissioning Procedures Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/installation-commissioning-procedures-signature/
+The Calibration and Adjustment Instructions Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calibration-adjustment-instructions/
+The Calibration and Adjustment Instructions Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calibration-adjustment-instructions-signature/
+The Troubleshooting Decision Trees Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/troubleshooting-decision-trees/
+The Troubleshooting Decision Trees Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/troubleshooting-decision-trees-signature/
+The Compatibility and Interchangeability Records Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compatibility-interchangeability-records/
+The Compatibility and Interchangeability Records Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compatibility-interchangeability-records-signature/
+The Tooling and Fixture Designs Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tooling-fixture-designs/
+The Tooling and Fixture Designs Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tooling-fixture-designs-signature/
+The Engineering Case Studies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/
+The Signature Engineering Case Studies Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies-signature/
+The Costed Build Recipes Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes/
+The Costed Build Recipes Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/costed-build-recipes-signature/
+The Field Modification and Retrofit Records Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/field-modification-retrofit-records/
+The Field Modification and Retrofit Records Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/field-modification-retrofit-records-signature/
+The End-of-Life Disposal Procedures Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/end-of-life-disposal-procedures/
+The End-of-Life Disposal Procedures Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/end-of-life-disposal-procedures-signature/
+The Scientific Datasets Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets/
+The Scientific Datasets Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-datasets-signature/
+The Reference Images and Technical Illustrations Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-images-technical-illustrations/
+The Reference Images and Technical Illustrations Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/reference-images-technical-illustrations-signature/
+The Archival Preservation and Digital Obsolescence Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archival-preservation-digital-obsolescence/
+The Archival Preservation and Digital Obsolescence Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/archival-preservation-digital-obsolescence-signature/
+The Data Exchange and Interoperability Standards Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-exchange-interoperability-standards/
+The Data Exchange and Interoperability Standards Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-exchange-interoperability-standards-signature/
+The Pharmaceutical Manufacturing and Quality Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pharmaceutical-manufacturing-quality/
+The Pharmaceutical Manufacturing and Quality Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pharmaceutical-manufacturing-quality-signature/
+The Tribology and Lubrication Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tribology-lubrication/
+The Tribology and Lubrication Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/tribology-lubrication-signature/
+The Corrosion and Degradation Science Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science/
+The Corrosion and Degradation Science Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/corrosion-degradation-science-signature/
+The Metrology and Calibration Laboratory Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory/
+The Metrology and Calibration Laboratory Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/metrology-calibration-laboratory-signature/
+The Water Distribution Utility Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/water-distribution-utility/
+The Water Distribution Utility Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/water-distribution-utility-signature/
+The Earthquake-Resistant Construction Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-resistant-construction/
+The Earthquake-Resistant Construction Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earthquake-resistant-construction-signature/
+The Fire Science and Fire Protection Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fire-science-fire-protection/
+The Fire Science and Fire Protection Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fire-science-fire-protection-signature/
+The World Builder Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-world-builder/
+The World Builder Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-world-builder-signature/
+The Kingdom Generator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-kingdom-generator/
+The Kingdom Generator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-kingdom-generator-signature/
+The Dragon Creator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-dragon-creator/
+The Dragon Creator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-dragon-creator-signature/
+The Superpower Laboratory — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-superpower-laboratory/
+The Superpower Laboratory Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-superpower-laboratory-signature/
+The Spell Creator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-spell-creator/
+The Spell Creator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-spell-creator-signature/
+The Space Fleet Creator — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-space-fleet-creator/
+The Space Fleet Creator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-space-fleet-creator-signature/
+The Starship Interior Designer — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-starship-interior-designer/
+The Starship Interior Designer Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-starship-interior-designer-signature/
+The Infinite Tunnel Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-tunnel/
+The Infinite Tunnel Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-infinite-tunnel-signature/
+The Quest Generator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-quest-generator/
+The Quest Generator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-quest-generator-signature/
+The Fantasy Map Generator — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-fantasy-map-generator/
+The Fantasy Map Generator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-fantasy-map-generator-signature/
+The Fantasy Species Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-species/
+The Fantasy Species Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-species-signature/
+The Superpower Matchup Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superpower-matchup/
+The Superpower Matchup Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superpower-matchup-signature/
+The Dungeon Architect Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dungeon-architect/
+The Dungeon Architect Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dungeon-architect-signature/
+The Dream Realm Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dream-realm/
+The Dream Realm Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dream-realm-signature/
+The Haunted Location Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-haunted-location/
+The Haunted Location Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-haunted-location-signature/
+The Mystery Mansion Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-mansion/
+The Mystery Mansion Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-mansion-signature/
+The Magical School Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-school/
+The Magical School Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-school-signature/
+The Fantasy Academy Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy/
+The Fantasy Academy Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-academy-signature/
+The Fictional Guild Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild/
+The Fictional Guild Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild-signature/
+The Character Relationship Web Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-relationship-web/
+The Character Relationship Web Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-relationship-web-signature/
+The Monster Behavior Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-monster-behavior/
+The Monster Behavior Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-monster-behavior-signature/
+The Fantasy Ecosystem Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-ecosystem/
+The Fantasy Ecosystem Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-ecosystem-signature/
+The Lore Keeper Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lore-keeper/
+The Lore Keeper Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-lore-keeper-signature/
+The Neon Universe Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-neon-universe/
+The Neon Universe Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-neon-universe-signature/
+The Cosmic Art Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-art/
+The Cosmic Art Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-art-signature/
+The Fractal Worlds Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fractal-worlds/
+The Fractal Worlds Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fractal-worlds-signature/
+The Impossible Architecture Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-architecture/
+The Impossible Architecture Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-architecture-signature/
+The Dieselpunk Universe Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dieselpunk-universe/
+The Dieselpunk Universe Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dieselpunk-universe-signature/
+The Retro-Futurism Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-retro-futurism/
+The Retro-Futurism Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-retro-futurism-signature/
+The Liquid Metal Art Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-liquid-metal-art/
+The Liquid Metal Art Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-liquid-metal-art-signature/
+The Glitch Art Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-glitch-art/
+The Glitch Art Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-glitch-art-signature/
+The Superhero Universe Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superhero-universe/
+The Superhero Universe Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-superhero-universe-signature/
+The Supervillain Design Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-supervillain-design/
+The Supervillain Design Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-supervillain-design-signature/
+The Magical Artifact Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact/
+The Magical Artifact Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-magical-artifact-signature/
+The Imaginary Planet Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-imaginary-planet/
+The Imaginary Planet Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-imaginary-planet-signature/
+The Galactic Empire Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-galactic-empire/
+The Galactic Empire Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-galactic-empire-signature/
+The Fantasy Calendar Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-calendar/
+The Fantasy Calendar Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fantasy-calendar-signature/
+The Bioluminescent World Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-bioluminescent-world/
+The Bioluminescent World Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-bioluminescent-world-signature/
+The Vaporwave Visual Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vaporwave-visual/
+The Vaporwave Visual Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vaporwave-visual-signature/
+The Holographic Design Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-holographic-design/
+The Holographic Design Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-holographic-design-signature/
+The Impossible Shape Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-shape/
+The Impossible Shape Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-shape-signature/
+The Life Upgrade Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-upgrade/
+The Life Upgrade Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-life-upgrade-signature/
+The Desk Setup Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-desk-setup/
+The Desk Setup Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-desk-setup-signature/
+The Dream Bedroom Studio Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-dream-bedroom-studio/
+The Dream Bedroom Studio Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-dream-bedroom-studio-signature/
+The Backyard Paradise Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-backyard-paradise/
+The Backyard Paradise Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-backyard-paradise-signature/
+The Balcony Makeover Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-balcony-makeover/
+The Balcony Makeover Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-balcony-makeover-signature/
+The Tiny Space Genius Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tiny-space-genius/
+The Tiny Space Genius Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tiny-space-genius-signature/
+The Home Organization Challenge Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-home-organization-challenge/
+The Home Organization Challenge Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-home-organization-challenge-signature/
+The Personal Routine Designer Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-routine-designer/
+The Personal Routine Designer Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-routine-designer-signature/
+The Morning Adventure Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-morning-adventure/
+The Morning Adventure Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-morning-adventure-signature/
+The Evening Wind-Down Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-evening-wind-down/
+The Evening Wind-Down Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-evening-wind-down-signature/
+The Weekend Reinvention Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weekend-reinvention/
+The Weekend Reinvention Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weekend-reinvention-signature/
+The Digital Detox Adventure Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-digital-detox-adventure/
+The Digital Detox Adventure Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-digital-detox-adventure-signature/
+The Random Acts of Fun Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-acts-of-fun/
+The Random Acts of Fun Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-acts-of-fun-signature/
+The Personal Bucket List Generator Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-bucket-list-generator/
+The Personal Bucket List Generator Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-personal-bucket-list-generator-signature/
+The Seasonal Fun Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-seasonal-fun/
+The Seasonal Fun Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-seasonal-fun-signature/
+The Rainy Day Rescue Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rainy-day-rescue/
+The Rainy Day Rescue Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-rainy-day-rescue-signature/
+The Sunny Day Adventure Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sunny-day-adventure/
+The Sunny Day Adventure Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-sunny-day-adventure-signature/
+The Stay-at-Home Vacation Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-stay-at-home-vacation/
+The Stay-at-Home Vacation Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-stay-at-home-vacation-signature/
+The No-Money Fun Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-no-money-fun/
+The No-Money Fun Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-no-money-fun-signature/
+The Low-Budget Adventure Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-low-budget-adventure/
+The Low-Budget Adventure Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-low-budget-adventure-signature/
+The One-Hour Project Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-hour-project/
+The One-Hour Project Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-hour-project-signature/
+The Five-Minute Fun Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-five-minute-fun/
+The Five-Minute Fun Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-five-minute-fun-signature/
+The Random Skill of the Day Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-skill-of-the-day/
+The Random Skill of the Day Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-random-skill-of-the-day-signature/
+The Daily Curiosity Database Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-daily-curiosity/
+The Daily Curiosity Database Signature Database — https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-daily-curiosity-signature/
 Works by Anonymous of Peace. Free to use, no payment needed.

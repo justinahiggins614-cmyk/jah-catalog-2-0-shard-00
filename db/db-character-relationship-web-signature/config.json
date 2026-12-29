@@ -1,0 +1,15 @@
+{
+ "slug": "db-character-relationship-web-signature",
+ "name": "The Character Relationship Web Signature Database",
+ "tagline": "Maps friendships, rivalries, alliances, family ties, and dramatic tensions in fiction - 34 fully-formed original ensemble records, each complete with bonds, rivalries, and secrets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

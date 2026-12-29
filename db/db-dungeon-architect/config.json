@@ -1,0 +1,15 @@
+{
+ "slug": "db-dungeon-architect",
+ "name": "The Dungeon Architect Database",
+ "tagline": "Creates fictional dungeons with maps, puzzles, secrets, and progression - 34 fully-formed original dungeon records, each complete with layout, lore, and delve notes.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-weekend-reinvention",
+ "name": "The Weekend Reinvention Database Database",
+ "tagline": "Fresh ways to spend free time through projects, outings, and learning. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

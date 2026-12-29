@@ -1,0 +1,15 @@
+{
+ "slug": "media-communications-data-types-signature",
+ "name": "The Media Communications Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for media communications systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

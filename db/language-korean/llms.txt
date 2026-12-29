@@ -1,0 +1,6 @@
+Korean Language Database
+Learn Korean from the ground up: real, fact-checked Korean linguistic data - Hangul script, pronunciation, core vocabulary with sentences, grammar, verb tenses, idioms, registers, and full bilingual conversations. Every record carries Hangul plus romanization plus English, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-korean/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-korean/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

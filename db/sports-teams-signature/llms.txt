@@ -1,0 +1,6 @@
+The Sports Teams Signature Database
+Sports clubs and franchises: rosters, stadiums, championships, and how teams are built and run.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-teams-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-teams-signature/api.json
+Catalog records referenced: 7 sports team record.
+Works by Anonymous of Peace. Free to use, no payment needed.

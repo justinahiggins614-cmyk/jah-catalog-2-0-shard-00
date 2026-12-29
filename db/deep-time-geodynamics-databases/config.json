@@ -1,0 +1,15 @@
+{
+ "slug": "deep-time-geodynamics-databases",
+ "name": "The Deep Time, Geodynamics and Material Science Databases Database",
+ "tagline": "Database catalogs for deep Earth: core samples, minerals, caves, impacts, soils, vents, and geothermal heat.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "language-french",
+ "name": "The French Language Database",
+ "tagline": "Learn French from the alphabet to full conversation: real, fact-checked French linguistics - francais, ISO fr/fra, Indo-European Romance - through pronunciation, core vocabulary, grammar, themed sentences, tenses, idioms, dialogues, and a full mastery review, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

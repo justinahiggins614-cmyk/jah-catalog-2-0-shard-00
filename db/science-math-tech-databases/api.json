@@ -1,0 +1,14 @@
+{
+ "slug": "science-math-tech-databases",
+ "name": "The Science, Mathematics and Technology Databases Database",
+ "ai_name": "JAH Science Catalog Archivist",
+ "record_count_catalog_referenced": 6,
+ "record_kind": "science catalog record",
+ "id_prefix": "JAH-SMT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/science-math-tech-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

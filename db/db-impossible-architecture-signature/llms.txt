@@ -1,0 +1,6 @@
+The Impossible Architecture Signature Database
+Designs optical-illusion buildings and surreal architectural concepts - 34 fully-formed original structure records, each complete with illusion, viewpoint, and wonder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-architecture-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-impossible-architecture-signature/api.json
+Catalog records referenced: 34 impossible structure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-daily-curiosity-signature",
+ "name": "The Daily Curiosity Database Signature Database",
+ "tagline": "A new discovery, question, or experiment for everyday exploration. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

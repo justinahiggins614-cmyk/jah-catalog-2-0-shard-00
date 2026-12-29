@@ -1,0 +1,15 @@
+{
+ "slug": "everything-world-bank",
+ "name": "The Everything World Bank Database",
+ "tagline": "The complete World Bank archive: the organization, history, lending, and development work \u2014 fact-checked public records plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

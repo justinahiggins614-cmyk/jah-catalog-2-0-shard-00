@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-computer-science",
+ "name": "The Unsolved Computer Science Database",
+ "tagline": "The great unsolved problems of computer science: real, fact-checked, famous open problems - P vs NP, quantum limits, crypto foundations, halting-problem relatives, sorting and matrix bounds, proof complexity, AI alignment and interpretability - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

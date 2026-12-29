@@ -1,0 +1,6 @@
+The Numbers Basics Signature Database
+The first-principles number-teaching database: what numbers are, counting, number sense, place value, comparing and ordering, even and odd, fractions as parts, and the first operations - the most basic foundation layer.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numbers-basics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numbers-basics-signature/api.json
+Catalog records referenced: 34 numbers basics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

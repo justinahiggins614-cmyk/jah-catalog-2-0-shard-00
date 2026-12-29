@@ -1,0 +1,6 @@
+The Everything Computer Science Database
+The complete computer science archive: foundations, algorithms, theory, systems, and security — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-computer-science/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-computer-science/api.json
+Catalog records referenced: 12 computer science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

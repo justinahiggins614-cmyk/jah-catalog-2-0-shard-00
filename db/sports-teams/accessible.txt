@@ -1,0 +1,6 @@
+The Sports Teams Database
+Sports clubs and franchises: rosters, stadiums, championships, and how teams are built and run.
+7 catalog sports team record records (referenced, not copied here).
+AI: JAH Sports Teams Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sports-teams/
+Works by Anonymous of Peace. Free to use, no payment needed.

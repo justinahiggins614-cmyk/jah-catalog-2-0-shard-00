@@ -1,0 +1,15 @@
+{
+ "slug": "artificial-narrow-intelligence",
+ "name": "The Artificial Narrow Intelligence Database",
+ "tagline": "Artificial narrow intelligence, per domain: vision, language, robotics, games, and science \u2014 each ability documented with how it works and how to build it \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

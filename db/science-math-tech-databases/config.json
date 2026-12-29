@@ -1,0 +1,15 @@
+{
+ "slug": "science-math-tech-databases",
+ "name": "The Science, Mathematics and Technology Databases Database",
+ "tagline": "Database catalogs for knowledge itself: constants, elements, hardware, units, medicines, and energy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

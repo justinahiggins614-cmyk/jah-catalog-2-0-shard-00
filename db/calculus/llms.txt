@@ -1,0 +1,6 @@
+The Calculus Database
+Real, fact-checked calculus: the discipline from limits and derivatives through integrals, series, multivariable and vector calculus, differential equations, and numerical methods - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculus/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calculus/api.json
+Catalog records referenced: 36 calculus record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "mineralogy-signature",
+ "name": "The Mineralogy Signature Database",
+ "ai_name": "JAH Mineralogy Archivist (Signature)",
+ "record_count_catalog_referenced": 51,
+ "record_kind": "mineralogy record",
+ "id_prefix": "JAH-MSG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mineralogy-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

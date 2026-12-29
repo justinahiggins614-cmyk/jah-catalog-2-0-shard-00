@@ -1,0 +1,6 @@
+The Hydrology Signature Database
+His original Signature interpretation of hydrology: the full ladder from water budgets and hydrographs to Darcy's law, Manning's equation, and flood forecasting, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hydrology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hydrology-signature/api.json
+Catalog records referenced: 36 hydrology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

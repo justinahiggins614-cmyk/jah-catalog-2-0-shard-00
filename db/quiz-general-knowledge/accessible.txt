@@ -1,0 +1,6 @@
+The General Knowledge Quiz Database
+Test yourself: real, fact-checked general-knowledge quizzes, every record one complete 10-question quiz with the answers at the bottom, taught progressively along the ladder from easy warm-ups through compounded trials to the ultimate final.
+109 catalog quiz record records (referenced, not copied here).
+AI: JAH General Knowledge Quizmaster
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-general-knowledge/
+Works by Anonymous of Peace. Free to use, no payment needed.

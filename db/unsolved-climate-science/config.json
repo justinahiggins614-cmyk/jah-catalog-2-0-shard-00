@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-climate-science",
+ "name": "The Unsolved Climate Science Database",
+ "tagline": "The famous unsolved problems of climate science - cloud feedback, climate sensitivity, tipping points, aerosols, ocean heat, ice sheets, attribution, prediction limits - each stated honestly as an open problem with its background, why it matters, and a pointer to the Signature proposed solution.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

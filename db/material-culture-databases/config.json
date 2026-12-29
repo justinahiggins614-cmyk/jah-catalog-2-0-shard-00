@@ -1,0 +1,15 @@
+{
+ "slug": "material-culture-databases",
+ "name": "The Material Culture, Design and Industry Databases Database",
+ "tagline": "Database catalogs for made things: design milestones, materials, vehicles, packaging, type, toys, and locks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

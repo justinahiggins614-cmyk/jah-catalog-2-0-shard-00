@@ -1,0 +1,15 @@
+{
+ "slug": "language-jin-chinese",
+ "name": "The Jin Chinese to English Database",
+ "tagline": "Learn Jin Chinese (\u664b\u8bed): real, fact-checked Shanxi language teaching from first tones to full conversation - every record carrying Chinese characters, romanization, and English, taught along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

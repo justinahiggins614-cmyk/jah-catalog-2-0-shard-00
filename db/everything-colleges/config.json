@@ -1,0 +1,15 @@
+{
+ "slug": "everything-colleges",
+ "name": "The Everything Colleges Database",
+ "tagline": "The complete college archive: per-institution public records \u2014 history, campuses over time, publications, courses, admissions, and public data \u2014 fact-checked from public sources.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

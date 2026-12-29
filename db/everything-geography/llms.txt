@@ -1,0 +1,6 @@
+The Everything Geography Database
+The complete geography archive: physical and human geography, cartography, and biogeography — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-geography/api.json
+Catalog records referenced: 12 geography record.
+Works by Anonymous of Peace. Free to use, no payment needed.

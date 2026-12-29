@@ -1,0 +1,15 @@
+{
+ "slug": "language-sinhala",
+ "name": "The Sinhala Language Database",
+ "tagline": "Learn Sinhala from the ground up: the Sinhala abugida script (about 60 letters), pronunciation, subject-object-verb grammar and politeness levels - every record carrying Sinhala plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

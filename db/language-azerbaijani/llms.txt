@@ -1,0 +1,6 @@
+The Azerbaijani Language Database
+Learn Azerbaijani from the ground up: the 32-letter Latin alphabet of Azerbaijan (with Ə, Ğ, I, Ö, Ü, Ç, Ş), vowel harmony and agglutination, pronunciation - every record carrying Azerbaijani plus romanization plus English translation plus example sentences, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-azerbaijani/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-azerbaijani/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

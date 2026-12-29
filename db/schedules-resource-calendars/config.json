@@ -1,0 +1,15 @@
+{
+ "slug": "schedules-resource-calendars",
+ "name": "The Schedules and Resource Calendars Database",
+ "tagline": "Appointments, equipment, shifts, facilities, and maintenance windows: real, fact-checked scheduling science - calendar data models, recurrence rules, time-zone handling, scheduling algorithms, shift-rotation rules, constraint satisfaction, and resource conflict resolution - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "spintronic-memory-databases",
+ "name": "The Spintronic and Magnetic Memory Databases Database",
+ "tagline": "Database types for spin-based memory: skyrmion lattices, racetrack channels, and magnetoresistive readout.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

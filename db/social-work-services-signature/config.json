@@ -1,0 +1,15 @@
+{
+ "slug": "social-work-services-signature",
+ "name": "Signature Social Work Services Database",
+ "tagline": "The Signature system's expanded treatment of social work services: the same real service knowledge carried forward, plus Signature-built coordination models, referral-system designs, and outcome frameworks original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Brane Topology Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for brane topology systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brane-topology-data-types-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/brane-topology-data-types-signature/api.json
+Catalog records referenced: 5 data type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

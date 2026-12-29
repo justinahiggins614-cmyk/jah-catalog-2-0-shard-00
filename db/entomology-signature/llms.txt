@@ -1,0 +1,6 @@
+The Entomology Signature Database
+His original Signature interpretation of entomology: the full ladder from what an insect is to pollinator conservation, reframed as Signature engineering. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/entomology-signature/api.json
+Catalog records referenced: 76 entomology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

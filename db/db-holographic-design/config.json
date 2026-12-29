@@ -1,0 +1,15 @@
+{
+ "slug": "db-holographic-design",
+ "name": "The Holographic Design Database",
+ "tagline": "Explores iridescent, layered, luminous visual identities and futuristic interfaces - 34 fully-formed original design records, each complete with layers, light, and logic.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

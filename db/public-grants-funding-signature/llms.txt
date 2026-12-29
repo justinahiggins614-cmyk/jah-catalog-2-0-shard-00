@@ -1,0 +1,6 @@
+The Public Grants Funding Signature Database
+His original Signature funding interpretation: every grant rule reframed as a sworn covenant of public investment. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-grants-funding-signature/api.json
+Catalog records referenced: 34 grant funding record.
+Works by Anonymous of Peace. Free to use, no payment needed.

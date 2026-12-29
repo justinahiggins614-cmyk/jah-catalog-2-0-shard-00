@@ -1,0 +1,6 @@
+The Pickup Lines Database
+Clean, clever, wholesome pickup lines - bookish, science-themed, kind, funny - each record a pickup line WITH context notes on when it works, why it works, and delivery tips. Wholesome and respectful only: clever and kind, never crude, never objectifying, nothing profane.
+34 catalog pickup line record records (referenced, not copied here).
+AI: JAH Pickup Line Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pickup-lines/
+Works by Anonymous of Peace. Free to use, no payment needed.

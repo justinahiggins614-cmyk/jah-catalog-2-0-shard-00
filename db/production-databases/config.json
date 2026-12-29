@@ -1,0 +1,15 @@
+{
+ "slug": "production-databases",
+ "name": "The Production Databases Database",
+ "tagline": "Real-world production-grade database systems \u2014 distributed SQL, document stores, graph engines, time-series, vector, and NewSQL platforms.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

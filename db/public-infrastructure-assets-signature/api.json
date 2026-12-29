@@ -1,0 +1,14 @@
+{
+ "slug": "public-infrastructure-assets-signature",
+ "name": "The Public Infrastructure Assets Signature Database",
+ "ai_name": "JAH Infrastructure Asset Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "infrastructure asset record",
+ "id_prefix": "JAH-INFRA-SIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-infrastructure-assets-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

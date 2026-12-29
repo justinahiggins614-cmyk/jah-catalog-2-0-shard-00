@@ -1,0 +1,15 @@
+{
+ "slug": "mineralogy",
+ "name": "The Mineralogy Database",
+ "tagline": "Real, fact-checked mineralogy: crystal systems and symmetry, Dana and Nickel-Strunz classification, physical properties, optical mineralogy, X-ray crystallography, formation environments, rock-forming and ore minerals, gemstones, and identification methods.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

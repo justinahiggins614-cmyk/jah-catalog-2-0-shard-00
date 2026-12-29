@@ -1,0 +1,15 @@
+{
+ "slug": "niche-crafts-databases",
+ "name": "The Niche Craft, Material Processing and Artisan Skill Databases Database",
+ "tagline": "Database catalogs for hand skill: glass, paper, clocks, books, smelting, stone, barrels, kilns, and baskets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

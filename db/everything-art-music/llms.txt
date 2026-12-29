@@ -1,0 +1,6 @@
+The Everything Art and Music Database
+The complete art and music archive: visual art fundamentals, art history, music theory, and music history — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-art-music/api.json
+Catalog records referenced: 12 art and music record.
+Works by Anonymous of Peace. Free to use, no payment needed.

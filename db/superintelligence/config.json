@@ -1,0 +1,15 @@
+{
+ "slug": "superintelligence",
+ "name": "The Superintelligence Database",
+ "tagline": "Superintelligence scales: recursive self-improvement, whole-brain emulation scenarios, and alignment frameworks \u2014 descriptive, scholarly, plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

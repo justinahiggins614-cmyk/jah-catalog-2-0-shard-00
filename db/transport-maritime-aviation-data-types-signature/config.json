@@ -1,0 +1,15 @@
+{
+ "slug": "transport-maritime-aviation-data-types-signature",
+ "name": "The Transport Maritime Aviation Data Types Database \u2014 Signature Edition",
+ "tagline": "Data types, record schemas, and interchange formats for transport maritime aviation systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Compatibility and Interchangeability Records Database
+Cross-reference tables of what works with what: interchangeable parts, superseded part numbers, system compatibility, software and firmware versions, and interfaces.
+34 catalog compatibility cross-reference record records (referenced, not copied here).
+AI: JAH Compatibility Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/compatibility-interchangeability-records/
+Works by Anonymous of Peace. Free to use, no payment needed.

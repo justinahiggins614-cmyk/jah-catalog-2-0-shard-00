@@ -1,0 +1,6 @@
+The Extreme Survival, Wilderness and Frontier Knowledge Signature Databases Database
+Database catalogs for staying alive: fire, water, fungi, shelter, knots, navigation, tracking, and triage.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/extreme-survival-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/extreme-survival-databases-signature/api.json
+Catalog records referenced: 25 survival catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

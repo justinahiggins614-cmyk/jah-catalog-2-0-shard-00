@@ -1,0 +1,15 @@
+{
+ "slug": "metrology-measurement-databases-signature",
+ "name": "The Specialized Data, Measurement and Metrology Signature Databases Database",
+ "tagline": "Database catalogs for measuring: atomic clocks, benchmarks, spectra, color, noise, hardness, and threads.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

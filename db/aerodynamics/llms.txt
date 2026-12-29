@@ -1,0 +1,6 @@
+The Aerodynamics Database
+Real, fact-checked aerodynamics: from the four forces, Bernoulli, and the boundary layer through airfoil theory, compressibility, shock waves, transonic and supersonic flight, stability and control, helicopter rotors, wind tunnels, CFD, aeroelasticity, and aircraft design - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aerodynamics/api.json
+Catalog records referenced: 32 aerodynamics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

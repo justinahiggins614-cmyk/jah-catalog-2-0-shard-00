@@ -1,0 +1,14 @@
+{
+ "slug": "humanitarian-disaster-relief",
+ "name": "The Humanitarian Disaster Relief Database",
+ "ai_name": "JAH Disaster Relief Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "disaster relief record",
+ "id_prefix": "JAH-HUMRELIEF-PUB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

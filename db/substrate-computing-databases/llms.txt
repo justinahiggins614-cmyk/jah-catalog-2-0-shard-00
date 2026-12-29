@@ -1,0 +1,6 @@
+The Biological and Substrate Computing Databases Database
+Database types for computing beyond silicon: molecular storage, biological interfaces, and neuromorphic substrates.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/substrate-computing-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/substrate-computing-databases/api.json
+Catalog records referenced: 1 substrate computing database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

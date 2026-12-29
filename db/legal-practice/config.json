@@ -1,0 +1,15 @@
+{
+ "slug": "legal-practice",
+ "name": "The Legal Practice Database",
+ "tagline": "Legal practice from the ground up: how the legal system works, finding and working with lawyers, case management, legal research and writing, filings and court procedure, evidence, and document workflows - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

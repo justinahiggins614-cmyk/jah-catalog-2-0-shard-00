@@ -1,0 +1,6 @@
+The Earth Sciences and Planetary Health Signature Databases Database
+Database catalogs for the living planet: glaciers, aquifers, volcanoes, climate, soils, and seismic systems.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earth-sciences-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/earth-sciences-databases-signature/api.json
+Catalog records referenced: 9 earth science catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

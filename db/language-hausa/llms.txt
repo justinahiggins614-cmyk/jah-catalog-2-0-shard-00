@@ -1,0 +1,6 @@
+The Hausa to English Database
+Learn Hausa with English translations: the Boko alphabet and writing system, pronunciation and tone, core vocabulary with sentences, grammar essentials, themed sentence sets, the TAM verb system, stories, idioms, and conversations - every line in Hausa with English, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hausa/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/language-hausa/api.json
+Catalog records referenced: 34 language learning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

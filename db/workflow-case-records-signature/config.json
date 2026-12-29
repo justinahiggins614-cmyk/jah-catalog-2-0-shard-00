@@ -1,0 +1,15 @@
+{
+ "slug": "workflow-case-records-signature",
+ "name": "The Workflow and Case Records Signature Database",
+ "tagline": "His original Signature Operations Method: every task a sworn charge, every status a witnessed station, every handoff a sealed covenant, every audit trail an unbroken chain of testimony. The full ladder from what a workflow is through tasks, ownership, statuses, deadlines, handoffs, and audit trails, through state machines, patterns, dependencies, BPMN, SLAs, escalation, and triage, to execution semantics, sagas, breach prediction, durable engines, and records at scale, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

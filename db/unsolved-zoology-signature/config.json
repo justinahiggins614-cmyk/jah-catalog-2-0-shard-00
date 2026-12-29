@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-zoology-signature",
+ "name": "The Unsolved Zoology Signature Database",
+ "tagline": "His original Signature solution method applied to all 34 famous unsolved zoology problems: Signature-generated proposed solutions with assumptions declared, confirm and refute conditions stated, and limits honestly marked. Clearly labeled Signature-made, never established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

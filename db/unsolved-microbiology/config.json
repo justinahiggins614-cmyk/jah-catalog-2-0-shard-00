@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-microbiology",
+ "name": "The Unsolved Microbiology Database",
+ "tagline": "Thirty-four famous unsolved problems in microbiology - from the great plate count anomaly to whether evolution is a tree or a web - each fact-checked as the world knows it, each carrying the problem, its background, why it matters, and the Signature system's proposed solution path, honestly labeled as proposal, never established science.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

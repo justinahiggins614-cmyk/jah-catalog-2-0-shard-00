@@ -1,0 +1,6 @@
+The Nanofluidics Database
+Real, fact-checked nanofluidics: from what nanofluidics is through the nanoscale advantage, the double layer, the Debye length, slip flow, fabrication, electro-osmosis, and electrophoresis, through ion selectivity, streaming potential, surface conductance, concentration polarization, diodes, osmotic power, energy conversion, nanopore sensing, DNA translocation, transistors, memristors, and desalination, to confined water, nanotube flow, access resistance, pressure-driven flow, diffusio-osmosis, sieving, ionic circuits, angstrom slits, lab-on-a-chip, biosensors, fouling, design rules, safety, and the future of the field - taught progressively along the ladder.
+34 catalog nanofluidics record records (referenced, not copied here).
+AI: JAH Nanofluidics Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/nanofluidics/
+Works by Anonymous of Peace. Free to use, no payment needed.

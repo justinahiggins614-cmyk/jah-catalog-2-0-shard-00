@@ -1,0 +1,15 @@
+{
+ "slug": "enterprise-databases",
+ "name": "The Enterprise, HR and Legal Databases Database",
+ "tagline": "Database types for organizations: personnel, payroll, contracts, filings, and dockets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Geological Subsurface Data Database
+Geological subsurface data from the ground up: borehole logs, strata columns, geophysical surveys, 3D geological models, and subsurface stewardship - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geological-subsurface-data/api.json
+Catalog records referenced: 34 geological subsurface data record.
+Works by Anonymous of Peace. Free to use, no payment needed.

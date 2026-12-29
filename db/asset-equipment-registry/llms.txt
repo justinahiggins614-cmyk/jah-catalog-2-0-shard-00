@@ -1,0 +1,6 @@
+The Asset and Equipment Registry Database
+Track every asset from acquisition to disposal: real, fact-checked asset and equipment registry practice - identifiers, asset tagging, CMDB-style configuration records, location, operating condition, warranty, maintenance history, depreciation schedules, and lifecycle states - taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asset-equipment-registry/api.json
+Catalog records referenced: 34 asset and equipment registry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

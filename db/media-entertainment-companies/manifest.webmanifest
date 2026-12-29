@@ -1,0 +1,8 @@
+{
+ "name": "Public Media and Entertainment Companies Database",
+ "short_name": "media-entertainment-companies",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

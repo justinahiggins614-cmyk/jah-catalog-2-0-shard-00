@@ -1,0 +1,15 @@
+{
+ "slug": "dispute-resolution",
+ "name": "The Dispute Resolution Database",
+ "tagline": "Dispute resolution from the ground up: negotiation, mediation, arbitration, and other paths - procedures step by step, decisions and enforceability, jurisdiction by jurisdiction - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

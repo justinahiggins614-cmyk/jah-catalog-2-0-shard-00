@@ -1,0 +1,15 @@
+{
+ "slug": "customer-relationship-service-history",
+ "name": "The Customer Relationship and Service History Database",
+ "tagline": "Requests, communications, product history, support cases, and service outcomes: real, fact-checked CRM and service-management practice across the customer record, tickets, SLAs, escalation, CSAT, NPS, CES, analytics, retention, and the economics of service, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

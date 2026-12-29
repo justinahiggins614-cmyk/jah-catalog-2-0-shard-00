@@ -1,0 +1,14 @@
+{
+ "slug": "everything-mi6",
+ "name": "The Everything MI6 Database",
+ "ai_name": "JAH Everything MI6 Historian",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "mi6 history record",
+ "id_prefix": "JAH-EVMI6-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-mi6/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

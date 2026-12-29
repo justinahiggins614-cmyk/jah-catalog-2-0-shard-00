@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-geology",
+ "name": "The Unsolved Geology Database",
+ "tagline": "Thirty-four famous unsolved problems of geology, fact-checked and ladder-ordered: from the onset of plate tectonics and the exact core composition through supercontinent cycle mechanics, mass-extinction triggers beyond impacts, and the deep water cycle to true polar wander and super-eruption clustering.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

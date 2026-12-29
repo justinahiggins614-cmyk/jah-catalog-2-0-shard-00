@@ -1,0 +1,15 @@
+{
+ "slug": "emotion-loneliness",
+ "name": "The Loneliness Emotion Database",
+ "tagline": "Describe and simulate the emotion of loneliness: what it is, how it feels from the inside, body signals, the face of loneliness, triggers, behavior, healthy expression, reading it in others, related emotions and mixes, and a full behavioral simulation - real, fact-checked psychology taught progressively along the ladder, descriptive and educational only, never diagnosing real people.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

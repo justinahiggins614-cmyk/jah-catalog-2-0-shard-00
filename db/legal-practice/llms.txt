@@ -1,0 +1,6 @@
+The Legal Practice Database
+Legal practice from the ground up: how the legal system works, finding and working with lawyers, case management, legal research and writing, filings and court procedure, evidence, and document workflows - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-practice/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-practice/api.json
+Catalog records referenced: 34 legal practice record.
+Works by Anonymous of Peace. Free to use, no payment needed.

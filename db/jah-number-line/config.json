@@ -1,0 +1,15 @@
+{
+ "slug": "jah-number-line",
+ "name": "The JAH Signature Number Line Database",
+ "tagline": "The number line, taught whole: real, fact-checked mathematics of counting numbers, zero, negatives, integers, fractions, decimals, rational and real numbers, absolute value, intervals, inequalities, square roots, coordinate mapping, limits, and functions - every record carrying description, how it works, key points, requirements, standards, citations, and a working demonstration program, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

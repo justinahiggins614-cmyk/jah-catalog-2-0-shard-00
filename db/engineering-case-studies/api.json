@@ -1,0 +1,14 @@
+{
+ "slug": "engineering-case-studies",
+ "name": "The Engineering Case Studies Database",
+ "ai_name": "JAH Engineering Case Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "engineering case study record",
+ "id_prefix": "JAH-ENCS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-case-studies/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

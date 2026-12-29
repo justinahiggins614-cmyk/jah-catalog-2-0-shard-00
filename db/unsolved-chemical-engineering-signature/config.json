@@ -1,0 +1,15 @@
+{
+ "slug": "unsolved-chemical-engineering-signature",
+ "name": "The Unsolved Chemical Engineering Signature Database",
+ "tagline": "Signature-labeled proposed solutions to famous unsolved chemical-engineering problems - step-by-step solution explorers with confirm-or-refute panels.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

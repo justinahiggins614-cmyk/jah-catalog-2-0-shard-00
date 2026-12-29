@@ -1,0 +1,6 @@
+Sambo Combat Database
+Sambo Combat Database: Russian sambo throws, leg locks, ground control, and combat sambo strikes - every technique with HOW TO DO IT step-by-step body mechanics, ladder-ordered from fundamentals to advanced; civilian training scope only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sambo/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-sambo/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

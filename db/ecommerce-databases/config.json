@@ -1,0 +1,15 @@
+{
+ "slug": "ecommerce-databases",
+ "name": "The E-Commerce, Retail and Consumer Databases Database",
+ "tagline": "Database types for digital storefronts: catalogs, carts, loyalty, reviews, and pricing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

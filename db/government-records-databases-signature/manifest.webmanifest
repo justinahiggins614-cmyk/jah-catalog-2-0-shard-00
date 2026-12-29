@@ -1,0 +1,8 @@
+{
+ "name": "The Government Records Signature Databases Signature Database",
+ "short_name": "government-records-databases-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "nephrology",
+ "name": "The Nephrology Database",
+ "tagline": "Real, fact-checked clinical nephrology: from what nephrology is through kidney anatomy and the nephron, glomerular filtration, the renal tubule, the countercurrent multiplier, total body water, GFR measurement, urinalysis, sodium and water balance, acid-base balance, and the clinical encounter, through hyponatremia, hypernatremia, potassium disorders, calcium phosphate and magnesium disorders, metabolic acidosis, metabolic alkalosis and respiratory disorders, acute kidney injury, prerenal AKI and ATN, chronic kidney disease, nephritic syndrome, nephrotic syndrome, diabetic kidney disease, and hypertension and the kidney, to polycystic kidney disease, tubulointerstitial and drug-induced injury, mineral and bone disorder, anemia of CKD, hemodialysis, peritoneal dialysis, kidney transplantation, pregnancy and the kidney, pediatric nephrology, and the future of the field - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

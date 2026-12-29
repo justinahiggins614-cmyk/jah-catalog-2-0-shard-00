@@ -1,0 +1,14 @@
+{
+ "slug": "emotion-calm",
+ "name": "The Calm Emotion Database",
+ "ai_name": "JAH Calm Emotion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "emotion record",
+ "id_prefix": "JAH-EMCA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-calm/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

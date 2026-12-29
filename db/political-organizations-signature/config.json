@@ -1,0 +1,15 @@
+{
+ "slug": "political-organizations-signature",
+ "name": "The Political Organizations Signature Database",
+ "tagline": "Parties, committees, think tanks, and civic bodies \u2014 described factually and neutrally, never endorsed or attacked.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

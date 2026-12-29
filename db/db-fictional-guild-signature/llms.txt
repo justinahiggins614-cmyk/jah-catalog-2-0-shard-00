@@ -1,0 +1,6 @@
+The Fictional Guild Signature Database
+Invents organizations with membership rules, ranks, missions, and emblems - 34 fully-formed original guild records, each complete with charter, hierarchy, and legend.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fictional-guild-signature/api.json
+Catalog records referenced: 34 fictional guild record.
+Works by Anonymous of Peace. Free to use, no payment needed.

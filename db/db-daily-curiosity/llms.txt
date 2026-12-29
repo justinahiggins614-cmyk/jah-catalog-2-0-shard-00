@@ -1,0 +1,6 @@
+The Daily Curiosity Database Database
+A new discovery, question, or experiment for everyday exploration. Real practical records. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-daily-curiosity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-daily-curiosity/api.json
+Catalog records referenced: 34 fun/social generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

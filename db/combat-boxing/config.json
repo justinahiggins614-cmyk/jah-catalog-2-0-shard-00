@@ -1,0 +1,15 @@
+{
+ "slug": "combat-boxing",
+ "name": "Boxing Combat Database",
+ "tagline": "Western boxing technique taught step by step: stance, footwork, the six basic punches, combinations, defense, counter-punching, and ring craft - every record a technique with how to do it, in plain body-mechanics language, ladder-ordered from stance to advanced ring strategy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

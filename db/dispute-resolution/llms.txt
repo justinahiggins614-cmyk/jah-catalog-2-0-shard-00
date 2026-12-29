@@ -1,0 +1,6 @@
+The Dispute Resolution Database
+Dispute resolution from the ground up: negotiation, mediation, arbitration, and other paths - procedures step by step, decisions and enforceability, jurisdiction by jurisdiction - every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dispute-resolution/api.json
+Catalog records referenced: 34 dispute resolution record.
+Works by Anonymous of Peace. Free to use, no payment needed.

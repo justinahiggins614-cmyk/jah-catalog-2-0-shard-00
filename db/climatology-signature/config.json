@@ -1,0 +1,15 @@
+{
+ "slug": "climatology-signature",
+ "name": "The Climatology Signature Database",
+ "tagline": "His original Signature interpretation of climatology: the full ladder from the greenhouse effect and the Koeppen map to Milankovitch cycles, tipping points, and sea level rise, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-personal-routine-designer-signature",
+ "name": "The Personal Routine Designer Signature Database",
+ "tagline": "Flexible routines built around priorities, available time, and preferences. Signature expanded treatment. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

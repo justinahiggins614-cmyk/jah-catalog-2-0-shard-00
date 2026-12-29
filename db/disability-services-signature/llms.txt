@@ -1,0 +1,6 @@
+Signature Disability Services Database
+The Signature system's expanded treatment of disability services: the same real service knowledge carried forward, plus Signature-built accessibility models, accommodation systems, and independent-living frameworks original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/disability-services-signature/api.json
+Catalog records referenced: 34 disability service record.
+Works by Anonymous of Peace. Free to use, no payment needed.

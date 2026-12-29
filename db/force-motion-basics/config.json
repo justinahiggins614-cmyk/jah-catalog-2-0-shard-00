@@ -1,0 +1,15 @@
+{
+ "slug": "force-motion-basics",
+ "name": "The Force and Motion Basics Database",
+ "tagline": "Push and pull, gravity, friction, speed and direction, and the simple machines: real, fact-checked first-principles physics foundations, taught progressively from what a force is through Newton laws to projectile motion and collisions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Microrobotics Signature Database
+His original Signature interpretation of microrobotics: the full ladder from what microrobotics is through scaling laws, MEMS, actuation, sensing, power, locomotion, control, swarms, medical microrobots, self-assembly, reliability, and the economics roadmap, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+32 catalog microrobotics record records (referenced, not copied here).
+AI: JAH Microrobotics Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

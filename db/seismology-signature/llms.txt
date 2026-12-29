@@ -1,0 +1,6 @@
+The Seismology Signature Database
+His original Signature interpretation of seismology: the full ladder from P-waves and elastic rebound to tomography, PSHA, and seismic building codes, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/seismology-signature/api.json
+Catalog records referenced: 36 seismology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "everything-world-bank",
+ "name": "The Everything World Bank Database",
+ "ai_name": "JAH Everything World Bank Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "world bank record",
+ "id_prefix": "JAH-EVWB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-world-bank/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

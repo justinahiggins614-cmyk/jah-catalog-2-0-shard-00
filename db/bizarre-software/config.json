@@ -1,0 +1,15 @@
+{
+ "slug": "bizarre-software",
+ "name": "The Bizarre Software Database",
+ "tagline": "Bizarre, avant-garde, and cutting-edge software \u2014 unusual utilities, experimental apps, and novel system tools.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

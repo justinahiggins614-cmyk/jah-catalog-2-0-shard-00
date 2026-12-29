@@ -1,0 +1,15 @@
+{
+ "slug": "jah-signature-cloud",
+ "name": "The JAH Signature Cloud Database",
+ "tagline": "Cloud computing as real technology: the five NIST characteristics, IaaS PaaS and SaaS, deployment models, virtualization, regions and zones, networking, storage, identity, pricing, containers, Kubernetes, serverless, databases, scaling, security, observability, and the advanced architecture disciplines - every record fact-checked with a working demonstration, taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

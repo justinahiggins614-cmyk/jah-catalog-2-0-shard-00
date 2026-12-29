@@ -1,0 +1,6 @@
+The Fraternal Societies Database
+Fraternal orders and Greek-letter societies: ritual, charity, and brotherhood and sisterhood traditions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraternal-societies/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fraternal-societies/api.json
+Catalog records referenced: 7 fraternal society record.
+Works by Anonymous of Peace. Free to use, no payment needed.

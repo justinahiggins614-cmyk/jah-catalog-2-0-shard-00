@@ -1,0 +1,8 @@
+{
+ "name": "The Reference Images and Technical Illustrations Signature Database",
+ "short_name": "reference-images-technical-illustrations",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

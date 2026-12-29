@@ -1,0 +1,6 @@
+The Everything Physics Database
+The complete physics archive: mechanics, electromagnetism, thermodynamics, relativity, quantum physics, and fluids — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-physics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-physics/api.json
+Catalog records referenced: 12 physics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

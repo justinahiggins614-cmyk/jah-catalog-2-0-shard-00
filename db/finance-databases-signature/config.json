@@ -1,0 +1,15 @@
+{
+ "slug": "finance-databases-signature",
+ "name": "The Finance, Banking and Fintech Signature Databases Signature Database",
+ "tagline": "Database types for money in motion: ledgers, ticks, books, transfers, and market data.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "disability-services-signature",
+ "name": "Signature Disability Services Database",
+ "tagline": "The Signature system's expanded treatment of disability services: the same real service knowledge carried forward, plus Signature-built accessibility models, accommodation systems, and independent-living frameworks original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

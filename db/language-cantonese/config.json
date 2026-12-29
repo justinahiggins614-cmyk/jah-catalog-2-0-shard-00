@@ -1,0 +1,15 @@
+{
+ "slug": "language-cantonese",
+ "name": "The Cantonese Language Database",
+ "tagline": "Learn Cantonese: real, fact-checked \u7cb5\u8a9e linguistics - every record carrying Chinese characters, Jyutping romanization, and English translation with example sentences, taught progressively along the ladder from tones and sounds through words and grammar to stories, idioms, and conversations.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

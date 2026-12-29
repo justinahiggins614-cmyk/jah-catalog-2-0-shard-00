@@ -1,0 +1,6 @@
+The Marginalia, Micro-History and Lost Knowledge Databases Database
+Database catalogs for the overlooked: marginalia, mysteries, phantom islands, zines, ruins, and web relics.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marginalia-lost-knowledge-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marginalia-lost-knowledge-databases/api.json
+Catalog records referenced: 10 lost knowledge catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

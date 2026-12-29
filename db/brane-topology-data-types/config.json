@@ -1,0 +1,15 @@
+{
+ "slug": "brane-topology-data-types",
+ "name": "The Brane Topology Data Types Database",
+ "tagline": "Data types, record schemas, and interchange formats for brane topology systems.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

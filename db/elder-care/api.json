@@ -1,0 +1,14 @@
+{
+ "slug": "elder-care",
+ "name": "The Elder Care Database",
+ "ai_name": "JAH Elder Care Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "elder care record",
+ "id_prefix": "JAH-ELDC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elder-care/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

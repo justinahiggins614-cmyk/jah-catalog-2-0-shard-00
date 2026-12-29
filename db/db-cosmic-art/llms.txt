@@ -1,0 +1,6 @@
+The Cosmic Art Database
+Generates concepts for galaxies, nebulae, alien skies, and spectacular space imagery - 34 fully-formed original cosmic records, each complete with composition, palette, and wonder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cosmic-art/api.json
+Catalog records referenced: 34 cosmic composition record.
+Works by Anonymous of Peace. Free to use, no payment needed.

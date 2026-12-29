@@ -1,0 +1,15 @@
+{
+ "slug": "calculus",
+ "name": "The Calculus Database",
+ "tagline": "Real, fact-checked calculus: the discipline from limits and derivatives through integrals, series, multivariable and vector calculus, differential equations, and numerical methods - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

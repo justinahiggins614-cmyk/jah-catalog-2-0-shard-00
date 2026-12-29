@@ -1,0 +1,14 @@
+{
+ "slug": "academic-cohorts",
+ "name": "The Academic Cohorts Database",
+ "ai_name": "JAH Academic Cohorts Archivist",
+ "record_count_catalog_referenced": 7,
+ "record_kind": "academic cohort record",
+ "id_prefix": "JAH-ACC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/academic-cohorts/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

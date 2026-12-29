@@ -1,0 +1,6 @@
+The Land Records Cadastral Signature Database
+His original Signature land interpretation: every parcel, monument, and deed reframed through the Signature land system - sworn measures and covenants of the ground. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/land-records-cadastral-signature/api.json
+Catalog records referenced: 34 land record.
+Works by Anonymous of Peace. Free to use, no payment needed.

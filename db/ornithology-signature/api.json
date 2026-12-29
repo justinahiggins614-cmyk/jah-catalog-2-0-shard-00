@@ -1,0 +1,14 @@
+{
+ "slug": "ornithology-signature",
+ "name": "The Ornithology Signature Database",
+ "ai_name": "JAH Ornithology Archivist (Signature)",
+ "record_count_catalog_referenced": 36,
+ "record_kind": "ornithology record",
+ "id_prefix": "JAH-OSG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ornithology-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

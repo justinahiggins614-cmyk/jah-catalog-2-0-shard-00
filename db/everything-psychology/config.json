@@ -1,0 +1,15 @@
+{
+ "slug": "everything-psychology",
+ "name": "The Everything Psychology Database",
+ "tagline": "The complete psychology archive: cognitive, developmental, social, personality, clinical, behavioral, and biological \u2014 plus Signature editions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

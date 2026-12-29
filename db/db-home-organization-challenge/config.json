@@ -1,0 +1,15 @@
+{
+ "slug": "db-home-organization-challenge",
+ "name": "The Home Organization Challenge Database",
+ "tagline": "Turns decluttering and organizing into manageable, room-by-room tasks. Real practical records. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Anticipation Emotion Database
+Understand anticipation completely: real, fact-checked emotion psychology covering what anticipation is, how it feels from the inside, body signals, facial expression, triggers, behavior, healthy expression, recognition in others, related emotions and blends, and full behavioral simulation - taught progressively along the ladder, descriptive and educational only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anticipation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anticipation/api.json
+Catalog records referenced: 34 emotion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

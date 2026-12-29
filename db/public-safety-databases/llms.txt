@@ -1,0 +1,6 @@
+The Public Safety and Forensics Databases Database
+Database types for public safety systems: identification, dispatch, and records — descriptive documentation only.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/public-safety-databases/api.json
+Catalog records referenced: 4 public safety database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

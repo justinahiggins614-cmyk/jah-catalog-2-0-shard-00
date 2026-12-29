@@ -1,0 +1,6 @@
+The Mathematics Quiz Database
+Test yourself on real mathematics: 34 complete quizzes from skip counting to proofs - arithmetic, algebra, geometry, logic puzzles, and number patterns - every quiz ten questions with the answers at the bottom, every answer machine-verified, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-mathematics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/quiz-mathematics/api.json
+Catalog records referenced: 34 mathematics quiz record.
+Works by Anonymous of Peace. Free to use, no payment needed.

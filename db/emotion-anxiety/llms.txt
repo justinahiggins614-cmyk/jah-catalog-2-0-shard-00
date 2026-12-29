@@ -1,0 +1,6 @@
+The Anxiety Emotion Database
+Understand anxiety completely: what it is, how it feels from the inside, the body signals, the face of anxiety, what triggers it, how it shows in behavior, how to express it well, how to recognize it in others, how it blends with other emotions, and full behavioral simulations - real, fact-checked psychology, descriptive and educational, taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anxiety/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emotion-anxiety/api.json
+Catalog records referenced: 34 emotion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

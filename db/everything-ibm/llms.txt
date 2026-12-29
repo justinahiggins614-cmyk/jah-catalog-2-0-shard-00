@@ -1,0 +1,6 @@
+The Everything IBM Database
+The complete IBM archive: the company, hardware, software, and history — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-ibm/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-ibm/api.json
+Catalog records referenced: 12 ibm record.
+Works by Anonymous of Peace. Free to use, no payment needed.

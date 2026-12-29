@@ -1,0 +1,14 @@
+{
+ "slug": "agriculture-food-databases",
+ "name": "The Agriculture, Food System and Toolmaking Databases Database",
+ "ai_name": "JAH Agriculture Catalog Archivist",
+ "record_count_catalog_referenced": 10,
+ "record_kind": "agriculture catalog record",
+ "id_prefix": "JAH-AGRI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-databases/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

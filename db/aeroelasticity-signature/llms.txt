@@ -1,0 +1,6 @@
+The Aeroelasticity Signature Database
+His original Signature interpretation of aeroelasticity: the full ladder from Collar's triangle and divergence through unsteady aerodynamics, flutter, tailoring, aeroservoelasticity, testing, and certification, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/aeroelasticity-signature/api.json
+Catalog records referenced: 33 aeroelasticity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

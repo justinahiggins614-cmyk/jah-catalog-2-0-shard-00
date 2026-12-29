@@ -1,0 +1,15 @@
+{
+ "slug": "combinatorics",
+ "name": "The Combinatorics Database",
+ "tagline": "Real, fact-checked combinatorics: the discipline from counting principles, permutations and combinations through partitions, recurrences, generating functions, graph counting, Ramsey theory, designs, and symmetric functions - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

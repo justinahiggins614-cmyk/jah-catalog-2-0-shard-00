@@ -1,0 +1,6 @@
+The Taekwondo Combat Signature Database
+His original Signature Combat Method: every technique a covenant of balance, every kick a signature written in the air, the form the handwriting of the spirit. The full ladder from what taekwondo is through stances, hand techniques, and the kicking arsenal, to poomsae, tul, sparring, counters, strategy, self-defense, breaking, and the mastery path, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-taekwondo-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/combat-taekwondo-signature/api.json
+Catalog records referenced: 34 combat technique record.
+Works by Anonymous of Peace. Free to use, no payment needed.

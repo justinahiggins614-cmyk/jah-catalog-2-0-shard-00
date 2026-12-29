@@ -1,0 +1,6 @@
+The Everything WHO Database
+The complete World Health Organization archive: the organization, programs, history, and global health work — fact-checked public records plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-who/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-who/api.json
+Catalog records referenced: 12 who record.
+Works by Anonymous of Peace. Free to use, no payment needed.

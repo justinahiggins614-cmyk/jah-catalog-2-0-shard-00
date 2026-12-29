@@ -1,0 +1,15 @@
+{
+ "slug": "language-indonesian",
+ "name": "The Indonesian to English Database",
+ "tagline": "Learn Indonesian with English translations: the Latin alphabet and writing system, pronunciation, core vocabulary with sentences, grammar essentials, themed sentence sets, verb tenses and aspect, stories, idioms, and conversations - every line in Indonesian with English, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

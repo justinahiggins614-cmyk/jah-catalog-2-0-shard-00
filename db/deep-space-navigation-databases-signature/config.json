@@ -1,0 +1,15 @@
+{
+ "slug": "deep-space-navigation-databases-signature",
+ "name": "The Deep Space Navigation Signature Database",
+ "tagline": "Signature-original design catalogs for navigating the void: pulsar grids, gravitational lenses, biosignatures, dust erosion, and ocean-world drills. Theoretical documentation, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

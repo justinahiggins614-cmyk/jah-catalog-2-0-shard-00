@@ -1,0 +1,15 @@
+{
+ "slug": "sports-teams",
+ "name": "The Sports Teams Database",
+ "tagline": "Sports clubs and franchises: rosters, stadiums, championships, and how teams are built and run.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

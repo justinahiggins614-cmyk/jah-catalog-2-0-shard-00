@@ -1,0 +1,15 @@
+{
+ "slug": "neighborhood-associations",
+ "name": "The Neighborhood Associations Database",
+ "tagline": "Block-level and neighborhood bodies: HOAs, watch programs, garden associations, and tenant groups.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

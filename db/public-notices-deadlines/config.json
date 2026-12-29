@@ -1,0 +1,15 @@
+{
+ "slug": "public-notices-deadlines",
+ "name": "The Public Notices and Deadlines Database",
+ "tagline": "Recalls, regulatory changes, tenders, filings, advisories, and expiration dates: real, fact-checked operational knowledge of the anatomy of a public notice, deadline computation with business days and jurisdiction rules, compliance calendars, notice tracking workflows, and advisory severity classification - taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

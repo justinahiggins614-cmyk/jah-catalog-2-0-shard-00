@@ -1,0 +1,15 @@
+{
+ "slug": "submicroscopic-phenomena-databases",
+ "name": "The Sub-Microscopic, Physical and Chemical Phenomena Databases Database",
+ "tagline": "Database catalogs for the very small: polymorphs, phase boundaries, superconductors, catalysts, and nanomaterials.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

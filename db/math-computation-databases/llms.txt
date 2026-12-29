@@ -1,0 +1,6 @@
+The Mathematics, Computation and Logical System Databases Database
+Database catalogs for formal systems: primes, automata, complexity, geometries, codes, and game theory.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/math-computation-databases/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/math-computation-databases/api.json
+Catalog records referenced: 10 mathematics catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

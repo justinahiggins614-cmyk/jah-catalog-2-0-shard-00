@@ -1,0 +1,15 @@
+{
+ "slug": "combat-karate",
+ "name": "Karate Combat Database",
+ "tagline": "Every stance, strike, block, kick, kata movement, and kumite principle of Okinawan and Japanese karate - Shotokan, Goju-Ryu, Shorin-Ryu, Kyokushin and kin - each record a full technique with step-by-step body mechanics, taught progressively along the ladder from basic stances to advanced kata bunkai.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

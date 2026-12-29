@@ -1,0 +1,6 @@
+The Supply Chain, Logistics and Transport Signature Databases Signature Database
+Database types for moving goods: fleets, bills, warehouses, customs, and cold chains.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logistics-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/logistics-databases-signature/api.json
+Catalog records referenced: 10 logistics database type record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "unions-guilds",
+ "name": "The Labor Unions and Trade Guilds Database",
+ "tagline": "Labor unions and trade guilds: bargaining, contracts, strikes, and the craft traditions behind them.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

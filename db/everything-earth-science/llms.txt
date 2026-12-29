@@ -1,0 +1,6 @@
+The Everything Earth Science Database
+The complete earth science archive: geology, meteorology, hydrology, oceanography, and hazards — plus Signature editions.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-earth-science/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-earth-science/api.json
+Catalog records referenced: 12 earth science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Character Relationship Web Signature Database
+Maps friendships, rivalries, alliances, family ties, and dramatic tensions in fiction - 34 fully-formed original ensemble records, each complete with bonds, rivalries, and secrets.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-relationship-web-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-relationship-web-signature/api.json
+Catalog records referenced: 34 relationship web record.
+Works by Anonymous of Peace. Free to use, no payment needed.

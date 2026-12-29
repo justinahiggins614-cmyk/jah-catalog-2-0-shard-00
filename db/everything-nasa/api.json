@@ -1,0 +1,14 @@
+{
+ "slug": "everything-nasa",
+ "name": "The Everything NASA Database",
+ "ai_name": "JAH Everything NASA Archivist",
+ "record_count_catalog_referenced": 12,
+ "record_kind": "nasa record",
+ "id_prefix": "JAH-EVNA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/everything-nasa/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

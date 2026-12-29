@@ -1,0 +1,6 @@
+The Space, Astronomy and Cosmology Signature Databases Database
+Database catalogs for the universe: asteroids, exoplanets, stars, galaxies, debris, probes, and worlds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-cosmology-databases-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/space-cosmology-databases-signature/api.json
+Catalog records referenced: 10 space catalog record.
+Works by Anonymous of Peace. Free to use, no payment needed.

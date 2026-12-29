@@ -1,0 +1,6 @@
+The Hospitality Travel Data Types Database — Signature Edition
+Data types, record schemas, and interchange formats for hospitality travel systems.
+4 catalog data type record records (referenced, not copied here).
+AI: JAH Hospitality Travel Data Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hospitality-travel-data-types-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

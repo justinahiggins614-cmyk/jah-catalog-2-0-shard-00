@@ -1,0 +1,8 @@
+{
+ "name": "The Life Upgrade Database Database",
+ "short_name": "db-life-upgrade",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

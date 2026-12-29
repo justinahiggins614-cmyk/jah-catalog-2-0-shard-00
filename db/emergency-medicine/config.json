@@ -1,0 +1,15 @@
+{
+ "slug": "emergency-medicine",
+ "name": "The Emergency Medicine Database",
+ "tagline": "Emergency medicine from the ground up: dispatch and triage, ambulance operations, emergency protocols, trauma and cardiac response, mass-casualty operations, and continuity of care - every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

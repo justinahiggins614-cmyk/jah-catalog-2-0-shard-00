@@ -1,0 +1,6 @@
+The Fuel Types Database
+Established fuel types: the real, fact-checked properties, production, uses, handling and safety, and energy density of every established fuel - from wood, coal, and kerosene through gasoline, diesel, natural gas, biofuels, jet fuel, and hydrogen to uranium and the refinery systems that make them - taught progressively along the ladder.
+34 catalog fuel type record records (referenced, not copied here).
+AI: JAH Fuel Types Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fuel-types/
+Works by Anonymous of Peace. Free to use, no payment needed.

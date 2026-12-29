@@ -1,0 +1,15 @@
+{
+ "slug": "energy-industrial-companies",
+ "name": "Public Energy and Industrial Companies Database",
+ "tagline": "The public company archive for energy and industrial: per-company histories, products and services, reported financials, leadership, and public records \u2014 fact-checked public records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

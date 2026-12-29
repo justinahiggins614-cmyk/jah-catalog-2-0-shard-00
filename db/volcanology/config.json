@@ -1,0 +1,15 @@
+{
+ "slug": "volcanology",
+ "name": "The Volcanology Database",
+ "tagline": "Real, fact-checked volcanology: magma formation, lava, volcanic settings, volcano types, eruption styles, pyroclastic flows, lahars, ashfall, volcanic gases and climate, the VEI scale, volcano monitoring, eruption forecasting, supervolcanoes, magma chamber dynamics, hazard maps, volcano tsunamis, geothermal energy, and the great historic eruptions.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

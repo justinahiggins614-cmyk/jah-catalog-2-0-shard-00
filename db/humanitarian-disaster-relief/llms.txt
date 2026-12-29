@@ -1,0 +1,6 @@
+The Humanitarian Disaster Relief Database
+The complete relief guide: aid logistics, shelter, resource coordination, recovery, and needs assessment - real, fact-checked humanitarian knowledge taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/humanitarian-disaster-relief/api.json
+Catalog records referenced: 34 disaster relief record.
+Works by Anonymous of Peace. Free to use, no payment needed.

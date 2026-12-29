@@ -1,0 +1,6 @@
+The Microrobotics Database
+Real, fact-checked micro/nano-scale robotics: from the scale map, scaling laws, MEMS bodies, and microfabrication through electrostatic, piezoelectric, thermal, and magnetic actuation, micro-sensors, powering, wireless power, locomotion, microfluidics, grippers, micro-assembly, control, and swarms to compliant mechanisms, chemical and biohybrid propulsion, optical control, medical microrobots, microsurgery, insect-scale flight, inspection, self-assembly, reliability, testing, energy limits, and the economics roadmap - taught progressively along the ladder.
+32 catalog microrobotics record records (referenced, not copied here).
+AI: JAH Microrobotics Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/microrobotics/
+Works by Anonymous of Peace. Free to use, no payment needed.

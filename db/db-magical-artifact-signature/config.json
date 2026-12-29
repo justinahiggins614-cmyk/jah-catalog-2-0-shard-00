@@ -1,0 +1,15 @@
+{
+ "slug": "db-magical-artifact-signature",
+ "name": "The Magical Artifact Signature Database",
+ "tagline": "Invents enchanted objects with histories, effects, costs, and hidden mysteries - 34 fully-formed original artifact records, each complete with provenance, powers, and secrets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}
