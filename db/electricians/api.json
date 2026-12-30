@@ -1,0 +1,14 @@
+{
+ "slug": "electricians",
+ "name": "The Electricians Database",
+ "ai_name": "JAH Electrician Trade Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "electrician trade record",
+ "id_prefix": "JAH-ELTR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

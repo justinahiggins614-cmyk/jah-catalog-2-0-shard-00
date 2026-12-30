@@ -1,0 +1,15 @@
+{
+ "slug": "db-unusual-place-names-signature",
+ "name": "The Unusual Place Names Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real names carried forward, plus Signature name-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

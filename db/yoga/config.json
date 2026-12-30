@@ -1,0 +1,15 @@
+{
+ "slug": "yoga",
+ "name": "The Yoga Database",
+ "tagline": "Foundations, standing and seated poses, breathing, flows, styles, and meditation - the complete guide to yoga. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

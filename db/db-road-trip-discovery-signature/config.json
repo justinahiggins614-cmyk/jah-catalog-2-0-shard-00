@@ -1,0 +1,15 @@
+{
+ "slug": "db-road-trip-discovery-signature",
+ "name": "The Road Trip Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real roads carried forward, plus Signature road-trip design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

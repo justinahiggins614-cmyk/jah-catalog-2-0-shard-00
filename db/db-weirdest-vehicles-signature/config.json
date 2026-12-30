@@ -1,0 +1,15 @@
+{
+ "slug": "db-weirdest-vehicles-signature",
+ "name": "The Weirdest Vehicles Signature Database",
+ "tagline": "The Signature treatment of weird vehicles: the same real automotive knowledge carried forward, plus Signature-original weird-machine philosophies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

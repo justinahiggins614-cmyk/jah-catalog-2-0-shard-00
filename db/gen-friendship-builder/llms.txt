@@ -1,0 +1,6 @@
+The Friendship Builder Generator Database
+Friendship you can schedule - real activities with plans, conversation decks that ask the questions for you, and kindness challenges that turn friends into family: every record a complete session with steps and materials, plus a real generator that builds a brand-new friendship session on every run, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-friendship-builder/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-friendship-builder/api.json
+Catalog records referenced: 34 friendship builder record.
+Works by Anonymous of Peace. Free to use, no payment needed.

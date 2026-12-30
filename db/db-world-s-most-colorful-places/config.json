@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-most-colorful-places",
+ "name": "The World's Most Colorful Places Database",
+ "tagline": "Colorful places with real facts: Bo-Kaap, Burano, Chefchaouen, Guatap\u00e9, Jodhpur, Cinque Terre, Valparaiso, Willemstad, Nyhavn \u2014 the vivid destinations, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

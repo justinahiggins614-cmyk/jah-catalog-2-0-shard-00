@@ -1,0 +1,14 @@
+{
+ "slug": "infrastructure-predictive-maintenance-signature",
+ "name": "Infrastructure Maintenance and Predictive Diagnostics Signature Database",
+ "ai_name": "JAH Maintenance Forecaster (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "predictive maintenance record",
+ "id_prefix": "JAH-IFPMS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Study Method Explorer
+Compare learning strategies honestly - what works, what wastes time, and how to build your personal study system, with self-check drills. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-study-method-explorer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-study-method-explorer/api.json
+Catalog records referenced: 34 study method lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

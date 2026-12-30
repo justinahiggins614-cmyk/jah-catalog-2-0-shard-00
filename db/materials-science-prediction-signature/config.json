@@ -1,0 +1,15 @@
+{
+ "slug": "materials-science-prediction-signature",
+ "name": "Materials Science and Property Prediction Signature Database",
+ "tagline": "The Materials Science and Property Prediction Signature Database: Material properties, compatibility, degradation, processing conditions, and validated prediction methods \u2014 choosing the right material with math. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

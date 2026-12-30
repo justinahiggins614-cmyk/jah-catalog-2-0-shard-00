@@ -1,0 +1,6 @@
+The Palindrome Playground Generator Database
+Words and phrases that read the same backward and forward, every one machine-verified: single-word palindromes, classic phrase palindromes, palindrome names, and the mirror construction that builds brand-new palindromes from any two words - every record carrying the palindrome, its letter proof, and how to build your own, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-palindrome-playground/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-palindrome-playground/api.json
+Catalog records referenced: 34 palindrome playground record.
+Works by Anonymous of Peace. Free to use, no payment needed.

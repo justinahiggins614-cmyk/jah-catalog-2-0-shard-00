@@ -1,0 +1,15 @@
+{
+ "slug": "operations-research-optimization",
+ "name": "Operations Research and Decision Optimization Database",
+ "tagline": "The Operations Research and Decision Optimization Database: Routing, planning, allocation, queuing, and multi-objective decisions \u2014 the classic optimization toolkit with runnable algorithms. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

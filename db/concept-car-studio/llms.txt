@@ -1,0 +1,6 @@
+The Concept Car Studio
+Invent the car of tomorrow: original vehicle concepts with design language, honest specs, signature features, and colorways — every seed a machine worth sketching. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/concept-car-studio/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/concept-car-studio/api.json
+Catalog records referenced: 34 concept car record.
+Works by Anonymous of Peace. Free to use, no payment needed.

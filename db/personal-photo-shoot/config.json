@@ -1,0 +1,15 @@
+{
+ "slug": "personal-photo-shoot",
+ "name": "The Personal Photo Shoot Database",
+ "tagline": "Plan your perfect shoot: session concepts with locations, styled outfits, directed poses, lighting plans, and shot lists \u2014 every seed a shoot worth booking the photographer for. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

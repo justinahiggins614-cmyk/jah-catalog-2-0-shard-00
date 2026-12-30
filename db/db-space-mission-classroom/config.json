@@ -1,0 +1,15 @@
+{
+ "slug": "db-space-mission-classroom",
+ "name": "The Space Mission Classroom",
+ "tagline": "Astronomy and spacecraft taught as missions - fly every concept from planets to propulsion, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

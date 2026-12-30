@@ -1,0 +1,6 @@
+The Mathematics in Real Life Database
+Math powering art, nature, money, and games - every concept taught from real life, with self-check drills in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mathematics-in-real-life/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mathematics-in-real-life/api.json
+Catalog records referenced: 34 mathematics lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

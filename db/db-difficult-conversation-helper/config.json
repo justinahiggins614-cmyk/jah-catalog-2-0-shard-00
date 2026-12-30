@@ -1,0 +1,15 @@
+{
+ "slug": "db-difficult-conversation-helper",
+ "name": "The Difficult Conversation Helper Database",
+ "tagline": "Difficult conversation guides with every approach kind and honest - say the hard thing well: every record carrying the conversation, the opener, the structure, and a check that it is respectful and clear, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

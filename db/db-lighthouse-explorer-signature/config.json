@@ -1,0 +1,15 @@
+{
+ "slug": "db-lighthouse-explorer-signature",
+ "name": "The Lighthouse Explorer Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real beacons carried forward, plus Signature lighthouse-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

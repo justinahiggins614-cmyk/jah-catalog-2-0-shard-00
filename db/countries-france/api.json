@@ -1,0 +1,14 @@
+{
+ "slug": "countries-france",
+ "name": "The France Database",
+ "ai_name": "JAH France Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "France country record record",
+ "id_prefix": "JAH-CTRYFR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-france/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-france/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-france/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-france/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-france/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

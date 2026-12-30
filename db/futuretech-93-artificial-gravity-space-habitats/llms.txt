@@ -1,0 +1,6 @@
+The Artificial-Gravity Space Habitats Future Technology Database
+Space habitats that simulate gravity through rotation - from Noordung to everyday spin gravity.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-93-artificial-gravity-space-habitats/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-93-artificial-gravity-space-habitats/api.json
+Catalog records referenced: 34 artificial-gravity habitat record.
+Works by Anonymous of Peace. Free to use, no payment needed.

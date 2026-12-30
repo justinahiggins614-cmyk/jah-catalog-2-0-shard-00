@@ -1,0 +1,14 @@
+{
+ "slug": "wardrobe-essentials",
+ "name": "The Wardrobe Essentials Database",
+ "ai_name": "JAH Wardrobe Essentials Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "wardrobe essential record",
+ "id_prefix": "JAH-WDES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

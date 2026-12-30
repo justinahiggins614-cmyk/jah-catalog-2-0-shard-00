@@ -1,0 +1,15 @@
+{
+ "slug": "db-memory-master-challenge",
+ "name": "The Memory Master Challenge",
+ "tagline": "Build practice routines for recall - memory palaces, spaced repetition, and mnemonics taught as trainable skills, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

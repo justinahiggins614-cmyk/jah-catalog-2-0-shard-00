@@ -1,0 +1,15 @@
+{
+ "slug": "db-scenic-drive",
+ "name": "The Scenic Drive Database",
+ "tagline": "Scenic drives with real facts: Icefields Parkway, Great Ocean Road, Trollstigen, Romantic Road, Cabot Trail, Sani Pass, Chapman's Peak \u2014 the world's most beautiful roads, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

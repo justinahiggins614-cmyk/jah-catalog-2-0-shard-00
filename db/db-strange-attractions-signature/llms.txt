@@ -1,0 +1,6 @@
+The Strange Attractions Database Signature Database
+The Signature system's expanded treatment: the same real oddities carried forward, plus Signature strange-hunting design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions-signature/api.json
+Catalog records referenced: 34 strange attraction record.
+Works by Anonymous of Peace. Free to use, no payment needed.

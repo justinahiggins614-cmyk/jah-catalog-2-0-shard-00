@@ -1,0 +1,15 @@
+{
+ "slug": "db-candy-color-lab",
+ "name": "The Candy Color Lab Database",
+ "tagline": "The candy color lab: sugar science, color theory, lollipops, gummies, fudge, caramels, taffy, nougat, showpieces, and the master set \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

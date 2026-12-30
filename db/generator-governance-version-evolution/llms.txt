@@ -1,0 +1,6 @@
+Generator Governance and Version Evolution Database
+The Generator Governance and Version Evolution Database: Generator versions, candidate validation, duplicate detection, approval, rollback, and lineage — governing the generators themselves. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/generator-governance-version-evolution/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/generator-governance-version-evolution/api.json
+Catalog records referenced: 34 generator governance record.
+Works by Anonymous of Peace. Free to use, no payment needed.

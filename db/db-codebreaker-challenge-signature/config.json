@@ -1,0 +1,15 @@
+{
+ "slug": "db-codebreaker-challenge-signature",
+ "name": "The Codebreaker Challenge Signature Database",
+ "tagline": "The Signature cipher school: every code a Signature lock, every key a Signature answer. The full ladder from Caesar shifts through Atbash mirrors and Vigenere keys to Signature-grade rail-fence zigzags. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "database-federation",
+ "name": "The Database Federation Database",
+ "tagline": "Many databases, one query: federated query patterns, cross-database join contracts, distributed-search architectures, and federation membership - the discipline of asking questions that no single database can answer alone. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

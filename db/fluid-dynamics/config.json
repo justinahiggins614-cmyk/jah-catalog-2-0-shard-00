@@ -1,0 +1,15 @@
+{
+ "slug": "fluid-dynamics",
+ "name": "The Fluid Dynamics Database",
+ "tagline": "The science of liquids and gases in motion: pressure, viscosity, turbulence, and flow - from pipe flow to aerodynamics, with the equations, measurements, and methods engineers use every day. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

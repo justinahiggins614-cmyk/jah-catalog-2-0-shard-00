@@ -1,0 +1,6 @@
+The Accessory Matchmaker Database
+The perfect partner for every outfit: 34 complete matchmaking guides pairing accessories with clothes, every one a perfect match. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-accessory-matchmaker/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-accessory-matchmaker/api.json
+Catalog records referenced: 34 accessory matchmaking record.
+Works by Anonymous of Peace. Free to use, no payment needed.

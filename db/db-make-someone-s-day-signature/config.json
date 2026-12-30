@@ -1,0 +1,15 @@
+{
+ "slug": "db-make-someone-s-day-signature",
+ "name": "The Make Someone's Day Database Signature Database",
+ "tagline": "The Signature kindness-sight: every gesture a Signature gift, every brightened day a Signature win. The full ladder from small kindnesses through big ones to Signature-grade generosity. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

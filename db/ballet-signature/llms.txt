@@ -1,0 +1,6 @@
+Signature Ballet Database
+The Signature system's expanded treatment of ballet: the same real ballet knowledge carried forward, plus Signature-built technique analyses, choreographic studies, and future-ballet explorations original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ballet-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ballet-signature/api.json
+Catalog records referenced: 34 ballet record.
+Works by Anonymous of Peace. Free to use, no payment needed.

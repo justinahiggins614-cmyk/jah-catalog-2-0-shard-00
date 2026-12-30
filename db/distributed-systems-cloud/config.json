@@ -1,0 +1,15 @@
+{
+ "slug": "distributed-systems-cloud",
+ "name": "Distributed Systems and Cloud Architecture Database",
+ "tagline": "The Distributed Systems and Cloud Architecture Database: Service discovery, queues, caching, fault tolerance, and distributed coordination \u2014 building systems that survive machines failing. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-recipe-challenge-signature",
+ "name": "The Mystery Recipe Challenge Signature Database",
+ "tagline": "The Signature system's expanded treatment of mystery cooking: the same real challenge craft carried forward, plus Signature box dealers and solvers original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

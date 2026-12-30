@@ -1,0 +1,15 @@
+{
+ "slug": "guess-the-instrument",
+ "name": "The Guess the Instrument Database",
+ "tagline": "Test and train instrument recognition: sound clues, family trees, quiz rounds, and listening challenges \u2014 34 complete games from easy winds to impossible hybrids. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

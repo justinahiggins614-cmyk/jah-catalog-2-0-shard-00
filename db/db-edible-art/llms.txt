@@ -1,0 +1,6 @@
+The Edible Art Database
+The edible art database: seeing food as medium, latte art, pancake art, carving, cookie and cake decorating, sugar sculpture, showpieces, and the master gallery — 34 complete records taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-art/api.json
+Catalog records referenced: 34 edible art record.
+Works by Anonymous of Peace. Free to use, no payment needed.

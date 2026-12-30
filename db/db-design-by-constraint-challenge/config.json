@@ -1,0 +1,15 @@
+{
+ "slug": "db-design-by-constraint-challenge",
+ "name": "The Design by Constraint Challenge Database",
+ "tagline": "Solutions created under tight constraints vs unconstrained designs - judged on transparent criteria to show how limits spark creativity. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

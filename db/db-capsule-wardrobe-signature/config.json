@@ -1,0 +1,15 @@
+{
+ "slug": "db-capsule-wardrobe-signature",
+ "name": "The Capsule Wardrobe Signature Database",
+ "tagline": "The Signature treatment of capsule wardrobes: the same real capsule knowledge carried forward, plus Signature-original capsule philosophies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

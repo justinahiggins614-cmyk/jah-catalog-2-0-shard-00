@@ -1,0 +1,15 @@
+{
+ "slug": "genre-fusion",
+ "name": "The Genre Fusion Database",
+ "tagline": "Invent combinations of musical genres that should not work but do: bluegrass-techno, jazz-metal, classical-trap \u2014 the theory of fusion, the pioneers who proved it, and recipes for inventing your own hybrids. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

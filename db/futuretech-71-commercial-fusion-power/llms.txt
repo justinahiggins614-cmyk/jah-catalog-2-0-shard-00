@@ -1,0 +1,6 @@
+The Commercial Fusion Power Future Technology Database
+Attempts to produce practical electricity from nuclear fusion - from stellar theory to everyday star power.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-71-commercial-fusion-power/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-71-commercial-fusion-power/api.json
+Catalog records referenced: 34 commercial fusion power record.
+Works by Anonymous of Peace. Free to use, no payment needed.

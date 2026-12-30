@@ -1,0 +1,15 @@
+{
+ "slug": "db-animal-superpowers",
+ "name": "The Animal Superpowers Database",
+ "tagline": "Nature's greatest abilities cataloged: echolocation, regeneration, electroreception, venom, extreme strength, super senses, and survival against impossible odds \u2014 34 complete records from first wonders to advanced science, every demo machine-executed.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

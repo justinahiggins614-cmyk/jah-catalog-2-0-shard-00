@@ -1,0 +1,6 @@
+Constraint Solving and Optimization Signature Database
+The Constraint Solving and Optimization Signature Database: Constraint programming, scheduling, resource allocation, and optimization algorithms — real algorithms with real runnable implementations. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constraint-solving-optimization-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/constraint-solving-optimization-signature/api.json
+Catalog records referenced: 34 optimization algorithm record.
+Works by Anonymous of Peace. Free to use, no payment needed.

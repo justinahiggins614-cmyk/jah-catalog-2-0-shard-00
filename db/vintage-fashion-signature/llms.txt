@@ -1,0 +1,6 @@
+The Vintage Fashion Signature Database
+The Signature treatment of vintage fashion: the same real vintage knowledge carried forward, plus Signature-original vintage philosophies original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion-signature/api.json
+Catalog records referenced: 34 vintage fashion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

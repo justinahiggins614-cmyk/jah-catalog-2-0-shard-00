@@ -1,0 +1,6 @@
+Cross-Database Reasoning Patterns Database
+The Cross-Database Reasoning Patterns Database: Validated approaches for combining evidence and procedures across multiple subject areas — how to reason across databases instead of inside one. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cross-database-reasoning-patterns/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cross-database-reasoning-patterns/api.json
+Catalog records referenced: 34 reasoning pattern record.
+Works by Anonymous of Peace. Free to use, no payment needed.

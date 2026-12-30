@@ -1,0 +1,15 @@
+{
+ "slug": "db-mathematics-in-real-life-signature",
+ "name": "The Mathematics in Real Life Signature Database",
+ "tagline": "Math powering art, nature, money, and games - every concept taught from real life, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "chefs",
+ "name": "The Chefs Database",
+ "tagline": "The chef's profession from the ground up: knife skills and techniques, mother sauces, kitchen brigade, food safety, menu design, cuisines of the world, and running a kitchen - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

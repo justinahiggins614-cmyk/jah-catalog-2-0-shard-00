@@ -1,0 +1,15 @@
+{
+ "slug": "db-robot-skills-showdown-signature",
+ "name": "The Robot Skills Showdown Signature Database",
+ "tagline": "Robots compared on real tasks - walking, grasping, flying - judged on transparent criteria so every robot claim meets measured performance. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

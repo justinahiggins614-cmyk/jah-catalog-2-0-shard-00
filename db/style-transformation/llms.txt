@@ -1,0 +1,6 @@
+The Style Transformation Database
+Reinvent how you dress: before-and-after style concepts with current and target profiles, garment swaps, keep lists, and shopping lists — every seed a new you to try on. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/style-transformation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/style-transformation/api.json
+Catalog records referenced: 34 style transformation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

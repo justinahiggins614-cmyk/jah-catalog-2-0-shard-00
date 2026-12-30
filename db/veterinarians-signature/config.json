@@ -1,0 +1,15 @@
+{
+ "slug": "veterinarians-signature",
+ "name": "Signature Veterinarians Database",
+ "tagline": "The Signature system's expanded treatment of the veterinarian's profession: the same real veterinary knowledge carried forward, plus Signature-built clinical reasoning frameworks, specialty deep-dives, and future-practice designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

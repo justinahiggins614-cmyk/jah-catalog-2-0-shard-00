@@ -1,0 +1,15 @@
+{
+ "slug": "db-dream-destination-signature",
+ "name": "The Dream Destination Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real dreams carried forward, plus Signature dream-trip planning, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

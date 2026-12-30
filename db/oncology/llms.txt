@@ -1,0 +1,6 @@
+Oncology Database
+Cancer types, screening, and treatment approaches: an educational reference.  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oncology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/oncology/api.json
+Catalog records referenced: 34 oncology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

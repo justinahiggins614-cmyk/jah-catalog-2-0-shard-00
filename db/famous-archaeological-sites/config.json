@@ -1,0 +1,15 @@
+{
+ "slug": "famous-archaeological-sites",
+ "name": "The Famous Archaeological Sites Database",
+ "tagline": "The world's great archaeological sites from the ground up: Pompeii to Machu Picchu, Petra to Angkor - what was found, how it was excavated, what it teaches, and how to visit responsibly - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

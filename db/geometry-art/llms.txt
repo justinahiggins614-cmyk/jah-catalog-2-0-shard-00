@@ -1,0 +1,6 @@
+The Geometry Art Database
+Transform geometric forms into visual poetry: polygons, tessellations, classic ratios, and impossible constructions — the mathematics of beauty made visible, with real geometric computations in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-art/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-art/api.json
+Catalog records referenced: 34 geometry art concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

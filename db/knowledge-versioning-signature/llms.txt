@@ -1,0 +1,6 @@
+The Knowledge Versioning Signature Database
+The Signature Version Doctrine: every change recorded, every diff readable, every deprecation announced - the full ladder from versioning foundations through distributed mechanics to advanced version governance, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning-signature/api.json
+Catalog records referenced: 34 versioning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

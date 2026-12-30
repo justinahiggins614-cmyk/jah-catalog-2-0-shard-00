@@ -1,0 +1,15 @@
+{
+ "slug": "luxury-fashion",
+ "name": "The Luxury Fashion Database",
+ "tagline": "Understand true luxury: craftsmanship, houses, materials, and quiet excellence \u2014 34 complete guides to the world of high fashion, every one exquisite. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

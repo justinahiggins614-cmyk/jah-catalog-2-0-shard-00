@@ -1,0 +1,14 @@
+{
+ "slug": "calligraphy",
+ "name": "The Calligraphy Database",
+ "ai_name": "JAH Calligraphy Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "calligraphy record",
+ "id_prefix": "JAH-CALLI-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calligraphy/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calligraphy/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calligraphy/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calligraphy/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/calligraphy/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

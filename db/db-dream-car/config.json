@@ -1,0 +1,15 @@
+{
+ "slug": "db-dream-car",
+ "name": "The Dream Car Database",
+ "tagline": "The cars of your dreams, fully detailed: 34 complete dream car guides \u2014 icons, engineering, and fantasy \u2014 every one desirable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

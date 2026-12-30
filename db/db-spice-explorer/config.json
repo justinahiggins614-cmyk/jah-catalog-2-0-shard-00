@@ -1,0 +1,15 @@
+{
+ "slug": "db-spice-explorer",
+ "name": "The Spice Explorer Database",
+ "tagline": "The spice explorer database: what spices are, pepper, cumin, cinnamon, turmeric, chilies, global blends, saffron, pairing science, and the master collection \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

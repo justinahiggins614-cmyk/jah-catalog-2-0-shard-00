@@ -1,0 +1,15 @@
+{
+ "slug": "denim-guide",
+ "name": "The Denim Guide Database",
+ "tagline": "Know your blues: jeans fits, washes, raw denim, and care - 34 complete guides to the world\u2019s most democratic fabric, every one indigo. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

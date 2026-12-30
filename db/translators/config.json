@@ -1,0 +1,15 @@
+{
+ "slug": "translators",
+ "name": "The Translators Database",
+ "tagline": "The translator's profession from the ground up: translation vs interpreting, specialties from literary to legal, CAT tools, machine-translation post-editing, certification, and the freelance practice - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

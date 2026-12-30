@@ -1,0 +1,6 @@
+The Textile Guide Database
+Know your cloth: fibers, weaves, finishes, and fabric science - 34 complete guides to textiles, every one woven. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/textile-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/textile-guide/api.json
+Catalog records referenced: 34 textile guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

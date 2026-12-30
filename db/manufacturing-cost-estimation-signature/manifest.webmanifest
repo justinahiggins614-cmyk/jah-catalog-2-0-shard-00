@@ -1,0 +1,8 @@
+{
+ "name": "Manufacturing Cost and Production Estimation Signature Database",
+ "short_name": "manufacturing-cost-estimation-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-99-molecular-nanotechnology",
+ "name": "The Molecular Nanotechnology Future Technology Database",
+ "tagline": "Building with individual molecules and atoms - from Feynman to everyday nanotech.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

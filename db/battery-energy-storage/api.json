@@ -1,0 +1,14 @@
+{
+ "slug": "battery-energy-storage",
+ "name": "Battery and Energy Storage Intelligence Database",
+ "ai_name": "JAH Storage Engineer",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "battery storage record",
+ "id_prefix": "JAH-BTES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "geologic-eras",
+ "name": "The Geologic Eras Database",
+ "ai_name": "JAH Deep Time Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "geologic time record record",
+ "id_prefix": "JAH-ERA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geologic-eras/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geologic-eras/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geologic-eras/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geologic-eras/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geologic-eras/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

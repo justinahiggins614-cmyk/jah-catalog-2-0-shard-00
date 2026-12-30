@@ -1,0 +1,15 @@
+{
+ "slug": "gen-build-your-own-burger",
+ "name": "The Build-Your-Own Burger Database",
+ "tagline": "Build-your-own burgers from the ground up: buns, patties, cheese melts, sauces, toppings, cooking methods, food safety, assembly, and 34 complete sample builds \u2014 every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

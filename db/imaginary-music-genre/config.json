@@ -1,0 +1,15 @@
+{
+ "slug": "imaginary-music-genre",
+ "name": "The Imaginary Music Genre Database",
+ "tagline": "Create new genre names, sonic worlds, and scenes from nothing: tempo maps, signature sounds, fashion, and lore for genres that do not exist yet \u2014 every one composed in enough detail to actually make. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Signature Cardiology Database
+Draft only, not filed. Slug cardiology-signature; 34 catalog cardiology record records (referenced). AI JAH Cardiology Guide (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

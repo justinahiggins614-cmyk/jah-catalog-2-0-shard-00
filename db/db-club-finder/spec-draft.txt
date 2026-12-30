@@ -1,0 +1,3 @@
+Spec draft — The Club Finder Database
+Draft only, not filed. Slug db-club-finder; 34 catalog club-finding record records (referenced). AI JAH Club Finder Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

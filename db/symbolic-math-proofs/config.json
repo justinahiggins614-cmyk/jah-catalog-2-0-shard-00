@@ -1,0 +1,15 @@
+{
+ "slug": "symbolic-math-proofs",
+ "name": "Symbolic Mathematics and Proofs Database",
+ "tagline": "The Symbolic Mathematics and Proofs Database: Symbolic expressions, theorem statements, step-by-step derivations, and proof-verification procedures \u2014 mathematics you can check. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "digital-forensics-incident-response",
+ "name": "Digital Forensics and Incident Response Database",
+ "ai_name": "JAH Incident Responder",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "forensics response record",
+ "id_prefix": "JAH-DFIR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-forensics-incident-response/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-forensics-incident-response/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-forensics-incident-response/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-forensics-incident-response/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-forensics-incident-response/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

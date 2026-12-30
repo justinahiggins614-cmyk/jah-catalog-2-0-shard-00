@@ -1,0 +1,14 @@
+{
+ "slug": "cybersecurity-defense-controls-signature",
+ "name": "Cybersecurity Knowledge and Defense Controls Signature Database",
+ "ai_name": "JAH Defense Controller (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "cybersecurity control record",
+ "id_prefix": "JAH-CDCS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

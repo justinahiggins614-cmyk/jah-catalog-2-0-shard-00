@@ -1,0 +1,15 @@
+{
+ "slug": "human-curation-review-signature",
+ "name": "The Human Curation Review Signature Database",
+ "tagline": "The Signature Curation Doctrine: automation proposes, humans dispose - the full ladder from curation foundations through quality mechanics to advanced editorial governance, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

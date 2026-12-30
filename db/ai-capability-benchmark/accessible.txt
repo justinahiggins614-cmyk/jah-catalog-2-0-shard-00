@@ -1,0 +1,6 @@
+Universal AI Capability Benchmark Database
+The Universal AI Capability Benchmark Database: A shared benchmark measuring accuracy, task completion, reasoning, evidence quality, tool execution, and reliability across the whole network. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog capability benchmark task records (referenced, not copied here).
+AI: JAH Capability Benchmarker
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-capability-benchmark/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-vocabulary-power-up",
+ "name": "The Vocabulary Power-Up Database",
+ "tagline": "Vocabulary power-ups with every word mastered - definitions, synonyms, and usage: every record carrying the word, its meaning, and a check that the usage fits, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Fashion History Signature Database
+The Signature treatment of fashion history: the same real fashion history carried forward, plus Signature-original historical perspectives original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history-signature/api.json
+Catalog records referenced: 34 fashion history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

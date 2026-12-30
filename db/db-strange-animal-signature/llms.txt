@@ -1,0 +1,6 @@
+The Strange Animal Database Signature Database
+The Signature system's expanded treatment: the same real oddities carried forward, plus Signature analysis of the evolutionary logic behind weirdness, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-animal-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-animal-signature/api.json
+Catalog records referenced: 34 strange animal record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-deduction-detective-signature",
+ "name": "The Deduction Detective Database Signature Database",
+ "tagline": "The Signature deduction-sight: every case a Signature mystery, every clue a Signature thread. The full ladder from quick deductions through tangled cases to Signature-grade mysteries. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

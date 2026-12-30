@@ -1,0 +1,8 @@
+{
+ "name": "The Body Type Style Database",
+ "short_name": "body-type-style",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

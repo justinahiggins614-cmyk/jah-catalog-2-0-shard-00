@@ -1,0 +1,6 @@
+The Anagram Arena Signature Database
+The Signature letter-forge: every anagram a Signature recombination, the same letters reborn as new meaning. The full ladder from quick word flips through famous phrase anagrams to Signature-grade letter epics. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-anagram-arena-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-anagram-arena-signature/api.json
+Catalog records referenced: 34 anagram puzzle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Motorcycle Design Database
+Two wheels, endless design: 34 complete motorcycle design guides — styles, engineering, and icons — every one rideable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-motorcycle-design/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-motorcycle-design/api.json
+Catalog records referenced: 34 motorcycle design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

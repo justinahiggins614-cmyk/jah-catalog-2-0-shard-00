@@ -1,0 +1,14 @@
+{
+ "slug": "audit-trails-tamper-evident-records-signature",
+ "name": "Audit Trails and Tamper-Evident Records Signature Database",
+ "ai_name": "JAH Audit Keeper (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "audit trail record",
+ "id_prefix": "JAH-ATERS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audit-trails-tamper-evident-records-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audit-trails-tamper-evident-records-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audit-trails-tamper-evident-records-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audit-trails-tamper-evident-records-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audit-trails-tamper-evident-records-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

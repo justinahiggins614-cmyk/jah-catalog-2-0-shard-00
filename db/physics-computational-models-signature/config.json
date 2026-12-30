@@ -1,0 +1,15 @@
+{
+ "slug": "physics-computational-models-signature",
+ "name": "Physics and Computational Models Signature Database",
+ "tagline": "The Physics and Computational Models Signature Database: Physical laws, models, equations, assumptions, and simulation methods \u2014 physics you can compute, from projectiles to circuits of fields. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

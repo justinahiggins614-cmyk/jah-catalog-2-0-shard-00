@@ -1,0 +1,8 @@
+{
+ "name": "The Virtual Concert Signature Database",
+ "short_name": "virtual-concert-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

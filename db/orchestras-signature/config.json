@@ -1,0 +1,15 @@
+{
+ "slug": "orchestras-signature",
+ "name": "Signature Orchestras Database",
+ "tagline": "The Signature system's expanded treatment of the orchestra: the same real orchestral knowledge carried forward, plus Signature-built repertoire guides, conducting analyses, and future-orchestra designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

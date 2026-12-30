@@ -1,0 +1,6 @@
+The World's Most Unusual Buildings Database
+Distinctive architecture ranked - the dancing, the twisting, the impossible - judged on transparent criteria so unusual gets a fair measure. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-unusual-buildings/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-unusual-buildings/api.json
+Catalog records referenced: 34 architecture comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

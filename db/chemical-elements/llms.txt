@@ -1,0 +1,6 @@
+The Chemical Elements Database
+Every chemical element from hydrogen to selenium: atomic data, categories, reactivity, and real-world uses — each record a complete, fact-checked reference entry taught from foundations to advanced. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemical-elements/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemical-elements/api.json
+Catalog records referenced: 34 chemical element record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

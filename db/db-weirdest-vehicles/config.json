@@ -1,0 +1,15 @@
+{
+ "slug": "db-weirdest-vehicles",
+ "name": "The Weirdest Vehicles Database",
+ "tagline": "The strangest machines ever built: 34 complete guides to history's weirdest vehicles \u2014 brilliant, bizarre, and unforgettable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

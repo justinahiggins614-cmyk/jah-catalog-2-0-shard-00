@@ -1,0 +1,6 @@
+The Yoga Database
+Foundations, standing and seated poses, breathing, flows, styles, and meditation - the complete guide to yoga. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yoga/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/yoga/api.json
+Catalog records referenced: 34 yoga guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

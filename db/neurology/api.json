@@ -1,0 +1,14 @@
+{
+ "slug": "neurology",
+ "name": "Neurology Database",
+ "ai_name": "JAH Neurology Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "neurology record",
+ "id_prefix": "JAH-NEUR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

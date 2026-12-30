@@ -1,0 +1,15 @@
+{
+ "slug": "chemical-elements",
+ "name": "The Chemical Elements Database",
+ "tagline": "Every chemical element from hydrogen to selenium: atomic data, categories, reactivity, and real-world uses \u2014 each record a complete, fact-checked reference entry taught from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

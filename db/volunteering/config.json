@@ -1,0 +1,15 @@
+{
+ "slug": "volunteering",
+ "name": "The Volunteering Database",
+ "tagline": "Finding your cause, serving hunger, youth, environment, animals, and seniors - the complete guide to volunteering that matters. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

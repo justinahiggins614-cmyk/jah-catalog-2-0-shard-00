@@ -1,0 +1,6 @@
+Signature Orchestras Database
+The Signature system's expanded treatment of the orchestra: the same real orchestral knowledge carried forward, plus Signature-built repertoire guides, conducting analyses, and future-orchestra designs original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orchestras-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orchestras-signature/api.json
+Catalog records referenced: 34 orchestras record.
+Works by Anonymous of Peace. Free to use, no payment needed.

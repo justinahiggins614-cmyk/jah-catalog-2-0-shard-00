@@ -1,0 +1,6 @@
+The Animal Sounds Database
+The voices of the wild with real science: birdsong, whale songs, insect choruses, frog calls, wolf howls, elephant rumbles — why animals vocalize and how to listen, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/api.json
+Catalog records referenced: 34 animal sound record.
+Works by Anonymous of Peace. Free to use, no payment needed.

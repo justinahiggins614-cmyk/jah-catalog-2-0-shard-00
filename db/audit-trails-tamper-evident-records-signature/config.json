@@ -1,0 +1,15 @@
+{
+ "slug": "audit-trails-tamper-evident-records-signature",
+ "name": "Audit Trails and Tamper-Evident Records Signature Database",
+ "tagline": "The Audit Trails and Tamper-Evident Records Signature Database: Execution logs, provenance records, integrity checks, and auditable change histories \u2014 records that prove they have not been altered. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

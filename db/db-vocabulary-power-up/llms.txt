@@ -1,0 +1,6 @@
+The Vocabulary Power-Up Database
+Vocabulary power-ups with every word mastered - definitions, synonyms, and usage: every record carrying the word, its meaning, and a check that the usage fits, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vocabulary-power-up/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-vocabulary-power-up/api.json
+Catalog records referenced: 34 vocabulary record.
+Works by Anonymous of Peace. Free to use, no payment needed.

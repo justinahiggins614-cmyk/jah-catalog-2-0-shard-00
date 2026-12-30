@@ -1,0 +1,3 @@
+Spec draft — Vitamins and Minerals Database
+Draft only, not filed. Slug vitamins-minerals; 34 catalog vitamins and minerals record records (referenced). AI JAH Micronutrient Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

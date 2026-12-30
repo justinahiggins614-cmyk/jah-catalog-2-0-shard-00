@@ -1,0 +1,15 @@
+{
+ "slug": "ai-capability-registry",
+ "name": "Universal AI Capability Registry Database",
+ "tagline": "The Universal AI Capability Registry Database: Every available AI, its abilities, supported inputs, outputs, limitations, and callable interfaces \u2014 the network directory of what each AI can actually do. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

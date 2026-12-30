@@ -1,0 +1,14 @@
+{
+ "slug": "universal-evidence-archive",
+ "name": "Universal Evidence and Citation Archive Database",
+ "ai_name": "JAH Evidence Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "evidence record",
+ "id_prefix": "JAH-UEVA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

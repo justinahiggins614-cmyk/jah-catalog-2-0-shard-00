@@ -1,0 +1,14 @@
+{
+ "slug": "db-world-wonders-explorer",
+ "name": "The World Wonders Explorer Database",
+ "ai_name": "JAH Wonder Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "wonder record",
+ "id_prefix": "JAH-WWX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-wonders-explorer/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-wonders-explorer/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-wonders-explorer/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-wonders-explorer/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-wonders-explorer/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

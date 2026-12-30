@@ -1,0 +1,15 @@
+{
+ "slug": "db-study-method-explorer-signature",
+ "name": "The Study Method Explorer",
+ "tagline": "Compare learning strategies honestly - what works, what wastes time, and how to build your personal study system, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

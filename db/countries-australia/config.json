@@ -1,0 +1,15 @@
+{
+ "slug": "countries-australia",
+ "name": "The Australia Database",
+ "tagline": "Australia, record by record: the continent-country, 26 million people, federation with compulsory voting, the $1.7T lucky economy, 65,000 years of Indigenous heritage to AUKUS, and surf-to-Opera-House culture \u2014 thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

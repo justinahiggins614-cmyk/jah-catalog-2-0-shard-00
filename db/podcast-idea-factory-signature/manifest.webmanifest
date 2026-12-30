@@ -1,0 +1,8 @@
+{
+ "name": "The Podcast Idea Factory Signature Database",
+ "short_name": "podcast-idea-factory-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

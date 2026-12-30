@@ -1,0 +1,6 @@
+Signature Glaciers Database
+The Signature system's expanded treatment of glaciers: the same real glaciology carried forward, plus Signature-built climate analyses, fieldwork guides, and future-ice scenarios original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/glaciers-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/glaciers-signature/api.json
+Catalog records referenced: 34 glaciers record.
+Works by Anonymous of Peace. Free to use, no payment needed.

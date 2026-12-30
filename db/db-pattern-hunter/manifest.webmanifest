@@ -1,0 +1,8 @@
+{
+ "name": "The Pattern Hunter Database",
+ "short_name": "db-pattern-hunter",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

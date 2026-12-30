@@ -1,0 +1,15 @@
+{
+ "slug": "algorithm-complexity-bounds-signature",
+ "name": "Algorithm Complexity and Performance Bounds Signature Database",
+ "tagline": "The Algorithm Complexity and Performance Bounds Signature Database: Time and space complexity, scalability limits, and algorithm selection \u2014 knowing what an algorithm costs before you run it. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

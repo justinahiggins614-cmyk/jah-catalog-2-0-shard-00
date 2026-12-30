@@ -1,0 +1,15 @@
+{
+ "slug": "db-conversation-starter",
+ "name": "The Conversation Starter Database",
+ "tagline": "Conversation starters with every opener tested - break the ice kindly: every record carrying the starter, when to use it, and a check that it is warm and open, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

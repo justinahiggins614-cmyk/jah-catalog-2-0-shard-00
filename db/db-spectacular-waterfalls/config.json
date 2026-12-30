@@ -1,0 +1,15 @@
+{
+ "slug": "db-spectacular-waterfalls",
+ "name": "The Spectacular Waterfalls Database",
+ "tagline": "Waterfalls with real facts: Angel Falls, Niagara, Iguazu, Yosemite, Plitvice, Kaieteur, Dettifoss, Ban Gioc, Multnomah \u2014 the spectacular falls, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

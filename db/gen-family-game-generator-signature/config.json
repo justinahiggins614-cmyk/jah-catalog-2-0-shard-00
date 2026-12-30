@@ -1,0 +1,15 @@
+{
+ "slug": "gen-family-game-generator-signature",
+ "name": "The Family Game Generator Signature Database",
+ "tagline": "The Signature craft of play: every game night a Signature testimony, every laugh recorded in the family ledger. The full ladder from quick quizzes through hunts and charades to Signature-grade story building. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

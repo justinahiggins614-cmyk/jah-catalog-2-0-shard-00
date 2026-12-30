@@ -1,0 +1,15 @@
+{
+ "slug": "personal-logo-playground",
+ "name": "The Personal Logo Playground",
+ "tagline": "Design personal logos that mean business: monograms, pictorial marks, and abstract marks with real palettes, typography pairings, and ready-to-render SVG \u2014 every seed designing a complete identity mark. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

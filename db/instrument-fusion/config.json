@@ -1,0 +1,15 @@
+{
+ "slug": "instrument-fusion",
+ "name": "The Instrument Fusion Database",
+ "tagline": "Fuse instruments into new hybrids: sitar-synths, brass-808s, kora-guitars \u2014 34 complete fusion concepts with real acoustics, every one buildable and playable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-82-neuromorphic-computing",
+ "name": "The Neuromorphic Computing Future Technology Database",
+ "tagline": "Computer chips designed to mimic the brain's neural architecture - from McCulloch-Pitts to everyday brain chips.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

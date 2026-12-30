@@ -1,0 +1,15 @@
+{
+ "slug": "db-birdwatching-discovery",
+ "name": "The Birdwatching Discovery Database",
+ "tagline": "Real birds with real natural history: robins, cardinals, blue jays, hummingbirds, owls, warblers, raptors \u2014 identification, behavior, feeder craft, and birding adventures, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

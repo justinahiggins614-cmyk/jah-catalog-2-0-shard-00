@@ -1,0 +1,14 @@
+{
+ "slug": "biomes",
+ "name": "The Biomes Database",
+ "ai_name": "JAH Biomes Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "biome record record",
+ "id_prefix": "JAH-BIOME-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

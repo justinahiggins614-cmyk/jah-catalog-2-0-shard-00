@@ -1,0 +1,15 @@
+{
+ "slug": "db-tea-ceremony-explorer-signature",
+ "name": "The Tea Ceremony Explorer Signature Database",
+ "tagline": "The Signature system's expanded treatment of tea: the same real tea craft carried forward, plus Signature brewing coaches and collection curators original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "wound-care-signature",
+ "name": "Wound Care Signature Database",
+ "ai_name": "JAH Wound Care Guide Signature",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "wound care record",
+ "id_prefix": "JAH-WNDS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

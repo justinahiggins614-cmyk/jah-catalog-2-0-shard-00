@@ -1,0 +1,6 @@
+The Engineering Challenge Classroom
+Design problems with constraints - think like an engineer through hands-on challenges, from bridges to water filters, with self-check drills. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-engineering-challenge-classroom-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-engineering-challenge-classroom-signature/api.json
+Catalog records referenced: 34 engineering lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

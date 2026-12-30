@@ -1,0 +1,15 @@
+{
+ "slug": "semiconductor-chip-architecture",
+ "name": "Semiconductor and Chip Architecture Database",
+ "tagline": "The Semiconductor and Chip Architecture Database: Processor structures, memory architectures, fabrication concepts, packaging, and performance characteristics \u2014 how chips are organized and why. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

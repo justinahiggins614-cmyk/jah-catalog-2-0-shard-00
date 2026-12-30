@@ -1,0 +1,15 @@
+{
+ "slug": "mammals-signature",
+ "name": "Signature Mammals Database",
+ "tagline": "Signature-original studies of thirty-four mammals \u2014 the same species re-taught in the Signature voice, every record labeled Signature-generated. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

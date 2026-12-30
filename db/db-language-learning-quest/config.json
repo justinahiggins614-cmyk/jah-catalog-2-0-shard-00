@@ -1,0 +1,15 @@
+{
+ "slug": "db-language-learning-quest",
+ "name": "The Language Learning Quest",
+ "tagline": "Turn vocabulary, grammar, and conversation into a quest - learn any language through missions and drills, with self-checks in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

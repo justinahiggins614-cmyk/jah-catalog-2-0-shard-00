@@ -1,0 +1,15 @@
+{
+ "slug": "db-extreme-bicycle",
+ "name": "The Extreme Bicycle Database",
+ "tagline": "Bicycles pushed to the limit: 34 complete extreme cycling guides \u2014 disciplines, machines, and athletes \u2014 every one thrilling. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

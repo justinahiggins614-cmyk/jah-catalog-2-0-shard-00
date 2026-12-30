@@ -1,0 +1,15 @@
+{
+ "slug": "db-personal-fragrance-explorer",
+ "name": "The Personal Fragrance Explorer",
+ "tagline": "Find the scent that is unmistakably you: 34 complete fragrance guides from scent families to signature scents, every one explorable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

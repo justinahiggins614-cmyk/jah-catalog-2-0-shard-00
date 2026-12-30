@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-67-smart-roads",
+ "name": "The Smart Roads Future Technology Database",
+ "tagline": "Infrastructure that senses traffic conditions and communicates with connected vehicles - from Roman roads to sentient highways.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

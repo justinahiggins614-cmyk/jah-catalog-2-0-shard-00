@@ -1,0 +1,6 @@
+The Best Design Evolution Database
+How products evolved - early vs modern versions of phones, cars, planes - judged on transparent criteria to crown the best iteration. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-design-evolution/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-design-evolution/api.json
+Catalog records referenced: 34 design evolution record.
+Works by Anonymous of Peace. Free to use, no payment needed.

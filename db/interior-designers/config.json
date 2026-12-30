@@ -1,0 +1,15 @@
+{
+ "slug": "interior-designers",
+ "name": "The Interior Designers Database",
+ "tagline": "The interior designer's profession from the ground up: design principles, space planning, color and light, materials, styles, client process, and the design business - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

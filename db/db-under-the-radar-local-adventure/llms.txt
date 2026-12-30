@@ -1,0 +1,6 @@
+The Under-the-Radar Local Adventure Database
+Local adventures with real facts: 50km challenge, urban hikes, microadventures, staycations, sunrise spots, hidden stairs, night walks, river walks — the nearby, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-under-the-radar-local-adventure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-under-the-radar-local-adventure/api.json
+Catalog records referenced: 34 local adventure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

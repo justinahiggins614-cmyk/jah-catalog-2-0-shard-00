@@ -1,0 +1,15 @@
+{
+ "slug": "db-perfect-snack-signature",
+ "name": "The Perfect Snack Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of snacking: the same real snack science carried forward, plus Signature formula engines that design snacks to your targets.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

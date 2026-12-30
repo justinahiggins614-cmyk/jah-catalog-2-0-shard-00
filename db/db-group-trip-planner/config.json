@@ -1,0 +1,15 @@
+{
+ "slug": "db-group-trip-planner",
+ "name": "The Group Trip Planner Database",
+ "tagline": "Group trip plans with every detail covered - travel together without the drama: every record carrying the trip, the plan, and a check that it is fair and fun, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

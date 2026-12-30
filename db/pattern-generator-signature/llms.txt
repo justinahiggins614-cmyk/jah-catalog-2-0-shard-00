@@ -1,0 +1,6 @@
+The Pattern Generator Signature Database
+The Signature treatment of pattern generation: the same real generator carried forward, plus Signature-original motif families and impossible-tiling patterns original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pattern-generator-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/pattern-generator-signature/api.json
+Catalog records referenced: 34 pattern generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

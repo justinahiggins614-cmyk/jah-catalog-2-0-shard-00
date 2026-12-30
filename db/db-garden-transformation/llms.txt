@@ -1,0 +1,6 @@
+The Garden Transformation Database
+Real gardening with real techniques: soil, compost, beds, watering, tomatoes, herbs, berries, fruit trees, food forests, greenhouses — the complete transformation from lawn to harvest, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-garden-transformation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-garden-transformation/api.json
+Catalog records referenced: 34 garden record.
+Works by Anonymous of Peace. Free to use, no payment needed.

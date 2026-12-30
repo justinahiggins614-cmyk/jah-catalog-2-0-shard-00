@@ -1,0 +1,15 @@
+{
+ "slug": "db-lateral-thinking",
+ "name": "The Lateral Thinking Database",
+ "tagline": "Lateral thinking puzzles with the twist revealed and the logic proven - the classics and fresh originals: every record carrying the puzzle, the aha twist, and a check that the twist really resolves it, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

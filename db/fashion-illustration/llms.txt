@@ -1,0 +1,6 @@
+The Fashion Illustration Database
+Draw the dream: croquis, rendering, portfolios, and the art of fashion image-making - 34 complete guides to fashion illustration, every one drawn. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-illustration/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-illustration/api.json
+Catalog records referenced: 34 fashion illustration record.
+Works by Anonymous of Peace. Free to use, no payment needed.

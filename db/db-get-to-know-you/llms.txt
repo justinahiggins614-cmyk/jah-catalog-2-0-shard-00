@@ -1,0 +1,6 @@
+The Get to Know You Database
+Get-to-know-you questions with every prompt genuinely usable - from strangers to friends: every record carrying the question, when to ask it, and a check that it is warm and open, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-get-to-know-you/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-get-to-know-you/api.json
+Catalog records referenced: 34 get-to-know-you record.
+Works by Anonymous of Peace. Free to use, no payment needed.

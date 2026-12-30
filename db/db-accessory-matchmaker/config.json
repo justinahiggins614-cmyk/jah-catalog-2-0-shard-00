@@ -1,0 +1,15 @@
+{
+ "slug": "db-accessory-matchmaker",
+ "name": "The Accessory Matchmaker Database",
+ "tagline": "The perfect partner for every outfit: 34 complete matchmaking guides pairing accessories with clothes, every one a perfect match. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

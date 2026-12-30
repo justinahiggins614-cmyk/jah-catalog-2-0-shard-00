@@ -1,0 +1,8 @@
+{
+ "name": "The Unusual Place Names Database",
+ "short_name": "db-unusual-place-names",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

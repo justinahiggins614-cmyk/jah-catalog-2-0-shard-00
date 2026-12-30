@@ -1,0 +1,15 @@
+{
+ "slug": "freestyle-word-battle",
+ "name": "The Freestyle Word Battle Database",
+ "tagline": "Master the art of freestyle wordplay and friendly rap battles: breath control, rhyme schemes, punchline craft, and battle formats \u2014 34 complete lessons, all clean, clever, and stage-ready. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

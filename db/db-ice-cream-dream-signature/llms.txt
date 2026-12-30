@@ -1,0 +1,6 @@
+The Ice Cream Dream Database Signature Database
+The Signature system's expanded treatment of frozen desserts: the same real techniques carried forward, plus Signature texture models and flavor labs original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ice-cream-dream-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ice-cream-dream-signature/api.json
+Catalog records referenced: 34 ice cream record.
+Works by Anonymous of Peace. Free to use, no payment needed.

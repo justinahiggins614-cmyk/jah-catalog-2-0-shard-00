@@ -1,0 +1,14 @@
+{
+ "slug": "medicine-clinical-evidence-signature",
+ "name": "Medicine and Clinical Evidence Signature Database",
+ "ai_name": "JAH Clinical Evidence Reviewer (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "clinical evidence record",
+ "id_prefix": "JAH-MDCES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "tattoo-artists",
+ "name": "The Tattoo Artists Database",
+ "tagline": "The tattoo artist's profession from the ground up: machines and techniques, styles from traditional to realism, design and placement, safety and aftercare, the apprenticeship path, and running a studio - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

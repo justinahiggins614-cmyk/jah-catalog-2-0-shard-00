@@ -1,0 +1,6 @@
+The Space-Based Solar Power Future Technology Database
+Collecting solar energy in orbit and transmitting it to Earth - from Asimov to the beamed civilization.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-78-space-based-solar-power/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-78-space-based-solar-power/api.json
+Catalog records referenced: 34 space-based solar power record.
+Works by Anonymous of Peace. Free to use, no payment needed.

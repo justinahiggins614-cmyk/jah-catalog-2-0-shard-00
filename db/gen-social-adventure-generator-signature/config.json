@@ -1,0 +1,15 @@
+{
+ "slug": "gen-social-adventure-generator-signature",
+ "name": "The Social Adventure Signature Generator Database",
+ "tagline": "The Signature craft of adventure: every outing a Signature expedition, every crew member essential, every story earned. The full ladder from easy day missions through evening outings to Signature-grade weekend expeditions. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

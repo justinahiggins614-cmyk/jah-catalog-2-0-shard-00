@@ -1,0 +1,6 @@
+Thermal Systems and Heat Transfer Database
+The Thermal Systems and Heat Transfer Database: Heat exchangers, cooling, insulation, fluid flow, and thermal design — heat with the transfer equations solved. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thermal-systems-heat-transfer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/thermal-systems-heat-transfer/api.json
+Catalog records referenced: 34 thermal systems record.
+Works by Anonymous of Peace. Free to use, no payment needed.

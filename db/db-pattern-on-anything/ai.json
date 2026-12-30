@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Pattern-on-Anything Archivist",
+ "slug": "db-pattern-on-anything",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "climate-weather-earth-systems-signature",
+ "name": "Climate, Weather, and Earth Systems Signature Database",
+ "tagline": "The Climate, Weather, and Earth Systems Signature Database: Climate datasets, meteorological observations, geospatial models, and environmental trends \u2014 the planet quantified with runnable models. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

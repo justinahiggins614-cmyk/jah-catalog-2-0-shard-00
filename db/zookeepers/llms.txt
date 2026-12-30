@@ -1,0 +1,6 @@
+The Zookeepers Database
+The zookeeper's trade from the ground up: daily care, nutrition, enrichment, training, health monitoring, breeding programs, and conservation - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/api.json
+Catalog records referenced: 34 zookeepers profession record.
+Works by Anonymous of Peace. Free to use, no payment needed.

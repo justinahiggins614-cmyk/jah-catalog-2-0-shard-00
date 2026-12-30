@@ -1,0 +1,15 @@
+{
+ "slug": "accounting-financial-modeling",
+ "name": "Accounting and Financial Modeling Database",
+ "tagline": "The Accounting and Financial Modeling Database: Financial statements, budgeting, cash-flow models, and scenario analysis \u2014 the numbers of business, computed and checkable. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

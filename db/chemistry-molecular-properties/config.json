@@ -1,0 +1,15 @@
+{
+ "slug": "chemistry-molecular-properties",
+ "name": "Chemistry and Molecular Properties Database",
+ "tagline": "The Chemistry and Molecular Properties Database: Molecular structures, reactions, compound properties, and validated chemistry references \u2014 chemistry with the stoichiometry worked out. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Code Generation and Repair Library Signature Database
+The Code Generation and Repair Library Signature Database: Language-specific generation patterns, bug fixes, refactoring moves, and validated code transformations — working code, repaired code, better code. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/code-generation-repair-library-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/code-generation-repair-library-signature/api.json
+Catalog records referenced: 68 code pattern record.
+Works by Anonymous of Peace. Free to use, no payment needed.

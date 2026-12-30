@@ -1,0 +1,15 @@
+{
+ "slug": "countries-united-kingdom",
+ "name": "The United Kingdom Database",
+ "tagline": "The United Kingdom, record by record: four nations on one island, 67 million people, the unwritten constitution and Westminster, a $3.3T services economy, empire to Brexit history, and Beatles-to-Bond culture \u2014 thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

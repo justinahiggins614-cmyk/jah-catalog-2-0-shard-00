@@ -1,0 +1,15 @@
+{
+ "slug": "application-generator-blueprints-signature",
+ "name": "Application Generator Blueprints Signature Database",
+ "tagline": "The Application Generator Blueprints Signature Database: Reusable specifications for generating desktop, mobile, web, and command-line applications \u2014 complete app skeletons that run. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

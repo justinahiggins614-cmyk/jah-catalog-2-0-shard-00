@@ -1,0 +1,15 @@
+{
+ "slug": "db-friendship-compatibility-game-2",
+ "name": "The Friendship Compatibility Game 2 Database",
+ "tagline": "Friendship compatibility games with every round fun - how well do you know each other: every record carrying the game, the rules, and a check that it is kind and playable, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

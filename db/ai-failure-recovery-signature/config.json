@@ -1,0 +1,15 @@
+{
+ "slug": "ai-failure-recovery-signature",
+ "name": "AI Failure Analysis and Recovery Signature Database",
+ "tagline": "The AI Failure Analysis and Recovery Signature Database: Error taxonomies, fallback strategies, retry policies, diagnostic procedures, and recovery workflows \u2014 what to do when an AI task goes wrong. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

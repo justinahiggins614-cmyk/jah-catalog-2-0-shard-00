@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-culture-explorer-signature",
+ "name": "The World Culture Explorer",
+ "tagline": "Explore cultural practices, festivals, foods, and arts from every region - respectful introductions that build understanding, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

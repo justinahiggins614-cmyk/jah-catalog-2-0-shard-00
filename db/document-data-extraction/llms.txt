@@ -1,0 +1,6 @@
+Document and Data Extraction Database
+The Document and Data Extraction Database: Structured extraction from PDFs, tables, diagrams, scanned documents, and technical records — turning documents into data, reliably. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/api.json
+Catalog records referenced: 34 extraction procedure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

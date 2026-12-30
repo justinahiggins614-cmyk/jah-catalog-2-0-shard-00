@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-76-carbon-capturing-factories",
+ "name": "The Carbon-Capturing Factories Future Technology Database",
+ "tagline": "Industrial facilities designed to capture carbon dioxide from air or emissions - from amine scrubbing to gigaton removal.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

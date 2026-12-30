@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-55-smell-generating-devices",
+ "name": "The Smell-Generating Devices Future Technology Database",
+ "tagline": "Hardware that produces scents for gaming, entertainment, remote experiences, or training - from incense to everyday olfactory displays.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

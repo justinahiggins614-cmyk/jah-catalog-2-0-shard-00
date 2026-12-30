@@ -1,0 +1,15 @@
+{
+ "slug": "db-cute-animal-discovery",
+ "name": "The Cute Animal Discovery Database",
+ "tagline": "The world's most adorable animals with real natural history: quokkas, red pandas, sea otters, pygmy hippos, fennec foxes, axolotls, and more \u2014 the science of why we find them cute, ethical viewing guides, and conservation links, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

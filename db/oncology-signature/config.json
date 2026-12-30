@@ -1,0 +1,15 @@
+{
+ "slug": "oncology-signature",
+ "name": "Oncology Signature Database",
+ "tagline": "Cancer types, screening, and treatment approaches: an educational reference. (Signature study edition.)  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-critical-thinking-arena",
+ "name": "The Critical Thinking Arena Database",
+ "tagline": "Critical thinking bouts with the reasoning scored - assumptions, evidence, conclusions: every record carrying the scenario, the sharp analysis, and a check that the logic holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

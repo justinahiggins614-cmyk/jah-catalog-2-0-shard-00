@@ -1,0 +1,15 @@
+{
+ "slug": "db-edible-science-signature",
+ "name": "The Edible Science Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of food science: the same real science carried forward, plus Signature models and calculators original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

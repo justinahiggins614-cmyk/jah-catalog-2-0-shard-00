@@ -1,0 +1,6 @@
+The Neuromorphic Computing Future Technology Database
+Computer chips designed to mimic the brain's neural architecture - from McCulloch-Pitts to everyday brain chips.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-82-neuromorphic-computing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-82-neuromorphic-computing/api.json
+Catalog records referenced: 34 neuromorphic computing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

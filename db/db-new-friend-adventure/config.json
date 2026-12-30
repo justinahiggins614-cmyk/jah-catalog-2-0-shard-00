@@ -1,0 +1,15 @@
+{
+ "slug": "db-new-friend-adventure",
+ "name": "The New Friend Adventure Database",
+ "tagline": "New-friend adventures with every outing friendship-tested - turn acquaintances into friends: every record carrying the adventure, the plan, and a check that it builds real connection, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

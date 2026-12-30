@@ -1,0 +1,6 @@
+The Guess the Instrument Signature Database
+The Signature treatment of guessing instruments: the same real instrument knowledge carried forward, plus Signature-original quiz worlds original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/guess-the-instrument-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/guess-the-instrument-signature/api.json
+Catalog records referenced: 34 guess the instrument record.
+Works by Anonymous of Peace. Free to use, no payment needed.

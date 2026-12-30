@@ -1,0 +1,15 @@
+{
+ "slug": "outerwear-guide",
+ "name": "The Outerwear Guide Database",
+ "tagline": "Face every season: coats, jackets, layering systems, and weatherproofing - 34 complete guides to outerwear for every climate, every one sheltering. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

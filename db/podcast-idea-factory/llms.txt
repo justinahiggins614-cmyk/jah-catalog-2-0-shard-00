@@ -1,0 +1,6 @@
+The Podcast Idea Factory Database
+Launch a podcast from one seed: complete show concepts with titles, taglines, formats, two hosts with bios, six launch episode ideas, target audiences, and cover art — every seed a show worth subscribing to. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/api.json
+Catalog records referenced: 34 podcast concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

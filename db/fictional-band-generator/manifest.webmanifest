@@ -1,0 +1,8 @@
+{
+ "name": "The Fictional Band Generator Database",
+ "short_name": "fictional-band-generator",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

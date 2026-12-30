@@ -1,0 +1,14 @@
+{
+ "slug": "simulation-scenario-laboratory",
+ "name": "Simulation and Scenario Laboratory Database",
+ "ai_name": "JAH Scenario Scientist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "simulation laboratory record",
+ "id_prefix": "JAH-SSL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

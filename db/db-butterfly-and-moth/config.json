@@ -1,0 +1,15 @@
+{
+ "slug": "db-butterfly-and-moth",
+ "name": "The Butterfly and Moth Database",
+ "tagline": "Real butterflies and moths with real science: monarchs, swallowtails, luna moths, atlas moths, morphos \u2014 metamorphosis, migration, mimicry, gardening, and conservation, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

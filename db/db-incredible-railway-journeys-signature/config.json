@@ -1,0 +1,15 @@
+{
+ "slug": "db-incredible-railway-journeys-signature",
+ "name": "The Incredible Railway Journeys Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real journeys carried forward, plus Signature rail-trip design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

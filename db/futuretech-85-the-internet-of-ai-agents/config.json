@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-85-the-internet-of-ai-agents",
+ "name": "The Internet of AI Agents Future Technology Database",
+ "tagline": "Networks of autonomous AI agents working together - from ELIZA to the agent civilization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

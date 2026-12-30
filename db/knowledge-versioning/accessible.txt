@@ -1,0 +1,6 @@
+The Knowledge Versioning Database
+Knowledge with a memory: semantic versioning for concepts, definitions, rules, and relationships - change histories, diffs, and deprecation notices, so nothing the system knows ever changes silently. Property of Justin Addam Higgins.
+34 catalog versioning record records (referenced, not copied here).
+AI: JAH Versioning Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/
+Works by Anonymous of Peace. Free to use, no payment needed.

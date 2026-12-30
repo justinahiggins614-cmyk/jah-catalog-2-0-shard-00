@@ -1,0 +1,15 @@
+{
+ "slug": "db-dark-sky-sanctuary-signature",
+ "name": "The Dark Sky Sanctuary Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real sanctuaries carried forward, plus Signature dark-sky trip design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

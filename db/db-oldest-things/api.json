@@ -1,0 +1,14 @@
+{
+ "slug": "db-oldest-things",
+ "name": "The Oldest Things Database",
+ "ai_name": "JAH Age Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "age comparison record",
+ "id_prefix": "JAH-OT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-oldest-things/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-oldest-things/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-oldest-things/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-oldest-things/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-oldest-things/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

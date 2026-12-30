@@ -1,0 +1,6 @@
+The Build-Your-Own Burger Database
+Build-your-own burgers from the ground up: buns, patties, cheese melts, sauces, toppings, cooking methods, food safety, assembly, and 34 complete sample builds — every record carrying the full entry taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-build-your-own-burger/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-build-your-own-burger/api.json
+Catalog records referenced: 34 burger build record.
+Works by Anonymous of Peace. Free to use, no payment needed.

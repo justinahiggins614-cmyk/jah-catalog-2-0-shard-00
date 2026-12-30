@@ -1,0 +1,14 @@
+{
+ "slug": "chemistry-molecular-properties-signature",
+ "name": "Chemistry and Molecular Properties Signature Database",
+ "ai_name": "JAH Chemistry Modeler (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "chemistry record",
+ "id_prefix": "JAH-CHMPS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-molecular-properties-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-molecular-properties-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-molecular-properties-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-molecular-properties-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemistry-molecular-properties-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

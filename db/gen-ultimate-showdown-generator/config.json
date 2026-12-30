@@ -1,0 +1,15 @@
+{
+ "slug": "gen-ultimate-showdown-generator",
+ "name": "The Ultimate Showdown Generator",
+ "tagline": "Generate real tournament brackets - 8 contenders enter, transparent criteria judge every round, one champion emerges. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

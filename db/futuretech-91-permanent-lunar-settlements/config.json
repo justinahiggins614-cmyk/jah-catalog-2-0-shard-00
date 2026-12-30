@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-91-permanent-lunar-settlements",
+ "name": "The Permanent Lunar Settlements Future Technology Database",
+ "tagline": "Permanent human bases on the Moon - from Godwin to everyday lunar life.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

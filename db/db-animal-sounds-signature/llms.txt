@@ -1,0 +1,6 @@
+The Animal Sounds Database Signature Database
+The Signature system's expanded treatment: the same real sounds carried forward, plus Signature bioacoustics analysis and sound-project design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds-signature/api.json
+Catalog records referenced: 34 animal sound record.
+Works by Anonymous of Peace. Free to use, no payment needed.

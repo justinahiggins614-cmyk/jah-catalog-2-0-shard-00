@@ -1,0 +1,6 @@
+Geometry and Spatial Computation Database
+The Geometry and Spatial Computation Database: Geometric primitives, transformations, intersections, coordinate systems, and spatial algorithms — computing with shape, exactly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-spatial-computation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-spatial-computation/api.json
+Catalog records referenced: 34 geometry computation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

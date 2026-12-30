@@ -1,0 +1,6 @@
+Executable Test and Benchmark Archive Signature Database
+The Executable Test and Benchmark Archive Signature Database: Runnable tests, expected outputs, performance baselines, and reproducibility metadata — tests that execute, not tests that describe. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive-signature/api.json
+Catalog records referenced: 34 executable test record.
+Works by Anonymous of Peace. Free to use, no payment needed.

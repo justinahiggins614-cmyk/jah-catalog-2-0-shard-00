@@ -1,0 +1,14 @@
+{
+ "slug": "podcast-idea-factory",
+ "name": "The Podcast Idea Factory Database",
+ "ai_name": "JAH Podcast Idea Factory Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "podcast concept record",
+ "id_prefix": "JAH-PCIF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/podcast-idea-factory/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

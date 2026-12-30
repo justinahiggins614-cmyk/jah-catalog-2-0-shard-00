@@ -1,0 +1,6 @@
+The Smell-Generating Devices Future Technology Database
+Hardware that produces scents for gaming, entertainment, remote experiences, or training - from incense to everyday olfactory displays.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-55-smell-generating-devices/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-55-smell-generating-devices/api.json
+Catalog records referenced: 34 smell-generating device record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Plus-Size Style Database
+Style without limits: fit, fashion, and confidence at every size - 34 complete guides to plus-size fashion, every one celebratory. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plus-size-style/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/plus-size-style/api.json
+Catalog records referenced: 34 plus-size style record.
+Works by Anonymous of Peace. Free to use, no payment needed.

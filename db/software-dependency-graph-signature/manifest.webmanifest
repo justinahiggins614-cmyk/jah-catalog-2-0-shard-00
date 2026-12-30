@@ -1,0 +1,8 @@
+{
+ "name": "Software Dependency and Compatibility Graph Signature Database",
+ "short_name": "software-dependency-graph-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "data-source-reliability",
+ "name": "The Data Source Reliability Database",
+ "tagline": "How much to trust what you read: source history, correction rates, independent corroboration, known limitations, and reputation scores for every kind of source - surveys, sensors, archives, experts, and machine-generated content - each source a scored, audited record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "cpr-aed",
+ "name": "CPR and AED Database",
+ "ai_name": "JAH CPR and AED Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "cpr and aed record",
+ "id_prefix": "JAH-CPR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cpr-aed/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cpr-aed/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cpr-aed/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cpr-aed/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cpr-aed/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "ballet-signature",
+ "name": "Signature Ballet Database",
+ "tagline": "The Signature system's expanded treatment of ballet: the same real ballet knowledge carried forward, plus Signature-built technique analyses, choreographic studies, and future-ballet explorations original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

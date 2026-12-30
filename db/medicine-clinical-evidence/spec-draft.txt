@@ -1,0 +1,3 @@
+Spec draft — Medicine and Clinical Evidence Database
+Draft only, not filed. Slug medicine-clinical-evidence; 34 catalog clinical evidence record records (referenced). AI JAH Clinical Evidence Reviewer. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

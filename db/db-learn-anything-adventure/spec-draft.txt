@@ -1,0 +1,3 @@
+Spec draft — The Learn Anything Adventure Database
+Draft only, not filed. Slug db-learn-anything-adventure; 34 catalog learning adventure record records (referenced). AI JAH Learning Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

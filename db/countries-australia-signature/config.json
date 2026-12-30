@@ -1,0 +1,15 @@
+{
+ "slug": "countries-australia-signature",
+ "name": "Signature Australia Database",
+ "tagline": "Signature-original studies of Australia \u2014 the same thirty-four topics re-taught in the Signature voice, every record labeled Signature-generated. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

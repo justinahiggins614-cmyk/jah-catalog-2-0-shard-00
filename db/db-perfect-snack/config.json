@@ -1,0 +1,15 @@
+{
+ "slug": "db-perfect-snack",
+ "name": "The Perfect Snack Database",
+ "tagline": "The perfect snack database: the snack formula, 5-minute snacks, crunchy, sweet, high-protein, kids, parties, hosting, and the master system \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

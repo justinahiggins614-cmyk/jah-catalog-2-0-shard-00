@@ -1,0 +1,6 @@
+The Learn Anything Adventure Database
+Turn any subject into a guided adventure - meta-learning lessons that teach you how to learn, with self-check drills in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-learn-anything-adventure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-learn-anything-adventure/api.json
+Catalog records referenced: 34 learning adventure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

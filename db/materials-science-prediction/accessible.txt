@@ -1,0 +1,6 @@
+Materials Science and Property Prediction Database
+The Materials Science and Property Prediction Database: Material properties, compatibility, degradation, processing conditions, and validated prediction methods — choosing the right material with math. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog materials record records (referenced, not copied here).
+AI: JAH Materials Predictor
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/materials-science-prediction/
+Works by Anonymous of Peace. Free to use, no payment needed.

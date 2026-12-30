@@ -1,0 +1,6 @@
+The Outfit Generator Database
+Build complete outfits from the clothes you have: occasion, weather, and personal style in — head-to-toe looks with tops, bottoms, shoes, outerwear, accessories, and a coordinated palette, every seed a new outfit worth wearing. Property of Justin Addam Higgins.
+34 catalog outfit generator record records (referenced, not copied here).
+AI: JAH Outfit Generator Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outfit-generator/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "gen-good-deed-generator",
+ "name": "The Good Deed Generator Database",
+ "ai_name": "JAH Good Deed Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "good deed record",
+ "id_prefix": "JAH-GOODEEGEN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-good-deed-generator/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-good-deed-generator/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-good-deed-generator/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-good-deed-generator/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-good-deed-generator/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "electrochemistry",
+ "name": "The Electrochemistry Database",
+ "ai_name": "JAH Electrochemistry Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "electrochemistry record",
+ "id_prefix": "JAH-ELCH-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Anagram Arena Database
+Word rearrangement challenges with hints and full solution explanations - single-word anagrams, famous phrase anagrams, and fiendish long ones: every record carrying the scrambled letters, a real hint, the verified solution, and why the letters lock together, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-anagram-arena/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-anagram-arena/api.json
+Catalog records referenced: 34 anagram puzzle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

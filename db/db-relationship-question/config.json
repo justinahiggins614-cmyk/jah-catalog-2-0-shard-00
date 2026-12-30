@@ -1,0 +1,15 @@
+{
+ "slug": "db-relationship-question",
+ "name": "The Relationship Question Database",
+ "tagline": "Relationship questions with every prompt deepening bonds - ask what matters: every record carrying the question, when to ask, and a check that it is respectful and open, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

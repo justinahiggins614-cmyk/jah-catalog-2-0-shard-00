@@ -1,0 +1,15 @@
+{
+ "slug": "software-dependency-graph",
+ "name": "Software Dependency and Compatibility Graph Database",
+ "tagline": "The Software Dependency and Compatibility Graph Database: Package relationships, versions, compatibility constraints, and dependency conflicts \u2014 the executable map of what software needs what. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

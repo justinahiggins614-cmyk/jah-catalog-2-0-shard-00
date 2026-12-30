@@ -1,0 +1,15 @@
+{
+ "slug": "medicine-clinical-evidence",
+ "name": "Medicine and Clinical Evidence Database",
+ "tagline": "The Medicine and Clinical Evidence Database: Medical literature, clinical guidelines, evidence quality, and documented contraindications \u2014 evidence-graded medical knowledge with safety framing. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "wedding-planning",
+ "name": "The Wedding Planning Database",
+ "tagline": "Budgets, timelines, venues, vendors, ceremony, reception, and every detail - the complete wedding planning guide. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

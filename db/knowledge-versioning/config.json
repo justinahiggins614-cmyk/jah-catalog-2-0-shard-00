@@ -1,0 +1,15 @@
+{
+ "slug": "knowledge-versioning",
+ "name": "The Knowledge Versioning Database",
+ "tagline": "Knowledge with a memory: semantic versioning for concepts, definitions, rules, and relationships - change histories, diffs, and deprecation notices, so nothing the system knows ever changes silently. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

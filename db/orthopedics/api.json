@@ -1,0 +1,14 @@
+{
+ "slug": "orthopedics",
+ "name": "Orthopedics Database",
+ "ai_name": "JAH Orthopedics Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "orthopedics record",
+ "id_prefix": "JAH-ORT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orthopedics/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orthopedics/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orthopedics/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orthopedics/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/orthopedics/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

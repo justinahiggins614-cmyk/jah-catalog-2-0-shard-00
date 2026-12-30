@@ -1,0 +1,15 @@
+{
+ "slug": "db-walkable-wonders",
+ "name": "The Walkable Wonders Database",
+ "tagline": "Walkable wonders with real facts: Venice, Kyoto, Bruges, Fez, Dubrovnik, Zermatt, Giethoorn, Rothenburg, Valletta \u2014 the car-free cities, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

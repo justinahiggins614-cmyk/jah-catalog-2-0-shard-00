@@ -1,0 +1,14 @@
+{
+ "slug": "db-strange-attractions",
+ "name": "The Strange Attractions Database",
+ "ai_name": "JAH Strange Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "strange attraction record",
+ "id_prefix": "JAH-SGA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-attractions/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

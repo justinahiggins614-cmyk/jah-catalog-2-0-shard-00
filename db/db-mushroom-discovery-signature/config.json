@@ -1,0 +1,15 @@
+{
+ "slug": "db-mushroom-discovery-signature",
+ "name": "The Mushroom Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real fungi carried forward, plus Signature safety-first foraging education, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

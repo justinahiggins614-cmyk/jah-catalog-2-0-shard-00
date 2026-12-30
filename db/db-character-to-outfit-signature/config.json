@@ -1,0 +1,15 @@
+{
+ "slug": "db-character-to-outfit-signature",
+ "name": "The Character-to-Outfit Signature Database",
+ "tagline": "The Signature treatment of character outfits: the same real styling knowledge carried forward, plus Signature-original character philosophies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

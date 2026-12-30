@@ -1,0 +1,15 @@
+{
+ "slug": "polymer-chemistry-signature",
+ "name": "The Signature Polymer Chemistry Database",
+ "tagline": "The chemistry of giant molecules: how monomers become plastics, rubbers, fibers, and gels - polymerization, structure, properties, processing, and the materials of modern life. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

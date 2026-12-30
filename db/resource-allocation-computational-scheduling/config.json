@@ -1,0 +1,15 @@
+{
+ "slug": "resource-allocation-computational-scheduling",
+ "name": "Resource Allocation and Computational Scheduling Database",
+ "tagline": "The Resource Allocation and Computational Scheduling Database: Routes tasks according to latency, cost, memory, compute requirements, and availability \u2014 putting work where it runs best. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

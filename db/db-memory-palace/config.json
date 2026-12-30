@@ -1,0 +1,15 @@
+{
+ "slug": "db-memory-palace",
+ "name": "The Memory Palace Database",
+ "tagline": "Memory challenges with every technique demonstrated - palaces, pegs, chains: every record carrying the items to remember, the memory technique, and a check that the method works, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

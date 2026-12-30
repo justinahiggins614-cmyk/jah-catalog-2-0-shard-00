@@ -1,0 +1,6 @@
+The Fictional Band Generator Database
+Invent complete fictional bands on demand: names, genres, five-member lineups with personalities, origin stories, debut albums with full tracklists, and album-cover art — every seed founding a new band with a sound worth hearing. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fictional-band-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fictional-band-generator/api.json
+Catalog records referenced: 34 band generator record.
+Works by Anonymous of Peace. Free to use, no payment needed.

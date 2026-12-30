@@ -1,0 +1,15 @@
+{
+ "slug": "db-design-thinking-playground",
+ "name": "The Design Thinking Playground",
+ "tagline": "Discover needs, define problems, ideate, prototype, test - learn human-centered design by doing it, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

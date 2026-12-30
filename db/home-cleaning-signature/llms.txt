@@ -1,0 +1,6 @@
+The Home Cleaning Signature Database
+Room-by-room cleaning, laundry systems, and whole-home routines - every method taught step by step with self-check drills. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-cleaning-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-cleaning-signature/api.json
+Catalog records referenced: 34 home cleaning guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-estimate-it",
+ "name": "The Estimate It Database",
+ "tagline": "Fermi estimation challenges - big questions answered with brave arithmetic: every record carrying the question, the step-by-step breakdown, the final estimate, and why each step is reasonable, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

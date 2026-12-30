@@ -1,0 +1,14 @@
+{
+ "slug": "audio-speech-signal-analysis-signature",
+ "name": "Audio, Speech, and Signal Analysis Signature Database",
+ "ai_name": "JAH Signal Analyst (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "signal analysis record",
+ "id_prefix": "JAH-ASIGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

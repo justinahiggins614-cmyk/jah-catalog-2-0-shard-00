@@ -1,0 +1,6 @@
+The Optical Computing Future Technology Database
+Computing with photons instead of electrons - from the laser to everyday light computing.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-83-optical-computing/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-83-optical-computing/api.json
+Catalog records referenced: 34 optical computing record.
+Works by Anonymous of Peace. Free to use, no payment needed.

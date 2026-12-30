@@ -1,0 +1,6 @@
+The One-Day City Explorer Signature Database
+The Signature system's expanded treatment: the same real cities carried forward, plus Signature one-day itinerary design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-day-city-explorer-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-day-city-explorer-signature/api.json
+Catalog records referenced: 34 one-day city record.
+Works by Anonymous of Peace. Free to use, no payment needed.

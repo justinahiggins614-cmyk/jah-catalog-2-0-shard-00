@@ -1,0 +1,15 @@
+{
+ "slug": "db-ai-challenge-arena-signature",
+ "name": "The AI Challenge Arena",
+ "tagline": "AI systems compared on defined challenges - language, vision, games - judged on transparent criteria so every AI claim meets measured benchmarks. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

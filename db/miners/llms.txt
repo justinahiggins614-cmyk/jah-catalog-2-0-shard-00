@@ -1,0 +1,6 @@
+The Miners Database
+The miner's trade from the ground up: what miners do, their tools and safety gear, mining methods, training and certification, labor history, and the economics of the pit - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/miners/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/miners/api.json
+Catalog records referenced: 34 miners profession record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Cryptography and Protocol Verification Signature Database
+The Cryptography and Protocol Verification Signature Database: Cryptographic standards, protocol models, implementation requirements, and verification vectors — crypto you can test against real vectors. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog cryptography verification record records (referenced, not copied here).
+AI: JAH Crypto Verifier (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cryptography-protocol-verification-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Fashion History Database
+Walk through time dressed: centuries of style, movements, and icons — 34 complete guides to how fashion became what it is, every one a time machine. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/api.json
+Catalog records referenced: 34 fashion history record.
+Works by Anonymous of Peace. Free to use, no payment needed.

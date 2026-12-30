@@ -1,0 +1,14 @@
+{
+ "slug": "scientific-instrumentation-signature",
+ "name": "Scientific Instrumentation and Measurement Signature Database",
+ "ai_name": "JAH Instrument Scientist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "instrumentation record",
+ "id_prefix": "JAH-SINST-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instrumentation-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instrumentation-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instrumentation-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instrumentation-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/scientific-instrumentation-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

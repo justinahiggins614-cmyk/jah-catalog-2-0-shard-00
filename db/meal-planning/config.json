@@ -1,0 +1,15 @@
+{
+ "slug": "meal-planning",
+ "name": "The Meal Planning Database",
+ "tagline": "Weekly planning, meal prep, pantry, budget groceries, leftovers, and food safety - the complete guide to meal planning. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

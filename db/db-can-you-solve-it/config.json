@@ -1,0 +1,15 @@
+{
+ "slug": "db-can-you-solve-it",
+ "name": "The Can You Solve It Database",
+ "tagline": "Solvable challenges with every answer worked out step by step - can YOU solve it before the solution? Every record carrying the challenge, the full worked solution, and a check that the answer holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

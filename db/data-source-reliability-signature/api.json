@@ -1,0 +1,14 @@
+{
+ "slug": "data-source-reliability-signature",
+ "name": "The Data Source Reliability Signature Database",
+ "ai_name": "JAH Source Reliability Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "source reliability record",
+ "id_prefix": "JAH-DSRS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-source-reliability-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-source-reliability-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-source-reliability-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-source-reliability-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/data-source-reliability-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

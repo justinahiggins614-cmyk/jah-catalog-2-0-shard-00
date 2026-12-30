@@ -1,0 +1,15 @@
+{
+ "slug": "record-conflict-reconciliation",
+ "name": "The Record Conflict Reconciliation Database",
+ "tagline": "When records disagree: source-authority hierarchies, conflict case records, resolution decisions, and unresolved-discrepancy queues - every competing version heard, weighed, and resolved in writing, at any scale. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

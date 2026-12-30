@@ -1,0 +1,15 @@
+{
+ "slug": "external-api-connector-registry-signature",
+ "name": "The External API Connector Registry Signature Database",
+ "tagline": "The Signature Connector Doctrine applied to every external service: each connector a sworn covenant with explicit authentication, measured rate limits, declared data formats, and honest failure behavior - the full ladder from registry foundations through connector behaviors to advanced governance, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

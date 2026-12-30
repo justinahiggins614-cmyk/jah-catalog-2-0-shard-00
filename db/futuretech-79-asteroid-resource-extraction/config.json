@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-79-asteroid-resource-extraction",
+ "name": "The Asteroid Resource Extraction Future Technology Database",
+ "tagline": "Extracting valuable materials from asteroids - from Ceres to the belt economy.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

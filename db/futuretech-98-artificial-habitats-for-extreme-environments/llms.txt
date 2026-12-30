@@ -1,0 +1,6 @@
+The Artificial Habitats for Extreme Environments Future Technology Database
+Sealed habitats for surviving hostile environments - from bathyspheres to everyday extreme homes.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-98-artificial-habitats-for-extreme-environments/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-98-artificial-habitats-for-extreme-environments/api.json
+Catalog records referenced: 34 extreme habitat record.
+Works by Anonymous of Peace. Free to use, no payment needed.

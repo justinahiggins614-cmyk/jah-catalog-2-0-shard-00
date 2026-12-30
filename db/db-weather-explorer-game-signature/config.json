@@ -1,0 +1,15 @@
+{
+ "slug": "db-weather-explorer-game-signature",
+ "name": "The Weather Explorer Game",
+ "tagline": "Learn weather patterns, clouds, and forecasting by playing explorer - read the sky like a pro, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

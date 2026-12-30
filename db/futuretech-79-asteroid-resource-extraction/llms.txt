@@ -1,0 +1,6 @@
+The Asteroid Resource Extraction Future Technology Database
+Extracting valuable materials from asteroids - from Ceres to the belt economy.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-79-asteroid-resource-extraction/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-79-asteroid-resource-extraction/api.json
+Catalog records referenced: 34 asteroid resource extraction record.
+Works by Anonymous of Peace. Free to use, no payment needed.

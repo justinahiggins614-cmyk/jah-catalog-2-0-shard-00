@@ -1,0 +1,8 @@
+{
+ "name": "The Surreal Object Database",
+ "short_name": "surreal-object",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

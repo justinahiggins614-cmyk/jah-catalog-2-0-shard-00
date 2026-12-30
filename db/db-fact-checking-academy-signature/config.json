@@ -1,0 +1,15 @@
+{
+ "slug": "db-fact-checking-academy-signature",
+ "name": "The Fact-Checking Academy",
+ "tagline": "Practice verifying claims like a pro - source triangulation, image checks, and data literacy, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

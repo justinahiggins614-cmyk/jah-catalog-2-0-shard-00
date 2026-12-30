@@ -1,0 +1,15 @@
+{
+ "slug": "gen-food-presentation-studio-signature",
+ "name": "The Food Presentation Studio Signature Database",
+ "tagline": "The Signature system's expanded treatment of food presentation: the same real plating craft carried forward, plus a Signature plan generator that composes complete plating plans on demand.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

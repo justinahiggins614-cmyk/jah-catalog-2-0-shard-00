@@ -1,0 +1,14 @@
+{
+ "slug": "famous-museums",
+ "name": "The Famous Museums Database",
+ "ai_name": "JAH Famous Museums Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "famous museum record",
+ "id_prefix": "JAH-MUSM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

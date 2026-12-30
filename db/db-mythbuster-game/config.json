@@ -1,0 +1,15 @@
+{
+ "slug": "db-mythbuster-game",
+ "name": "The Mythbuster Game Database",
+ "tagline": "Myth tests with the verdict proven - busted, confirmed, or plausible: every record carrying the myth, the test, the verdict, and a check that the verdict follows the evidence, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Probability Surprise Database
+Probability paradoxes and surprises with the math shown and the answer computed - birthday collisions, Monty Hall, dice, coins, and streaks: every record carrying the scenario, the exact probability, and why intuition gets it wrong, taught progressively along the ladder. Property of Justin Addam Higgins.
+34 catalog probability puzzle record records (referenced, not copied here).
+AI: JAH Probability Surprise Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-probability-surprise/
+Works by Anonymous of Peace. Free to use, no payment needed.

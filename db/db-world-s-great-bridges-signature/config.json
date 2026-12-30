@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-great-bridges-signature",
+ "name": "The World's Great Bridges Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real bridges carried forward, plus Signature bridge-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

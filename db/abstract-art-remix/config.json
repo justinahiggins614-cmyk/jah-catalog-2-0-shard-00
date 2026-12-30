@@ -1,0 +1,15 @@
+{
+ "slug": "abstract-art-remix",
+ "name": "The Abstract Art Remix Database",
+ "tagline": "Combine shapes, textures, and movement into original abstract compositions: color-field techniques, gestural painting, collage remixing, and digital abstraction \u2014 the grammar of non-representational art, taught step by step. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

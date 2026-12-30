@@ -1,0 +1,6 @@
+The Road Trip Discovery Database Signature Database
+The Signature system's expanded treatment: the same real roads carried forward, plus Signature road-trip design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-discovery-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-road-trip-discovery-signature/api.json
+Catalog records referenced: 34 road trip record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-90-planet-scale-knowledge-engines",
+ "name": "The Planet-Scale Knowledge Engines Future Technology Database",
+ "tagline": "Planetary-scale systems for organizing and querying all knowledge - from Diderot to everyday knowledge engines.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "The Best Material for the Job Signature Database",
+ "short_name": "db-best-material-for-the-job-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

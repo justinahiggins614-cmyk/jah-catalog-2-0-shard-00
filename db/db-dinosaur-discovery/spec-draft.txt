@@ -1,0 +1,3 @@
+Spec draft — The Dinosaur Discovery Database
+Draft only, not filed. Slug db-dinosaur-discovery; 34 catalog dinosaur record records (referenced). AI JAH Dino Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

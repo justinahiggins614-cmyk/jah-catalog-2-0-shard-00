@@ -1,0 +1,14 @@
+{
+ "slug": "ophthalmology",
+ "name": "Ophthalmology Database",
+ "ai_name": "JAH Ophthalmology Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "ophthalmology record",
+ "id_prefix": "JAH-OPH-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

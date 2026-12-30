@@ -1,0 +1,15 @@
+{
+ "slug": "db-tea-ceremony-explorer",
+ "name": "The Tea Ceremony Explorer Database",
+ "tagline": "The tea ceremony explorer: tea families, water and temperature, western and gongfu brewing, world traditions from Japan to Morocco, teaware, and the master collection \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

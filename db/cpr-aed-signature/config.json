@@ -1,0 +1,15 @@
+{
+ "slug": "cpr-aed-signature",
+ "name": "CPR and AED Signature Database",
+ "tagline": "Cardiopulmonary resuscitation and automated external defibrillator reference: an educational guide. (Signature study edition.)  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

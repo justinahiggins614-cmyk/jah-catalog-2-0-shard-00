@@ -1,0 +1,6 @@
+Mechanical Component and Assembly Intelligence Signature Database
+The Mechanical Component and Assembly Intelligence Signature Database: Components, tolerances, material requirements, interfaces, and assembly procedures — the working numbers behind every mechanical assembly. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-component-intelligence-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/mechanical-component-intelligence-signature/api.json
+Catalog records referenced: 34 mechanical component record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "riggers",
+ "name": "The Riggers Database",
+ "tagline": "The rigger's trade from the ground up: slings and hardware, load math, crane signals, theatrical rigging, inspections and certification - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

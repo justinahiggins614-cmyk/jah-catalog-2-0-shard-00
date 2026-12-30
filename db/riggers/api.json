@@ -1,0 +1,14 @@
+{
+ "slug": "riggers",
+ "name": "The Riggers Database",
+ "ai_name": "JAH Riggers Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "riggers profession record",
+ "id_prefix": "JAH-RIGG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riggers/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riggers/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riggers/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riggers/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/riggers/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

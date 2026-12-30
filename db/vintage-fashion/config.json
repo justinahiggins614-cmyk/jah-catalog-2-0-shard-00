@@ -1,0 +1,15 @@
+{
+ "slug": "vintage-fashion",
+ "name": "The Vintage Fashion Database",
+ "tagline": "Wear history: eras, hunting, authentication, and styling \u2014 34 complete guides to vintage fashion, from Victorian lace to Y2K, every one treasured. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

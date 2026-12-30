@@ -1,0 +1,15 @@
+{
+ "slug": "biology-systems-biology",
+ "name": "Biology and Systems Biology Database",
+ "tagline": "The Biology and Systems Biology Database: Organisms, biological pathways, molecular interactions, and biological system models \u2014 living systems described quantitatively. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

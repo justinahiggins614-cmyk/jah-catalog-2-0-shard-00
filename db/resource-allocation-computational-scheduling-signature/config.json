@@ -1,0 +1,15 @@
+{
+ "slug": "resource-allocation-computational-scheduling-signature",
+ "name": "Resource Allocation and Computational Scheduling Signature Database",
+ "tagline": "The Resource Allocation and Computational Scheduling Signature Database: Routes tasks according to latency, cost, memory, compute requirements, and availability \u2014 putting work where it runs best. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

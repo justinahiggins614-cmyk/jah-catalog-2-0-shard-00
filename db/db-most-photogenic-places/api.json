@@ -1,0 +1,14 @@
+{
+ "slug": "db-most-photogenic-places",
+ "name": "The Most Photogenic Places Database",
+ "ai_name": "JAH Photo Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "photogenic place record",
+ "id_prefix": "JAH-MPG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

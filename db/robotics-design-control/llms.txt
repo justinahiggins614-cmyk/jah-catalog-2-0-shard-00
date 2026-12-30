@@ -1,0 +1,6 @@
+Robotics Design and Control Database
+The Robotics Design and Control Database: Actuators, sensors, kinematics, motion planning, control strategies, and robot integration — the math that makes machines move correctly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robotics-design-control/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/robotics-design-control/api.json
+Catalog records referenced: 34 robotics design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

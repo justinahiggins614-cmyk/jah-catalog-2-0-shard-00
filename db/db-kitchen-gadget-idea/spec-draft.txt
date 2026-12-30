@@ -1,0 +1,3 @@
+Spec draft — The Kitchen Gadget Idea Database
+Draft only, not filed. Slug db-kitchen-gadget-idea; 34 catalog kitchen gadget record records (referenced). AI JAH Kitchen Gadget Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,6 @@
+Cybersecurity Knowledge and Defense Controls Signature Database
+The Cybersecurity Knowledge and Defense Controls Signature Database: Security principles, defensive controls, hardening guidance, and threat mitigation — defense you can verify, control by control. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls-signature/api.json
+Catalog records referenced: 34 cybersecurity control record.
+Works by Anonymous of Peace. Free to use, no payment needed.

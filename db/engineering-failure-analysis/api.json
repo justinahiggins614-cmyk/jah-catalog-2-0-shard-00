@@ -1,0 +1,14 @@
+{
+ "slug": "engineering-failure-analysis",
+ "name": "Engineering Failure and Root-Cause Analysis Database",
+ "ai_name": "JAH Failure Analyst",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "failure analysis record",
+ "id_prefix": "JAH-EFAIL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-failure-analysis/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-failure-analysis/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-failure-analysis/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-failure-analysis/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/engineering-failure-analysis/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

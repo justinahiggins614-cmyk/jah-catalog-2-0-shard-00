@@ -1,0 +1,6 @@
+Cross-Database Knowledge Graph Signature Database
+The Cross-Database Knowledge Graph Signature Database: Relationships connecting facts, records, inventions, components, people, processes, and scientific concepts across the whole network — how the databases link to each other. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cross-database-knowledge-graph-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cross-database-knowledge-graph-signature/api.json
+Catalog records referenced: 34 knowledge graph link record.
+Works by Anonymous of Peace. Free to use, no payment needed.

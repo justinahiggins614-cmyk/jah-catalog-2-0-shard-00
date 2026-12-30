@@ -1,0 +1,15 @@
+{
+ "slug": "strange-instrument",
+ "name": "The Strange Instrument Database",
+ "tagline": "Explore unusual real musical instruments from every continent and century: theremins and waterphones, nyckelharpas and yaybahars \u2014 how each is played, who invented it, and what it sounds like, all fact-checked. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

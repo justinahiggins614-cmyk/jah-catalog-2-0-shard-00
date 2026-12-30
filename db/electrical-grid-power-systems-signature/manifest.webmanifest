@@ -1,0 +1,8 @@
+{
+ "name": "Electrical Grid and Power Systems Signature Database",
+ "short_name": "electrical-grid-power-systems-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

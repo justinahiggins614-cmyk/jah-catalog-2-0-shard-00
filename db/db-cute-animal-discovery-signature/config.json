@@ -1,0 +1,15 @@
+{
+ "slug": "db-cute-animal-discovery-signature",
+ "name": "The Cute Animal Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real species carried forward, plus Signature analysis of cuteness science and ethical wildlife-encounter design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

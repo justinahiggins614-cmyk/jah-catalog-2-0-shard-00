@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-95-interstellar-probe-technology",
+ "name": "The Interstellar Probe Technology Future Technology Database",
+ "tagline": "Probes and ships for traveling between stars - from Daedalus to everyday interstellar.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

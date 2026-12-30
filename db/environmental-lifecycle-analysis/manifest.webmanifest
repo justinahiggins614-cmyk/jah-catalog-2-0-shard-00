@@ -1,0 +1,8 @@
+{
+ "name": "Environmental Impact and Lifecycle Analysis Database",
+ "short_name": "environmental-lifecycle-analysis",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

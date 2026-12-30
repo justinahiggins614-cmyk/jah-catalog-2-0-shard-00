@@ -1,0 +1,6 @@
+The Edible Science Database Signature Database
+The Signature system's expanded treatment of food science: the same real science carried forward, plus Signature models and calculators original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-science-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-science-signature/api.json
+Catalog records referenced: 34 food science record.
+Works by Anonymous of Peace. Free to use, no payment needed.

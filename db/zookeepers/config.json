@@ -1,0 +1,15 @@
+{
+ "slug": "zookeepers",
+ "name": "The Zookeepers Database",
+ "tagline": "The zookeeper's trade from the ground up: daily care, nutrition, enrichment, training, health monitoring, breeding programs, and conservation - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

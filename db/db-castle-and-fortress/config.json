@@ -1,0 +1,15 @@
+{
+ "slug": "db-castle-and-fortress",
+ "name": "The Castle and Fortress Database",
+ "tagline": "Castles with real facts: Neuschwanstein, Edinburgh, Himeji, Alhambra, Bran, Prague, Malbork, Krak des Chevaliers, Mehrangarh \u2014 the fortified, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

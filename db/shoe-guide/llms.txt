@@ -1,0 +1,6 @@
+The Shoe Guide Database
+Step right: every shoe type, fit, care, and styling - 34 complete guides to footwear for every foot and every occasion, every one grounded. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/shoe-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/shoe-guide/api.json
+Catalog records referenced: 34 shoe guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

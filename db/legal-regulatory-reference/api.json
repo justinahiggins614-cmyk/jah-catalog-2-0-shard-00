@@ -1,0 +1,14 @@
+{
+ "slug": "legal-regulatory-reference",
+ "name": "Legal and Regulatory Reference Database",
+ "ai_name": "JAH Regulatory Navigator",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "regulatory reference record",
+ "id_prefix": "JAH-LRR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-regulatory-reference/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-regulatory-reference/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-regulatory-reference/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-regulatory-reference/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/legal-regulatory-reference/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

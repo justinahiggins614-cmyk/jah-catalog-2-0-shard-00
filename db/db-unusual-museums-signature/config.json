@@ -1,0 +1,15 @@
+{
+ "slug": "db-unusual-museums-signature",
+ "name": "The Unusual Museums Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real museums carried forward, plus Signature museum-road-trip design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Signature Zookeepers Database
+The Signature system's expanded treatment of the zookeeper's trade: the same real animal-care knowledge carried forward, plus Signature-built enrichment designs, welfare frameworks, and conservation scenarios original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers-signature/api.json
+Catalog records referenced: 34 zookeepers profession record.
+Works by Anonymous of Peace. Free to use, no payment needed.

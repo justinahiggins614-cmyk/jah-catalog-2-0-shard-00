@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-supporter",
+ "name": "The Secret Supporter Database",
+ "tagline": "Secret supporter missions with every act kind - lift someone secretly: every record carrying the mission, how to stay secret, and a check that it is genuine and welcome, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Daily Routines Signature Database
+Mornings, evenings, habit building, chores, sleep, and resets - the complete guide to daily routines that work. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines-signature/api.json
+Catalog records referenced: 34 daily routines guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

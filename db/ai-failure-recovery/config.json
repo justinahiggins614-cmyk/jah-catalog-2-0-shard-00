@@ -1,0 +1,15 @@
+{
+ "slug": "ai-failure-recovery",
+ "name": "AI Failure Analysis and Recovery Database",
+ "tagline": "The AI Failure Analysis and Recovery Database: Error taxonomies, fallback strategies, retry policies, diagnostic procedures, and recovery workflows \u2014 what to do when an AI task goes wrong. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

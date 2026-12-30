@@ -1,0 +1,15 @@
+{
+ "slug": "db-visual-pattern",
+ "name": "The Visual Pattern Database",
+ "tagline": "Visual pattern puzzles with every answer proven - what comes next in the picture sequence: every record carrying the pattern description, the rule, the answer, and a check that it holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Permanent Lunar Settlements Future Technology Database
+Permanent human bases on the Moon - from Godwin to everyday lunar life.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-91-permanent-lunar-settlements/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-91-permanent-lunar-settlements/api.json
+Catalog records referenced: 34 lunar settlement record.
+Works by Anonymous of Peace. Free to use, no payment needed.

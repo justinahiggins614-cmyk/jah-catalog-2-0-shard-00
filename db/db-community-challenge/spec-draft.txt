@@ -1,0 +1,3 @@
+Spec draft — The Community Challenge Database
+Draft only, not filed. Slug db-community-challenge; 34 catalog community challenge record records (referenced). AI JAH Community Challenge Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

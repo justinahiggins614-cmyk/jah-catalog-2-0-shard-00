@@ -1,0 +1,15 @@
+{
+ "slug": "electronic-design-systems",
+ "name": "Electrical and Electronic Design Systems Database",
+ "tagline": "The Electrical and Electronic Design Systems Database: Circuit topologies, components, power budgets, protection, and board-level design references \u2014 electronics you can compute and build. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

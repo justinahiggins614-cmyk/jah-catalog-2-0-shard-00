@@ -1,0 +1,15 @@
+{
+ "slug": "home-safety-signature",
+ "name": "The Home Safety Signature Database",
+ "tagline": "Fire prevention, electrical and gas safety, child and pet proofing, fall prevention, and emergency planning - the complete home safety system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

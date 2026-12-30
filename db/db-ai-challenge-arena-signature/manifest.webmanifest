@@ -1,0 +1,8 @@
+{
+ "name": "The AI Challenge Arena",
+ "short_name": "db-ai-challenge-arena-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

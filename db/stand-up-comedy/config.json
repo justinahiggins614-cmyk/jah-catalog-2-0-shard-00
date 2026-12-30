@@ -1,0 +1,15 @@
+{
+ "slug": "stand-up-comedy",
+ "name": "The Stand-Up Comedy Database",
+ "tagline": "The stand-up comedian's craft from the ground up: joke writing, timing, stage presence, open mics to headlining, specials, touring, and the comedy business - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

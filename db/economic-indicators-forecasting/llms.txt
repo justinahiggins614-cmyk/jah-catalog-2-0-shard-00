@@ -1,0 +1,6 @@
+Economic Indicators and Forecasting Database
+The Economic Indicators and Forecasting Database: Economic datasets, historical series, forecasting methods, and uncertainty reporting — reading the economy with honest error bars. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/economic-indicators-forecasting/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/economic-indicators-forecasting/api.json
+Catalog records referenced: 34 economic forecasting record.
+Works by Anonymous of Peace. Free to use, no payment needed.

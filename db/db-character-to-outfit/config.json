@@ -1,0 +1,15 @@
+{
+ "slug": "db-character-to-outfit",
+ "name": "The Character-to-Outfit Database",
+ "tagline": "Dress like your favorites: 34 complete guides to character-inspired outfits \u2014 from subtle nods to full transformations, every one wearable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

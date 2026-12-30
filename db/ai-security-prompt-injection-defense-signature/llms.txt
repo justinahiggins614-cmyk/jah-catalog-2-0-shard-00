@@ -1,0 +1,6 @@
+AI Security and Prompt-Injection Defense Signature Database
+The AI Security and Prompt-Injection Defense Signature Database: Untrusted-content isolation, tool permissions, injection detection, and adversarial testing — keeping AI systems safe from hostile input. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-security-prompt-injection-defense-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-security-prompt-injection-defense-signature/api.json
+Catalog records referenced: 34 AI security record.
+Works by Anonymous of Peace. Free to use, no payment needed.

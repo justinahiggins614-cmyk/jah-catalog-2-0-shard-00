@@ -1,0 +1,15 @@
+{
+ "slug": "db-plant-superpowers",
+ "name": "The Plant Superpowers Database",
+ "tagline": "Plants with extraordinary abilities and real science: Venus flytraps, corpse flowers, mimosa, strangler figs, resurrection plants, carnivorous traps \u2014 senses, defenses, and the intelligence debate, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

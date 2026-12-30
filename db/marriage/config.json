@@ -1,0 +1,15 @@
+{
+ "slug": "marriage",
+ "name": "The Marriage Database",
+ "tagline": "Communication, conflict resolution, money, intimacy, parenting together, and lifelong connection - the complete marriage guide. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

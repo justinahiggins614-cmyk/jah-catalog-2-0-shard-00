@@ -1,0 +1,14 @@
+{
+ "slug": "agriculture-food-production",
+ "name": "Agriculture and Food Production Systems Database",
+ "ai_name": "JAH Production Agronomist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "agriculture production record",
+ "id_prefix": "JAH-AFP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-production/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-production/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-production/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-production/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/agriculture-food-production/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

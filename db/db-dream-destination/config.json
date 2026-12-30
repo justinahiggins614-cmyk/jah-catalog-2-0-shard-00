@@ -1,0 +1,15 @@
+{
+ "slug": "db-dream-destination",
+ "name": "The Dream Destination Database",
+ "tagline": "Dream destinations with real facts: Maldives, Bora Bora, Swiss Alps, Machu Picchu, safari, Greek Isles, Taj Mahal, Great Barrier Reef, Gal\u00e1pagos \u2014 the dreams and how to reach them, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

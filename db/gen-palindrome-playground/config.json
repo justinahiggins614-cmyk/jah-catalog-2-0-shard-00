@@ -1,0 +1,15 @@
+{
+ "slug": "gen-palindrome-playground",
+ "name": "The Palindrome Playground Generator Database",
+ "tagline": "Words and phrases that read the same backward and forward, every one machine-verified: single-word palindromes, classic phrase palindromes, palindrome names, and the mirror construction that builds brand-new palindromes from any two words - every record carrying the palindrome, its letter proof, and how to build your own, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

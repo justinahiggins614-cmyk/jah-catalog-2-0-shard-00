@@ -1,0 +1,15 @@
+{
+ "slug": "world-flag-studio",
+ "name": "The World Flag Studio Database",
+ "tagline": "Invent nations and design their flags: layouts, meaningful colors, emblems, and true 2:3 SVG flags \u2014 a complete vexillology studio where every seed founds a new fictional country with a flag worth saluting. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

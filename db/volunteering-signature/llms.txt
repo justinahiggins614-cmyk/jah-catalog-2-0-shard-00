@@ -1,0 +1,6 @@
+The Volunteering Signature Database
+Finding your cause, serving hunger, youth, environment, animals, and seniors - the complete guide to volunteering that matters. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteering-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/volunteering-signature/api.json
+Catalog records referenced: 34 volunteering guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

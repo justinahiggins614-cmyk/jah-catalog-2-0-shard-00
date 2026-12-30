@@ -1,0 +1,15 @@
+{
+ "slug": "db-mocktail-mixology",
+ "name": "The Mocktail Mixology Database",
+ "tagline": "The mocktail mixology database: philosophy, tools, syrups, citrus, classics, tiki, shrubs, batching, and the master bar \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

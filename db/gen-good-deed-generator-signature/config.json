@@ -1,0 +1,15 @@
+{
+ "slug": "gen-good-deed-generator-signature",
+ "name": "The Good Deed Generator Signature Database",
+ "tagline": "The Signature doctrine of kindness: every deed a Signature testimony, small kindnesses compounding into a better street, town, world. The full ladder from two-minute notes through planned missions to big-hearted projects. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

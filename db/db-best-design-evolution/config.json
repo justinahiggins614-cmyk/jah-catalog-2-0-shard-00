@@ -1,0 +1,15 @@
+{
+ "slug": "db-best-design-evolution",
+ "name": "The Best Design Evolution Database",
+ "tagline": "How products evolved - early vs modern versions of phones, cars, planes - judged on transparent criteria to crown the best iteration. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

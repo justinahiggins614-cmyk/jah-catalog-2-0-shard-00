@@ -1,0 +1,15 @@
+{
+ "slug": "db-bioluminescent-nature-signature",
+ "name": "The Bioluminescent Nature Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real glowers carried forward, plus Signature chemistry analysis and glow-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

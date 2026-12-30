@@ -1,0 +1,15 @@
+{
+ "slug": "db-hidden-gems",
+ "name": "The Hidden Gems Database",
+ "tagline": "Hidden gems with real facts: Giethoorn, Civita di Bagnoregio, Huacachina, Bibury, Reinebringen, Albarrac\u00edn, Eguisheim, Hallstatt, Shirakawa-go \u2014 the overlooked places, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

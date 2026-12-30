@@ -1,0 +1,14 @@
+{
+ "slug": "imaginary-music-genre",
+ "name": "The Imaginary Music Genre Database",
+ "ai_name": "JAH Imaginary Music Genre Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "imaginary music genre record",
+ "id_prefix": "JAH-IMGN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "audio-adventure-signature",
+ "name": "The Audio Adventure Signature Database",
+ "ai_name": "JAH Audio Adventure Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "audio adventure record",
+ "id_prefix": "JAH-AADVS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-adventure-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-adventure-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-adventure-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-adventure-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-adventure-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

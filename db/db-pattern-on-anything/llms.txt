@@ -1,0 +1,6 @@
+The Pattern-on-Anything Database
+Put any pattern on anything: 34 complete guides to applying patterns — to fabric, walls, objects and more — every one doable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-pattern-on-anything/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-pattern-on-anything/api.json
+Catalog records referenced: 34 pattern application record.
+Works by Anonymous of Peace. Free to use, no payment needed.

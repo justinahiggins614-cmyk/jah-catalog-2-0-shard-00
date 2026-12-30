@@ -1,0 +1,15 @@
+{
+ "slug": "privacy-engineering-governance",
+ "name": "Privacy Engineering and Data Governance Database",
+ "tagline": "The Privacy Engineering and Data Governance Database: Data classification, consent, retention, minimization, and controlled access \u2014 privacy built into systems, with checkable procedures. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

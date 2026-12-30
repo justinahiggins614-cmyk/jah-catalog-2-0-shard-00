@@ -1,0 +1,8 @@
+{
+ "name": "Automated Research and Literature Synthesis Database",
+ "short_name": "automated-research-literature-synthesis",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

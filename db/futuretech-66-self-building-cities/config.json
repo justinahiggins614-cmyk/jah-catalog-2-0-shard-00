@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-66-self-building-cities",
+ "name": "The Self-Building Cities Future Technology Database",
+ "tagline": "Construction systems using robotics, modular components, and AI-assisted planning - from kit homes to cities that build themselves.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Surreal Object Database
+Imagine unexpected combinations that should not exist but do: melting clocks, lobster telephones, rooms that breathe — the techniques of juxtaposition, scale violation, and dream logic that build impossible objects convincingly. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/surreal-object/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/surreal-object/api.json
+Catalog records referenced: 34 surreal object concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "byzantine-empire-signature",
+ "name": "Signature Byzantine Empire Database",
+ "tagline": "The Signature system's expanded treatment of Byzantium: the same real imperial history carried forward, plus Signature-built strategic analyses, counterfactual explorations, and legacy studies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

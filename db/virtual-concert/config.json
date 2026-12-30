@@ -1,0 +1,15 @@
+{
+ "slug": "virtual-concert",
+ "name": "The Virtual Concert Database",
+ "tagline": "Stage concerts in virtual worlds: avatar performance, virtual venues, livestream production, and metaverse showcraft \u2014 34 complete guides to performing where the audience is everywhere. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

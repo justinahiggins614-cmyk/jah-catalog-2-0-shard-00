@@ -1,0 +1,15 @@
+{
+ "slug": "knitwear-guide",
+ "name": "The Knitwear Guide Database",
+ "tagline": "Wrap up in warmth: sweaters, knits, yarns, and care - 34 complete guides to knitwear from chunky cables to fine cashmere, every one cozy. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

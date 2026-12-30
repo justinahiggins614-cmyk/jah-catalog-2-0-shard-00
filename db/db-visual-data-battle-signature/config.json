@@ -1,0 +1,15 @@
+{
+ "slug": "db-visual-data-battle-signature",
+ "name": "The Visual Data Battle Signature Database",
+ "tagline": "Charts, maps, and visual explanations compared - which visual wins for each dataset - judged on transparent criteria. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

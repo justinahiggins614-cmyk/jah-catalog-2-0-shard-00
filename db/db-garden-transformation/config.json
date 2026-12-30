@@ -1,0 +1,15 @@
+{
+ "slug": "db-garden-transformation",
+ "name": "The Garden Transformation Database",
+ "tagline": "Real gardening with real techniques: soil, compost, beds, watering, tomatoes, herbs, berries, fruit trees, food forests, greenhouses \u2014 the complete transformation from lawn to harvest, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "music-genres-signature",
+ "name": "Signature Music Genres Database",
+ "ai_name": "JAH Signature Music Genres Creator",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "music genre record",
+ "id_prefix": "JAH-MUSGS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

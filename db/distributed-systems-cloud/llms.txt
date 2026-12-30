@@ -1,0 +1,6 @@
+Distributed Systems and Cloud Architecture Database
+The Distributed Systems and Cloud Architecture Database: Service discovery, queues, caching, fault tolerance, and distributed coordination — building systems that survive machines failing. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distributed-systems-cloud/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/distributed-systems-cloud/api.json
+Catalog records referenced: 34 distributed systems record.
+Works by Anonymous of Peace. Free to use, no payment needed.

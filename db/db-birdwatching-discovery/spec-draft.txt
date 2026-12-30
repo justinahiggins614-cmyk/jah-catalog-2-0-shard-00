@@ -1,0 +1,3 @@
+Spec draft — The Birdwatching Discovery Database
+Draft only, not filed. Slug db-birdwatching-discovery; 34 catalog birdwatching record records (referenced). AI JAH Birding Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

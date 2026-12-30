@@ -1,0 +1,15 @@
+{
+ "slug": "units-dimensions-constants-signature",
+ "name": "Units, Dimensions, and Physical Constants Signature Database",
+ "tagline": "The Units, Dimensions, and Physical Constants Signature Database: Unit conversion, dimensional analysis, constant provenance, and consistency checks \u2014 never mix up units again, with executable converters. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

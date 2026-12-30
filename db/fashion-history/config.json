@@ -1,0 +1,15 @@
+{
+ "slug": "fashion-history",
+ "name": "The Fashion History Database",
+ "tagline": "Walk through time dressed: centuries of style, movements, and icons \u2014 34 complete guides to how fashion became what it is, every one a time machine. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Codebreaker Challenge Signature Database
+The Signature cipher school: every code a Signature lock, every key a Signature answer. The full ladder from Caesar shifts through Atbash mirrors and Vigenere keys to Signature-grade rail-fence zigzags. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-codebreaker-challenge-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-codebreaker-challenge-signature/api.json
+Catalog records referenced: 34 codebreaker puzzle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

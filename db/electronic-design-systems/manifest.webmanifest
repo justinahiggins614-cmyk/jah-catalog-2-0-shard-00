@@ -1,0 +1,8 @@
+{
+ "name": "Electrical and Electronic Design Systems Database",
+ "short_name": "electronic-design-systems",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

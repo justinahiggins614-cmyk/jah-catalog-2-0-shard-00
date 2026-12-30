@@ -1,0 +1,6 @@
+Multilingual Technical Knowledge Database
+The Multilingual Technical Knowledge Database: Technical terminology, aligned translations, language variants, and translation validation — precise terms across languages, validated. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multilingual-technical-knowledge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multilingual-technical-knowledge/api.json
+Catalog records referenced: 34 multilingual knowledge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

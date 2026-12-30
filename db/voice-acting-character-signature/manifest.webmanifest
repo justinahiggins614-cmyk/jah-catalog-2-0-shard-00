@@ -1,0 +1,8 @@
+{
+ "name": "The Voice Acting Character Signature Database",
+ "short_name": "voice-acting-character-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

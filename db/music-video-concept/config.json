@@ -1,0 +1,15 @@
+{
+ "slug": "music-video-concept",
+ "name": "The Music Video Concept Database",
+ "tagline": "Direct unforgettable music videos: treatments, shot lists, visual metaphors, and production plans \u2014 34 complete video concepts from one-take wonders to CGI epics, every one shootable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

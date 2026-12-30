@@ -1,0 +1,15 @@
+{
+ "slug": "db-which-design-wins-signature",
+ "name": "The Which Design Wins Signature Database",
+ "tagline": "Head-to-head design comparisons - bridge types, keyboard layouts, chair designs - judged on transparent criteria so form and function get a fair fight. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

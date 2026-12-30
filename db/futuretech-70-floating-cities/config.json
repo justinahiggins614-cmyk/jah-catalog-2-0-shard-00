@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-70-floating-cities",
+ "name": "The Floating Cities Future Technology Database",
+ "tagline": "Offshore structures intended to accommodate homes, infrastructure, and potentially entire communities - from reed islands to ocean civilization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "interior-designers-signature",
+ "name": "Signature Interior Designers Database",
+ "tagline": "The Signature system's expanded treatment of interior design: the same real design knowledge carried forward, plus Signature-built concept frameworks, style fusions, and future-space designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "civil-structural-engineering-signature",
+ "name": "Civil and Structural Engineering Signature Database",
+ "tagline": "The Civil and Structural Engineering Signature Database: Structural calculations, loads, materials, building systems, and applicable standards \u2014 structures with the load math shown. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

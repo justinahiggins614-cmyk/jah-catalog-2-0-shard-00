@@ -1,0 +1,15 @@
+{
+ "slug": "db-costume-era-explorer",
+ "name": "The Costume Era Explorer",
+ "tagline": "Time travel through clothing: 34 complete guides to historical costume eras \u2014 what people wore and why, every era explorable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

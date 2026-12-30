@@ -1,0 +1,6 @@
+The Home Safety Database
+Fire prevention, electrical and gas safety, child and pet proofing, fall prevention, and emergency planning - the complete home safety system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-safety/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/home-safety/api.json
+Catalog records referenced: 34 home safety guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

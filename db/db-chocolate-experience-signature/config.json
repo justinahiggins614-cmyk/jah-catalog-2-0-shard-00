@@ -1,0 +1,15 @@
+{
+ "slug": "db-chocolate-experience-signature",
+ "name": "The Chocolate Experience Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of chocolate: the same real chocolate craft carried forward, plus Signature pairing engines and collection designers original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

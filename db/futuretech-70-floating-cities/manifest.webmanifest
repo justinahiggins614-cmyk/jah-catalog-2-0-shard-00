@@ -1,0 +1,8 @@
+{
+ "name": "The Floating Cities Future Technology Database",
+ "short_name": "futuretech-70-floating-cities",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

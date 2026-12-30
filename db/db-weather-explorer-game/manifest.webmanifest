@@ -1,0 +1,8 @@
+{
+ "name": "The Weather Explorer Game",
+ "short_name": "db-weather-explorer-game",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

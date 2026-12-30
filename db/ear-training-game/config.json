@@ -1,0 +1,15 @@
+{
+ "slug": "ear-training-game",
+ "name": "The Ear Training Game Database",
+ "tagline": "Turn ear training into play: interval quests, chord challenges, rhythm games, and dictation adventures \u2014 34 complete games that make ears sharper while feeling like fun. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

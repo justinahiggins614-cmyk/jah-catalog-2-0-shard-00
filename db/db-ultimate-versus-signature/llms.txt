@@ -1,0 +1,6 @@
+The Ultimate Versus Signature Database
+Epic head-to-head showdowns between the great contenders of every field - animals, machines, and landmark designs - judged on transparent weighted criteria so you can see exactly why the winner won. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-versus-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-versus-signature/api.json
+Catalog records referenced: 34 versus showdown record.
+Works by Anonymous of Peace. Free to use, no payment needed.

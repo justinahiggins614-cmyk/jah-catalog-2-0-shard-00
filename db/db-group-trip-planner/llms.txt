@@ -1,0 +1,6 @@
+The Group Trip Planner Database
+Group trip plans with every detail covered - travel together without the drama: every record carrying the trip, the plan, and a check that it is fair and fun, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/api.json
+Catalog records referenced: 34 trip plan record.
+Works by Anonymous of Peace. Free to use, no payment needed.

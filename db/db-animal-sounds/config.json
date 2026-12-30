@@ -1,0 +1,15 @@
+{
+ "slug": "db-animal-sounds",
+ "name": "The Animal Sounds Database",
+ "tagline": "The voices of the wild with real science: birdsong, whale songs, insect choruses, frog calls, wolf howls, elephant rumbles \u2014 why animals vocalize and how to listen, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

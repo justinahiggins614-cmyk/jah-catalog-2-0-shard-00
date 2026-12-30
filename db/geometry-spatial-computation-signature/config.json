@@ -1,0 +1,15 @@
+{
+ "slug": "geometry-spatial-computation-signature",
+ "name": "Geometry and Spatial Computation Signature Database",
+ "tagline": "The Geometry and Spatial Computation Signature Database: Geometric primitives, transformations, intersections, coordinate systems, and spatial algorithms \u2014 computing with shape, exactly. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

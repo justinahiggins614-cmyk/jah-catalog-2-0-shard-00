@@ -1,0 +1,15 @@
+{
+ "slug": "db-mini-robot-challenge-signature",
+ "name": "The Mini Robot Challenge Signature Database",
+ "tagline": "The Signature treatment of mini robots: the same real robotics knowledge carried forward, plus Signature-original tiny-bot philosophies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

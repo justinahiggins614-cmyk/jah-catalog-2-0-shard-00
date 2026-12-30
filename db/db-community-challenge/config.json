@@ -1,0 +1,15 @@
+{
+ "slug": "db-community-challenge",
+ "name": "The Community Challenge Database",
+ "tagline": "Community challenges with every mission doable - rally your neighborhood: every record carrying the challenge, the steps, and a check that it is concrete and kind, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

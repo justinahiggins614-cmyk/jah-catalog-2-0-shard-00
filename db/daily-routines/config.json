@@ -1,0 +1,15 @@
+{
+ "slug": "daily-routines",
+ "name": "The Daily Routines Database",
+ "tagline": "Mornings, evenings, habit building, chores, sleep, and resets - the complete guide to daily routines that work. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

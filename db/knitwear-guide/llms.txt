@@ -1,0 +1,6 @@
+The Knitwear Guide Database
+Wrap up in warmth: sweaters, knits, yarns, and care - 34 complete guides to knitwear from chunky cables to fine cashmere, every one cozy. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knitwear-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knitwear-guide/api.json
+Catalog records referenced: 34 knitwear guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

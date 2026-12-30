@@ -1,0 +1,6 @@
+Research Hypothesis and Experiment Generator Database
+The Research Hypothesis and Experiment Generator Database: Testable hypotheses, experiment designs, controls, reproducibility, and result evaluation — the machinery of finding things out. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog experiment design record records (referenced, not copied here).
+AI: JAH Experiment Designer
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/
+Works by Anonymous of Peace. Free to use, no payment needed.

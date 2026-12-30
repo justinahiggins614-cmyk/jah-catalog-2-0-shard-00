@@ -1,0 +1,15 @@
+{
+ "slug": "gen-friendship-builder-signature",
+ "name": "The Friendship Builder Signature Generator Database",
+ "tagline": "The Signature craft of friendship: every shared hour a Signature testimony, every honest answer a brick in the bond. The full ladder from easy first activities through deep conversation decks to Signature-grade kindness challenges. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

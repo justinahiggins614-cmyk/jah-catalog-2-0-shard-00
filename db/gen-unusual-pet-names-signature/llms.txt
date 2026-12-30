@@ -1,0 +1,6 @@
+The Unusual Pet Names Database Signature Database
+The Signature system's expanded treatment of pet naming: the same real naming science carried forward, plus Signature name generation with callability scoring for original, clearly-labeled Signature names.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names-signature/api.json
+Catalog records referenced: 34 pet name record.
+Works by Anonymous of Peace. Free to use, no payment needed.

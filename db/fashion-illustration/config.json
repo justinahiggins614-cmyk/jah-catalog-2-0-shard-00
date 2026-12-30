@@ -1,0 +1,15 @@
+{
+ "slug": "fashion-illustration",
+ "name": "The Fashion Illustration Database",
+ "tagline": "Draw the dream: croquis, rendering, portfolios, and the art of fashion image-making - 34 complete guides to fashion illustration, every one drawn. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

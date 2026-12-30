@@ -1,0 +1,8 @@
+{
+ "name": "The Audio Adventure Database",
+ "short_name": "audio-adventure",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

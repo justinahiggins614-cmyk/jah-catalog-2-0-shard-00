@@ -1,0 +1,15 @@
+{
+ "slug": "db-chocolate-experience",
+ "name": "The Chocolate Experience Database",
+ "tagline": "The chocolate experience: cacao origins, tasting, melting, ganache, truffles, tempering, cakes, world traditions, and the science of snap and gloss \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

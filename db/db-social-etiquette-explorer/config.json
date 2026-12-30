@@ -1,0 +1,15 @@
+{
+ "slug": "db-social-etiquette-explorer",
+ "name": "The Social Etiquette Explorer Database",
+ "tagline": "Social etiquette guides with every rule explained - navigate any situation gracefully: every record carrying the situation, the graceful move, and a check that it is kind and correct, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

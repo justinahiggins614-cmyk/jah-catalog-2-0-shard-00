@@ -1,0 +1,15 @@
+{
+ "slug": "db-mythbuster-game-signature",
+ "name": "The Mythbuster Game Database Signature Database",
+ "tagline": "The Signature myth-sight: every myth a Signature test, every verdict a Signature ruling. The full ladder from easy busts through tricky ones to Signature-grade mythbusting. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

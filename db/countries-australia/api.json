@@ -1,0 +1,14 @@
+{
+ "slug": "countries-australia",
+ "name": "The Australia Database",
+ "ai_name": "JAH Australia Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "Australia country record record",
+ "id_prefix": "JAH-CTRYAU-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-australia/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-australia/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-australia/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-australia/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-australia/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

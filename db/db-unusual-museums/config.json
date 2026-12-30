@@ -1,0 +1,15 @@
+{
+ "slug": "db-unusual-museums",
+ "name": "The Unusual Museums Database",
+ "tagline": "Unusual museums with real facts: Lunchbox Museum, Museum of Bad Art, Banana Museum, Hair Museum, Mustard Museum, Shaker Museum, Spam Museum, Neon Museum, Pez Museum \u2014 the unexpected collections, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

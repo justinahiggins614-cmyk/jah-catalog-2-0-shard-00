@@ -1,0 +1,6 @@
+Medicine and Clinical Evidence Database
+The Medicine and Clinical Evidence Database: Medical literature, clinical guidelines, evidence quality, and documented contraindications — evidence-graded medical knowledge with safety framing. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog clinical evidence record records (referenced, not copied here).
+AI: JAH Clinical Evidence Reviewer
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/medicine-clinical-evidence/
+Works by Anonymous of Peace. Free to use, no payment needed.

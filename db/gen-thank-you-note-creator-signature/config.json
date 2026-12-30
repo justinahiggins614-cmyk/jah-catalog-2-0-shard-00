@@ -1,0 +1,15 @@
+{
+ "slug": "gen-thank-you-note-creator-signature",
+ "name": "The Thank-You Note Creator Signature Generator Database",
+ "tagline": "The Signature art of gratitude: every thank-you a Signature testimony, the giver named, the gift honored, the bond recorded. The full ladder from simple thanks through crafted notes to Signature-grade gratitude. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

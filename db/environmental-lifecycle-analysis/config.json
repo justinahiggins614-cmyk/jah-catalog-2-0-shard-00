@@ -1,0 +1,15 @@
+{
+ "slug": "environmental-lifecycle-analysis",
+ "name": "Environmental Impact and Lifecycle Analysis Database",
+ "tagline": "The Environmental Impact and Lifecycle Analysis Database: Resource consumption, emissions, waste, lifecycle boundaries, and impact comparisons \u2014 the footprint math, boundary to boundary. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

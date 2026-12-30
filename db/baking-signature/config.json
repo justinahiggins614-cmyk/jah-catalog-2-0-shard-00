@@ -1,0 +1,15 @@
+{
+ "slug": "baking-signature",
+ "name": "The Baking Signature Database",
+ "tagline": "Breads, cakes, cookies, pies, pastries, decorating, and troubleshooting - the complete guide to baking. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — Software Dependency and Compatibility Graph Signature Database
+Draft only, not filed. Slug software-dependency-graph-signature; 34 catalog dependency record records (referenced). AI JAH Dependency Cartographer (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

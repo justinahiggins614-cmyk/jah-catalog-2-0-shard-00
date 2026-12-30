@@ -1,0 +1,6 @@
+Database Schema and Query Optimization Database
+The Database Schema and Query Optimization Database: Schema design, query plans, indexing, migrations, and performance diagnostics — making databases fast with executable checks. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-query-optimization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-query-optimization/api.json
+Catalog records referenced: 34 query optimization record.
+Works by Anonymous of Peace. Free to use, no payment needed.

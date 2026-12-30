@@ -1,0 +1,15 @@
+{
+ "slug": "epic-landscape",
+ "name": "The Epic Landscape Database",
+ "tagline": "Generate dramatic scenery ranging from misty valleys to alien worlds: composition, atmosphere, light, and geology for landscapes that overwhelm \u2014 painted, photographed, or built, every vista designed to take the breath away. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

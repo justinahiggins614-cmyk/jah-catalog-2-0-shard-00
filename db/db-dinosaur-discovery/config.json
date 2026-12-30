@@ -1,0 +1,15 @@
+{
+ "slug": "db-dinosaur-discovery",
+ "name": "The Dinosaur Discovery Database",
+ "tagline": "Real dinosaurs with real science: T. rex, Triceratops, Velociraptor, Brachiosaurus, Stegosaurus, Spinosaurus, and more \u2014 anatomy, behavior, extinction, fossils, and the bird connection, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

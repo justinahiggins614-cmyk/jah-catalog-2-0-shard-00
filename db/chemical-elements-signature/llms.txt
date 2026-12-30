@@ -1,0 +1,6 @@
+Signature Chemical Elements Database
+Signature-original studies of elements bromine through erbium: the same rigorous atomic data re-taught in the Signature voice — every record labeled Signature-generated. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemical-elements-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/chemical-elements-signature/api.json
+Catalog records referenced: 34 Signature chemical element study record.
+Works by Anonymous of Peace. Free to use, no payment needed.

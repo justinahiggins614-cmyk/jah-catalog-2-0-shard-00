@@ -1,0 +1,6 @@
+The ASMR Concept Database
+Design tingling ASMR experiences: triggers, mic techniques, roleplays, and soundscapes — 34 complete guides to the gentle art of the tingle, every one soothing and safe. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asmr-concept/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/asmr-concept/api.json
+Catalog records referenced: 34 asmr concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-engineering-challenge-classroom",
+ "name": "The Engineering Challenge Classroom",
+ "tagline": "Design problems with constraints - think like an engineer through hands-on challenges, from bridges to water filters, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

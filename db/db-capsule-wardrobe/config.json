@@ -1,0 +1,15 @@
+{
+ "slug": "db-capsule-wardrobe",
+ "name": "The Capsule Wardrobe Database",
+ "tagline": "Less closet, more style: 34 complete capsule wardrobe guides \u2014 small curated wardrobes where everything matches everything, every one livable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

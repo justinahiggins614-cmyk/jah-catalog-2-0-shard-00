@@ -1,0 +1,14 @@
+{
+ "slug": "manufacturing-cost-estimation",
+ "name": "Manufacturing Cost and Production Estimation Database",
+ "ai_name": "JAH Cost Estimator",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "cost estimation record",
+ "id_prefix": "JAH-MFCE-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

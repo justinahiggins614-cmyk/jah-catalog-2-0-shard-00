@@ -1,0 +1,6 @@
+The Secret Gardens Database
+Secret gardens with real facts: Keukenhof, Versailles, Butchart, Alhambra, Kirstenbosch, Singapore Botanic, Monet's Giverny, Ryōan-ji, High Line — the hidden green, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-gardens/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-gardens/api.json
+Catalog records referenced: 34 secret garden record.
+Works by Anonymous of Peace. Free to use, no payment needed.

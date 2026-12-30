@@ -1,0 +1,15 @@
+{
+ "slug": "chorus-hook",
+ "name": "The Chorus Hook Database",
+ "tagline": "Craft unforgettable choruses and hooks: melodic shapes, lyrical payoffs, and singalong science \u2014 34 complete hook studies with real craft, every one clean and stage-ready. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

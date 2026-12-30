@@ -1,0 +1,15 @@
+{
+ "slug": "db-plant-superpowers-signature",
+ "name": "The Plant Superpowers Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real plants carried forward, plus Signature analysis of plant signaling, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

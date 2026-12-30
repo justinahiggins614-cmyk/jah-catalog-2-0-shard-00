@@ -1,0 +1,15 @@
+{
+ "slug": "songwriting-spark",
+ "name": "The Songwriting Spark Database",
+ "tagline": "Generate song ideas, lyrical angles, chord progressions, and structural templates: 34 complete songwriting prompts with real theory grounding \u2014 every spark writable into a finished song. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "engineering-failure-analysis",
+ "name": "Engineering Failure and Root-Cause Analysis Database",
+ "tagline": "The Engineering Failure and Root-Cause Analysis Database: Failure modes, fault trees, diagnostic procedures, and corrective-action records \u2014 finding why engineered things break and stopping it. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

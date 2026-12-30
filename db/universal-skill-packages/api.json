@@ -1,0 +1,14 @@
+{
+ "slug": "universal-skill-packages",
+ "name": "Universal Skill Package Repository Database",
+ "ai_name": "JAH Skill Packager",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "skill package record",
+ "id_prefix": "JAH-USP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

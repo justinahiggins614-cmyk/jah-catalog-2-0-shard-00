@@ -1,0 +1,15 @@
+{
+ "slug": "biomes",
+ "name": "The Biomes Database",
+ "tagline": "Thirty-four of Earth\u2019s great biomes and flagship ecoregions \u2014 rainforests to ice caps, reefs to caves \u2014 each a complete, fact-checked reference record taught from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

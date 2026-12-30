@@ -1,0 +1,6 @@
+The Geologic Marvels Database
+Geologic marvels with real facts: Grand Canyon, Giant's Causeway, Zhangjiajie, Salar de Uyuni, The Wave, Antelope Canyon, Fly Geyser, Chocolate Hills, Richat — the ancient rocks, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-geologic-marvels/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-geologic-marvels/api.json
+Catalog records referenced: 34 geologic marvel record.
+Works by Anonymous of Peace. Free to use, no payment needed.

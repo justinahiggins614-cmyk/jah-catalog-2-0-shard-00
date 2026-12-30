@@ -1,0 +1,6 @@
+The Spider Wonders Database
+Real spiders with real science: orb weavers, jumping spiders, tarantulas, peacock spiders, black widows (honestly), trapdoors — silk, venom, webs, and why they matter, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-spider-wonders/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-spider-wonders/api.json
+Catalog records referenced: 34 spider record.
+Works by Anonymous of Peace. Free to use, no payment needed.

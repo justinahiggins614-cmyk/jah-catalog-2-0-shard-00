@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-93-artificial-gravity-space-habitats",
+ "name": "The Artificial-Gravity Space Habitats Future Technology Database",
+ "tagline": "Space habitats that simulate gravity through rotation - from Noordung to everyday spin gravity.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

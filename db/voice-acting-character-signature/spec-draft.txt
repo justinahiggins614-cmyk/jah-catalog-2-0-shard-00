@@ -1,0 +1,3 @@
+Spec draft — The Voice Acting Character Signature Database
+Draft only, not filed. Slug voice-acting-character-signature; 34 catalog voice acting character record records (referenced). AI JAH Voice Acting Character Archivist (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

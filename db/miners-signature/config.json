@@ -1,0 +1,15 @@
+{
+ "slug": "miners-signature",
+ "name": "Signature Miners Database",
+ "tagline": "The Signature system's expanded treatment of the miner's trade: the same real mining knowledge carried forward, plus Signature-built training scenarios, method comparisons, and future-of-mining designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

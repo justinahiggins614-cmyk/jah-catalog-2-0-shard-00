@@ -1,0 +1,15 @@
+{
+ "slug": "db-bioluminescent-nature",
+ "name": "The Bioluminescent Nature Database",
+ "tagline": "Living light with real science: fireflies, anglerfish, glowworms, dinoflagellates, vampire squid, glowing fungi \u2014 the chemistry, ecology, and where to witness it, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

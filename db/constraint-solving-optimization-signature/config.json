@@ -1,0 +1,15 @@
+{
+ "slug": "constraint-solving-optimization-signature",
+ "name": "Constraint Solving and Optimization Signature Database",
+ "tagline": "The Constraint Solving and Optimization Signature Database: Constraint programming, scheduling, resource allocation, and optimization algorithms \u2014 real algorithms with real runnable implementations. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

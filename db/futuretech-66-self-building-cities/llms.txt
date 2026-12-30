@@ -1,0 +1,6 @@
+The Self-Building Cities Future Technology Database
+Construction systems using robotics, modular components, and AI-assisted planning - from kit homes to cities that build themselves.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-66-self-building-cities/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-66-self-building-cities/api.json
+Catalog records referenced: 34 self-building city record.
+Works by Anonymous of Peace. Free to use, no payment needed.

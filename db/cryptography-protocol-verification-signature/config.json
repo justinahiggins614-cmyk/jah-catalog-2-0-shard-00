@@ -1,0 +1,15 @@
+{
+ "slug": "cryptography-protocol-verification-signature",
+ "name": "Cryptography and Protocol Verification Signature Database",
+ "tagline": "The Cryptography and Protocol Verification Signature Database: Cryptographic standards, protocol models, implementation requirements, and verification vectors \u2014 crypto you can test against real vectors. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

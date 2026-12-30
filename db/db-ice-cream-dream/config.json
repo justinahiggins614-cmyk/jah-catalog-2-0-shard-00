@@ -1,0 +1,15 @@
+{
+ "slug": "db-ice-cream-dream",
+ "name": "The Ice Cream Dream Database",
+ "tagline": "The ice cream dream database: frozen-dessert science, bases, churning, classic flavors, gelato, vegan options, showpieces, and the master collection \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

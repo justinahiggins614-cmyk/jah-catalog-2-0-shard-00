@@ -1,0 +1,15 @@
+{
+ "slug": "universal-ontology-concept-mapping-signature",
+ "name": "Universal Ontology and Concept Mapping Signature Database",
+ "tagline": "The Universal Ontology and Concept Mapping Signature Database: Shared concepts, synonyms, taxonomies, entity types, and cross-domain mappings \u2014 the shared vocabulary every database reasons with. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

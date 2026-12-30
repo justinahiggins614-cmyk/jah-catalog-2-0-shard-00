@@ -1,0 +1,15 @@
+{
+ "slug": "ai-security-prompt-injection-defense",
+ "name": "AI Security and Prompt-Injection Defense Database",
+ "tagline": "The AI Security and Prompt-Injection Defense Database: Untrusted-content isolation, tool permissions, injection detection, and adversarial testing \u2014 keeping AI systems safe from hostile input. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

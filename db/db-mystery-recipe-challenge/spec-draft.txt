@@ -1,0 +1,3 @@
+Spec draft — The Mystery Recipe Challenge Database
+Draft only, not filed. Slug db-mystery-recipe-challenge; 34 catalog recipe challenge record records (referenced). AI JAH Recipe Challenge Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

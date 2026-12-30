@@ -1,0 +1,15 @@
+{
+ "slug": "db-one-day-city-explorer",
+ "name": "The One-Day City Explorer Database",
+ "tagline": "One-day cities with real facts: Paris, Rome, Tokyo, New York, Barcelona, London, Istanbul, Sydney, Cairo \u2014 the 12-hour city, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

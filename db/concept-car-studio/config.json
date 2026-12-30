@@ -1,0 +1,15 @@
+{
+ "slug": "concept-car-studio",
+ "name": "The Concept Car Studio",
+ "tagline": "Invent the car of tomorrow: original vehicle concepts with design language, honest specs, signature features, and colorways \u2014 every seed a machine worth sketching. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

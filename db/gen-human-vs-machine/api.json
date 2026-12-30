@@ -1,0 +1,14 @@
+{
+ "slug": "gen-human-vs-machine",
+ "name": "The Human vs. Machine Database",
+ "ai_name": "JAH Human-Machine Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "human-vs-machine challenge record",
+ "id_prefix": "JAH-HVM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-human-vs-machine/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-human-vs-machine/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-human-vs-machine/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-human-vs-machine/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-human-vs-machine/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

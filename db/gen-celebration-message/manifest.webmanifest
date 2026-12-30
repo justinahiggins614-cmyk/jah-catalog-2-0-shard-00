@@ -1,0 +1,8 @@
+{
+ "name": "The Celebration Message Generator Database",
+ "short_name": "gen-celebration-message",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

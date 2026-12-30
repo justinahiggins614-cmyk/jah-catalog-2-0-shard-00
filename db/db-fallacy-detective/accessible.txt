@@ -1,0 +1,6 @@
+The Fallacy Detective Database
+Fallacy cases with the flaw named and explained - spot the bad reasoning: every record carrying the argument, the fallacy name, why it fails, and a check that the diagnosis holds, taught progressively along the ladder. Property of Justin Addam Higgins.
+34 catalog fallacy case record records (referenced, not copied here).
+AI: JAH Fallacy Detective Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fallacy-detective/
+Works by Anonymous of Peace. Free to use, no payment needed.

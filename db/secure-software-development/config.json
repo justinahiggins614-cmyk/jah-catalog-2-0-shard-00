@@ -1,0 +1,15 @@
+{
+ "slug": "secure-software-development",
+ "name": "Secure Software Development Database",
+ "tagline": "The Secure Software Development Database: Secure coding patterns, threat modeling, code review, and security testing \u2014 writing software that resists attack, with runnable checks. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

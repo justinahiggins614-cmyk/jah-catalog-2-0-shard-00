@@ -1,0 +1,6 @@
+The Real vs. Fictional Technology Signature Database
+Imaginary technologies against their real counterparts - lightsabers vs plasma cutters, tricorders vs smartphones - judged on transparent criteria to see how close fiction came. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-real-vs-fictional-technology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-real-vs-fictional-technology-signature/api.json
+Catalog records referenced: 34 real-vs-fictional comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

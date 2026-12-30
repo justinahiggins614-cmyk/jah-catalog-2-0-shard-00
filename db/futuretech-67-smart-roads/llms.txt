@@ -1,0 +1,6 @@
+The Smart Roads Future Technology Database
+Infrastructure that senses traffic conditions and communicates with connected vehicles - from Roman roads to sentient highways.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-67-smart-roads/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-67-smart-roads/api.json
+Catalog records referenced: 34 smart road record.
+Works by Anonymous of Peace. Free to use, no payment needed.

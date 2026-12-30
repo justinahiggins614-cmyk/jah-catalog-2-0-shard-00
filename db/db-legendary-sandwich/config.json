@@ -1,0 +1,15 @@
+{
+ "slug": "db-legendary-sandwich",
+ "name": "The Legendary Sandwich Database",
+ "tagline": "Legendary sandwiches from every tradition: architecture, breads, spreads, deli classics, global icons, pressed and stuffed masterpieces \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-edible-art-signature",
+ "name": "The Edible Art Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of edible art: the same real techniques carried forward, plus Signature studios that plan pieces and portfolios original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

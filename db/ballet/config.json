@@ -1,0 +1,15 @@
+{
+ "slug": "ballet",
+ "name": "The Ballet Database",
+ "tagline": "The art of ballet from the ground up: technique and positions, training, the great story ballets, legendary dancers and choreographers, companies, and the dancer's life - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Dermatology Database
+Skin, hair, and nail conditions: an educational reference.  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/api.json
+Catalog records referenced: 34 dermatology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

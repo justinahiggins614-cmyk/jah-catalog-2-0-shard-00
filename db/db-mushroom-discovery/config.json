@@ -1,0 +1,15 @@
+{
+ "slug": "db-mushroom-discovery",
+ "name": "The Mushroom Discovery Database",
+ "tagline": "Real fungi with real science and strict safety: fly agaric, destroying angel (to avoid), oyster, chanterelle, morel, puffball, shiitake \u2014 identification, ecology, cultivation, with safety warnings on every entry, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

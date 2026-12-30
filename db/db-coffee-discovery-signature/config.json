@@ -1,0 +1,15 @@
+{
+ "slug": "db-coffee-discovery-signature",
+ "name": "The Coffee Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of coffee: the same real coffee craft carried forward, plus Signature dialers and profilers original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

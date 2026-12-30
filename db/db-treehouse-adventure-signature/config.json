@@ -1,0 +1,15 @@
+{
+ "slug": "db-treehouse-adventure-signature",
+ "name": "The Treehouse Adventure Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real treehouses carried forward, plus Signature treehouse-adventure design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-kitchen-gadget-idea",
+ "name": "The Kitchen Gadget Idea Database",
+ "tagline": "The kitchen gadget idea database: what makes gadgets great, upgrades, prep tools, storage, eight gadget concepts honestly evaluated, invention, and the master collection \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

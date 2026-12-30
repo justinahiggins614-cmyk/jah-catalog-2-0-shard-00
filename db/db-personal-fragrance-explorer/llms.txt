@@ -1,0 +1,6 @@
+The Personal Fragrance Explorer
+Find the scent that is unmistakably you: 34 complete fragrance guides from scent families to signature scents, every one explorable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-personal-fragrance-explorer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-personal-fragrance-explorer/api.json
+Catalog records referenced: 34 fragrance exploration record.
+Works by Anonymous of Peace. Free to use, no payment needed.

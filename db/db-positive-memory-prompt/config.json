@@ -1,0 +1,15 @@
+{
+ "slug": "db-positive-memory-prompt",
+ "name": "The Positive Memory Prompt Database",
+ "tagline": "Positive memory prompts with every prompt uplifting - revisit the good times: every record carrying the prompt, how to savor it, and a check that it is warm and specific, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-message",
+ "name": "The Secret Message Database",
+ "tagline": "Hidden messages and how to find them - Morse code, acrostics, first-letter ciphers, book codes, and invisible-ink thinking: every record carrying a concealed message, the hiding method, the reveal, and the full working, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "design-space-exploration-optimization-signature",
+ "name": "Design-Space Exploration and Optimization Signature Database",
+ "tagline": "The Design-Space Exploration and Optimization Signature Database: Generates alternative designs, explores parameters, and ranks candidates against constraints \u2014 searching the space of what could work. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

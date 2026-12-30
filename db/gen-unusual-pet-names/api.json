@@ -1,0 +1,14 @@
+{
+ "slug": "gen-unusual-pet-names",
+ "name": "The Unusual Pet Names Database",
+ "ai_name": "JAH Pet Name Curator Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "pet name record",
+ "id_prefix": "JAH-UPT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-unusual-pet-names/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

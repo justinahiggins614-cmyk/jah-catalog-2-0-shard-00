@@ -1,0 +1,3 @@
+Spec draft — The Lateral Thinking Database
+Draft only, not filed. Slug db-lateral-thinking; 34 catalog lateral thinking record records (referenced). AI JAH Lateral Thinking Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

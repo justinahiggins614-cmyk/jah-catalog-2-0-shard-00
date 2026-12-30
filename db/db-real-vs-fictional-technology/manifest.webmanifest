@@ -1,0 +1,8 @@
+{
+ "name": "The Real vs. Fictional Technology Database",
+ "short_name": "db-real-vs-fictional-technology",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

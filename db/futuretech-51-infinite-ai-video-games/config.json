@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-51-infinite-ai-video-games",
+ "name": "The Infinite AI Video Games Future Technology Database",
+ "tagline": "Games that generate new worlds, quests, characters, and dialogue dynamically - from the first electronic games to AI-built infinite worlds.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

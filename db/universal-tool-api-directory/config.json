@@ -1,0 +1,15 @@
+{
+ "slug": "universal-tool-api-directory",
+ "name": "Universal Tool and API Directory Database",
+ "tagline": "The Universal Tool and API Directory Database: Searchable tools, APIs, software libraries, execution requirements, authentication methods, and usage examples \u2014 the developer directory of things an AI or a person can call. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

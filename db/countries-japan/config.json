@@ -1,0 +1,15 @@
+{
+ "slug": "countries-japan",
+ "name": "The Japan Database",
+ "tagline": "Japan, record by record: the volcanic archipelago, the world\u2019s oldest population, constitutional monarchy and the Diet, a $4.2T tech economy, samurai to Shinkansen history, and anime-to-zenith culture \u2014 thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

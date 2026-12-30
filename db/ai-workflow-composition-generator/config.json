@@ -1,0 +1,15 @@
+{
+ "slug": "ai-workflow-composition-generator",
+ "name": "AI Workflow Composition Generator Database",
+ "tagline": "The AI Workflow Composition Generator Database: Builds candidate multi-tool workflows from registered capabilities and validates their execution \u2014 composing tools into working plans. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Capacity Growth Forecasting Database
+See the future of every database: projected record counts, storage requirements, throughput estimates, hardware constraints, and forecast histories - the foresight discipline that buys capacity before it is needed and never after it is too late. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/capacity-growth-forecasting/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/capacity-growth-forecasting/api.json
+Catalog records referenced: 34 growth forecast record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "textile-guide",
+ "name": "The Textile Guide Database",
+ "tagline": "Know your cloth: fibers, weaves, finishes, and fabric science - 34 complete guides to textiles, every one woven. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

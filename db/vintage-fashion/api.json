@@ -1,0 +1,14 @@
+{
+ "slug": "vintage-fashion",
+ "name": "The Vintage Fashion Database",
+ "ai_name": "JAH Vintage Fashion Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "vintage fashion record",
+ "id_prefix": "JAH-VTFS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vintage-fashion/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

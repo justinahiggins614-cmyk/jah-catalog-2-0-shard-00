@@ -1,0 +1,15 @@
+{
+ "slug": "numerical-methods-error-bounds",
+ "name": "Numerical Methods and Error Bounds Database",
+ "tagline": "The Numerical Methods and Error Bounds Database: Stable numerical algorithms, precision requirements, convergence, and error estimates \u2014 computing with guaranteed accuracy. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,3 @@
+Spec draft — The Welders Database
+Draft only, not filed. Slug welders; 34 catalog welder trade record records (referenced). AI JAH Welder Trade Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

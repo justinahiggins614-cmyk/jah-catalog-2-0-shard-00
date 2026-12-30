@@ -1,0 +1,6 @@
+The Public Art Explorer Database
+Public art with real facts: Wynwood Walls, East Side Gallery, Bushwick, Hosier Lane, Bellas Artes, Shoreditch, George Town, Kreuzberg — the open-air galleries, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-public-art-explorer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-public-art-explorer/api.json
+Catalog records referenced: 34 public art record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-60-interactive-ai-characters",
+ "name": "The Interactive AI Characters Future Technology Database",
+ "tagline": "Fictional characters with persistent memories, changing personalities, and adaptive relationships - from oral tales to living fictional friends.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

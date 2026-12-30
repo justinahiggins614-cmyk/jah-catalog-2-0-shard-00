@@ -1,0 +1,14 @@
+{
+ "slug": "db-mocktail-mixology",
+ "name": "The Mocktail Mixology Database",
+ "ai_name": "JAH Mocktail Mixology Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "mocktail record",
+ "id_prefix": "JAH-MOC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mocktail-mixology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mocktail-mixology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mocktail-mixology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mocktail-mixology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mocktail-mixology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

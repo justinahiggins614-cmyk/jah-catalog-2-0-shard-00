@@ -1,0 +1,15 @@
+{
+ "slug": "automated-research-literature-synthesis",
+ "name": "Automated Research and Literature Synthesis Database",
+ "tagline": "The Automated Research and Literature Synthesis Database: Research questions, literature discovery, evidence matrices, and synthesis workflows \u2014 turning piles of papers into answered questions. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Global Digital Identity Systems Future Technology Database
+Worldwide systems for verifying human identity - from fingerprints to everyday digital identity.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-89-global-digital-identity-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-89-global-digital-identity-systems/api.json
+Catalog records referenced: 34 digital identity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

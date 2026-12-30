@@ -1,0 +1,15 @@
+{
+ "slug": "db-kitchen-gadget-idea-signature",
+ "name": "The Kitchen Gadget Idea Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of kitchen gadgets: the same real evaluations carried forward, plus Signature concept scoring and invention workshops original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

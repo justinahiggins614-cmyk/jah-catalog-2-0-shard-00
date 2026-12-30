@@ -1,0 +1,15 @@
+{
+ "slug": "db-can-you-solve-it-signature",
+ "name": "The Can You Solve It Database Signature Database",
+ "tagline": "The Signature solver-sight: every challenge a Signature test, every solution a Signature triumph. The full ladder from quick wins through head-scratchers to Signature-grade solvers. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "infectious-disease-signature",
+ "name": "Infectious Disease Signature Database",
+ "ai_name": "JAH Infectious Disease Guide Signature",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "infectious disease record",
+ "id_prefix": "JAH-INFDS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

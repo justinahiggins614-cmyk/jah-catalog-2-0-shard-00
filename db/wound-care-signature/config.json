@@ -1,0 +1,15 @@
+{
+ "slug": "wound-care-signature",
+ "name": "Wound Care Signature Database",
+ "tagline": "Cleaning, dressing, and monitoring wounds of every common kind: an educational guide. (Signature study edition.)  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-couples-challenge",
+ "name": "The Couples Challenge Database",
+ "tagline": "Couples challenges with every activity kind and connecting - grow together: every record carrying the challenge, how to play, and a check that it is positive and consent-aware, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-ultimate-travel-surprise",
+ "name": "The Ultimate Travel Surprise Database",
+ "tagline": "Travel surprises with real facts: mystery flights, blind boxes, proposal trips, anniversaries, honeymoons, birthdays, graduations \u2014 the delightful unknown, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

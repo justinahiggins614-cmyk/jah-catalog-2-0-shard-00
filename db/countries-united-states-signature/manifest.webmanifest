@@ -1,0 +1,8 @@
+{
+ "name": "Signature United States Database",
+ "short_name": "countries-united-states-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

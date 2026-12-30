@@ -1,0 +1,6 @@
+The Imaginary Music Genre Database
+Create new genre names, sonic worlds, and scenes from nothing: tempo maps, signature sounds, fashion, and lore for genres that do not exist yet — every one composed in enough detail to actually make. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/imaginary-music-genre/api.json
+Catalog records referenced: 34 imaginary music genre record.
+Works by Anonymous of Peace. Free to use, no payment needed.

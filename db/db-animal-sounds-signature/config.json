@@ -1,0 +1,15 @@
+{
+ "slug": "db-animal-sounds-signature",
+ "name": "The Animal Sounds Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real sounds carried forward, plus Signature bioacoustics analysis and sound-project design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

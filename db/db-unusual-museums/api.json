@@ -1,0 +1,14 @@
+{
+ "slug": "db-unusual-museums",
+ "name": "The Unusual Museums Database",
+ "ai_name": "JAH Museum Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "museum record",
+ "id_prefix": "JAH-UMM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-museums/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-museums/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-museums/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-museums/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-museums/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

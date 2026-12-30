@@ -1,0 +1,15 @@
+{
+ "slug": "knowledge-quality-freshness-scoring",
+ "name": "Knowledge Quality and Freshness Scoring Database",
+ "tagline": "The Knowledge Quality and Freshness Scoring Database: Completeness, correctness checks, duplication, freshness, and confidence calibration \u2014 scoring knowledge so the network knows what to trust. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

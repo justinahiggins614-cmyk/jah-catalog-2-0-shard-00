@@ -1,0 +1,6 @@
+Health Conditions Database
+Common health conditions: signs, risk factors, and care paths - an educational reference.  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/api.json
+Catalog records referenced: 34 health conditions record.
+Works by Anonymous of Peace. Free to use, no payment needed.

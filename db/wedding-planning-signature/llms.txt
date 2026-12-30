@@ -1,0 +1,6 @@
+The Wedding Planning Signature Database
+Budgets, timelines, venues, vendors, ceremony, reception, and every detail - the complete wedding planning guide. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wedding-planning-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wedding-planning-signature/api.json
+Catalog records referenced: 34 wedding planning guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

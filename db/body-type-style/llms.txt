@@ -1,0 +1,6 @@
+The Body Type Style Database
+Dress every body beautifully: proportions, fit tricks, and celebration styling — 34 complete guides to honoring the body you have, every one empowering. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/body-type-style/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/body-type-style/api.json
+Catalog records referenced: 34 body type style record.
+Works by Anonymous of Peace. Free to use, no payment needed.

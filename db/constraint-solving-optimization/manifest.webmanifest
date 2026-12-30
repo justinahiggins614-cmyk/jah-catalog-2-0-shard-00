@@ -1,0 +1,8 @@
+{
+ "name": "Constraint Solving and Optimization Database",
+ "short_name": "constraint-solving-optimization",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

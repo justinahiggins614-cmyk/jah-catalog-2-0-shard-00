@@ -1,0 +1,15 @@
+{
+ "slug": "db-motorcycle-design",
+ "name": "The Motorcycle Design Database",
+ "tagline": "Two wheels, endless design: 34 complete motorcycle design guides \u2014 styles, engineering, and icons \u2014 every one rideable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

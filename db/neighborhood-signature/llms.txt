@@ -1,0 +1,6 @@
+The Neighborhood Signature Database
+Meeting neighbors, block parties, shared spaces, safety, civic life, and resolving issues - the complete guide to neighborhood community. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neighborhood-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neighborhood-signature/api.json
+Catalog records referenced: 34 neighborhood guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

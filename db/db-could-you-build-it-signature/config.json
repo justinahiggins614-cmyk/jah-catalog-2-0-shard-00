@@ -1,0 +1,15 @@
+{
+ "slug": "db-could-you-build-it-signature",
+ "name": "The Could You Build It? Signature Database",
+ "tagline": "Proposed inventions evaluated against physics - the idea versus reality - with transparent feasibility criteria so every verdict shows its engineering reasoning. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

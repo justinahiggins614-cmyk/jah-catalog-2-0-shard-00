@@ -1,0 +1,6 @@
+The Weather Explorer Game
+Learn weather patterns, clouds, and forecasting by playing explorer - read the sky like a pro, with self-check drills in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weather-explorer-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weather-explorer-game/api.json
+Catalog records referenced: 34 weather lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

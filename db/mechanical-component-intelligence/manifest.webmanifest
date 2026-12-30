@@ -1,0 +1,8 @@
+{
+ "name": "Mechanical Component and Assembly Intelligence Database",
+ "short_name": "mechanical-component-intelligence",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

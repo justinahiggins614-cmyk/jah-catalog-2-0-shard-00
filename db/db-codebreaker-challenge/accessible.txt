@@ -1,0 +1,6 @@
+The Codebreaker Challenge Database
+Substitution ciphers, pattern recognition, and historical codebreaking - Caesar shifts, Atbash mirrors, Vigenere keys, and rail-fence zigzags: every record carrying an encoded message, the method, the decoded answer, and the full working of the cipher, taught progressively along the ladder. Property of Justin Addam Higgins.
+34 catalog codebreaker puzzle record records (referenced, not copied here).
+AI: JAH Codebreaker Challenge Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-codebreaker-challenge/
+Works by Anonymous of Peace. Free to use, no payment needed.

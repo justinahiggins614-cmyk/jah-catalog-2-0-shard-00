@@ -1,0 +1,15 @@
+{
+ "slug": "agriculture-food-production-signature",
+ "name": "Agriculture and Food Production Systems Signature Database",
+ "tagline": "The Agriculture and Food Production Systems Signature Database: Crop conditions, soil data, irrigation, production planning, and food preservation \u2014 farming with the production math included. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

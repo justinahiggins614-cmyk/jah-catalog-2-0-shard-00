@@ -1,0 +1,15 @@
+{
+ "slug": "standards-compliance-requirements",
+ "name": "Standards and Compliance Requirements Database",
+ "tagline": "The Standards and Compliance Requirements Database: Technical standards, certification criteria, test procedures, and version tracking \u2014 proving conformance, standard by standard. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "gen-thank-you-note-creator",
+ "name": "The Thank-You Note Creator Generator Database",
+ "ai_name": "JAH Thank-You Note Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "thank-you note record",
+ "id_prefix": "JAH-THAYOUNOT-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-thank-you-note-creator/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-thank-you-note-creator/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-thank-you-note-creator/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-thank-you-note-creator/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-thank-you-note-creator/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

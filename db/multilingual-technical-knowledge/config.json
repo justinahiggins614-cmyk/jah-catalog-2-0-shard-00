@@ -1,0 +1,15 @@
+{
+ "slug": "multilingual-technical-knowledge",
+ "name": "Multilingual Technical Knowledge Database",
+ "tagline": "The Multilingual Technical Knowledge Database: Technical terminology, aligned translations, language variants, and translation validation \u2014 precise terms across languages, validated. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

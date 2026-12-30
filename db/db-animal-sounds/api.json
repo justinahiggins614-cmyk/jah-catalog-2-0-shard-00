@@ -1,0 +1,14 @@
+{
+ "slug": "db-animal-sounds",
+ "name": "The Animal Sounds Database",
+ "ai_name": "JAH Sound Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "animal sound record",
+ "id_prefix": "JAH-ASO-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-sounds/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Dream Destination Database
+Dream destinations with real facts: Maldives, Bora Bora, Swiss Alps, Machu Picchu, safari, Greek Isles, Taj Mahal, Great Barrier Reef, Galápagos — the dreams and how to reach them, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dream-destination/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-dream-destination/api.json
+Catalog records referenced: 34 dream destination record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-battery-endurance",
+ "name": "The Battery Endurance Database",
+ "tagline": "Battery-powered devices compared on real endurance - phones, EVs, tools - judged on transparent criteria so battery claims meet reality. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

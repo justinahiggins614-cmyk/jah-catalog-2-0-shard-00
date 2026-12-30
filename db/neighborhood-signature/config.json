@@ -1,0 +1,15 @@
+{
+ "slug": "neighborhood-signature",
+ "name": "The Neighborhood Signature Database",
+ "tagline": "Meeting neighbors, block parties, shared spaces, safety, civic life, and resolving issues - the complete guide to neighborhood community. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

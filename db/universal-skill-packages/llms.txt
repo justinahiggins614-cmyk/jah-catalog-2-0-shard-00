@@ -1,0 +1,6 @@
+Universal Skill Package Repository Database
+The Universal Skill Package Repository Database: Callable capability packages containing instructions, tools, schemas, dependencies, and tests — skills an AI can load and run. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-skill-packages/api.json
+Catalog records referenced: 34 skill package record.
+Works by Anonymous of Peace. Free to use, no payment needed.

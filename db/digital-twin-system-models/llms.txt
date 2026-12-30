@@ -1,0 +1,6 @@
+Digital Twin and Physical System Models Database
+The Digital Twin and Physical System Models Database: Machine states, component relationships, operating conditions, simulations, and model-to-reality comparisons — the living model of a physical system. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-twin-system-models/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/digital-twin-system-models/api.json
+Catalog records referenced: 34 digital twin record.
+Works by Anonymous of Peace. Free to use, no payment needed.

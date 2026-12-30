@@ -1,0 +1,15 @@
+{
+ "slug": "electrical-grid-power-systems",
+ "name": "Electrical Grid and Power Systems Database",
+ "tagline": "The Electrical Grid and Power Systems Database: Grid components, load flows, protection, reliability, and power system analysis \u2014 the grid with the power-flow math worked out. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

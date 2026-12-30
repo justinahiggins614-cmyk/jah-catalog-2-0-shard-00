@@ -1,0 +1,15 @@
+{
+ "slug": "db-word-association",
+ "name": "The Word Association Database",
+ "tagline": "Word association chains with every link explained - one word sparks the next: every record carrying the chain, why each link holds, and a check that the chain is unbroken, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

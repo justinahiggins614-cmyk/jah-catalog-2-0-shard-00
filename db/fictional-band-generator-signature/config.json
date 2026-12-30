@@ -1,0 +1,15 @@
+{
+ "slug": "fictional-band-generator-signature",
+ "name": "The Fictional Band Generator Signature Database",
+ "tagline": "The Signature treatment of band invention: the same real generator carried forward, plus Signature-original band families and impossible lineups original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

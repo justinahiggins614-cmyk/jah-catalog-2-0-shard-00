@@ -1,0 +1,15 @@
+{
+ "slug": "ai-memory-continuity-signature",
+ "name": "AI Memory and Knowledge Continuity Signature Database",
+ "tagline": "The AI Memory and Knowledge Continuity Signature Database: Permissioned task history, reusable project state, approved lessons, and persistent context \u2014 how an AI remembers work correctly across sessions. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

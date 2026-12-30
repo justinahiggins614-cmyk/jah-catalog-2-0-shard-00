@@ -1,0 +1,15 @@
+{
+ "slug": "db-creative-writing-quest",
+ "name": "The Creative Writing Quest",
+ "tagline": "Progressive writing prompts and craft lessons - from first sentences to finished stories, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

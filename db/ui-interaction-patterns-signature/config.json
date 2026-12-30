@@ -1,0 +1,15 @@
+{
+ "slug": "ui-interaction-patterns-signature",
+ "name": "User Interface and Interaction Patterns Signature Database",
+ "tagline": "The User Interface and Interaction Patterns Signature Database: Layout systems, accessibility, workflows, component behavior, and interface testing \u2014 interfaces that work for real people, with test procedures. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

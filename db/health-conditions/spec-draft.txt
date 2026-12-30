@@ -1,0 +1,3 @@
+Spec draft — Health Conditions Database
+Draft only, not filed. Slug health-conditions; 34 catalog health conditions record records (referenced). AI JAH Health Conditions Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

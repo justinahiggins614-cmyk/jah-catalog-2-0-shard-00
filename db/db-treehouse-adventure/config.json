@@ -1,0 +1,15 @@
+{
+ "slug": "db-treehouse-adventure",
+ "name": "The Treehouse Adventure Database",
+ "tagline": "Treehouses with real facts: Alnwick, Finca Bellavista, Treehouse Point, Korowai, Redwood, Ariau Towers, Minister's Treehouse, Ch\u00eane Chapelle \u2014 the canopy, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

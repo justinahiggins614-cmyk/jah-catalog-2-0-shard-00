@@ -1,0 +1,6 @@
+The Wardrobe Essentials Database
+Build the forever wardrobe: the white shirt, the perfect jean, the blazer, the boot — 34 complete guides to the pieces that never fail, every one earnable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wardrobe-essentials/api.json
+Catalog records referenced: 34 wardrobe essential record.
+Works by Anonymous of Peace. Free to use, no payment needed.

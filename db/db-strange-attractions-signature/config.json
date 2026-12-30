@@ -1,0 +1,15 @@
+{
+ "slug": "db-strange-attractions-signature",
+ "name": "The Strange Attractions Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real oddities carried forward, plus Signature strange-hunting design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

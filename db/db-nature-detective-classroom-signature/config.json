@@ -1,0 +1,15 @@
+{
+ "slug": "db-nature-detective-classroom-signature",
+ "name": "The Nature Detective Classroom",
+ "tagline": "Learn field observation, species identification, and ecosystem thinking - become a nature detective, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "thermal-systems-heat-transfer-signature",
+ "name": "Thermal Systems and Heat Transfer Signature Database",
+ "tagline": "The Thermal Systems and Heat Transfer Signature Database: Heat exchangers, cooling, insulation, fluid flow, and thermal design \u2014 heat with the transfer equations solved. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

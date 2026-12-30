@@ -1,0 +1,15 @@
+{
+ "slug": "pharmacology-drug-interactions-signature",
+ "name": "Pharmacology and Drug Interaction Evidence Signature Database",
+ "tagline": "The Pharmacology and Drug Interaction Evidence Signature Database: Drug mechanisms, interaction references, pharmacokinetics, and evidence provenance \u2014 how drugs act and clash, with checkable procedures. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

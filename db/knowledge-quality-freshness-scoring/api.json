@@ -1,0 +1,14 @@
+{
+ "slug": "knowledge-quality-freshness-scoring",
+ "name": "Knowledge Quality and Freshness Scoring Database",
+ "ai_name": "JAH Quality Scorer",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "quality scoring record",
+ "id_prefix": "JAH-KQFS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-daily-brain-challenge",
+ "name": "The Daily Brain Challenge Database",
+ "tagline": "Daily brain workouts with every answer proven - one challenge per day, 34 days of training: every record carrying the day's challenge, the solution, and a check that it holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

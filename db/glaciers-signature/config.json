@@ -1,0 +1,15 @@
+{
+ "slug": "glaciers-signature",
+ "name": "Signature Glaciers Database",
+ "tagline": "The Signature system's expanded treatment of glaciers: the same real glaciology carried forward, plus Signature-built climate analyses, fieldwork guides, and future-ice scenarios original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

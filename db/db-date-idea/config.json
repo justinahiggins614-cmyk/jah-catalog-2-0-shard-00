@@ -1,0 +1,15 @@
+{
+ "slug": "db-date-idea",
+ "name": "The Date Idea Database",
+ "tagline": "Date ideas for every stage with every plan doable - never run out of dates: every record carrying the idea, the plan, and a check that it is respectful and fun, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

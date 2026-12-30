@@ -1,0 +1,3 @@
+Spec draft — Infrastructure Maintenance and Predictive Diagnostics Database
+Draft only, not filed. Slug infrastructure-predictive-maintenance; 34 catalog predictive maintenance record records (referenced). AI JAH Maintenance Forecaster. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

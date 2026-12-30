@@ -1,0 +1,15 @@
+{
+ "slug": "db-nature-vs-technology",
+ "name": "The Nature vs. Technology Database",
+ "tagline": "Natural solutions against engineered ones - spider silk vs Kevlar, bird wings vs aircraft - judged on transparent criteria to see who solved it better. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

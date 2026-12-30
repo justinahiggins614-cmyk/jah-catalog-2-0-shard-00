@@ -1,0 +1,15 @@
+{
+ "slug": "db-build-your-first-app-signature",
+ "name": "The Build Your First App Signature Database",
+ "tagline": "From idea to installed app - guided lessons for beginners to design, build, and share their first real application, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

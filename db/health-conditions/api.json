@@ -1,0 +1,14 @@
+{
+ "slug": "health-conditions",
+ "name": "Health Conditions Database",
+ "ai_name": "JAH Health Conditions Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "health conditions record",
+ "id_prefix": "JAH-HCOND-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/health-conditions/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fallacy-detective-signature",
+ "name": "The Fallacy Detective Database Signature Database",
+ "tagline": "The Signature flaw-sight: every argument a Signature case, every fallacy a Signature catch. The full ladder from obvious flaws through sneaky ones to Signature-grade detections. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

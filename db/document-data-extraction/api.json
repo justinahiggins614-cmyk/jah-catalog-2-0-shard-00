@@ -1,0 +1,14 @@
+{
+ "slug": "document-data-extraction",
+ "name": "Document and Data Extraction Database",
+ "ai_name": "JAH Extraction Engineer",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "extraction procedure record",
+ "id_prefix": "JAH-DDE-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/document-data-extraction/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

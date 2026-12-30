@@ -1,0 +1,14 @@
+{
+ "slug": "daily-routines",
+ "name": "The Daily Routines Database",
+ "ai_name": "JAH Daily Routines Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "daily routines guide record",
+ "id_prefix": "JAH-DRTN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/daily-routines/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

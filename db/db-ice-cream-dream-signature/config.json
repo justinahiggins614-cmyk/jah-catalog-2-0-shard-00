@@ -1,0 +1,15 @@
+{
+ "slug": "db-ice-cream-dream-signature",
+ "name": "The Ice Cream Dream Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of frozen desserts: the same real techniques carried forward, plus Signature texture models and flavor labs original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

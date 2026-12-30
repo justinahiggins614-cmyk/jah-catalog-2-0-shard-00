@@ -1,0 +1,15 @@
+{
+ "slug": "robotics-design-control",
+ "name": "Robotics Design and Control Database",
+ "tagline": "The Robotics Design and Control Database: Actuators, sensors, kinematics, motion planning, control strategies, and robot integration \u2014 the math that makes machines move correctly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

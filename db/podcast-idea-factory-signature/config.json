@@ -1,0 +1,15 @@
+{
+ "slug": "podcast-idea-factory-signature",
+ "name": "The Podcast Idea Factory Signature Database",
+ "tagline": "The Signature treatment of podcast ideas: the same real factory carried forward, plus Signature-original show lanes and impossible formats original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-festival-calendar-signature",
+ "name": "The World Festival Calendar Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real festivals carried forward, plus Signature festival-travel design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

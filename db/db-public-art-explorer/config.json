@@ -1,0 +1,15 @@
+{
+ "slug": "db-public-art-explorer",
+ "name": "The Public Art Explorer Database",
+ "tagline": "Public art with real facts: Wynwood Walls, East Side Gallery, Bushwick, Hosier Lane, Bellas Artes, Shoreditch, George Town, Kreuzberg \u2014 the open-air galleries, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "db-cave-explorer",
+ "name": "The Cave Explorer Database",
+ "ai_name": "JAH Cave Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "cave record",
+ "id_prefix": "JAH-CVX-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cave-explorer/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cave-explorer/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cave-explorer/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cave-explorer/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-cave-explorer/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

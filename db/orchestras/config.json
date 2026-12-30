@@ -1,0 +1,15 @@
+{
+ "slug": "orchestras",
+ "name": "The Orchestras Database",
+ "tagline": "The orchestra from the ground up: sections and instruments, the conductor's art, great symphonies and concertos, legendary orchestras and conductors, auditions, and the concert experience - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

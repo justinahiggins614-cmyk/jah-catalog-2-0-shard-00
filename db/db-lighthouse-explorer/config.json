@@ -1,0 +1,15 @@
+{
+ "slug": "db-lighthouse-explorer",
+ "name": "The Lighthouse Explorer Database",
+ "tagline": "Lighthouses with real facts: Peggy's Cove, Lindau, Portland Head, Formentor, Split Rock, Cape Hatteras, Fastnet, Jeddah, Tourlitis \u2014 the beacons, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

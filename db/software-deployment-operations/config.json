@@ -1,0 +1,15 @@
+{
+ "slug": "software-deployment-operations",
+ "name": "Software Deployment and Operations Database",
+ "tagline": "The Software Deployment and Operations Database: Packaging, configuration, release pipelines, monitoring, rollback, and recovery \u2014 shipping software safely and recovering when it breaks. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

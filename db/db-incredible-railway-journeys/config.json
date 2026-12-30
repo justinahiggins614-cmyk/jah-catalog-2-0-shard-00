@@ -1,0 +1,15 @@
+{
+ "slug": "db-incredible-railway-journeys",
+ "name": "The Incredible Railway Journeys Database",
+ "tagline": "Railway journeys with real facts: Glacier Express, Trans-Siberian, Rocky Mountaineer, Fl\u00e5m, Bernina, Shinkansen, Orient Express, Darjeeling, Royal Scotsman \u2014 the rails, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

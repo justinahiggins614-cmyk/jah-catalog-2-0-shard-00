@@ -1,0 +1,8 @@
+{
+ "name": "The Build-Your-Own Burger Database Signature Database",
+ "short_name": "gen-build-your-own-burger-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

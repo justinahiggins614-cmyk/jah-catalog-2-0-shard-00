@@ -1,0 +1,6 @@
+The Personal Style Archetypes Database
+Discover your style archetype: the classic, the romantic, the dramatic, the natural, and more — 34 complete guides to the timeless style personalities, every one explorable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personal-style-archetypes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personal-style-archetypes/api.json
+Catalog records referenced: 34 style archetype record.
+Works by Anonymous of Peace. Free to use, no payment needed.

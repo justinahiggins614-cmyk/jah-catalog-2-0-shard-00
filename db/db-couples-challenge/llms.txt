@@ -1,0 +1,6 @@
+The Couples Challenge Database
+Couples challenges with every activity kind and connecting - grow together: every record carrying the challenge, how to play, and a check that it is positive and consent-aware, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-couples-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-couples-challenge/api.json
+Catalog records referenced: 34 couples challenge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

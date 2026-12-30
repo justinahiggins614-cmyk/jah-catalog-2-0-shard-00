@@ -1,0 +1,6 @@
+The Emblem and Crest Database
+Design symbolic emblems with real meaning: shields, badges, monograms, and seals — the language of heraldry, the psychology of symbols, and the craft of marks that carry identity for centuries. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emblem-and-crest/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/emblem-and-crest/api.json
+Catalog records referenced: 34 emblem and crest design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

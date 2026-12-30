@@ -1,0 +1,14 @@
+{
+ "slug": "knowledge-versioning",
+ "name": "The Knowledge Versioning Database",
+ "ai_name": "JAH Versioning Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "versioning record",
+ "id_prefix": "JAH-KV-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-versioning/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "famous-archaeological-sites-signature",
+ "name": "Signature Famous Archaeological Sites Database",
+ "tagline": "The Signature system's expanded treatment of archaeological sites: the same real site knowledge carried forward, plus Signature-built excavation analyses, threat assessments, and discovery-frontier explorations original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

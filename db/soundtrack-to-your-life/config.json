@@ -1,0 +1,15 @@
+{
+ "slug": "soundtrack-to-your-life",
+ "name": "The Soundtrack to Your Life Database",
+ "tagline": "Score your life like a film: eight life scenes \u2014 mornings, commutes, triumphs, heartbreaks, late nights \u2014 each with an original song, fictional artist, genre, mood, and tempo, plus a mixtape cassette to prove it. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

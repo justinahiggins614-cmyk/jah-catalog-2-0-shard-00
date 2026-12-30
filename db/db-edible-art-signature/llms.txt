@@ -1,0 +1,6 @@
+The Edible Art Database Signature Database
+The Signature system's expanded treatment of edible art: the same real techniques carried forward, plus Signature studios that plan pieces and portfolios original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-art-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-edible-art-signature/api.json
+Catalog records referenced: 34 edible art record.
+Works by Anonymous of Peace. Free to use, no payment needed.

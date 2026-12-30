@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-great-bridges",
+ "name": "The World's Great Bridges Database",
+ "tagline": "Great bridges with real facts: Golden Gate, Tower Bridge, Millau, Sydney Harbour, Akashi Kaikyo, Danyang-Kunshan, Brooklyn, Ponte Vecchio, Rialto \u2014 the spans, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

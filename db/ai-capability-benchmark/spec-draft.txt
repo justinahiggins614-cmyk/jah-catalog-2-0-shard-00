@@ -1,0 +1,3 @@
+Spec draft — Universal AI Capability Benchmark Database
+Draft only, not filed. Slug ai-capability-benchmark; 34 catalog capability benchmark task records (referenced). AI JAH Capability Benchmarker. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

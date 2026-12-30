@@ -1,0 +1,6 @@
+Knowledge Quality and Freshness Scoring Database
+The Knowledge Quality and Freshness Scoring Database: Completeness, correctness checks, duplication, freshness, and confidence calibration — scoring knowledge so the network knows what to trust. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog quality scoring record records (referenced, not copied here).
+AI: JAH Quality Scorer
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-quality-freshness-scoring/
+Works by Anonymous of Peace. Free to use, no payment needed.

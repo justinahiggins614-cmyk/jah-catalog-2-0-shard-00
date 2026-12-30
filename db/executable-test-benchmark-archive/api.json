@@ -1,0 +1,14 @@
+{
+ "slug": "executable-test-benchmark-archive",
+ "name": "Executable Test and Benchmark Archive Database",
+ "ai_name": "JAH Benchmark Runner",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "executable test record",
+ "id_prefix": "JAH-ETBA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/executable-test-benchmark-archive/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

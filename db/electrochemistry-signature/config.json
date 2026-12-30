@@ -1,0 +1,15 @@
+{
+ "slug": "electrochemistry-signature",
+ "name": "The Signature Electrochemistry Database",
+ "tagline": "The science where electricity meets chemistry: batteries, corrosion, electroplating, fuel cells, and sensors - with the potentials, kinetics, and methods the field runs on. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-animal-superpowers-signature",
+ "name": "The Animal Superpowers Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real superpowers carried forward, plus Signature analysis of the engineering principles behind them and original Signature superpower scenarios, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

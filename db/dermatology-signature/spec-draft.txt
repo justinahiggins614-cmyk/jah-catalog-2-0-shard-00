@@ -1,0 +1,3 @@
+Spec draft — Dermatology Signature Database
+Draft only, not filed. Slug dermatology-signature; 34 catalog dermatology record records (referenced). AI JAH Dermatology Guide Signature. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

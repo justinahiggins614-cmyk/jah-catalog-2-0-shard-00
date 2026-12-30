@@ -1,0 +1,6 @@
+The Record Conflict Reconciliation Database
+When records disagree: source-authority hierarchies, conflict case records, resolution decisions, and unresolved-discrepancy queues - every competing version heard, weighed, and resolved in writing, at any scale. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/record-conflict-reconciliation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/record-conflict-reconciliation/api.json
+Catalog records referenced: 34 conflict reconciliation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

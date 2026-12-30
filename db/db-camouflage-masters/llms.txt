@@ -1,0 +1,6 @@
+The Camouflage Masters Database
+Nature's masters of disguise with real science: cuttlefish, leaf-tailed geckos, stick insects, mimic octopus, chameleons (honestly), flatfish — strategies, mechanisms, and how to spot them, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-camouflage-masters/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-camouflage-masters/api.json
+Catalog records referenced: 34 camouflage record.
+Works by Anonymous of Peace. Free to use, no payment needed.

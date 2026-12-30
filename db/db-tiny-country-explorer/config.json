@@ -1,0 +1,15 @@
+{
+ "slug": "db-tiny-country-explorer",
+ "name": "The Tiny Country Explorer Database",
+ "tagline": "Tiny countries with real facts: Vatican City, Monaco, San Marino, Liechtenstein, Nauru, Tuvalu, Palau, Andorra, Malta \u2014 the microstates, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

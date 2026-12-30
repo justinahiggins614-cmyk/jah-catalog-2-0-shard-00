@@ -1,0 +1,15 @@
+{
+ "slug": "miners",
+ "name": "The Miners Database",
+ "tagline": "The miner's trade from the ground up: what miners do, their tools and safety gear, mining methods, training and certification, labor history, and the economics of the pit - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

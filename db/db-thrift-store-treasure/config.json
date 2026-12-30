@@ -1,0 +1,15 @@
+{
+ "slug": "db-thrift-store-treasure",
+ "name": "The Thrift Store Treasure Database",
+ "tagline": "Hunt treasure, pay pennies: 34 complete thrifting guides \u2014 finding, judging, and reviving secondhand gems, every one a steal. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

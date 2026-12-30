@@ -1,0 +1,15 @@
+{
+ "slug": "electrical-grid-power-systems-signature",
+ "name": "Electrical Grid and Power Systems Signature Database",
+ "tagline": "The Electrical Grid and Power Systems Signature Database: Grid components, load flows, protection, reliability, and power system analysis \u2014 the grid with the power-flow math worked out. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

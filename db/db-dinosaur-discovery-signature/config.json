@@ -1,0 +1,15 @@
+{
+ "slug": "db-dinosaur-discovery-signature",
+ "name": "The Dinosaur Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real dinosaurs carried forward, plus Signature biomechanics analysis and discovery tracking, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

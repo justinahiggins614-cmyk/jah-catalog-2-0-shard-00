@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-festival-calendar",
+ "name": "The World Festival Calendar Database",
+ "tagline": "Festivals with real facts: Rio Carnival, Oktoberfest, Diwali, Chinese New Year, Mardi Gras, Holi, La Tomatina, Day of the Dead, Glastonbury \u2014 the celebrations, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

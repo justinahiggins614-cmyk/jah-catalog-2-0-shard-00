@@ -1,0 +1,15 @@
+{
+ "slug": "db-outfit-remix",
+ "name": "The Outfit Remix Database",
+ "tagline": "New outfits from clothes you already own: 34 complete remix methods that turn your existing wardrobe into fresh looks, every one mixable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

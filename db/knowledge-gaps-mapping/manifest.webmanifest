@@ -1,0 +1,8 @@
+{
+ "name": "Knowledge Gaps and Coverage Mapping Database",
+ "short_name": "knowledge-gaps-mapping",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

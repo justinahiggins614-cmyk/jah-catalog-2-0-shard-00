@@ -1,0 +1,6 @@
+The Electricians Database
+The electrical trade: wiring, circuits, panels, motors, and code - the knowledge, skills, and safety practices of the electricians who power buildings, from apprenticeship to master. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electricians/api.json
+Catalog records referenced: 34 electrician trade record.
+Works by Anonymous of Peace. Free to use, no payment needed.

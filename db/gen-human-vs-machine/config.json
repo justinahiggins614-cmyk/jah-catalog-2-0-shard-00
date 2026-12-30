@@ -1,0 +1,15 @@
+{
+ "slug": "gen-human-vs-machine",
+ "name": "The Human vs. Machine Database",
+ "tagline": "Human skill against machine capability - memory, chess, diagnosis, dexterity - each challenge scored on transparent criteria by a real working generator. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-animal-architects",
+ "name": "The Animal Architects Database",
+ "tagline": "Nature's builders with real science: beavers, termites, weaver birds, bowerbirds, honeybees, corals, pufferfish \u2014 structures, engineering, and ecosystem effects, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

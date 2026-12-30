@@ -1,0 +1,15 @@
+{
+ "slug": "teen-fashion",
+ "name": "The Teen Fashion Database",
+ "tagline": "Dress your years: trends, self-expression, and budget smarts for teens - 34 complete guides to teen fashion, every one authentic. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

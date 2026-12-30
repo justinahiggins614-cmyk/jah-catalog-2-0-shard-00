@@ -1,0 +1,6 @@
+The Nature Detective Classroom
+Learn field observation, species identification, and ecosystem thinking - become a nature detective, with self-check drills in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-nature-detective-classroom/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-nature-detective-classroom/api.json
+Catalog records referenced: 34 nature lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Luxury Fashion Signature Database
+The Signature treatment of luxury fashion: the same real luxury knowledge carried forward, plus Signature-original luxury philosophies original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/luxury-fashion-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/luxury-fashion-signature/api.json
+Catalog records referenced: 34 luxury fashion record.
+Works by Anonymous of Peace. Free to use, no payment needed.

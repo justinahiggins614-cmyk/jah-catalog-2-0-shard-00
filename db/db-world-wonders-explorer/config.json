@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-wonders-explorer",
+ "name": "The World Wonders Explorer Database",
+ "tagline": "World wonders with real facts: Grand Canyon, Great Barrier Reef, Machu Picchu, Northern Lights, Victoria Falls, Parthenon, Serengeti, Everest, Amazon, Taj Mahal \u2014 the remarkable places, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

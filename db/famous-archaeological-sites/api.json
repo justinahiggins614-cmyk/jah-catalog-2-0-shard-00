@@ -1,0 +1,14 @@
+{
+ "slug": "famous-archaeological-sites",
+ "name": "The Famous Archaeological Sites Database",
+ "ai_name": "JAH Archaeological Sites Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "archaeological site record",
+ "id_prefix": "JAH-ARCHS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

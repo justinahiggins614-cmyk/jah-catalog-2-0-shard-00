@@ -1,0 +1,6 @@
+The Fashion Challenge Wheel
+Spin the wheel, take the challenge: 34 complete style challenges that push your fashion comfort zone, every one playable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-challenge-wheel/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-challenge-wheel/api.json
+Catalog records referenced: 34 fashion challenge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

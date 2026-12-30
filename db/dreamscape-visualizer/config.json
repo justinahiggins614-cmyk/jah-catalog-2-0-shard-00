@@ -1,0 +1,15 @@
+{
+ "slug": "dreamscape-visualizer",
+ "name": "The Dreamscape Visualizer Database",
+ "tagline": "Convert dream descriptions into visual scenes: translate the logic, light, and emotion of dreams into compositions \u2014 palettes of the sleeping mind, architectures of memory, and the techniques that paint what was never seen awake. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

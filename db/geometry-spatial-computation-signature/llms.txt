@@ -1,0 +1,6 @@
+Geometry and Spatial Computation Signature Database
+The Geometry and Spatial Computation Signature Database: Geometric primitives, transformations, intersections, coordinate systems, and spatial algorithms — computing with shape, exactly. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-spatial-computation-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-spatial-computation-signature/api.json
+Catalog records referenced: 34 geometry computation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

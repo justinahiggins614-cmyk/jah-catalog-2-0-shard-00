@@ -1,0 +1,15 @@
+{
+ "slug": "printmaking-signature",
+ "name": "Signature Printmaking Database",
+ "tagline": "The Signature system's expanded treatment of printmaking: the same real print knowledge carried forward, plus Signature-built technique comparisons, non-toxic innovations, and hybrid digital workflows original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

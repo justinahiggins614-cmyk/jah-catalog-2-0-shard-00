@@ -1,0 +1,15 @@
+{
+ "slug": "chefs-signature",
+ "name": "Signature Chefs Database",
+ "tagline": "The Signature system's expanded treatment of the chef's profession: the same real culinary knowledge carried forward, plus Signature-built technique masterclasses, menu architectures, and future-kitchen designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

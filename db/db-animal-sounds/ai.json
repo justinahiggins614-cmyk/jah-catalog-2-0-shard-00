@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Sound Archivist",
+ "slug": "db-animal-sounds",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

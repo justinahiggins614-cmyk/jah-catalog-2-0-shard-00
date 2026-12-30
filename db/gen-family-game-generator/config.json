@@ -1,0 +1,15 @@
+{
+ "slug": "gen-family-game-generator",
+ "name": "The Family Game Generator Database",
+ "tagline": "Family game night, solved forever - real quiz rounds with answers at the bottom, scavenger hunts with scoring, charades decks by difficulty, and story builders with twist cards: every record a complete playable game, plus a real generator that creates a brand-new game on every run, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

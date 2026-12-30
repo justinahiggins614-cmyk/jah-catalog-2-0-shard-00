@@ -1,0 +1,6 @@
+The Guess the Instrument Database
+Test and train instrument recognition: sound clues, family trees, quiz rounds, and listening challenges — 34 complete games from easy winds to impossible hybrids. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/guess-the-instrument/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/guess-the-instrument/api.json
+Catalog records referenced: 34 guess the instrument record.
+Works by Anonymous of Peace. Free to use, no payment needed.

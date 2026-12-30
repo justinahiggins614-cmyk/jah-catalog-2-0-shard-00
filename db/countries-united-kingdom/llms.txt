@@ -1,0 +1,6 @@
+The United Kingdom Database
+The United Kingdom, record by record: four nations on one island, 67 million people, the unwritten constitution and Westminster, a $3.3T services economy, empire to Brexit history, and Beatles-to-Bond culture — thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-united-kingdom/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-united-kingdom/api.json
+Catalog records referenced: 34 United Kingdom country record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

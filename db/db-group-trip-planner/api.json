@@ -1,0 +1,14 @@
+{
+ "slug": "db-group-trip-planner",
+ "name": "The Group Trip Planner Database",
+ "ai_name": "JAH Group Trip Planner Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "trip plan record",
+ "id_prefix": "JAH-GROTRIPLA-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-group-trip-planner/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

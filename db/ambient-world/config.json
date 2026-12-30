@@ -1,0 +1,15 @@
+{
+ "slug": "ambient-world",
+ "name": "The Ambient World Database",
+ "tagline": "Build immersive ambient sound worlds: drone design, field recording, generative systems, and deep-listening spaces \u2014 34 complete guides to music that is a place. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

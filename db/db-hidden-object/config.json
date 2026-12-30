@@ -1,0 +1,15 @@
+{
+ "slug": "db-hidden-object",
+ "name": "The Hidden Object Database",
+ "tagline": "Hidden object hunts with every find verified - spot what hides in plain sight: every record carrying the scene, the hidden items, where they hide, and a check that the hunt is fair, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

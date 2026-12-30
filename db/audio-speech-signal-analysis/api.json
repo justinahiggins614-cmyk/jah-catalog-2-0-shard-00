@@ -1,0 +1,14 @@
+{
+ "slug": "audio-speech-signal-analysis",
+ "name": "Audio, Speech, and Signal Analysis Database",
+ "ai_name": "JAH Signal Analyst",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "signal analysis record",
+ "id_prefix": "JAH-ASIG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/audio-speech-signal-analysis/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Legendary Sandwich Database
+Legendary sandwiches from every tradition: architecture, breads, spreads, deli classics, global icons, pressed and stuffed masterpieces — 34 complete records taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-legendary-sandwich/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-legendary-sandwich/api.json
+Catalog records referenced: 34 sandwich record.
+Works by Anonymous of Peace. Free to use, no payment needed.

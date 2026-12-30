@@ -1,0 +1,8 @@
+{
+ "name": "The Ambient World Database",
+ "short_name": "ambient-world",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

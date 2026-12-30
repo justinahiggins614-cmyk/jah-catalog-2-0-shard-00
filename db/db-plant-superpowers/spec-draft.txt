@@ -1,0 +1,3 @@
+Spec draft — The Plant Superpowers Database
+Draft only, not filed. Slug db-plant-superpowers; 34 catalog plant superpower record records (referenced). AI JAH Plant Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

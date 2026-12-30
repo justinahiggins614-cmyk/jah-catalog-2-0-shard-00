@@ -1,0 +1,6 @@
+Operating System and Runtime Engineering Database
+The Operating System and Runtime Engineering Database: Processes, memory, filesystems, drivers, portable runtimes, and system integration — the machinery software runs on, made inspectable. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/os-runtime-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/os-runtime-engineering/api.json
+Catalog records referenced: 34 runtime engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

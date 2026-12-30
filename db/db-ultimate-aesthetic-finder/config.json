@@ -1,0 +1,15 @@
+{
+ "slug": "db-ultimate-aesthetic-finder",
+ "name": "The Ultimate Aesthetic Finder",
+ "tagline": "Discover the aesthetic that is truly yours: 34 complete guides to finding, defining, and living your personal aesthetic, every one discoverable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

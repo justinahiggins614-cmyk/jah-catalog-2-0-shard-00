@@ -1,0 +1,15 @@
+{
+ "slug": "audio-adventure",
+ "name": "The Audio Adventure Database",
+ "tagline": "Create immersive audio adventures: binaural journeys, interactive sound stories, and sonic quests \u2014 34 complete guides to adventures you hear, every one explorable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

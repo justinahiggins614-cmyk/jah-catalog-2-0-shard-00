@@ -1,0 +1,6 @@
+The Infinite AI Video Games Future Technology Database
+Games that generate new worlds, quests, characters, and dialogue dynamically - from the first electronic games to AI-built infinite worlds.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-51-infinite-ai-video-games/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-51-infinite-ai-video-games/api.json
+Catalog records referenced: 34 infinite AI video game record.
+Works by Anonymous of Peace. Free to use, no payment needed.

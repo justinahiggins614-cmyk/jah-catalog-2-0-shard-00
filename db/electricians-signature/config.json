@@ -1,0 +1,15 @@
+{
+ "slug": "electricians-signature",
+ "name": "The Signature Electricians Database",
+ "tagline": "The electrical trade: wiring, circuits, panels, motors, and code - the knowledge, skills, and safety practices of the electricians who power buildings, from apprenticeship to master. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

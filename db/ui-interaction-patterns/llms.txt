@@ -1,0 +1,6 @@
+User Interface and Interaction Patterns Database
+The User Interface and Interaction Patterns Database: Layout systems, accessibility, workflows, component behavior, and interface testing — interfaces that work for real people, with test procedures. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ui-interaction-patterns/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ui-interaction-patterns/api.json
+Catalog records referenced: 34 interaction pattern record.
+Works by Anonymous of Peace. Free to use, no payment needed.

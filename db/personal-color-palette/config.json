@@ -1,0 +1,15 @@
+{
+ "slug": "personal-color-palette",
+ "name": "The Personal Color Palette Database",
+ "tagline": "Find the colors that love you back: seasonal color analysis with undertones, six-swatch palettes with hex codes, best neutrals, and colors to avoid \u2014 every seed a palette built for self-expression. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

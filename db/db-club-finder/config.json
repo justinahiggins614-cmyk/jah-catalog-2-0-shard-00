@@ -1,0 +1,15 @@
+{
+ "slug": "db-club-finder",
+ "name": "The Club Finder Database",
+ "tagline": "Club-finding guides with every path actionable - find your people: every record carrying the interest, where to look, the first step, and a check that the advice is concrete, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

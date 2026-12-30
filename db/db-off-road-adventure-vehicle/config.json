@@ -1,0 +1,15 @@
+{
+ "slug": "db-off-road-adventure-vehicle",
+ "name": "The Off-Road Adventure Vehicle Database",
+ "tagline": "Go where roads end: 34 complete off-road adventure guides \u2014 machines, skills, and expeditions \u2014 every one trail-ready. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

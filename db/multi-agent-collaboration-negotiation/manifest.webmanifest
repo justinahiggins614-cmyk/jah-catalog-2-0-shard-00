@@ -1,0 +1,8 @@
+{
+ "name": "Multi-Agent Collaboration and Negotiation Database",
+ "short_name": "multi-agent-collaboration-negotiation",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

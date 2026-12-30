@@ -1,0 +1,8 @@
+{
+ "name": "Database Schema and Query Optimization Signature Database",
+ "short_name": "database-query-optimization-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

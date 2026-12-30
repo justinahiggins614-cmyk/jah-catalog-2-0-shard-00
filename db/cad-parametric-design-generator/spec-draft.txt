@@ -1,0 +1,3 @@
+Spec draft — CAD and Parametric Design Generator Database
+Draft only, not filed. Slug cad-parametric-design-generator; 34 catalog parametric design record records (referenced). AI JAH Parametric Designer. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

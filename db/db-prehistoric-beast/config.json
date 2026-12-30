@@ -1,0 +1,15 @@
+{
+ "slug": "db-prehistoric-beast",
+ "name": "The Prehistoric Beast Database",
+ "tagline": "Real prehistoric beasts with real science: mammoths, saber-toothed cats, giant sloths, terror birds, megalodon, dire wolves, and more \u2014 the Ice Age and beyond, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

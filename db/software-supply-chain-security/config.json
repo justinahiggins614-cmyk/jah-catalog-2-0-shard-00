@@ -1,0 +1,15 @@
+{
+ "slug": "software-supply-chain-security",
+ "name": "Software Supply-Chain Security Database",
+ "tagline": "The Software Supply-Chain Security Database: Package provenance, software bills of materials, dependency risk, and build integrity \u2014 trusting the software you did not write, verifiably. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

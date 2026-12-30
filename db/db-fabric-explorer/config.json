@@ -1,0 +1,15 @@
+{
+ "slug": "db-fabric-explorer",
+ "name": "The Fabric Explorer",
+ "tagline": "Know cloth like a master: 34 complete fabric guides \u2014 fibers, weaves, and care \u2014 every one touchable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

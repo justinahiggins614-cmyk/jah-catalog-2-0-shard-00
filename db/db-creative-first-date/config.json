@@ -1,0 +1,15 @@
+{
+ "slug": "db-creative-first-date",
+ "name": "The Creative First Date Database",
+ "tagline": "Creative first date ideas with every plan doable - make the first impression count: every record carrying the idea, the plan, and a check that it is respectful and low-pressure, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

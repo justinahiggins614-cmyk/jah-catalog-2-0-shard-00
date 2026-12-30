@@ -1,0 +1,15 @@
+{
+ "slug": "style-guide",
+ "name": "The Style Guide Database",
+ "tagline": "Find and refine your personal style: silhouettes, proportions, color, and confidence \u2014 34 complete guides from first principles to signature looks, every one wearable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

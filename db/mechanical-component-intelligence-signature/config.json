@@ -1,0 +1,15 @@
+{
+ "slug": "mechanical-component-intelligence-signature",
+ "name": "Mechanical Component and Assembly Intelligence Signature Database",
+ "tagline": "The Mechanical Component and Assembly Intelligence Signature Database: Components, tolerances, material requirements, interfaces, and assembly procedures \u2014 the working numbers behind every mechanical assembly. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

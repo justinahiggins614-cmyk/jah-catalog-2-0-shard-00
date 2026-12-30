@@ -1,0 +1,15 @@
+{
+ "slug": "gen-food-presentation-studio",
+ "name": "The Food Presentation Studio Database",
+ "tagline": "The food presentation studio: plates as canvas, color balance, height, sauce techniques, garnish, styles from fine dining to rustic, and 34 complete sample plans \u2014 every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

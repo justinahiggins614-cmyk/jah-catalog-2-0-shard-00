@@ -1,0 +1,6 @@
+The Night Sky Travel Database Signature Database
+The Signature system's expanded treatment: the same real skies carried forward, plus Signature stargazing-trip design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-night-sky-travel-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-night-sky-travel-signature/api.json
+Catalog records referenced: 34 night sky record.
+Works by Anonymous of Peace. Free to use, no payment needed.

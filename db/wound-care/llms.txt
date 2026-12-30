@@ -1,0 +1,6 @@
+Wound Care Database
+Cleaning, dressing, and monitoring wounds of every common kind: an educational guide.  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/api.json
+Catalog records referenced: 34 wound care record.
+Works by Anonymous of Peace. Free to use, no payment needed.

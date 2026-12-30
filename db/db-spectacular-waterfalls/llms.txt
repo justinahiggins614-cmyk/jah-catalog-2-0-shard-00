@@ -1,0 +1,6 @@
+The Spectacular Waterfalls Database
+Waterfalls with real facts: Angel Falls, Niagara, Iguazu, Yosemite, Plitvice, Kaieteur, Dettifoss, Ban Gioc, Multnomah — the spectacular falls, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-spectacular-waterfalls/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-spectacular-waterfalls/api.json
+Catalog records referenced: 34 waterfall record.
+Works by Anonymous of Peace. Free to use, no payment needed.

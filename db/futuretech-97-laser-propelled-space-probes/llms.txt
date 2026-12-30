@@ -1,0 +1,6 @@
+The Laser-Propelled Space Probes Future Technology Database
+Space probes pushed by laser light on sails - from Kepler to everyday laser sails.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-97-laser-propelled-space-probes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-97-laser-propelled-space-probes/api.json
+Catalog records referenced: 34 laser-propelled probe record.
+Works by Anonymous of Peace. Free to use, no payment needed.

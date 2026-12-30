@@ -1,0 +1,6 @@
+The Conversation Starter Database
+Conversation starters with every opener tested - break the ice kindly: every record carrying the starter, when to use it, and a check that it is warm and open, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-conversation-starter/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-conversation-starter/api.json
+Catalog records referenced: 34 conversation starter record.
+Works by Anonymous of Peace. Free to use, no payment needed.

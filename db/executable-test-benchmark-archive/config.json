@@ -1,0 +1,15 @@
+{
+ "slug": "executable-test-benchmark-archive",
+ "name": "Executable Test and Benchmark Archive Database",
+ "tagline": "The Executable Test and Benchmark Archive Database: Runnable tests, expected outputs, performance baselines, and reproducibility metadata \u2014 tests that execute, not tests that describe. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

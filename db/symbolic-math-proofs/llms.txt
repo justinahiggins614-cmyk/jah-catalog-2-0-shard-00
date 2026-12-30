@@ -1,0 +1,6 @@
+Symbolic Mathematics and Proofs Database
+The Symbolic Mathematics and Proofs Database: Symbolic expressions, theorem statements, step-by-step derivations, and proof-verification procedures — mathematics you can check. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/symbolic-math-proofs/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/symbolic-math-proofs/api.json
+Catalog records referenced: 34 proof record.
+Works by Anonymous of Peace. Free to use, no payment needed.

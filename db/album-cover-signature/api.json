@@ -1,0 +1,14 @@
+{
+ "slug": "album-cover-signature",
+ "name": "The Album Cover Signature Database",
+ "ai_name": "JAH Album Cover Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "album cover record",
+ "id_prefix": "JAH-ALCVS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

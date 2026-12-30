@@ -1,0 +1,15 @@
+{
+ "slug": "db-greatest-inventions-tournament",
+ "name": "The Greatest Inventions Tournament Database",
+ "tagline": "Inventions face off bracket-style - wheel vs internet, penicillin vs vaccine - judged on transparent criteria until one champion remains. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

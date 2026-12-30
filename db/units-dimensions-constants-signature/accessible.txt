@@ -1,0 +1,6 @@
+Units, Dimensions, and Physical Constants Signature Database
+The Units, Dimensions, and Physical Constants Signature Database: Unit conversion, dimensional analysis, constant provenance, and consistency checks — never mix up units again, with executable converters. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog units and constants record records (referenced, not copied here).
+AI: JAH Units Librarian (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/units-dimensions-constants-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

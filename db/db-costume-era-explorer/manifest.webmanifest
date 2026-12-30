@@ -1,0 +1,8 @@
+{
+ "name": "The Costume Era Explorer",
+ "short_name": "db-costume-era-explorer",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

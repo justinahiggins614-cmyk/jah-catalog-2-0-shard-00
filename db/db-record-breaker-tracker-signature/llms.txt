@@ -1,0 +1,6 @@
+The Record Breaker Tracker Signature Database
+World records and their challengers - fastest, biggest, longest - judged on transparent criteria of achievement. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-record-breaker-tracker-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-record-breaker-tracker-signature/api.json
+Catalog records referenced: 34 record showdown record.
+Works by Anonymous of Peace. Free to use, no payment needed.

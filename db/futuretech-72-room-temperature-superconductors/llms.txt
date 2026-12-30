@@ -1,0 +1,6 @@
+The Room-Temperature Superconductors Future Technology Database
+Materials that conduct electricity without resistance at everyday temperatures - from Onnes to the lossless civilization.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-72-room-temperature-superconductors/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-72-room-temperature-superconductors/api.json
+Catalog records referenced: 34 room-temperature superconductor record.
+Works by Anonymous of Peace. Free to use, no payment needed.

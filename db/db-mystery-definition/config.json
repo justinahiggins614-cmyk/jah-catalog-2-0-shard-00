@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-definition",
+ "name": "The Mystery Definition Database",
+ "tagline": "Mystery definitions with the word revealed - guess the word from its definition: every record carrying the clues, the answer, and a check that the definition fits, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Best Material for the Job Signature Database
+Materials compared by strength, weight, cost, and durability - steel vs aluminum, wood vs plastic - judged on transparent criteria for real selection decisions. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-material-for-the-job-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-material-for-the-job-signature/api.json
+Catalog records referenced: 34 material selection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

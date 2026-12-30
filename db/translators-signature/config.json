@@ -1,0 +1,15 @@
+{
+ "slug": "translators-signature",
+ "name": "Signature Translators Database",
+ "tagline": "The Signature system's expanded treatment of the translator's profession: the same real translation knowledge carried forward, plus Signature-built translation theory explorations, untranslatable-handling frameworks, and future-of-the-profession designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

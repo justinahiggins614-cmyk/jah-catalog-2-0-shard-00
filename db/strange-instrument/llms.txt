@@ -1,0 +1,6 @@
+The Strange Instrument Database
+Explore unusual real musical instruments from every continent and century: theremins and waterphones, nyckelharpas and yaybahars — how each is played, who invented it, and what it sounds like, all fact-checked. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/api.json
+Catalog records referenced: 34 musical instrument record.
+Works by Anonymous of Peace. Free to use, no payment needed.

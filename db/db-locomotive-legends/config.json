@@ -1,0 +1,15 @@
+{
+ "slug": "db-locomotive-legends",
+ "name": "The Locomotive Legends Database",
+ "tagline": "The iron horses of history: 34 complete guides to legendary locomotives \u2014 steam, diesel, and electric icons \u2014 every one historic. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

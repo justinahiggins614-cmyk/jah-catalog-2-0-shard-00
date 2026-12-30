@@ -1,0 +1,15 @@
+{
+ "slug": "cosmetologists-signature",
+ "name": "Signature Cosmetologists Database",
+ "tagline": "The Signature system's expanded treatment of cosmetology: the same real beauty knowledge carried forward, plus Signature-built technique masterclasses, consultation frameworks, and future-salon designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

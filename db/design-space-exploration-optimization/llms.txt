@@ -1,0 +1,6 @@
+Design-Space Exploration and Optimization Database
+The Design-Space Exploration and Optimization Database: Generates alternative designs, explores parameters, and ranks candidates against constraints — searching the space of what could work. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/design-space-exploration-optimization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/design-space-exploration-optimization/api.json
+Catalog records referenced: 34 design exploration record.
+Works by Anonymous of Peace. Free to use, no payment needed.

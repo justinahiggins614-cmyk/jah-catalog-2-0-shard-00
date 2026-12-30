@@ -1,0 +1,15 @@
+{
+ "slug": "zookeepers-signature",
+ "name": "Signature Zookeepers Database",
+ "tagline": "The Signature system's expanded treatment of the zookeeper's trade: the same real animal-care knowledge carried forward, plus Signature-built enrichment designs, welfare frameworks, and conservation scenarios original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

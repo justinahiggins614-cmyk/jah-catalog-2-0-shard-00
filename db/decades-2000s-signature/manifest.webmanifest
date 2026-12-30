@@ -1,0 +1,8 @@
+{
+ "name": "The 2000s Signature Database",
+ "short_name": "decades-2000s-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

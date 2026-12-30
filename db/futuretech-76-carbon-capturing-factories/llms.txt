@@ -1,0 +1,6 @@
+The Carbon-Capturing Factories Future Technology Database
+Industrial facilities designed to capture carbon dioxide from air or emissions - from amine scrubbing to gigaton removal.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-76-carbon-capturing-factories/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-76-carbon-capturing-factories/api.json
+Catalog records referenced: 34 carbon-capturing factory record.
+Works by Anonymous of Peace. Free to use, no payment needed.

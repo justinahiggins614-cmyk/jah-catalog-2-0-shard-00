@@ -1,0 +1,15 @@
+{
+ "slug": "db-oldest-things-signature",
+ "name": "The Oldest Things Signature Database",
+ "tagline": "Age records for living things, human creations, and the cosmos itself - judged on transparent criteria so every 'oldest' claim shows its evidence. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

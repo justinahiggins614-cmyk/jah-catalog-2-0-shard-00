@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-78-space-based-solar-power",
+ "name": "The Space-Based Solar Power Future Technology Database",
+ "tagline": "Collecting solar energy in orbit and transmitting it to Earth - from Asimov to the beamed civilization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

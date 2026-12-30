@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-83-optical-computing",
+ "name": "The Optical Computing Future Technology Database",
+ "tagline": "Computing with photons instead of electrons - from the laser to everyday light computing.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

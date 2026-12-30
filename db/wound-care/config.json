@@ -1,0 +1,15 @@
+{
+ "slug": "wound-care",
+ "name": "Wound Care Database",
+ "tagline": "Cleaning, dressing, and monitoring wounds of every common kind: an educational guide.  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

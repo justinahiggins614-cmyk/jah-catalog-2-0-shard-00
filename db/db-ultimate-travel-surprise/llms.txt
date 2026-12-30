@@ -1,0 +1,6 @@
+The Ultimate Travel Surprise Database
+Travel surprises with real facts: mystery flights, blind boxes, proposal trips, anniversaries, honeymoons, birthdays, graduations — the delightful unknown, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-travel-surprise/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-travel-surprise/api.json
+Catalog records referenced: 34 travel surprise record.
+Works by Anonymous of Peace. Free to use, no payment needed.

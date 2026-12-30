@@ -1,0 +1,6 @@
+The Animal Architects Database
+Nature's builders with real science: beavers, termites, weaver birds, bowerbirds, honeybees, corals, pufferfish — structures, engineering, and ecosystem effects, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-architects/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-architects/api.json
+Catalog records referenced: 34 animal architecture record.
+Works by Anonymous of Peace. Free to use, no payment needed.

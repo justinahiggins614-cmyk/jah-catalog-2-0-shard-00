@@ -1,0 +1,15 @@
+{
+ "slug": "universal-validation-library",
+ "name": "Universal Validation and Testing Library Database",
+ "tagline": "The Universal Validation and Testing Library Database: Test cases, assertions, verification procedures, regression tests, and independent result checks \u2014 the shared library for proving results are right. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

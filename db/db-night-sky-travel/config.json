@@ -1,0 +1,15 @@
+{
+ "slug": "db-night-sky-travel",
+ "name": "The Night Sky Travel Database",
+ "tagline": "Night skies with real facts: Atacama, Mauna Kea, Namib, Aoraki Mackenzie, La Palma, Big Bend, Warrumbungle, Pic du Midi, Death Valley \u2014 the dark destinations, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

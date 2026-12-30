@@ -1,0 +1,15 @@
+{
+ "slug": "database-cost-accounting",
+ "name": "The Database Cost Accounting Database",
+ "tagline": "What every database really costs: storage, compute, bandwidth, indexing, generation, and retrieval cost records per database - with allocation models, ledgers, and the Signature-grade discipline of accounting for every byte and every query. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-everyday-automation",
+ "name": "The Everyday Automation Database",
+ "tagline": "Automate the ordinary: 34 complete everyday automation guides \u2014 home, work, and life on autopilot \u2014 every one practical. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

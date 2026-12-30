@@ -1,0 +1,6 @@
+The Volumetric Displays Future Technology Database
+Technologies that produce three-dimensional visual imagery with depth - from stage ghosts to everyday volumetric displays.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-57-volumetric-displays/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-57-volumetric-displays/api.json
+Catalog records referenced: 34 volumetric display record.
+Works by Anonymous of Peace. Free to use, no payment needed.

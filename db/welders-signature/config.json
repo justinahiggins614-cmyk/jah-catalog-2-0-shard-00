@@ -1,0 +1,15 @@
+{
+ "slug": "welders-signature",
+ "name": "The Signature Welders Database",
+ "tagline": "The welding trade: processes, metallurgy, joints, inspection, and safety - the knowledge and hands of the welders who fuse the world together, from first arc strike to coded pipe. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

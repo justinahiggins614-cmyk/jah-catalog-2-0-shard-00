@@ -1,0 +1,6 @@
+Signature Elevator Mechanics Database
+The Signature system's expanded treatment of the elevator mechanic's trade: the same real elevator knowledge carried forward, plus Signature-built troubleshooting scenarios, modernization designs, and next-generation lift concepts original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elevator-mechanics-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/elevator-mechanics-signature/api.json
+Catalog records referenced: 34 elevator mechanics profession record.
+Works by Anonymous of Peace. Free to use, no payment needed.

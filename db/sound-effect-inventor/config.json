@@ -1,0 +1,15 @@
+{
+ "slug": "sound-effect-inventor",
+ "name": "The Sound Effect Inventor Database",
+ "tagline": "Invent original sound effects on demand: impacts, whooshes, ambiences, textures, creatures, and sci-fi \u2014 each with a four-layer recipe, processing moves, recording setup, use case, and waveform visualization. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

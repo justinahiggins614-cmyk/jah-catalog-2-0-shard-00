@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-75-artificial-photosynthesis",
+ "name": "The Artificial Photosynthesis Future Technology Database",
+ "tagline": "Technologies aiming to mimic natural photosynthesis to produce fuels and chemicals from sunlight - from Priestley to solar fuel.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

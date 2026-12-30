@@ -1,0 +1,14 @@
+{
+ "slug": "hypothesis-experiment-generator",
+ "name": "Research Hypothesis and Experiment Generator Database",
+ "ai_name": "JAH Experiment Designer",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "experiment design record",
+ "id_prefix": "JAH-HEG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/hypothesis-experiment-generator/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-public-speaking-simulator-signature",
+ "name": "The Public Speaking Simulator",
+ "tagline": "Generate presentation scenarios and practice delivery - from first talk to keynote, with self-check drills in every record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

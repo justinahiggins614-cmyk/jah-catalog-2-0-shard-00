@@ -1,0 +1,14 @@
+{
+ "slug": "human-curation-review-signature",
+ "name": "The Human Curation Review Signature Database",
+ "ai_name": "JAH Curation Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "curation record",
+ "id_prefix": "JAH-HCRS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

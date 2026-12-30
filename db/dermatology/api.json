@@ -1,0 +1,14 @@
+{
+ "slug": "dermatology",
+ "name": "Dermatology Database",
+ "ai_name": "JAH Dermatology Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "dermatology record",
+ "id_prefix": "JAH-DERM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/dermatology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

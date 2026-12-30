@@ -1,0 +1,15 @@
+{
+ "slug": "elevator-mechanics",
+ "name": "The Elevator Mechanics Database",
+ "tagline": "The elevator mechanic's trade from the ground up: how elevators work, tools and safety, traction and hydraulic systems, controllers, maintenance, troubleshooting, and modernization - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

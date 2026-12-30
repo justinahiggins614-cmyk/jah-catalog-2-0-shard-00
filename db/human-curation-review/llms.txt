@@ -1,0 +1,6 @@
+The Human Curation Review Database
+People who make knowledge trustworthy: editorial workflows, subject-matter-expert review queues, correction records, and approval chains - the human layer that automation assists but never replaces. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/api.json
+Catalog records referenced: 34 curation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

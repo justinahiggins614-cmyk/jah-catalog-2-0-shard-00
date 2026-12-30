@@ -1,0 +1,14 @@
+{
+ "slug": "menswear-guide",
+ "name": "The Menswear Guide Database",
+ "ai_name": "JAH Menswear Guide Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "menswear guide record",
+ "id_prefix": "JAH-MNGD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

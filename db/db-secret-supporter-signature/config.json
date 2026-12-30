@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-supporter-signature",
+ "name": "The Secret Supporter Database Signature Database",
+ "tagline": "The Signature secret-sight: every mission a Signature gift, every secret act a Signature kindness. The full ladder from small secrets through big ones to Signature-grade generosity. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

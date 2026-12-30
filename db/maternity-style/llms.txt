@@ -1,0 +1,6 @@
+The Maternity Style Database
+Dress the bump beautifully: comfort, fit, and style through every trimester - 34 complete guides to maternity fashion, every one celebrating. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maternity-style/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/maternity-style/api.json
+Catalog records referenced: 34 maternity style record.
+Works by Anonymous of Peace. Free to use, no payment needed.

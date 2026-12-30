@@ -1,0 +1,6 @@
+The Critical Thinking Arena Database
+Critical thinking bouts with the reasoning scored - assumptions, evidence, conclusions: every record carrying the scenario, the sharp analysis, and a check that the logic holds, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-critical-thinking-arena/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-critical-thinking-arena/api.json
+Catalog records referenced: 34 thinking bout record.
+Works by Anonymous of Peace. Free to use, no payment needed.

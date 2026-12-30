@@ -1,0 +1,15 @@
+{
+ "slug": "software-architecture-patterns",
+ "name": "Universal Software Architecture Patterns Database",
+ "tagline": "The Universal Software Architecture Patterns Database: Reusable architectures, design decisions, interfaces, and trade-offs \u2014 how to structure software so it survives contact with reality. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

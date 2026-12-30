@@ -1,0 +1,15 @@
+{
+ "slug": "gen-celebration-message",
+ "name": "The Celebration Message Generator Database",
+ "tagline": "Celebration messages for every occasion - birthdays, graduations, new jobs, new homes, weddings, new babies, retirements, thank-yous, get-wells, and big congratulations: every record a complete ready-to-send message with personalization notes, plus a real generator that writes brand-new messages on every run, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

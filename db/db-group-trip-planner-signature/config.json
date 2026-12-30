@@ -1,0 +1,15 @@
+{
+ "slug": "db-group-trip-planner-signature",
+ "name": "The Group Trip Planner Database Signature Database",
+ "tagline": "The Signature journey-sight: every trip a Signature adventure, every plan a Signature map. The full ladder from easy outings through big trips to Signature-grade expeditions. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

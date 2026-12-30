@@ -1,0 +1,6 @@
+The Tea Ceremony Explorer Signature Database
+The Signature system's expanded treatment of tea: the same real tea craft carried forward, plus Signature brewing coaches and collection curators original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tea-ceremony-explorer-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-tea-ceremony-explorer-signature/api.json
+Catalog records referenced: 34 tea record.
+Works by Anonymous of Peace. Free to use, no payment needed.

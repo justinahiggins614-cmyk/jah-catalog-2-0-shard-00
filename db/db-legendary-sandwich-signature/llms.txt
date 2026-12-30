@@ -1,0 +1,6 @@
+The Legendary Sandwich Database Signature Database
+The Signature system's expanded treatment of sandwiches: the same real classics carried forward, plus Signature formula-remixing that invents new legends from proven architectures.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-legendary-sandwich-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-legendary-sandwich-signature/api.json
+Catalog records referenced: 34 sandwich record.
+Works by Anonymous of Peace. Free to use, no payment needed.

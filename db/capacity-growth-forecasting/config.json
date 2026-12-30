@@ -1,0 +1,15 @@
+{
+ "slug": "capacity-growth-forecasting",
+ "name": "The Capacity Growth Forecasting Database",
+ "tagline": "See the future of every database: projected record counts, storage requirements, throughput estimates, hardware constraints, and forecast histories - the foresight discipline that buys capacity before it is needed and never after it is too late. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

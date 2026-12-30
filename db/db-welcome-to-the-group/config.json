@@ -1,0 +1,15 @@
+{
+ "slug": "db-welcome-to-the-group",
+ "name": "The Welcome to the Group Database",
+ "tagline": "Group welcome guides with every newcomer embraced - make everyone belong: every record carrying the situation, the welcome move, and a check that it is warm and inclusive, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

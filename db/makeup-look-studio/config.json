@@ -1,0 +1,15 @@
+{
+ "slug": "makeup-look-studio",
+ "name": "The Makeup Look Studio",
+ "tagline": "Design your face like a canvas: complete makeup looks by occasion \u2014 base, eyes, cheeks, lips, ordered application steps, and a face chart mapping every zone, every seed a new look to try. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

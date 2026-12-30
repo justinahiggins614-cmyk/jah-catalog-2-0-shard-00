@@ -1,0 +1,6 @@
+The Party Planning Database
+Birthdays, milestones, themes, food, and hosting - the complete guide to planning parties people remember. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/party-planning/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/party-planning/api.json
+Catalog records referenced: 34 party planning guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

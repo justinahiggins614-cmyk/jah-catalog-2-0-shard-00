@@ -1,0 +1,6 @@
+The World Culture Explorer
+Explore cultural practices, festivals, foods, and arts from every region - respectful introductions that build understanding, with self-check drills. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-culture-explorer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-culture-explorer/api.json
+Catalog records referenced: 34 culture lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

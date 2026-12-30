@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-92-mars-colonization-technology",
+ "name": "The Mars Colonization Technology Future Technology Database",
+ "tagline": "Technologies for settling the Red Planet - from Schiaparelli to everyday Martian life.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

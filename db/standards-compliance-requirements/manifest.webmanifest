@@ -1,0 +1,8 @@
+{
+ "name": "Standards and Compliance Requirements Database",
+ "short_name": "standards-compliance-requirements",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,6 @@
+The Swimwear Guide Database
+Dive in confident: swimsuit fits, body-positive styling, and swim care - 34 complete guides to swimwear for every body and every water, every one buoyant. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/swimwear-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/swimwear-guide/api.json
+Catalog records referenced: 34 swimwear guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

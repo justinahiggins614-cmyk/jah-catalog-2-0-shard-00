@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-52-ai-celebrity-avatars",
+ "name": "The AI Celebrity Avatars Future Technology Database",
+ "tagline": "Virtual performers that interact with audiences and generate new content - from animatronic singers to AI idols with real careers.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

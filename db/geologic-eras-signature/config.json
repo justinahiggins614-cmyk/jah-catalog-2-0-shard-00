@@ -1,0 +1,15 @@
+{
+ "slug": "geologic-eras-signature",
+ "name": "Signature Geologic Eras Database",
+ "tagline": "Signature-original studies of deep time \u2014 the same eons, eras, periods, and marker events re-taught in the Signature voice, every record labeled Signature-generated. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

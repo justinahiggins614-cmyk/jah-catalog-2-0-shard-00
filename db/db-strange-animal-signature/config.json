@@ -1,0 +1,15 @@
+{
+ "slug": "db-strange-animal-signature",
+ "name": "The Strange Animal Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real oddities carried forward, plus Signature analysis of the evolutionary logic behind weirdness, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

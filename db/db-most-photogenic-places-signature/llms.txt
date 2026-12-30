@@ -1,0 +1,6 @@
+The Most Photogenic Places Database Signature Database
+The Signature system's expanded treatment: the same real places carried forward, plus Signature photography-travel design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-most-photogenic-places-signature/api.json
+Catalog records referenced: 34 photogenic place record.
+Works by Anonymous of Peace. Free to use, no payment needed.

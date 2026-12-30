@@ -1,0 +1,15 @@
+{
+ "slug": "wardrobe-essentials",
+ "name": "The Wardrobe Essentials Database",
+ "tagline": "Build the forever wardrobe: the white shirt, the perfect jean, the blazer, the boot \u2014 34 complete guides to the pieces that never fail, every one earnable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

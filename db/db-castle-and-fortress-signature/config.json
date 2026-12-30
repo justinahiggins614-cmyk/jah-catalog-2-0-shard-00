@@ -1,0 +1,15 @@
+{
+ "slug": "db-castle-and-fortress-signature",
+ "name": "The Castle and Fortress Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real castles carried forward, plus Signature castle-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fashion-brand-concept",
+ "name": "The Fashion Brand Concept Database",
+ "tagline": "Build a fashion brand from zero: 34 complete guides to brand concepts \u2014 identity, design, and launch \u2014 every one buildable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

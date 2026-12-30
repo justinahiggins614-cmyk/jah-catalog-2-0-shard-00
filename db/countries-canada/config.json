@@ -1,0 +1,15 @@
+{
+ "slug": "countries-canada",
+ "name": "The Canada Database",
+ "tagline": "Canada, record by record: the second-largest country on Earth, 40 million people, constitutional monarchy with the Charter, a $2.1T resource-and-finance economy, Confederation to reconciliation history, and hockey-to-Atwood culture \u2014 thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

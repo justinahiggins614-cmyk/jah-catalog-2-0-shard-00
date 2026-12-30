@@ -1,0 +1,14 @@
+{
+ "slug": "knowledge-gaps-mapping-signature",
+ "name": "Knowledge Gaps and Coverage Mapping Signature Database",
+ "ai_name": "JAH Gap Mapper (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "knowledge gap record",
+ "id_prefix": "JAH-KGM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-gaps-mapping-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-gaps-mapping-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-gaps-mapping-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-gaps-mapping-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/knowledge-gaps-mapping-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-giant-tree",
+ "name": "The Giant Tree Database",
+ "tagline": "The world's greatest trees with real science: coast redwoods, giant sequoias, baobabs, bristlecones, kauri \u2014 height, age, ecology, groves, and how to visit, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

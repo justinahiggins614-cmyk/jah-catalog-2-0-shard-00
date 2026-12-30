@@ -1,0 +1,6 @@
+The Strange Animal Database
+Nature's strangest animals with real biology: platypus, narwhal, mantis shrimp, star-nosed mole, tardigrade, goblin shark, aye-aye, and more — what makes them weird and the science behind it, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-animal/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-strange-animal/api.json
+Catalog records referenced: 34 strange animal record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "db-character-to-outfit",
+ "name": "The Character-to-Outfit Database",
+ "ai_name": "JAH Character-to-Outfit Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "character outfit record",
+ "id_prefix": "JAH-CHOF-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-to-outfit/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-to-outfit/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-to-outfit/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-to-outfit/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-character-to-outfit/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

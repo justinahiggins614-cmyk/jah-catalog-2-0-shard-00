@@ -1,0 +1,15 @@
+{
+ "slug": "db-bicycle-innovation",
+ "name": "The Bicycle Innovation Database",
+ "tagline": "Two wheels, reinvented endlessly: 34 complete bicycle innovation guides \u2014 designs, tech, and breakthroughs \u2014 every one pedal-powered. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

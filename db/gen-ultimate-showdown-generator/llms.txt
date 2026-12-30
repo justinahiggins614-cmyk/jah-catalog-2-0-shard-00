@@ -1,0 +1,6 @@
+The Ultimate Showdown Generator
+Generate real tournament brackets - 8 contenders enter, transparent criteria judge every round, one champion emerges. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-ultimate-showdown-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-ultimate-showdown-generator/api.json
+Catalog records referenced: 34 generated showdown bracket.
+Works by Anonymous of Peace. Free to use, no payment needed.

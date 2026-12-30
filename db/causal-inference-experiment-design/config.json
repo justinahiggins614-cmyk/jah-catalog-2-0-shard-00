@@ -1,0 +1,15 @@
+{
+ "slug": "causal-inference-experiment-design",
+ "name": "Causal Inference and Experiment Design Database",
+ "tagline": "The Causal Inference and Experiment Design Database: Causal graphs, intervention analysis, confounding, and controlled experimental methods \u2014 telling cause from correlation, with procedures. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

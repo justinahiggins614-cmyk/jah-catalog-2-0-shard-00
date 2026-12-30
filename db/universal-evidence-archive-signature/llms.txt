@@ -1,0 +1,6 @@
+Universal Evidence and Citation Archive Signature Database
+The Universal Evidence and Citation Archive Signature Database: Source provenance, evidence quality, timestamps, citations, contradictions, and claim verification — how the network knows what it knows. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-evidence-archive-signature/api.json
+Catalog records referenced: 34 evidence record.
+Works by Anonymous of Peace. Free to use, no payment needed.

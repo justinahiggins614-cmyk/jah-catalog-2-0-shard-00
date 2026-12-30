@@ -1,0 +1,15 @@
+{
+ "slug": "db-most-photogenic-places-signature",
+ "name": "The Most Photogenic Places Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real places carried forward, plus Signature photography-travel design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Ear Training Game Database
+Turn ear training into play: interval quests, chord challenges, rhythm games, and dictation adventures — 34 complete games that make ears sharper while feeling like fun. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ear-training-game/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ear-training-game/api.json
+Catalog records referenced: 34 ear training game record.
+Works by Anonymous of Peace. Free to use, no payment needed.

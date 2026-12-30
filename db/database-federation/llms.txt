@@ -1,0 +1,6 @@
+The Database Federation Database
+Many databases, one query: federated query patterns, cross-database join contracts, distributed-search architectures, and federation membership - the discipline of asking questions that no single database can answer alone. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation/api.json
+Catalog records referenced: 34 federation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

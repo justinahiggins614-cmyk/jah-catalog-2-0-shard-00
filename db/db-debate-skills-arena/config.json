@@ -1,0 +1,15 @@
+{
+ "slug": "db-debate-skills-arena",
+ "name": "The Debate Skills Arena",
+ "tagline": "Learn argument structure, evidence, and rebuttal - train debate skills from first case to final round, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

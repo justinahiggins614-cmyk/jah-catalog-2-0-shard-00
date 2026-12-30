@@ -1,0 +1,8 @@
+{
+ "name": "The Imaginary Music Genre Signature Database",
+ "short_name": "imaginary-music-genre-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

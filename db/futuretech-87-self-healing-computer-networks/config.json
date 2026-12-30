@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-87-self-healing-computer-networks",
+ "name": "The Self-Healing Computer Networks Future Technology Database",
+ "tagline": "Computer networks that detect and repair their own failures - from ARPANET to the unbreakable web.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

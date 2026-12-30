@@ -1,0 +1,15 @@
+{
+ "slug": "db-birdwatching-discovery-signature",
+ "name": "The Birdwatching Discovery Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real birds carried forward, plus Signature birding-trip design and listing strategy, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

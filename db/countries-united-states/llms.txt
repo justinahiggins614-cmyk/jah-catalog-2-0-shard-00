@@ -1,0 +1,6 @@
+The United States Database
+The United States, record by record: land, people, government, economy, cities, history, and culture — thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-united-states/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-united-states/api.json
+Catalog records referenced: 34 United States country record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

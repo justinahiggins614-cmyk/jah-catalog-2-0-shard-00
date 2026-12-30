@@ -1,0 +1,6 @@
+The AI-Generated Influencers Future Technology Database
+Virtual personalities that produce content, communicate with fans, and operate across social platforms - from bedroom broadcasters to the synthetic creator economy.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-58-ai-generated-influencers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-58-ai-generated-influencers/api.json
+Catalog records referenced: 34 AI-generated influencer record.
+Works by Anonymous of Peace. Free to use, no payment needed.

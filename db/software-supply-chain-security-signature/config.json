@@ -1,0 +1,15 @@
+{
+ "slug": "software-supply-chain-security-signature",
+ "name": "Software Supply-Chain Security Signature Database",
+ "tagline": "The Software Supply-Chain Security Signature Database: Package provenance, software bills of materials, dependency risk, and build integrity \u2014 trusting the software you did not write, verifiably. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+Neurology Signature Database
+The nervous system in health and disease: an educational reference. (Signature study edition.)  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/neurology-signature/api.json
+Catalog records referenced: 34 neurology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

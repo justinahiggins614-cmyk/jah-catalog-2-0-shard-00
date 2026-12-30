@@ -1,0 +1,6 @@
+The Candy Color Lab Database
+The candy color lab: sugar science, color theory, lollipops, gummies, fudge, caramels, taffy, nougat, showpieces, and the master set — 34 complete records taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-candy-color-lab/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-candy-color-lab/api.json
+Catalog records referenced: 34 candy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

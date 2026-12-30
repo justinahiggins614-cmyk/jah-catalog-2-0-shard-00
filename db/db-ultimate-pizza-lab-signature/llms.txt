@@ -1,0 +1,6 @@
+The Ultimate Pizza Lab Signature Database
+The Signature system's expanded treatment of pizza: the same real lab knowledge carried forward, plus Signature dough models and bake calculators original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-pizza-lab-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ultimate-pizza-lab-signature/api.json
+Catalog records referenced: 34 pizza lab record.
+Works by Anonymous of Peace. Free to use, no payment needed.

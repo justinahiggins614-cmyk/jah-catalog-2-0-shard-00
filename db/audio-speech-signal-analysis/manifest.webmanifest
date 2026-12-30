@@ -1,0 +1,8 @@
+{
+ "name": "Audio, Speech, and Signal Analysis Database",
+ "short_name": "audio-speech-signal-analysis",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

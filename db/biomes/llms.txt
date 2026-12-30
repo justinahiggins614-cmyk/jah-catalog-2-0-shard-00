@@ -1,0 +1,6 @@
+The Biomes Database
+Thirty-four of Earth’s great biomes and flagship ecoregions — rainforests to ice caps, reefs to caves — each a complete, fact-checked reference record taught from foundations to advanced. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes/api.json
+Catalog records referenced: 34 biome record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

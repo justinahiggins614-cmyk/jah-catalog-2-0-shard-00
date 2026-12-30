@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-72-room-temperature-superconductors",
+ "name": "The Room-Temperature Superconductors Future Technology Database",
+ "tagline": "Materials that conduct electricity without resistance at everyday temperatures - from Onnes to the lossless civilization.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

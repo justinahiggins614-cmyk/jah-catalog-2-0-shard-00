@@ -1,0 +1,8 @@
+{
+ "name": "The Make Someone's Day Database",
+ "short_name": "db-make-someone-s-day",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

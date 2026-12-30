@@ -1,0 +1,6 @@
+Probability and Statistical Inference Signature Database
+The Probability and Statistical Inference Signature Database: Distributions, uncertainty estimation, hypothesis tests, and statistical validation — reasoning under uncertainty with executable math. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/probability-statistical-inference-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/probability-statistical-inference-signature/api.json
+Catalog records referenced: 34 statistical inference record.
+Works by Anonymous of Peace. Free to use, no payment needed.

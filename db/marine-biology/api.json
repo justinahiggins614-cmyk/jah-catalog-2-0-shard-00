@@ -1,0 +1,14 @@
+{
+ "slug": "marine-biology",
+ "name": "The Marine Biology Database",
+ "ai_name": "JAH Marine Biology Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "marine biology record",
+ "id_prefix": "JAH-MARB-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marine-biology/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marine-biology/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marine-biology/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marine-biology/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/marine-biology/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-codebreaker-challenge",
+ "name": "The Codebreaker Challenge Database",
+ "tagline": "Substitution ciphers, pattern recognition, and historical codebreaking - Caesar shifts, Atbash mirrors, Vigenere keys, and rail-fence zigzags: every record carrying an encoded message, the method, the decoded answer, and the full working of the cipher, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-53-personalized-music-generation",
+ "name": "The Personalized Music Generation Future Technology Database",
+ "tagline": "Music composed in real time around an individual's taste, mood, or activity - from the first computer melodies to living personal soundtracks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

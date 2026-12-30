@@ -1,0 +1,6 @@
+The Deduction Detective Database
+Deduction mysteries with the solution proven against the clues - who, how, and why: every record carrying the case, the clues, the deduced answer, and a check that the answer satisfies every clue, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-deduction-detective/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-deduction-detective/api.json
+Catalog records referenced: 34 deduction mystery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,14 @@
+{
+ "slug": "resource-allocation-computational-scheduling",
+ "name": "Resource Allocation and Computational Scheduling Database",
+ "ai_name": "JAH Resource Scheduler",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "resource scheduling record",
+ "id_prefix": "JAH-RACS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

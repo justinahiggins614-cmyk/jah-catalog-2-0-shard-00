@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-64-supersonic-passenger-travel",
+ "name": "The Supersonic Passenger Travel Future Technology Database",
+ "tagline": "A potential return of commercial flights faster than the speed of sound - from Yeager to everyday Mach travel.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "units-dimensions-constants",
+ "name": "Units, Dimensions, and Physical Constants Database",
+ "tagline": "The Units, Dimensions, and Physical Constants Database: Unit conversion, dimensional analysis, constant provenance, and consistency checks \u2014 never mix up units again, with executable converters. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

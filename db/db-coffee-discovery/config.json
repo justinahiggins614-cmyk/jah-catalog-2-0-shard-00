@@ -1,0 +1,15 @@
+{
+ "slug": "db-coffee-discovery",
+ "name": "The Coffee Discovery Database",
+ "tagline": "The coffee discovery database: bean to cup, grinding, French press, pour-over, espresso, milk drinks, cold brew, world traditions, water chemistry, and the master collection \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

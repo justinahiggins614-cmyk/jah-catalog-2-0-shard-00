@@ -1,0 +1,15 @@
+{
+ "slug": "elevator-mechanics-signature",
+ "name": "Signature Elevator Mechanics Database",
+ "tagline": "The Signature system's expanded treatment of the elevator mechanic's trade: the same real elevator knowledge carried forward, plus Signature-built troubleshooting scenarios, modernization designs, and next-generation lift concepts original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

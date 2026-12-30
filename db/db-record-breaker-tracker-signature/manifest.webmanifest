@@ -1,0 +1,8 @@
+{
+ "name": "The Record Breaker Tracker Signature Database",
+ "short_name": "db-record-breaker-tracker-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

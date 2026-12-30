@@ -1,0 +1,3 @@
+Spec draft — The Capsule Wardrobe Database
+Draft only, not filed. Slug db-capsule-wardrobe; 34 catalog capsule wardrobe record records (referenced). AI JAH Capsule Wardrobe Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

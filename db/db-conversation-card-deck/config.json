@@ -1,0 +1,15 @@
+{
+ "slug": "db-conversation-card-deck",
+ "name": "The Conversation Card Deck Database",
+ "tagline": "Conversation cards with every prompt genuinely usable - draw a card, start talking: every record carrying the card's question, why it works, and a check that it is open and kind, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

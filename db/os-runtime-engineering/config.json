@@ -1,0 +1,15 @@
+{
+ "slug": "os-runtime-engineering",
+ "name": "Operating System and Runtime Engineering Database",
+ "tagline": "The Operating System and Runtime Engineering Database: Processes, memory, filesystems, drivers, portable runtimes, and system integration \u2014 the machinery software runs on, made inspectable. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

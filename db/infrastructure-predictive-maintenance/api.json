@@ -1,0 +1,14 @@
+{
+ "slug": "infrastructure-predictive-maintenance",
+ "name": "Infrastructure Maintenance and Predictive Diagnostics Database",
+ "ai_name": "JAH Maintenance Forecaster",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "predictive maintenance record",
+ "id_prefix": "JAH-IFPM-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infrastructure-predictive-maintenance/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

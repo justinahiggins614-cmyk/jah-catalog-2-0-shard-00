@@ -1,0 +1,14 @@
+{
+ "slug": "meal-planning",
+ "name": "The Meal Planning Database",
+ "ai_name": "JAH Meal Planning Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "meal planning guide record",
+ "id_prefix": "JAH-MEAL-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meal-planning/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meal-planning/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meal-planning/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meal-planning/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/meal-planning/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

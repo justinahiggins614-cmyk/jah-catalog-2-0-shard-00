@@ -1,0 +1,15 @@
+{
+ "slug": "db-spider-wonders-signature",
+ "name": "The Spider Wonders Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real spiders carried forward, plus Signature silk-engineering analysis, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

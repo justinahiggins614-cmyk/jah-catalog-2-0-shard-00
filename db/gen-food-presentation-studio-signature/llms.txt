@@ -1,0 +1,6 @@
+The Food Presentation Studio Signature Database
+The Signature system's expanded treatment of food presentation: the same real plating craft carried forward, plus a Signature plan generator that composes complete plating plans on demand.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-food-presentation-studio-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-food-presentation-studio-signature/api.json
+Catalog records referenced: 34 plating plan record.
+Works by Anonymous of Peace. Free to use, no payment needed.

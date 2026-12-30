@@ -1,0 +1,8 @@
+{
+ "name": "The Soundtrack to Your Life Database",
+ "short_name": "soundtrack-to-your-life",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

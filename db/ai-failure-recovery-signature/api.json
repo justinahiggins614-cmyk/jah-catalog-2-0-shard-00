@@ -1,0 +1,14 @@
+{
+ "slug": "ai-failure-recovery-signature",
+ "name": "AI Failure Analysis and Recovery Signature Database",
+ "ai_name": "JAH Recovery Specialist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "failure and recovery record",
+ "id_prefix": "JAH-AFR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

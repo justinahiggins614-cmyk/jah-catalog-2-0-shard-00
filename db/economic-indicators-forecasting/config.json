@@ -1,0 +1,15 @@
+{
+ "slug": "economic-indicators-forecasting",
+ "name": "Economic Indicators and Forecasting Database",
+ "tagline": "The Economic Indicators and Forecasting Database: Economic datasets, historical series, forecasting methods, and uncertainty reporting \u2014 reading the economy with honest error bars. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Giant vs. Tiny Database
+Dramatic size comparisons - the largest against the smallest in nature, engineering, and everyday life - judged on transparent criteria so scale itself becomes understandable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-giant-vs-tiny/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-giant-vs-tiny/api.json
+Catalog records referenced: 34 size comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Debate Skills Arena
+Learn argument structure, evidence, and rebuttal - train debate skills from first case to final round, with self-check drills. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-skills-arena/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-debate-skills-arena/api.json
+Catalog records referenced: 34 debate lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

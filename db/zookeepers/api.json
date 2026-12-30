@@ -1,0 +1,14 @@
+{
+ "slug": "zookeepers",
+ "name": "The Zookeepers Database",
+ "ai_name": "JAH Zookeepers Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "zookeepers profession record",
+ "id_prefix": "JAH-ZOOK-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/zookeepers/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

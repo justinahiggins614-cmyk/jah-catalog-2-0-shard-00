@@ -1,0 +1,15 @@
+{
+ "slug": "calligraphy",
+ "name": "The Calligraphy Database",
+ "tagline": "The art of beautiful writing from the ground up: tools and strokes, major scripts from italic to copperplate, brush lettering, Asian traditions, composition, and the calligrapher's practice - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Database Schema and Query Optimization Database",
+ "short_name": "database-query-optimization",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

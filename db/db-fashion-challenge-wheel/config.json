@@ -1,0 +1,15 @@
+{
+ "slug": "db-fashion-challenge-wheel",
+ "name": "The Fashion Challenge Wheel",
+ "tagline": "Spin the wheel, take the challenge: 34 complete style challenges that push your fashion comfort zone, every one playable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

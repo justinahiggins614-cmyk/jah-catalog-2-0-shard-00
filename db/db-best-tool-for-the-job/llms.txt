@@ -1,0 +1,6 @@
+The Best Tool for the Job Database
+Tools matched to tasks - hammer vs nail gun, hand saw vs circular saw - judged on transparent criteria so you pick the right tool the first time. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-tool-for-the-job/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-best-tool-for-the-job/api.json
+Catalog records referenced: 34 tool selection record.
+Works by Anonymous of Peace. Free to use, no payment needed.

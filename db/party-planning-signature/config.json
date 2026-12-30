@@ -1,0 +1,15 @@
+{
+ "slug": "party-planning-signature",
+ "name": "The Party Planning Signature Database",
+ "tagline": "Birthdays, milestones, themes, food, and hosting - the complete guide to planning parties people remember. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

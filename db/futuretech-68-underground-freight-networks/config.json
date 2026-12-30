@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-68-underground-freight-networks",
+ "name": "The Underground Freight Networks Future Technology Database",
+ "tagline": "Automated tunnels that move goods beneath busy urban areas - from Chicago's freight subway to everyday underground logistics.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "gen-unusual-pet-names",
+ "name": "The Unusual Pet Names Database",
+ "tagline": "Unusual, memorable pet names across every theme \u2014 food, space, mythology, nature, play, vintage \u2014 with the sound principles that make names actually work when called, plus 34 complete sample name records taught along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

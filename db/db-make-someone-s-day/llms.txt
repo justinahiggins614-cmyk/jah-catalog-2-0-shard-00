@@ -1,0 +1,6 @@
+The Make Someone's Day Database
+Day-making ideas with every gesture kind - brighten someone's day: every record carrying the idea, how to do it, and a check that it is genuine and kind, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-make-someone-s-day/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-make-someone-s-day/api.json
+Catalog records referenced: 34 day-making record.
+Works by Anonymous of Peace. Free to use, no payment needed.

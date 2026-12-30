@@ -1,0 +1,15 @@
+{
+ "slug": "style-transformation",
+ "name": "The Style Transformation Database",
+ "tagline": "Reinvent how you dress: before-and-after style concepts with current and target profiles, garment swaps, keep lists, and shopping lists \u2014 every seed a new you to try on. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

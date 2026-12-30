@@ -1,0 +1,8 @@
+{
+ "name": "The New Friend Adventure Database",
+ "short_name": "db-new-friend-adventure",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

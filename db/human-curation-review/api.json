@@ -1,0 +1,14 @@
+{
+ "slug": "human-curation-review",
+ "name": "The Human Curation Review Database",
+ "ai_name": "JAH Curation Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "curation record",
+ "id_prefix": "JAH-HCR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/human-curation-review/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,6 @@
+The Menswear Guide Database
+Dress like a man of style: tailoring, casual, grooming, and the details - 34 complete guides to menswear, every one sharp. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/menswear-guide/api.json
+Catalog records referenced: 34 menswear guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

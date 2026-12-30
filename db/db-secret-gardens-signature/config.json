@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-gardens-signature",
+ "name": "The Secret Gardens Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real gardens carried forward, plus Signature garden-tour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

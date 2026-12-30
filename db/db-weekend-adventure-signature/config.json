@@ -1,0 +1,15 @@
+{
+ "slug": "db-weekend-adventure-signature",
+ "name": "The Weekend Adventure Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real weekends carried forward, plus Signature 48-hour design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

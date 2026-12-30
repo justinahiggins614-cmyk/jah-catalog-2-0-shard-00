@@ -1,0 +1,6 @@
+The External API Connector Registry Signature Database
+The Signature Connector Doctrine applied to every external service: each connector a sworn covenant with explicit authentication, measured rate limits, declared data formats, and honest failure behavior - the full ladder from registry foundations through connector behaviors to advanced governance, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.
+34 catalog connector registry record records (referenced, not copied here).
+AI: JAH Connector Registry Archivist (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/external-api-connector-registry-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "The External API Connector Registry Signature Database",
+ "short_name": "external-api-connector-registry-signatur",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

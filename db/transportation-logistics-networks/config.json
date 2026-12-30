@@ -1,0 +1,15 @@
+{
+ "slug": "transportation-logistics-networks",
+ "name": "Transportation and Logistics Networks Database",
+ "tagline": "The Transportation and Logistics Networks Database: Routes, schedules, fleet capacity, distribution, and network optimization \u2014 moving things with the routing math included. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

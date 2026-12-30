@@ -1,0 +1,6 @@
+Software Dependency and Compatibility Graph Database
+The Software Dependency and Compatibility Graph Database: Package relationships, versions, compatibility constraints, and dependency conflicts — the executable map of what software needs what. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph/api.json
+Catalog records referenced: 34 dependency record.
+Works by Anonymous of Peace. Free to use, no payment needed.

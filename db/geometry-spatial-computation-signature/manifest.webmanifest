@@ -1,0 +1,8 @@
+{
+ "name": "Geometry and Spatial Computation Signature Database",
+ "short_name": "geometry-spatial-computation-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

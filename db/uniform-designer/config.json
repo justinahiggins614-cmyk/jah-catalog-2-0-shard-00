@@ -1,0 +1,15 @@
+{
+ "slug": "uniform-designer",
+ "name": "The Uniform Designer Database",
+ "tagline": "Dress the whole team as one: cohesive uniform concepts for clubs, teams, and businesses \u2014 role variants, color systems, insignia, fabrics, and care, every seed a new identity in cloth. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Voice Acting Character Database
+Create unforgettable voice characters: vocal placement, accents, creature voices, and emotional range — 34 complete character studies, every one performable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/voice-acting-character/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/voice-acting-character/api.json
+Catalog records referenced: 34 voice acting character record.
+Works by Anonymous of Peace. Free to use, no payment needed.

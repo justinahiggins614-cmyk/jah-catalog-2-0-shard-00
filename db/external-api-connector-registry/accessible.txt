@@ -1,0 +1,6 @@
+The External API Connector Registry Database
+The governed catalog of every external service a system depends on: authentication requirements, rate limits, data formats, failure behavior, and operational status for REST, GraphQL, webhook, SOAP, gRPC, event-stream, and file-transfer connectors - each connector a complete record with owner, review date, and declared contract. Property of Justin Addam Higgins.
+34 catalog connector registry record records (referenced, not copied here).
+AI: JAH Connector Registry Archivist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/external-api-connector-registry/
+Works by Anonymous of Peace. Free to use, no payment needed.

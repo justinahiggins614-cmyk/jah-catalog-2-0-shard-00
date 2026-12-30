@@ -1,0 +1,6 @@
+The Electrochemistry Database
+The science where electricity meets chemistry: batteries, corrosion, electroplating, fuel cells, and sensors - with the potentials, kinetics, and methods the field runs on. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electrochemistry/api.json
+Catalog records referenced: 34 electrochemistry record.
+Works by Anonymous of Peace. Free to use, no payment needed.

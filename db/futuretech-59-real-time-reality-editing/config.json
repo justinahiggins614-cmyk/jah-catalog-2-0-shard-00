@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-59-real-time-reality-editing",
+ "name": "The Real-Time Reality Editing Future Technology Database",
+ "tagline": "AI tools that transform video, backgrounds, objects, or appearances during live experiences - from chroma key to the everyday reality editor.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

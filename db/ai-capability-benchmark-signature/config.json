@@ -1,0 +1,15 @@
+{
+ "slug": "ai-capability-benchmark-signature",
+ "name": "Universal AI Capability Benchmark Signature Database",
+ "tagline": "The Universal AI Capability Benchmark Signature Database: A shared benchmark measuring accuracy, task completion, reasoning, evidence quality, tool execution, and reliability across the whole network. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

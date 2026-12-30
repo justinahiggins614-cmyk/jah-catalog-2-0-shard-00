@@ -1,0 +1,15 @@
+{
+ "slug": "db-camouflage-masters",
+ "name": "The Camouflage Masters Database",
+ "tagline": "Nature's masters of disguise with real science: cuttlefish, leaf-tailed geckos, stick insects, mimic octopus, chameleons (honestly), flatfish \u2014 strategies, mechanisms, and how to spot them, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

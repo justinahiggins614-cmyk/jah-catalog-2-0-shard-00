@@ -1,0 +1,15 @@
+{
+ "slug": "formal-logic-reasoning",
+ "name": "Formal Logic and Automated Reasoning Database",
+ "tagline": "The Formal Logic and Automated Reasoning Database: Logic systems, inference rules, satisfiability, and formal verification \u2014 reasoning you can check mechanically, with executable checkers. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

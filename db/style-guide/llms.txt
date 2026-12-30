@@ -1,0 +1,6 @@
+The Style Guide Database
+Find and refine your personal style: silhouettes, proportions, color, and confidence — 34 complete guides from first principles to signature looks, every one wearable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/style-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/style-guide/api.json
+Catalog records referenced: 34 style guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

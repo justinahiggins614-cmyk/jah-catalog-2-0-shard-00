@@ -1,0 +1,6 @@
+The Voice Acting Character Signature Database
+The Signature treatment of voice characters: the same real voice-acting knowledge carried forward, plus Signature-original characters original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/voice-acting-character-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/voice-acting-character-signature/api.json
+Catalog records referenced: 34 voice acting character record.
+Works by Anonymous of Peace. Free to use, no payment needed.

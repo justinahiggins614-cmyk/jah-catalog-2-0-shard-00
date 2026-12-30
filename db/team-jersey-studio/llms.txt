@@ -1,0 +1,6 @@
+The Team Jersey Studio
+Kit out your fictional club: original jersey designs with team identity, color systems, chest graphics, number fonts, and sleeve details — every seed a jersey worth wearing on match day. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/team-jersey-studio/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/team-jersey-studio/api.json
+Catalog records referenced: 34 team jersey record.
+Works by Anonymous of Peace. Free to use, no payment needed.

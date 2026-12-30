@@ -1,0 +1,6 @@
+Application Generator Blueprints Database
+The Application Generator Blueprints Database: Reusable specifications for generating desktop, mobile, web, and command-line applications — complete app skeletons that run. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/application-generator-blueprints/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/application-generator-blueprints/api.json
+Catalog records referenced: 34 application blueprint record.
+Works by Anonymous of Peace. Free to use, no payment needed.

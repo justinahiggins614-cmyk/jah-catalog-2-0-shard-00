@@ -1,0 +1,14 @@
+{
+ "slug": "db-hottest-vs-coldest",
+ "name": "The Hottest vs. Coldest Database",
+ "ai_name": "JAH Temperature Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "temperature comparison record",
+ "id_prefix": "JAH-HVC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hottest-vs-coldest/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hottest-vs-coldest/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hottest-vs-coldest/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hottest-vs-coldest/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-hottest-vs-coldest/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

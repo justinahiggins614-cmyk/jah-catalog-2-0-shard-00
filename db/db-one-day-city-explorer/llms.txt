@@ -1,0 +1,6 @@
+The One-Day City Explorer Database
+One-day cities with real facts: Paris, Rome, Tokyo, New York, Barcelona, London, Istanbul, Sydney, Cairo — the 12-hour city, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-day-city-explorer/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-one-day-city-explorer/api.json
+Catalog records referenced: 34 one-day city record.
+Works by Anonymous of Peace. Free to use, no payment needed.

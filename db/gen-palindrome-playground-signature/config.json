@@ -1,0 +1,15 @@
+{
+ "slug": "gen-palindrome-playground-signature",
+ "name": "The Palindrome Playground Signature Generator Database",
+ "tagline": "The Signature mirror method: every palindrome a Signature reflection, the word meeting itself coming back. The full ladder from single-word mirrors through phrase palindromes and palindrome names to the mirror construction that builds new palindromes from any two words, reframed as Signature science. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

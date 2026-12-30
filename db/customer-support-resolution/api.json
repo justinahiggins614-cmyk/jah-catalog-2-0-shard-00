@@ -1,0 +1,14 @@
+{
+ "slug": "customer-support-resolution",
+ "name": "Customer Support and Service Resolution Database",
+ "ai_name": "JAH Support Resolver",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "support resolution record",
+ "id_prefix": "JAH-CSR-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-support-resolution/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-support-resolution/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-support-resolution/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-support-resolution/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/customer-support-resolution/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

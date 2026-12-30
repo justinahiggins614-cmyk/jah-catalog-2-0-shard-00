@@ -1,0 +1,8 @@
+{
+ "name": "Distributed Systems and Cloud Architecture Database",
+ "short_name": "distributed-systems-cloud",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

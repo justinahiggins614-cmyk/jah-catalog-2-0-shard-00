@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-62-autonomous-vehicle-networks",
+ "name": "The Autonomous Vehicle Networks Future Technology Database",
+ "tagline": "Self-driving fleets coordinating transport without requiring a human driver in each vehicle - from the phantom auto to the autonomous network.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

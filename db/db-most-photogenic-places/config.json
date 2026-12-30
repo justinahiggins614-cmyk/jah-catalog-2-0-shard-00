@@ -1,0 +1,15 @@
+{
+ "slug": "db-most-photogenic-places",
+ "name": "The Most Photogenic Places Database",
+ "tagline": "Photogenic places with real facts: Santorini, Banff, Bora Bora, Antelope Canyon, Neuschwanstein, Salar de Uyuni, Lofoten, Zhangjiajie, Plitvice \u2014 the luminous destinations, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Mystery Recipe Challenge Signature Database
+The Signature system's expanded treatment of mystery cooking: the same real challenge craft carried forward, plus Signature box dealers and solvers original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-recipe-challenge-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-mystery-recipe-challenge-signature/api.json
+Catalog records referenced: 34 recipe challenge record.
+Works by Anonymous of Peace. Free to use, no payment needed.

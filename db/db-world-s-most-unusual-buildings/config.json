@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-most-unusual-buildings",
+ "name": "The World's Most Unusual Buildings Database",
+ "tagline": "Distinctive architecture ranked - the dancing, the twisting, the impossible - judged on transparent criteria so unusual gets a fair measure. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

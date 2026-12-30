@@ -1,0 +1,8 @@
+{
+ "name": "The Could You Build It? Signature Database",
+ "short_name": "db-could-you-build-it-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

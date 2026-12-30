@@ -1,0 +1,15 @@
+{
+ "slug": "battery-energy-storage",
+ "name": "Battery and Energy Storage Intelligence Database",
+ "tagline": "The Battery and Energy Storage Intelligence Database: Chemistry, degradation, charging, thermal management, and lifecycle performance \u2014 batteries understood down to the coulomb. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

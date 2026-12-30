@@ -1,0 +1,6 @@
+Civil and Structural Engineering Database
+The Civil and Structural Engineering Database: Structural calculations, loads, materials, building systems, and applicable standards — structures with the load math shown. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-structural-engineering/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/civil-structural-engineering/api.json
+Catalog records referenced: 34 structural engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

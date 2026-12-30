@@ -1,0 +1,8 @@
+{
+ "name": "The Beat Concept Database",
+ "short_name": "beat-concept",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

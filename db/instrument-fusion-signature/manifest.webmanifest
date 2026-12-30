@@ -1,0 +1,8 @@
+{
+ "name": "The Instrument Fusion Signature Database",
+ "short_name": "instrument-fusion-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-spice-explorer-signature",
+ "name": "The Spice Explorer Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of spices: the same real spice knowledge carried forward, plus Signature blending workshops and pairing engines original to this system.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

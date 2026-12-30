@@ -1,0 +1,6 @@
+Universal Tool and API Directory Database
+The Universal Tool and API Directory Database: Searchable tools, APIs, software libraries, execution requirements, authentication methods, and usage examples — the developer directory of things an AI or a person can call. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-tool-api-directory/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/universal-tool-api-directory/api.json
+Catalog records referenced: 34 tool and API directory record.
+Works by Anonymous of Peace. Free to use, no payment needed.

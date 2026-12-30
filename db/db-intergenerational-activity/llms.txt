@@ -1,0 +1,6 @@
+The Intergenerational Activity Database
+Intergenerational activities with every generation included - bridge the ages: every record carrying the activity, how all ages join, and a check that it is welcoming and safe, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-intergenerational-activity/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-intergenerational-activity/api.json
+Catalog records referenced: 34 intergenerational activity record.
+Works by Anonymous of Peace. Free to use, no payment needed.

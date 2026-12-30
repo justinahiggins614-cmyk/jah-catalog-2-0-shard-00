@@ -1,0 +1,15 @@
+{
+ "slug": "music-genres-signature",
+ "name": "Signature Music Genres Database",
+ "tagline": "The Signature system's expanded treatment of music genres: the same real genre knowledge carried forward, plus Signature-built genre maps, fusion analyses, and future-genre explorations original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

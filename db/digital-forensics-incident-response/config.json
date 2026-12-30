@@ -1,0 +1,15 @@
+{
+ "slug": "digital-forensics-incident-response",
+ "name": "Digital Forensics and Incident Response Database",
+ "tagline": "The Digital Forensics and Incident Response Database: Evidence handling, event timelines, incident triage, and recovery procedures \u2014 investigating incidents with court-grade procedure. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

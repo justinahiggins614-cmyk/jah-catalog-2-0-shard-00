@@ -1,0 +1,6 @@
+Water Systems and Treatment Engineering Database
+The Water Systems and Treatment Engineering Database: Water quality, treatment processes, hydraulics, and monitoring — water with the flow and treatment math worked out. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/water-systems-treatment/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/water-systems-treatment/api.json
+Catalog records referenced: 34 water systems record.
+Works by Anonymous of Peace. Free to use, no payment needed.

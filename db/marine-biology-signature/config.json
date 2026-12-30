@@ -1,0 +1,15 @@
+{
+ "slug": "marine-biology-signature",
+ "name": "The Signature Marine Biology Database",
+ "tagline": "Life in the ocean, from sunlit reefs to deep trenches: marine organisms, ecosystems, ocean processes, and the human relationship with the sea - the biology of 71% of the planet. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

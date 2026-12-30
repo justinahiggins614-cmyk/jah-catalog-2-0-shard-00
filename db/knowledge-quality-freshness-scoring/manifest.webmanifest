@@ -1,0 +1,8 @@
+{
+ "name": "Knowledge Quality and Freshness Scoring Database",
+ "short_name": "knowledge-quality-freshness-scoring",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

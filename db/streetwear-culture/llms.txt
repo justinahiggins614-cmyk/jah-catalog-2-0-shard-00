@@ -1,0 +1,6 @@
+The Streetwear Culture Database
+Live streetwear culture: drops, sneakers, graphics, and the community — 34 complete guides to the most influential style movement of our time, every one authentic. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/streetwear-culture/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/streetwear-culture/api.json
+Catalog records referenced: 34 streetwear culture record.
+Works by Anonymous of Peace. Free to use, no payment needed.

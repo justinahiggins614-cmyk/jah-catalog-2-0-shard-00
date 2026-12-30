@@ -1,0 +1,6 @@
+The Robot Skills Showdown Database
+Robots compared on real tasks - walking, grasping, flying - judged on transparent criteria so every robot claim meets measured performance. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-robot-skills-showdown/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-robot-skills-showdown/api.json
+Catalog records referenced: 34 robot comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

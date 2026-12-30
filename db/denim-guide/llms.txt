@@ -1,0 +1,6 @@
+The Denim Guide Database
+Know your blues: jeans fits, washes, raw denim, and care - 34 complete guides to the world’s most democratic fabric, every one indigo. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/denim-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/denim-guide/api.json
+Catalog records referenced: 34 denim guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

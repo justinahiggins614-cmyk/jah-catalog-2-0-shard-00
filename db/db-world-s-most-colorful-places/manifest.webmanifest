@@ -1,0 +1,8 @@
+{
+ "name": "The World's Most Colorful Places Database",
+ "short_name": "db-world-s-most-colorful-places",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

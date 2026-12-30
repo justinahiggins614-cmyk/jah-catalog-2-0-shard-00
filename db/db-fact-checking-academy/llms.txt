@@ -1,0 +1,6 @@
+The Fact-Checking Academy
+Practice verifying claims like a pro - source triangulation, image checks, and data literacy, with self-check drills in every record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fact-checking-academy/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fact-checking-academy/api.json
+Catalog records referenced: 34 fact-checking lesson record.
+Works by Anonymous of Peace. Free to use, no payment needed.

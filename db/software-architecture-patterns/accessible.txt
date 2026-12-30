@@ -1,0 +1,6 @@
+Universal Software Architecture Patterns Database
+The Universal Software Architecture Patterns Database: Reusable architectures, design decisions, interfaces, and trade-offs — how to structure software so it survives contact with reality. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog architecture pattern record records (referenced, not copied here).
+AI: JAH Architecture Guide
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-architecture-patterns/
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+The Which Design Wins Signature Database
+Head-to-head design comparisons - bridge types, keyboard layouts, chair designs - judged on transparent criteria so form and function get a fair fight. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-which-design-wins-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-which-design-wins-signature/api.json
+Catalog records referenced: 34 design comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

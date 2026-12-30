@@ -1,0 +1,6 @@
+Ophthalmology Database
+Eye anatomy, vision, and eye conditions: an educational reference.  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ophthalmology/api.json
+Catalog records referenced: 34 ophthalmology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

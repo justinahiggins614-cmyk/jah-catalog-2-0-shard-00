@@ -1,0 +1,8 @@
+{
+ "name": "Cross-Database Knowledge Graph Signature Database",
+ "short_name": "cross-database-knowledge-graph-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

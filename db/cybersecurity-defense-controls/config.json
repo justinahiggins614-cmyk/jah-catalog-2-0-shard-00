@@ -1,0 +1,15 @@
+{
+ "slug": "cybersecurity-defense-controls",
+ "name": "Cybersecurity Knowledge and Defense Controls Database",
+ "tagline": "The Cybersecurity Knowledge and Defense Controls Database: Security principles, defensive controls, hardening guidance, and threat mitigation \u2014 defense you can verify, control by control. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

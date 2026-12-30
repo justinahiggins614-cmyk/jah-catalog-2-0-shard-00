@@ -1,0 +1,8 @@
+{
+ "name": "Universal Evidence and Citation Archive Signature Database",
+ "short_name": "universal-evidence-archive-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

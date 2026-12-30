@@ -1,0 +1,6 @@
+Signature Music Genres Database
+The Signature system's expanded treatment of music genres: the same real genre knowledge carried forward, plus Signature-built genre maps, fusion analyses, and future-genre explorations original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/music-genres-signature/api.json
+Catalog records referenced: 34 music genre record.
+Works by Anonymous of Peace. Free to use, no payment needed.

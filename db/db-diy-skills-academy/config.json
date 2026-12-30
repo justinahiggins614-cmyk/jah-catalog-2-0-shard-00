@@ -1,0 +1,15 @@
+{
+ "slug": "db-diy-skills-academy",
+ "name": "The DIY Skills Academy",
+ "tagline": "Organize practical skills into learnable lessons - home basics, repairs, and builds taught step by step, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "album-cover",
+ "name": "The Album Cover Database",
+ "tagline": "Design iconic album artwork: composition, typography, photography, and visual identity \u2014 34 complete cover studies from minimalist classics to maximalist worlds, every one designable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

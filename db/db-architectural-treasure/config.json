@@ -1,0 +1,15 @@
+{
+ "slug": "db-architectural-treasure",
+ "name": "The Architectural Treasure Database",
+ "tagline": "Architectural treasures with real facts: Sagrada Familia, Fallingwater, Sydney Opera House, Guggenheim Bilbao, Burj Khalifa, Petronas, Lotus Temple, Habitat 67, Marina Bay Sands \u2014 the built marvels, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

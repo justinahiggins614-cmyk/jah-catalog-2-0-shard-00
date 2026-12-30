@@ -1,0 +1,15 @@
+{
+ "slug": "db-career-discovery-game",
+ "name": "The Career Discovery Game",
+ "tagline": "Connect interests and skills to real career paths - play the discovery game from curiosity to plan, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

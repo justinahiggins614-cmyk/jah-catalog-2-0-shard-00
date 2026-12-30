@@ -1,0 +1,6 @@
+The Fashion Brand Concept Database
+Build a fashion brand from zero: 34 complete guides to brand concepts — identity, design, and launch — every one buildable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-brand-concept/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-brand-concept/api.json
+Catalog records referenced: 34 fashion brand concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

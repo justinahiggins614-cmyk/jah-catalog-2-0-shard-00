@@ -1,0 +1,8 @@
+{
+ "name": "Privacy Engineering and Data Governance Database",
+ "short_name": "privacy-engineering-governance",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

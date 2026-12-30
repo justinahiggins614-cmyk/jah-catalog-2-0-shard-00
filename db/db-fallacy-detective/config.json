@@ -1,0 +1,15 @@
+{
+ "slug": "db-fallacy-detective",
+ "name": "The Fallacy Detective Database",
+ "tagline": "Fallacy cases with the flaw named and explained - spot the bad reasoning: every record carrying the argument, the fallacy name, why it fails, and a check that the diagnosis holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

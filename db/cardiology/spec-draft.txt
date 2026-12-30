@@ -1,0 +1,3 @@
+Spec draft — The Cardiology Database
+Draft only, not filed. Slug cardiology; 34 catalog cardiology record records (referenced). AI JAH Cardiology Guide. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

@@ -1,0 +1,15 @@
+{
+ "slug": "beat-concept",
+ "name": "The Beat Concept Database",
+ "tagline": "Generate rhythmic ideas and production-ready beat recipes: real 16-step grids, BPMs, voicings, and arrangement notes \u2014 from boom-bap foundations to rage beats, every concept playable and producible. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

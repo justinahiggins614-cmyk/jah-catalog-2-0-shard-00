@@ -1,0 +1,6 @@
+The World's Most Colorful Places Database
+Colorful places with real facts: Bo-Kaap, Burano, Chefchaouen, Guatapé, Jodhpur, Cinque Terre, Valparaiso, Willemstad, Nyhavn — the vivid destinations, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-colorful-places/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-colorful-places/api.json
+Catalog records referenced: 34 colorful place record.
+Works by Anonymous of Peace. Free to use, no payment needed.

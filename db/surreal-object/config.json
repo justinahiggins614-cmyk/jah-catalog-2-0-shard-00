@@ -1,0 +1,15 @@
+{
+ "slug": "surreal-object",
+ "name": "The Surreal Object Database",
+ "tagline": "Imagine unexpected combinations that should not exist but do: melting clocks, lobster telephones, rooms that breathe \u2014 the techniques of juxtaposition, scale violation, and dream logic that build impossible objects convincingly. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "fashion-history",
+ "name": "The Fashion History Database",
+ "ai_name": "JAH Fashion History Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "fashion history record",
+ "id_prefix": "JAH-FSHS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/fashion-history/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-fashion-show-planner",
+ "name": "The Fashion Show Planner",
+ "tagline": "Produce a runway to remember: 34 complete fashion show planning guides \u2014 concept, production, and showtime \u2014 every one stageable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

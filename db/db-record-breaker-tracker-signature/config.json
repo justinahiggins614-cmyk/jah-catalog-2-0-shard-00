@@ -1,0 +1,15 @@
+{
+ "slug": "db-record-breaker-tracker-signature",
+ "name": "The Record Breaker Tracker Signature Database",
+ "tagline": "World records and their challengers - fastest, biggest, longest - judged on transparent criteria of achievement. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "cad-parametric-design-generator-signature",
+ "name": "CAD and Parametric Design Generator Signature Database",
+ "tagline": "The CAD and Parametric Design Generator Signature Database: Geometry definitions, constraints, parametric models, export formats, and reusable design templates \u2014 designs driven by parameters, not by hand. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

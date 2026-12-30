@@ -1,0 +1,15 @@
+{
+ "slug": "robot-arm-playground",
+ "name": "The Robot Arm Playground",
+ "tagline": "Design arms that work and play: robot-arm concepts for making, helping, and performing \u2014 joints, end effectors, payload, reach, and control, every seed a new machine to build. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

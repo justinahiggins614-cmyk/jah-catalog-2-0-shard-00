@@ -1,0 +1,15 @@
+{
+ "slug": "db-locomotive-legends-signature",
+ "name": "The Locomotive Legends Signature Database",
+ "tagline": "The Signature treatment of locomotive legends: the same real rail history carried forward, plus Signature-original locomotive philosophies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-geologic-marvels",
+ "name": "The Geologic Marvels Database",
+ "tagline": "Geologic marvels with real facts: Grand Canyon, Giant's Causeway, Zhangjiajie, Salar de Uyuni, The Wave, Antelope Canyon, Fly Geyser, Chocolate Hills, Richat \u2014 the ancient rocks, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

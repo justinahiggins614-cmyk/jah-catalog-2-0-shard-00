@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-65-reusable-spaceplanes",
+ "name": "The Reusable Spaceplanes Future Technology Database",
+ "tagline": "Vehicles designed to combine aspects of aircraft and spacecraft operations - from the X-15 to everyday winged spaceflight.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

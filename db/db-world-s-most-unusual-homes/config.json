@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-s-most-unusual-homes",
+ "name": "The World's Most Unusual Homes Database",
+ "tagline": "Unusual homes with real facts: Cappadocia caves, Hobbit holes, Ice Hotel, Coober Pedy, Cliff Palace, Earthships, Bubble House, Nautilus House \u2014 the strange dwellings, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

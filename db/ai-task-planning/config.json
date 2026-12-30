@@ -1,0 +1,15 @@
+{
+ "slug": "ai-task-planning",
+ "name": "AI Task Planning and Decomposition Database",
+ "tagline": "The AI Task Planning and Decomposition Database: Reusable plans that break complex goals into executable subtasks with dependencies, ordering, and success criteria \u2014 planning templates the AI can instantiate. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

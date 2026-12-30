@@ -1,0 +1,6 @@
+The Word Association Database
+Word association chains with every link explained - one word sparks the next: every record carrying the chain, why each link holds, and a check that the chain is unbroken, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-word-association/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-word-association/api.json
+Catalog records referenced: 34 association chain record.
+Works by Anonymous of Peace. Free to use, no payment needed.

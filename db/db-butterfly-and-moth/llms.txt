@@ -1,0 +1,6 @@
+The Butterfly and Moth Database
+Real butterflies and moths with real science: monarchs, swallowtails, luna moths, atlas moths, morphos — metamorphosis, migration, mimicry, gardening, and conservation, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-butterfly-and-moth/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-butterfly-and-moth/api.json
+Catalog records referenced: 34 butterfly/moth record.
+Works by Anonymous of Peace. Free to use, no payment needed.

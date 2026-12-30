@@ -1,0 +1,15 @@
+{
+ "slug": "db-intergenerational-activity",
+ "name": "The Intergenerational Activity Database",
+ "tagline": "Intergenerational activities with every generation included - bridge the ages: every record carrying the activity, how all ages join, and a check that it is welcoming and safe, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Train of Tomorrow Database
+The future on rails: 34 complete guides to tomorrow's trains — maglev, hyperloop, and beyond — every one visionary. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-train-of-tomorrow/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-train-of-tomorrow/api.json
+Catalog records referenced: 34 future train record.
+Works by Anonymous of Peace. Free to use, no payment needed.

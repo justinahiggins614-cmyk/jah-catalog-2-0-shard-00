@@ -1,0 +1,15 @@
+{
+ "slug": "simulation-scenario-laboratory",
+ "name": "Simulation and Scenario Laboratory Database",
+ "tagline": "The Simulation and Scenario Laboratory Database: Reproducible simulations, scenario parameters, sensitivity analyses, and comparisons \u2014 what-if answered with runnable models. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

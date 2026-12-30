@@ -1,0 +1,15 @@
+{
+ "slug": "water-systems-treatment",
+ "name": "Water Systems and Treatment Engineering Database",
+ "tagline": "The Water Systems and Treatment Engineering Database: Water quality, treatment processes, hydraulics, and monitoring \u2014 water with the flow and treatment math worked out. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

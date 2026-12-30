@@ -1,0 +1,6 @@
+The Castle and Fortress Database
+Castles with real facts: Neuschwanstein, Edinburgh, Himeji, Alhambra, Bran, Prague, Malbork, Krak des Chevaliers, Mehrangarh — the fortified, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-castle-and-fortress/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-castle-and-fortress/api.json
+Catalog records referenced: 34 castle record.
+Works by Anonymous of Peace. Free to use, no payment needed.

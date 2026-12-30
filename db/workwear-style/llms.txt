@@ -1,0 +1,6 @@
+The Workwear Style Database
+Dress for the job and the street: heritage workwear, rugged materials, and honest style - 34 complete guides to clothing built to work, every one durable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workwear-style/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/workwear-style/api.json
+Catalog records referenced: 34 workwear style record.
+Works by Anonymous of Peace. Free to use, no payment needed.

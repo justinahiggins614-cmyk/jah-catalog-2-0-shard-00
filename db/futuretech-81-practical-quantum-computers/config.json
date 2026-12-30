@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-81-practical-quantum-computers",
+ "name": "The Practical Quantum Computers Future Technology Database",
+ "tagline": "Quantum computers that solve useful problems - from Feynman to everyday quantum.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

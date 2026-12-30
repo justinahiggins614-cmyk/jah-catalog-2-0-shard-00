@@ -1,0 +1,15 @@
+{
+ "slug": "external-api-connector-registry",
+ "name": "The External API Connector Registry Database",
+ "tagline": "The governed catalog of every external service a system depends on: authentication requirements, rate limits, data formats, failure behavior, and operational status for REST, GraphQL, webhook, SOAP, gRPC, event-stream, and file-transfer connectors - each connector a complete record with owner, review date, and declared contract. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

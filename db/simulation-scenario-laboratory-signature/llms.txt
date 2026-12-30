@@ -1,0 +1,6 @@
+Simulation and Scenario Laboratory Signature Database
+The Simulation and Scenario Laboratory Signature Database: Reproducible simulations, scenario parameters, sensitivity analyses, and comparisons — what-if answered with runnable models. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/simulation-scenario-laboratory-signature/api.json
+Catalog records referenced: 34 simulation laboratory record.
+Works by Anonymous of Peace. Free to use, no payment needed.

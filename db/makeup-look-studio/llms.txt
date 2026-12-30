@@ -1,0 +1,6 @@
+The Makeup Look Studio
+Design your face like a canvas: complete makeup looks by occasion — base, eyes, cheeks, lips, ordered application steps, and a face chart mapping every zone, every seed a new look to try. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/makeup-look-studio/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/makeup-look-studio/api.json
+Catalog records referenced: 34 makeup look record.
+Works by Anonymous of Peace. Free to use, no payment needed.

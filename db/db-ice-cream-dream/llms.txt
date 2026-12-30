@@ -1,0 +1,6 @@
+The Ice Cream Dream Database
+The ice cream dream database: frozen-dessert science, bases, churning, classic flavors, gelato, vegan options, showpieces, and the master collection — 34 complete records taught progressively along the ladder.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ice-cream-dream/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-ice-cream-dream/api.json
+Catalog records referenced: 34 ice cream record.
+Works by Anonymous of Peace. Free to use, no payment needed.

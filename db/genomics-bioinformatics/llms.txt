@@ -1,0 +1,6 @@
+Genomics and Bioinformatics Database
+The Genomics and Bioinformatics Database: Genomic annotations, sequence analysis methods, and biological data relationships — reading DNA with runnable algorithms. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genomics-bioinformatics/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/genomics-bioinformatics/api.json
+Catalog records referenced: 34 bioinformatics record.
+Works by Anonymous of Peace. Free to use, no payment needed.

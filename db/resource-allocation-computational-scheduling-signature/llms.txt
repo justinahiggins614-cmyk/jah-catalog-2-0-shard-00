@@ -1,0 +1,6 @@
+Resource Allocation and Computational Scheduling Signature Database
+The Resource Allocation and Computational Scheduling Signature Database: Routes tasks according to latency, cost, memory, compute requirements, and availability — putting work where it runs best. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling-signature/api.json
+Catalog records referenced: 34 resource scheduling record.
+Works by Anonymous of Peace. Free to use, no payment needed.

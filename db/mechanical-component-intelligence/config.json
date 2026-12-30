@@ -1,0 +1,15 @@
+{
+ "slug": "mechanical-component-intelligence",
+ "name": "Mechanical Component and Assembly Intelligence Database",
+ "tagline": "The Mechanical Component and Assembly Intelligence Database: Components, tolerances, material requirements, interfaces, and assembly procedures \u2014 the working numbers behind every mechanical assembly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

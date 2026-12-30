@@ -1,0 +1,15 @@
+{
+ "slug": "video-temporal-event-analysis-signature",
+ "name": "Video and Temporal Event Analysis Signature Database",
+ "tagline": "The Video and Temporal Event Analysis Signature Database: Frame sequences, event timelines, scene relationships, and temporal data extraction \u2014 understanding what happens over time in video. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

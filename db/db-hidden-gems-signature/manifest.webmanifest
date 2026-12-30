@@ -1,0 +1,8 @@
+{
+ "name": "The Hidden Gems Database Signature Database",
+ "short_name": "db-hidden-gems-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

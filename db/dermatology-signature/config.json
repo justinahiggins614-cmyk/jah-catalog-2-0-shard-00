@@ -1,0 +1,15 @@
+{
+ "slug": "dermatology-signature",
+ "name": "Dermatology Signature Database",
+ "tagline": "Skin, hair, and nail conditions: an educational reference. (Signature study edition.)  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Weekend Adventure Database Signature Database
+The Signature system's expanded treatment: the same real weekends carried forward, plus Signature 48-hour design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weekend-adventure-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-weekend-adventure-signature/api.json
+Catalog records referenced: 34 weekend record.
+Works by Anonymous of Peace. Free to use, no payment needed.

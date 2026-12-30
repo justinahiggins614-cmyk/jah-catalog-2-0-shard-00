@@ -1,0 +1,15 @@
+{
+ "slug": "glaciers",
+ "name": "The Glaciers Database",
+ "tagline": "Glaciers from the ground up: how ice rivers form and flow, types from valley to ice sheet, glacial landscapes, ice cores and climate records, and the future of Earth's ice - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

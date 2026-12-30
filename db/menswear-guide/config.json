@@ -1,0 +1,15 @@
+{
+ "slug": "menswear-guide",
+ "name": "The Menswear Guide Database",
+ "tagline": "Dress like a man of style: tailoring, casual, grooming, and the details - 34 complete guides to menswear, every one sharp. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

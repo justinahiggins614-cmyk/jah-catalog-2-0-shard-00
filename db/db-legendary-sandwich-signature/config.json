@@ -1,0 +1,15 @@
+{
+ "slug": "db-legendary-sandwich-signature",
+ "name": "The Legendary Sandwich Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of sandwiches: the same real classics carried forward, plus Signature formula-remixing that invents new legends from proven architectures.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

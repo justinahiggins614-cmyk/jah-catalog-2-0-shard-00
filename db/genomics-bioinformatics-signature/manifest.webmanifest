@@ -1,0 +1,8 @@
+{
+ "name": "Genomics and Bioinformatics Signature Database",
+ "short_name": "genomics-bioinformatics-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

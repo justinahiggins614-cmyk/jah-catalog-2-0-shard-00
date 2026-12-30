@@ -1,0 +1,15 @@
+{
+ "slug": "db-anagram-arena",
+ "name": "The Anagram Arena Database",
+ "tagline": "Word rearrangement challenges with hints and full solution explanations - single-word anagrams, famous phrase anagrams, and fiendish long ones: every record carrying the scrambled letters, a real hint, the verified solution, and why the letters lock together, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

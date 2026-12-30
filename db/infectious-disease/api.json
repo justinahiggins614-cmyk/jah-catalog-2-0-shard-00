@@ -1,0 +1,14 @@
+{
+ "slug": "infectious-disease",
+ "name": "Infectious Disease Database",
+ "ai_name": "JAH Infectious Disease Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "infectious disease record",
+ "id_prefix": "JAH-INFD-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/infectious-disease/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

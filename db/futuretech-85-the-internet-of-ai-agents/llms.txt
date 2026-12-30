@@ -1,0 +1,6 @@
+The Internet of AI Agents Future Technology Database
+Networks of autonomous AI agents working together - from ELIZA to the agent civilization.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-85-the-internet-of-ai-agents/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-85-the-internet-of-ai-agents/api.json
+Catalog records referenced: 34 AI agent internet record.
+Works by Anonymous of Peace. Free to use, no payment needed.

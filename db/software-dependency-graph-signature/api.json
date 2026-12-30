@@ -1,0 +1,14 @@
+{
+ "slug": "software-dependency-graph-signature",
+ "name": "Software Dependency and Compatibility Graph Signature Database",
+ "ai_name": "JAH Dependency Cartographer (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "dependency record",
+ "id_prefix": "JAH-SDGRS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-dependency-graph-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

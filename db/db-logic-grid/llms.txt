@@ -1,0 +1,6 @@
+The Logic Grid Database
+Logic grid puzzles with every solution proven unique by brute force - three friends, three pets, three colors: every record carrying the clues, the one true solution, and the full elimination story, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-logic-grid/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-logic-grid/api.json
+Catalog records referenced: 34 logic grid record.
+Works by Anonymous of Peace. Free to use, no payment needed.

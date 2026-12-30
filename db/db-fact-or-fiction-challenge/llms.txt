@@ -1,0 +1,6 @@
+The Fact or Fiction Challenge Database
+Fact or fiction verdicts with the evidence shown - surprising truths and plausible lies: every record carrying the claim, the verdict, the evidence, and why it fools people, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fact-or-fiction-challenge/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fact-or-fiction-challenge/api.json
+Catalog records referenced: 34 fact-or-fiction record.
+Works by Anonymous of Peace. Free to use, no payment needed.

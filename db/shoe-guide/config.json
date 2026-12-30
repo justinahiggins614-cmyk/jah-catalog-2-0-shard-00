@@ -1,0 +1,15 @@
+{
+ "slug": "shoe-guide",
+ "name": "The Shoe Guide Database",
+ "tagline": "Step right: every shoe type, fit, care, and styling - 34 complete guides to footwear for every foot and every occasion, every one grounded. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

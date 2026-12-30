@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Treehouse Archivist",
+ "slug": "db-treehouse-adventure",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

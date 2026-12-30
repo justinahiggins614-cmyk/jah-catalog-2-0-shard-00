@@ -1,0 +1,6 @@
+Formal Logic and Automated Reasoning Database
+The Formal Logic and Automated Reasoning Database: Logic systems, inference rules, satisfiability, and formal verification — reasoning you can check mechanically, with executable checkers. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/formal-logic-reasoning/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/formal-logic-reasoning/api.json
+Catalog records referenced: 34 logic reasoning record.
+Works by Anonymous of Peace. Free to use, no payment needed.

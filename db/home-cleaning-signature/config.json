@@ -1,0 +1,15 @@
+{
+ "slug": "home-cleaning-signature",
+ "name": "The Home Cleaning Signature Database",
+ "tagline": "Room-by-room cleaning, laundry systems, and whole-home routines - every method taught step by step with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

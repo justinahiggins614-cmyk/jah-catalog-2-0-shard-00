@@ -1,0 +1,15 @@
+{
+ "slug": "db-under-the-radar-local-adventure",
+ "name": "The Under-the-Radar Local Adventure Database",
+ "tagline": "Local adventures with real facts: 50km challenge, urban hikes, microadventures, staycations, sunrise spots, hidden stairs, night walks, river walks \u2014 the nearby, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

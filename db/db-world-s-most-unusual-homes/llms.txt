@@ -1,0 +1,6 @@
+The World's Most Unusual Homes Database
+Unusual homes with real facts: Cappadocia caves, Hobbit holes, Ice Hotel, Coober Pedy, Cliff Palace, Earthships, Bubble House, Nautilus House — the strange dwellings, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-unusual-homes/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-world-s-most-unusual-homes/api.json
+Catalog records referenced: 34 unusual home record.
+Works by Anonymous of Peace. Free to use, no payment needed.

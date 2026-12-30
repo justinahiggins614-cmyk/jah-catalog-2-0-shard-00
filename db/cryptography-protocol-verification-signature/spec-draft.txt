@@ -1,0 +1,3 @@
+Spec draft — Cryptography and Protocol Verification Signature Database
+Draft only, not filed. Slug cryptography-protocol-verification-signature; 34 catalog cryptography verification record records (referenced). AI JAH Crypto Verifier (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

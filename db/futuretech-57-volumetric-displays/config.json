@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-57-volumetric-displays",
+ "name": "The Volumetric Displays Future Technology Database",
+ "tagline": "Technologies that produce three-dimensional visual imagery with depth - from stage ghosts to everyday volumetric displays.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

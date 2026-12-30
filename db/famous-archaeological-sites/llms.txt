@@ -1,0 +1,6 @@
+The Famous Archaeological Sites Database
+The world's great archaeological sites from the ground up: Pompeii to Machu Picchu, Petra to Angkor - what was found, how it was excavated, what it teaches, and how to visit responsibly - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-archaeological-sites/api.json
+Catalog records referenced: 34 archaeological site record.
+Works by Anonymous of Peace. Free to use, no payment needed.

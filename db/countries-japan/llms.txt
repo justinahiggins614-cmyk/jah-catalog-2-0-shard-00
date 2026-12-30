@@ -1,0 +1,6 @@
+The Japan Database
+Japan, record by record: the volcanic archipelago, the world’s oldest population, constitutional monarchy and the Diet, a $4.2T tech economy, samurai to Shinkansen history, and anime-to-zenith culture — thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-japan/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/countries-japan/api.json
+Catalog records referenced: 34 Japan country record record.
+Works by Anonymous of Peace. Free to use, no payment needed.

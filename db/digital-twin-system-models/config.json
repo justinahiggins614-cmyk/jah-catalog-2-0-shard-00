@@ -1,0 +1,15 @@
+{
+ "slug": "digital-twin-system-models",
+ "name": "Digital Twin and Physical System Models Database",
+ "tagline": "The Digital Twin and Physical System Models Database: Machine states, component relationships, operating conditions, simulations, and model-to-reality comparisons \u2014 the living model of a physical system. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

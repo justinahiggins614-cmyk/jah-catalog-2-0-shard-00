@@ -1,0 +1,8 @@
+{
+ "name": "The Signature Fluid Dynamics Database",
+ "short_name": "fluid-dynamics-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

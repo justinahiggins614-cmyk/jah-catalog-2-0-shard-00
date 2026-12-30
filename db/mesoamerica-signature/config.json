@@ -1,0 +1,15 @@
+{
+ "slug": "mesoamerica-signature",
+ "name": "Signature Mesoamerica Database",
+ "tagline": "The Signature system's expanded treatment of Mesoamerica: the same real history carried forward, plus Signature-built decipherment stories, site analyses, and living-heritage studies original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-probability-surprise",
+ "name": "The Probability Surprise Database",
+ "tagline": "Probability paradoxes and surprises with the math shown and the answer computed - birthday collisions, Monty Hall, dice, coins, and streaks: every record carrying the scenario, the exact probability, and why intuition gets it wrong, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

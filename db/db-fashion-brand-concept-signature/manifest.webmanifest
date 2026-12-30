@@ -1,0 +1,8 @@
+{
+ "name": "The Fashion Brand Concept Signature Database",
+ "short_name": "db-fashion-brand-concept-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

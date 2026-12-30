@@ -1,0 +1,6 @@
+The Walkable Wonders Database Signature Database
+The Signature system's expanded treatment: the same real cities carried forward, plus Signature walkable-city design, clearly labeled.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-walkable-wonders-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-walkable-wonders-signature/api.json
+Catalog records referenced: 34 walkable place record.
+Works by Anonymous of Peace. Free to use, no payment needed.

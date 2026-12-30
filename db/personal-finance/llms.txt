@@ -1,0 +1,6 @@
+The Personal Finance Database
+Budgeting, saving, debt, credit, banking, insurance, and investing - the complete personal finance system for any income. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personal-finance/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/personal-finance/api.json
+Catalog records referenced: 34 personal finance guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

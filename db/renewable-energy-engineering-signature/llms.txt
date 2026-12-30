@@ -1,0 +1,6 @@
+Renewable Energy Engineering Signature Database
+The Renewable Energy Engineering Signature Database: Solar, wind, hydro, storage, and system performance models — sizing renewable systems with real energy math. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/renewable-energy-engineering-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/renewable-energy-engineering-signature/api.json
+Catalog records referenced: 34 renewable energy record.
+Works by Anonymous of Peace. Free to use, no payment needed.

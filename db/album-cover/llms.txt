@@ -1,0 +1,6 @@
+The Album Cover Database
+Design iconic album artwork: composition, typography, photography, and visual identity — 34 complete cover studies from minimalist classics to maximalist worlds, every one designable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/album-cover/api.json
+Catalog records referenced: 34 album cover record.
+Works by Anonymous of Peace. Free to use, no payment needed.

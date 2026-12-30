@@ -1,0 +1,6 @@
+The Greatest Discoveries Timeline Signature Database
+Major discoveries compared in chronological context - penicillin vs X-rays, DNA vs relativity - judged on transparent criteria of impact. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-discoveries-timeline-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-discoveries-timeline-signature/api.json
+Catalog records referenced: 34 discovery comparison record.
+Works by Anonymous of Peace. Free to use, no payment needed.

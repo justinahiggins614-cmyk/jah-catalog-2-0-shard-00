@@ -1,9 +1,9 @@
 {
  "name": "Catalog 2.0 shard-00 API",
- "homes_live": 3995,
+ "homes_live": 4995,
  "shard_total": 5000,
  "catalog_total_databases": 88336,
- "records_catalog_sum_referenced": 10743989,
+ "records_catalog_sum_referenced": 10778057,
  "registry": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/registry.json",
  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
  "held_boundary": [

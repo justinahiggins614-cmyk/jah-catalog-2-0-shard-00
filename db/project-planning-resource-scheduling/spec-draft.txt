@@ -1,0 +1,3 @@
+Spec draft — Project Planning and Resource Scheduling Database
+Draft only, not filed. Slug project-planning-resource-scheduling; 34 catalog project planning record records (referenced). AI JAH Project Planner. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

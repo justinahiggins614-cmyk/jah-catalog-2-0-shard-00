@@ -1,0 +1,15 @@
+{
+ "slug": "db-coding-quest-signature",
+ "name": "The Coding Quest Signature Database",
+ "tagline": "Learn programming through missions - each concept a quest with runnable code, from first print to real projects, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

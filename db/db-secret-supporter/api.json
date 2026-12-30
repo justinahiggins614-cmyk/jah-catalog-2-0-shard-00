@@ -1,0 +1,14 @@
+{
+ "slug": "db-secret-supporter",
+ "name": "The Secret Supporter Database",
+ "ai_name": "JAH Secret Supporter Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "secret mission record",
+ "id_prefix": "JAH-SECSUP-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-supporter/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-supporter/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-supporter/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-supporter/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-secret-supporter/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

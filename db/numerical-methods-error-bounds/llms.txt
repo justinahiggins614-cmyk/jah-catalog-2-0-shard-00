@@ -1,0 +1,6 @@
+Numerical Methods and Error Bounds Database
+The Numerical Methods and Error Bounds Database: Stable numerical algorithms, precision requirements, convergence, and error estimates — computing with guaranteed accuracy. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numerical-methods-error-bounds/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/numerical-methods-error-bounds/api.json
+Catalog records referenced: 34 numerical method record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "universal-evidence-archive",
+ "name": "Universal Evidence and Citation Archive Database",
+ "tagline": "The Universal Evidence and Citation Archive Database: Source provenance, evidence quality, timestamps, citations, contradictions, and claim verification \u2014 how the network knows what it knows. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

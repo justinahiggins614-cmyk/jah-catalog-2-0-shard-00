@@ -1,0 +1,8 @@
+{
+ "name": "The Robot Arm Playground (Signature)",
+ "short_name": "robot-arm-playground-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

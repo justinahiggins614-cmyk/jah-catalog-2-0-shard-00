@@ -1,0 +1,15 @@
+{
+ "slug": "accessory-guide",
+ "name": "The Accessory Guide Database",
+ "tagline": "Finish every look: jewelry, bags, scarves, belts, and the details - 34 complete guides to accessories that transform outfits, every one finishing. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

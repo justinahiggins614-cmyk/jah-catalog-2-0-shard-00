@@ -1,0 +1,15 @@
+{
+ "slug": "db-which-one-doesn-t-belong",
+ "name": "The Which One Doesn't Belong Database",
+ "tagline": "Odd-one-out challenges with the rule revealed - find the intruder and prove why: every record carrying four candidates, the odd one out, the rule the other three share, and a check that the logic holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

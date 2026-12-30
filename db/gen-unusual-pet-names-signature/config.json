@@ -1,0 +1,15 @@
+{
+ "slug": "gen-unusual-pet-names-signature",
+ "name": "The Unusual Pet Names Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of pet naming: the same real naming science carried forward, plus Signature name generation with callability scoring for original, clearly-labeled Signature names.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

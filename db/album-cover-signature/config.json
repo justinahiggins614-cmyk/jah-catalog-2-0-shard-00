@@ -1,0 +1,15 @@
+{
+ "slug": "album-cover-signature",
+ "name": "The Album Cover Signature Database",
+ "tagline": "The Signature treatment of album covers: the same real design knowledge carried forward, plus Signature-original cover worlds original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

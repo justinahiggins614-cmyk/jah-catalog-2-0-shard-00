@@ -1,0 +1,15 @@
+{
+ "slug": "db-world-capital-cities",
+ "name": "The World Capital Cities Database",
+ "tagline": "Capitals with real facts: Paris, Tokyo, London, Cairo, Bras\u00edlia, Canberra, Ottawa, Wellington, Sucre \u2014 the seats of power, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

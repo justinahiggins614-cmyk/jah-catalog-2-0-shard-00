@@ -1,0 +1,6 @@
+The Outerwear Guide Database
+Face every season: coats, jackets, layering systems, and weatherproofing - 34 complete guides to outerwear for every climate, every one sheltering. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outerwear-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/outerwear-guide/api.json
+Catalog records referenced: 34 outerwear guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

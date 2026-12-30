@@ -1,0 +1,6 @@
+The Geoengineering Systems Future Technology Database
+Large-scale interventions in Earth's climate system - from Arrhenius to the planetary thermostat.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-80-geoengineering-systems/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-80-geoengineering-systems/api.json
+Catalog records referenced: 34 geoengineering system record.
+Works by Anonymous of Peace. Free to use, no payment needed.

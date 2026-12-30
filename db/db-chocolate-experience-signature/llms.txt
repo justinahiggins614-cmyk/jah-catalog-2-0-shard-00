@@ -1,0 +1,6 @@
+The Chocolate Experience Database Signature Database
+The Signature system's expanded treatment of chocolate: the same real chocolate craft carried forward, plus Signature pairing engines and collection designers original to this system.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-chocolate-experience-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-chocolate-experience-signature/api.json
+Catalog records referenced: 34 chocolate record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-anagram-arena-signature",
+ "name": "The Anagram Arena Signature Database",
+ "tagline": "The Signature letter-forge: every anagram a Signature recombination, the same letters reborn as new meaning. The full ladder from quick word flips through famous phrase anagrams to Signature-grade letter epics. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

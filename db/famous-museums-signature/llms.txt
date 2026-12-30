@@ -1,0 +1,6 @@
+Signature Famous Museums Database
+The Signature system's expanded treatment of famous museums: the same real museum knowledge carried forward, plus Signature-built collection analyses, repatriation studies, and future-museum designs original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums-signature/api.json
+Catalog records referenced: 34 famous museum record.
+Works by Anonymous of Peace. Free to use, no payment needed.

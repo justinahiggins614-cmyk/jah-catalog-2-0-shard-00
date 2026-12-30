@@ -1,0 +1,15 @@
+{
+ "slug": "structural-engineering",
+ "name": "The Structural Engineering Database",
+ "tagline": "The engineering of standing up: loads, materials, analysis, and design of buildings, bridges, and structures that carry weight safely - from beam theory to seismic design. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "db-electronics-experiment",
+ "name": "The Electronics Experiment Database",
+ "tagline": "Learn circuits by building them - safe hands-on electronics experiments from first LED to real projects, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

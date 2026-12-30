@@ -1,0 +1,6 @@
+Secure Software Development Signature Database
+The Secure Software Development Signature Database: Secure coding patterns, threat modeling, code review, and security testing — writing software that resists attack, with runnable checks. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog secure development record records (referenced, not copied here).
+AI: JAH Secure Code Reviewer (Signature)
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/secure-software-development-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

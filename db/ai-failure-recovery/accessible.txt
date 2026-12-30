@@ -1,0 +1,6 @@
+AI Failure Analysis and Recovery Database
+The AI Failure Analysis and Recovery Database: Error taxonomies, fallback strategies, retry policies, diagnostic procedures, and recovery workflows — what to do when an AI task goes wrong. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog failure and recovery record records (referenced, not copied here).
+AI: JAH Recovery Specialist
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-failure-recovery/
+Works by Anonymous of Peace. Free to use, no payment needed.

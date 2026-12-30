@@ -1,0 +1,15 @@
+{
+ "slug": "feudal-japan",
+ "name": "The Feudal Japan Database",
+ "tagline": "Feudal Japan from the ground up: shoguns and samurai, daimyo and domains, bushido, castles and warfare, arts and daily life - from Kamakura to the Meiji Restoration, every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

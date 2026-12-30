@@ -1,0 +1,15 @@
+{
+ "slug": "db-public-art-explorer-signature",
+ "name": "The Public Art Explorer Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real works carried forward, plus Signature art-walk design, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

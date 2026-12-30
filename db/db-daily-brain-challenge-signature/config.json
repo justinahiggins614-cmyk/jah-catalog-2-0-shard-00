@@ -1,0 +1,15 @@
+{
+ "slug": "db-daily-brain-challenge-signature",
+ "name": "The Daily Brain Challenge Signature Database",
+ "tagline": "The Signature daily grind: every day a Signature workout, every solution a Signature rep. The full ladder from warm-ups through burners to Signature-grade training. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

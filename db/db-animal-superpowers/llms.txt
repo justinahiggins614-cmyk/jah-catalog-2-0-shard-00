@@ -1,0 +1,6 @@
+The Animal Superpowers Database
+Nature's greatest abilities cataloged: echolocation, regeneration, electroreception, venom, extreme strength, super senses, and survival against impossible odds — 34 complete records from first wonders to advanced science, every demo machine-executed.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-superpowers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-animal-superpowers/api.json
+Catalog records referenced: 34 animal superpower record.
+Works by Anonymous of Peace. Free to use, no payment needed.

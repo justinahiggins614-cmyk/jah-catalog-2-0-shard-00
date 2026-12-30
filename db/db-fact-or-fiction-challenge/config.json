@@ -1,0 +1,15 @@
+{
+ "slug": "db-fact-or-fiction-challenge",
+ "name": "The Fact or Fiction Challenge Database",
+ "tagline": "Fact or fiction verdicts with the evidence shown - surprising truths and plausible lies: every record carrying the claim, the verdict, the evidence, and why it fools people, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

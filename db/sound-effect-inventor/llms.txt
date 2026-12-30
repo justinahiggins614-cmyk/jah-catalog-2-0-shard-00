@@ -1,0 +1,6 @@
+The Sound Effect Inventor Database
+Invent original sound effects on demand: impacts, whooshes, ambiences, textures, creatures, and sci-fi — each with a four-layer recipe, processing moves, recording setup, use case, and waveform visualization. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sound-effect-inventor/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/sound-effect-inventor/api.json
+Catalog records referenced: 34 sound effect record.
+Works by Anonymous of Peace. Free to use, no payment needed.

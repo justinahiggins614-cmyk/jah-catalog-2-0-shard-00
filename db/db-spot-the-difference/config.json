@@ -1,0 +1,15 @@
+{
+ "slug": "db-spot-the-difference",
+ "name": "The Spot the Difference Database",
+ "tagline": "Spot-the-difference scenes with every difference catalogued - two pictures, ten changes: every record carrying the scene pair, the differences, and a check that the count holds, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

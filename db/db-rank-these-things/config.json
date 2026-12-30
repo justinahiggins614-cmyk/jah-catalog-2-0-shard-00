@@ -1,0 +1,15 @@
+{
+ "slug": "db-rank-these-things",
+ "name": "The Rank These Things Database",
+ "tagline": "Ranking challenges with the correct order proven - biggest to smallest, fastest to slowest, oldest to newest: every record carrying the items, the true ranking, and the facts that fix each position, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

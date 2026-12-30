@@ -1,0 +1,15 @@
+{
+ "slug": "db-color-matching",
+ "name": "The Color Matching Database",
+ "tagline": "Wear colors that work together: 34 complete color-matching guides, from the color wheel to advanced palettes, every one wearable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

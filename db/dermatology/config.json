@@ -1,0 +1,15 @@
+{
+ "slug": "dermatology",
+ "name": "Dermatology Database",
+ "tagline": "Skin, hair, and nail conditions: an educational reference.  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

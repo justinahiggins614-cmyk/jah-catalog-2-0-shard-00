@@ -1,0 +1,15 @@
+{
+ "slug": "cross-database-knowledge-graph",
+ "name": "Cross-Database Knowledge Graph Database",
+ "tagline": "The Cross-Database Knowledge Graph Database: Relationships connecting facts, records, inventions, components, people, processes, and scientific concepts across the whole network \u2014 how the databases link to each other. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

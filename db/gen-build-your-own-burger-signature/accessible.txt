@@ -1,0 +1,6 @@
+The Build-Your-Own Burger Database Signature Database
+The Signature system's expanded treatment of burger building: the same real builds carried forward, plus Signature remix logic that generates new complete burgers from structured parts.
+34 catalog burger build record records (referenced, not copied here).
+AI: JAH Signature Burger Builder Creator
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-build-your-own-burger-signature/
+Works by Anonymous of Peace. Free to use, no payment needed.

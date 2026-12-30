@@ -1,0 +1,14 @@
+{
+ "slug": "cybersecurity-defense-controls",
+ "name": "Cybersecurity Knowledge and Defense Controls Database",
+ "ai_name": "JAH Defense Controller",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "cybersecurity control record",
+ "id_prefix": "JAH-CDC-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cybersecurity-defense-controls/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

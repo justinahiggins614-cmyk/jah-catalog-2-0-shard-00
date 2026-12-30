@@ -1,0 +1,15 @@
+{
+ "slug": "podcast-idea-factory",
+ "name": "The Podcast Idea Factory Database",
+ "tagline": "Launch a podcast from one seed: complete show concepts with titles, taglines, formats, two hosts with bios, six launch episode ideas, target audiences, and cover art \u2014 every seed a show worth subscribing to. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

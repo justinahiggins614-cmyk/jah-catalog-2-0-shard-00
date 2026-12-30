@@ -1,0 +1,6 @@
+The Geometry Art Signature Database
+The Signature treatment of geometry art: the same real geometric truth carried forward, plus Signature-original constructions and impossible geometries original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-art-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/geometry-art-signature/api.json
+Catalog records referenced: 34 geometry art concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

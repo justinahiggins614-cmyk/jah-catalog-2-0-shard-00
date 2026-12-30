@@ -1,0 +1,15 @@
+{
+ "slug": "db-critical-reading-challenge-signature",
+ "name": "The Critical Reading Challenge",
+ "tagline": "Evaluate arguments, spot fallacies, weigh evidence - train rigorous reading with challenges that sharpen judgment, plus self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

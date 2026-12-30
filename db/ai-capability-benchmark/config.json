@@ -1,0 +1,15 @@
+{
+ "slug": "ai-capability-benchmark",
+ "name": "Universal AI Capability Benchmark Database",
+ "tagline": "The Universal AI Capability Benchmark Database: A shared benchmark measuring accuracy, task completion, reasoning, evidence quality, tool execution, and reliability across the whole network. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

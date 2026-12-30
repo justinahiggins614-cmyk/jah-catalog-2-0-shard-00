@@ -1,0 +1,15 @@
+{
+ "slug": "team-jersey-studio",
+ "name": "The Team Jersey Studio",
+ "tagline": "Kit out your fictional club: original jersey designs with team identity, color systems, chest graphics, number fonts, and sleeve details \u2014 every seed a jersey worth wearing on match day. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

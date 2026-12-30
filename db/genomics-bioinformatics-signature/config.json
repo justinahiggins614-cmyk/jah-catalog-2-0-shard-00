@@ -1,0 +1,15 @@
+{
+ "slug": "genomics-bioinformatics-signature",
+ "name": "Genomics and Bioinformatics Signature Database",
+ "tagline": "The Genomics and Bioinformatics Signature Database: Genomic annotations, sequence analysis methods, and biological data relationships \u2014 reading DNA with runnable algorithms. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

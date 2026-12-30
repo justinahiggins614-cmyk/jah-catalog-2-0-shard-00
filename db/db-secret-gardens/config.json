@@ -1,0 +1,15 @@
+{
+ "slug": "db-secret-gardens",
+ "name": "The Secret Gardens Database",
+ "tagline": "Secret gardens with real facts: Keukenhof, Versailles, Butchart, Alhambra, Kirstenbosch, Singapore Botanic, Monet's Giverny, Ry\u014dan-ji, High Line \u2014 the hidden green, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

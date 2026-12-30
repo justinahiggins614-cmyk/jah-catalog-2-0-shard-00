@@ -1,0 +1,3 @@
+Spec draft — The Fact or Fiction Challenge Database
+Draft only, not filed. Slug db-fact-or-fiction-challenge; 34 catalog fact-or-fiction record records (referenced). AI JAH Fact or Fiction Challenge Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

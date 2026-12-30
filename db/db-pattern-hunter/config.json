@@ -1,0 +1,15 @@
+{
+ "slug": "db-pattern-hunter",
+ "name": "The Pattern Hunter Database",
+ "tagline": "Number and letter sequences with the rule revealed and the next terms proven - arithmetic, geometric, Fibonacci, squares, primes, and tricksters: every record carrying the sequence, the rule, and machine-computed next terms, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

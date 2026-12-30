@@ -1,0 +1,6 @@
+The Accessory Guide Database
+Finish every look: jewelry, bags, scarves, belts, and the details - 34 complete guides to accessories that transform outfits, every one finishing. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accessory-guide/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/accessory-guide/api.json
+Catalog records referenced: 34 accessory guide record.
+Works by Anonymous of Peace. Free to use, no payment needed.

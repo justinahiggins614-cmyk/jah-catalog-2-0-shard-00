@@ -1,0 +1,15 @@
+{
+ "slug": "vitamins-minerals",
+ "name": "Vitamins and Minerals Database",
+ "tagline": "Essential micronutrients: roles, food sources, and deficiency signs - an educational reference.  Educational reference only \u2014 not medical advice. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

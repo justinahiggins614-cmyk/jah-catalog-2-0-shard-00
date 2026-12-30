@@ -1,0 +1,14 @@
+{
+ "slug": "database-federation-signature",
+ "name": "The Database Federation Signature Database",
+ "ai_name": "JAH Federation Archivist (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "federation record",
+ "id_prefix": "JAH-DFEDS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/database-federation-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

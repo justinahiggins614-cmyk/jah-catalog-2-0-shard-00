@@ -1,0 +1,15 @@
+{
+ "slug": "code-generation-repair-library-signature",
+ "name": "Code Generation and Repair Library Signature Database",
+ "tagline": "The Code Generation and Repair Library Signature Database: Language-specific generation patterns, bug fixes, refactoring moves, and validated code transformations \u2014 working code, repaired code, better code. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

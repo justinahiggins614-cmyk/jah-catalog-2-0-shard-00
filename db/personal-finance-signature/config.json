@@ -1,0 +1,15 @@
+{
+ "slug": "personal-finance-signature",
+ "name": "The Personal Finance Signature Database",
+ "tagline": "Budgeting, saving, debt, credit, banking, insurance, and investing - the complete personal finance system for any income. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

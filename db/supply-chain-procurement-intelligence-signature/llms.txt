@@ -1,0 +1,6 @@
+Supply Chain and Procurement Intelligence Signature Database
+The Supply Chain and Procurement Intelligence Signature Database: Supplier records, sourcing constraints, component availability, and procurement workflows — buying right with the math behind it. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain-procurement-intelligence-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/supply-chain-procurement-intelligence-signature/api.json
+Catalog records referenced: 34 procurement intelligence record.
+Works by Anonymous of Peace. Free to use, no payment needed.

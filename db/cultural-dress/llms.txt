@@ -1,0 +1,6 @@
+The Cultural Dress Database
+Honor the world’s garments: traditional dress across cultures, worn with respect and understanding - 34 complete educational guides to global clothing heritage, every one respectful. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-dress/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cultural-dress/api.json
+Catalog records referenced: 34 cultural dress record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,3 @@
+Spec draft — User Interface and Interaction Patterns Signature Database
+Draft only, not filed. Slug ui-interaction-patterns-signature; 34 catalog interaction pattern record records (referenced). AI JAH Interaction Designer (Signature). Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

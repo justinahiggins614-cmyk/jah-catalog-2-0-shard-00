@@ -1,0 +1,15 @@
+{
+ "slug": "outfit-generator",
+ "name": "The Outfit Generator Database",
+ "tagline": "Build complete outfits from the clothes you have: occasion, weather, and personal style in \u2014 head-to-toe looks with tops, bottoms, shoes, outerwear, accessories, and a coordinated palette, every seed a new outfit worth wearing. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

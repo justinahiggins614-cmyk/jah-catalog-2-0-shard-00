@@ -1,0 +1,15 @@
+{
+ "slug": "famous-museums-signature",
+ "name": "Signature Famous Museums Database",
+ "tagline": "The Signature system's expanded treatment of famous museums: the same real museum knowledge carried forward, plus Signature-built collection analyses, repatriation studies, and future-museum designs original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

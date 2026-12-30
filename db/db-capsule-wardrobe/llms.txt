@@ -1,0 +1,6 @@
+The Capsule Wardrobe Database
+Less closet, more style: 34 complete capsule wardrobe guides — small curated wardrobes where everything matches everything, every one livable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-capsule-wardrobe/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-capsule-wardrobe/api.json
+Catalog records referenced: 34 capsule wardrobe record.
+Works by Anonymous of Peace. Free to use, no payment needed.

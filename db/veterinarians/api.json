@@ -1,0 +1,14 @@
+{
+ "slug": "veterinarians",
+ "name": "The Veterinarians Database",
+ "ai_name": "JAH Veterinarians Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "veterinarians profession record",
+ "id_prefix": "JAH-VET-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/veterinarians/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/veterinarians/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/veterinarians/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/veterinarians/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/veterinarians/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

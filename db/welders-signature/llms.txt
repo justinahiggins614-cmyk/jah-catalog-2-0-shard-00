@@ -1,0 +1,6 @@
+The Signature Welders Database
+The welding trade: processes, metallurgy, joints, inspection, and safety - the knowledge and hands of the welders who fuse the world together, from first arc strike to coded pipe. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/welders-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/welders-signature/api.json
+Catalog records referenced: 34 welder trade record.
+Works by Anonymous of Peace. Free to use, no payment needed.

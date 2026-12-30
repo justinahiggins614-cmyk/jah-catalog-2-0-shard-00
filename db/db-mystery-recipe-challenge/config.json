@@ -1,0 +1,15 @@
+{
+ "slug": "db-mystery-recipe-challenge",
+ "name": "The Mystery Recipe Challenge Database",
+ "tagline": "The mystery recipe challenge: box rules, reading boxes, ten full challenge boxes with solutions, time management, judging, and the hall of fame \u2014 34 complete records taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

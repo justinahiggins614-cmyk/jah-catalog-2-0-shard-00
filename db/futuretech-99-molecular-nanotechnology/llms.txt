@@ -1,0 +1,6 @@
+The Molecular Nanotechnology Future Technology Database
+Building with individual molecules and atoms - from Feynman to everyday nanotech.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-99-molecular-nanotechnology/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-99-molecular-nanotechnology/api.json
+Catalog records referenced: 34 molecular nanotechnology record.
+Works by Anonymous of Peace. Free to use, no payment needed.

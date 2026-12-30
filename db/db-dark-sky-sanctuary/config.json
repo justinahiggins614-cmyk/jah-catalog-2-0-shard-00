@@ -1,0 +1,15 @@
+{
+ "slug": "db-dark-sky-sanctuary",
+ "name": "The Dark Sky Sanctuary Database",
+ "tagline": "Dark skies with real facts: Cosmic Campground, Pitcairn, Stewart Island, Niue, Aotea, Rainbow Bridge, Mont-M\u00e9gantic, Kerry, Brecon Beacons \u2014 the sanctuaries, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

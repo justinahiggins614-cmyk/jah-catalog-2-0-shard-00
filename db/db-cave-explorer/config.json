@@ -1,0 +1,15 @@
+{
+ "slug": "db-cave-explorer",
+ "name": "The Cave Explorer Database",
+ "tagline": "Caves with real facts: Mammoth Cave, Waitomo, Carlsbad, Fingal's, Reed Flute, Son Doong, Blue Grotto, Eisriesenwelt, Jeita \u2014 the underground, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

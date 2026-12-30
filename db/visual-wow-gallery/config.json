@@ -1,0 +1,15 @@
+{
+ "slug": "visual-wow-gallery",
+ "name": "The Visual Wow Gallery Database",
+ "tagline": "Curate striking visual concepts that stop viewers in their tracks: the anatomy of awe, spectacle techniques, and gallery craft \u2014 what makes an image unforgettable, and how to build wow on purpose. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

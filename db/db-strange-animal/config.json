@@ -1,0 +1,15 @@
+{
+ "slug": "db-strange-animal",
+ "name": "The Strange Animal Database",
+ "tagline": "Nature's strangest animals with real biology: platypus, narwhal, mantis shrimp, star-nosed mole, tardigrade, goblin shark, aye-aye, and more \u2014 what makes them weird and the science behind it, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

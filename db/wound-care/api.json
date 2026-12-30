@@ -1,0 +1,14 @@
+{
+ "slug": "wound-care",
+ "name": "Wound Care Database",
+ "ai_name": "JAH Wound Care Guide",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "wound care record",
+ "id_prefix": "JAH-WND-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/wound-care/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

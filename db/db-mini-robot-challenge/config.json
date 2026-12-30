@@ -1,0 +1,15 @@
+{
+ "slug": "db-mini-robot-challenge",
+ "name": "The Mini Robot Challenge Database",
+ "tagline": "Tiny robots, huge challenges: 34 complete mini-robot challenge guides \u2014 builds, battles, and bots \u2014 every one programmable. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

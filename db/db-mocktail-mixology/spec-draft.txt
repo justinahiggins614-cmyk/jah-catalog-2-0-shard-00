@@ -1,0 +1,3 @@
+Spec draft — The Mocktail Mixology Database
+Draft only, not filed. Slug db-mocktail-mixology; 34 catalog mocktail record records (referenced). AI JAH Mocktail Mixology Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

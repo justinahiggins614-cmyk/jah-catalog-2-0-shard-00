@@ -1,0 +1,15 @@
+{
+ "slug": "printmaking",
+ "name": "The Printmaking Database",
+ "tagline": "The printmaker's art from the ground up: relief, intaglio, lithography, and screenprinting - tools, techniques, editioning, and the workshop - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

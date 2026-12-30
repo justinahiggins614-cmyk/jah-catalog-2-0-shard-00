@@ -1,0 +1,14 @@
+{
+ "slug": "ai-workflow-composition-generator",
+ "name": "AI Workflow Composition Generator Database",
+ "ai_name": "JAH Workflow Composer",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "workflow composition record",
+ "id_prefix": "JAH-AWCG-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

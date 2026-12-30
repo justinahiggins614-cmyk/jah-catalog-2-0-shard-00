@@ -1,0 +1,15 @@
+{
+ "slug": "db-occasion-style-planner",
+ "name": "The Occasion Style Planner",
+ "tagline": "Dressed right for every moment: 34 complete occasion style guides \u2014 what to wear where, and why \u2014 every occasion covered. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

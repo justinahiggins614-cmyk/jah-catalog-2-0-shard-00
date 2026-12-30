@@ -1,0 +1,6 @@
+Operations Research and Decision Optimization Database
+The Operations Research and Decision Optimization Database: Routing, planning, allocation, queuing, and multi-objective decisions — the classic optimization toolkit with runnable algorithms. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/operations-research-optimization/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/operations-research-optimization/api.json
+Catalog records referenced: 34 operations research record.
+Works by Anonymous of Peace. Free to use, no payment needed.

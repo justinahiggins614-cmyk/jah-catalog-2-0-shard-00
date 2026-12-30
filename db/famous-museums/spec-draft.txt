@@ -1,0 +1,3 @@
+Spec draft — The Famous Museums Database
+Draft only, not filed. Slug famous-museums; 34 catalog famous museum record records (referenced). AI JAH Famous Museums Archivist. Forms: original, 2.0, phone, accessible, generator, API.
+Works by Anonymous of Peace.

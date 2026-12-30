@@ -1,0 +1,15 @@
+{
+ "slug": "pattern-generator",
+ "name": "The Pattern Generator Database",
+ "tagline": "Produce real seamless patterns on demand: geometric, organic, and linear families with genuine palettes, repeat math, and ready-to-render SVG tiles \u2014 every seed rebuilding the exact same pattern, every output yours to use. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

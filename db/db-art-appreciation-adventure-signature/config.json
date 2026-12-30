@@ -1,0 +1,15 @@
+{
+ "slug": "db-art-appreciation-adventure-signature",
+ "name": "The Art Appreciation Adventure",
+ "tagline": "Explore visual art across eras and cultures - learn to see deeply, understand movements, and create, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

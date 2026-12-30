@@ -1,0 +1,8 @@
+{
+ "name": "The Welcome to the Group Database",
+ "short_name": "db-welcome-to-the-group",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

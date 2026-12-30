@@ -1,0 +1,6 @@
+Signature Byzantine Empire Database
+The Signature system's expanded treatment of Byzantium: the same real imperial history carried forward, plus Signature-built strategic analyses, counterfactual explorations, and legacy studies original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/byzantine-empire-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/byzantine-empire-signature/api.json
+Catalog records referenced: 34 byzantine empire record.
+Works by Anonymous of Peace. Free to use, no payment needed.

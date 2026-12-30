@@ -1,0 +1,6 @@
+The Signature Structural Engineering Database
+The engineering of standing up: loads, materials, analysis, and design of buildings, bridges, and structures that carry weight safely - from beam theory to seismic design. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/structural-engineering-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/structural-engineering-signature/api.json
+Catalog records referenced: 34 structural engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

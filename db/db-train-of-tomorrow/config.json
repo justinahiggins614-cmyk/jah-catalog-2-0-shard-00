@@ -1,0 +1,15 @@
+{
+ "slug": "db-train-of-tomorrow",
+ "name": "The Train of Tomorrow Database",
+ "tagline": "The future on rails: 34 complete guides to tomorrow's trains \u2014 maglev, hyperloop, and beyond \u2014 every one visionary. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

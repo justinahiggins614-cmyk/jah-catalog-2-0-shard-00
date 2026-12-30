@@ -1,0 +1,6 @@
+Manufacturing Cost and Production Estimation Database
+The Manufacturing Cost and Production Estimation Database: Bill-of-materials calculations, labor assumptions, production costs, and uncertainty ranges — what it costs to make, computed honestly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/manufacturing-cost-estimation/api.json
+Catalog records referenced: 34 cost estimation record.
+Works by Anonymous of Peace. Free to use, no payment needed.

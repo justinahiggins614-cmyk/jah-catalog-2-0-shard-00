@@ -1,0 +1,6 @@
+The Unusual Place Names Database
+Place names with real facts: Llanfairpwllgwyngyll, Taumata Hill, Dull, Hell, Intercourse, Boring, Santa Claus, Why, No Name — the strange names, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-place-names/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-unusual-place-names/api.json
+Catalog records referenced: 34 place name record.
+Works by Anonymous of Peace. Free to use, no payment needed.

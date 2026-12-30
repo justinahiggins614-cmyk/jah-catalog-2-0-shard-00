@@ -1,0 +1,15 @@
+{
+ "slug": "db-hidden-gems-signature",
+ "name": "The Hidden Gems Database Signature Database",
+ "tagline": "The Signature system's expanded treatment: the same real gems carried forward, plus Signature gem-hunting methods, clearly labeled.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "stand-up-comedy-signature",
+ "name": "Signature Stand-Up Comedy Database",
+ "tagline": "The Signature system's expanded treatment of stand-up comedy: the same real comedy knowledge carried forward, plus Signature-built joke-structure analyses, career roadmaps, and future-of-comedy explorations original to this system. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

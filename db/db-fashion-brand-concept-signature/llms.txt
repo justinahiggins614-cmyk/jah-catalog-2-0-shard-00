@@ -1,0 +1,6 @@
+The Fashion Brand Concept Signature Database
+The Signature treatment of fashion brand concepts: the same real brand knowledge carried forward, plus Signature-original brand philosophies original to this system. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-brand-concept-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fashion-brand-concept-signature/api.json
+Catalog records referenced: 34 fashion brand concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "Executable Test and Benchmark Archive Signature Database",
+ "short_name": "executable-test-benchmark-archive-signat",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

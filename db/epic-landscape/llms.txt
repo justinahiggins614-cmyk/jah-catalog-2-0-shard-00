@@ -1,0 +1,6 @@
+The Epic Landscape Database
+Generate dramatic scenery ranging from misty valleys to alien worlds: composition, atmosphere, light, and geology for landscapes that overwhelm — painted, photographed, or built, every vista designed to take the breath away. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/epic-landscape/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/epic-landscape/api.json
+Catalog records referenced: 34 epic landscape concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

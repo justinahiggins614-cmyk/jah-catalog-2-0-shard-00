@@ -1,0 +1,15 @@
+{
+ "slug": "biomes-signature",
+ "name": "Signature Biomes Database",
+ "tagline": "Signature-original studies of Earth\u2019s great biomes \u2014 the same thirty-four ecoregions re-taught in the Signature voice, every record labeled Signature-generated. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

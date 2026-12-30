@@ -1,0 +1,14 @@
+{
+ "slug": "battery-energy-storage-signature",
+ "name": "Battery and Energy Storage Intelligence Signature Database",
+ "ai_name": "JAH Storage Engineer (Signature)",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "battery storage record",
+ "id_prefix": "JAH-BTESS-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/battery-energy-storage-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

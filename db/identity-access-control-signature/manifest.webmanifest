@@ -1,0 +1,8 @@
+{
+ "name": "Identity and Access Control Architecture Signature Database",
+ "short_name": "identity-access-control-signature",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

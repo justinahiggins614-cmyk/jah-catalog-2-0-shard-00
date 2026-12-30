@@ -1,0 +1,15 @@
+{
+ "slug": "gen-good-deed-generator",
+ "name": "The Good Deed Generator Database",
+ "tagline": "Good deeds you can actually do today - quick two-minute kindnesses, planned neighborly missions, and big-hearted projects: every record a complete deed with concrete steps, time, and cost, plus a real generator that deals you a brand-new deed on every run, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

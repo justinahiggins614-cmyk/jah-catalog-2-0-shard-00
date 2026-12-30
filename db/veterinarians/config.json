@@ -1,0 +1,15 @@
+{
+ "slug": "veterinarians",
+ "name": "The Veterinarians Database",
+ "tagline": "The veterinarian's profession from the ground up: veterinary education, clinical examination, diagnostics, surgery, species specialties, practice management, and the human-animal bond - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

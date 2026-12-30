@@ -1,0 +1,8 @@
+{
+ "name": "Accounting and Financial Modeling Database",
+ "short_name": "accounting-financial-modeling",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

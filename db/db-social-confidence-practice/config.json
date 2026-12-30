@@ -1,0 +1,15 @@
+{
+ "slug": "db-social-confidence-practice",
+ "name": "The Social Confidence Practice Database",
+ "tagline": "Social confidence drills with every exercise doable - build social courage step by step: every record carrying the drill, how to practice, and a check that it is safe and progressive, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

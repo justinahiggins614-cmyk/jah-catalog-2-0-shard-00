@@ -1,0 +1,6 @@
+The Autonomous Vehicle Networks Future Technology Database
+Self-driving fleets coordinating transport without requiring a human driver in each vehicle - from the phantom auto to the autonomous network.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-62-autonomous-vehicle-networks/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-62-autonomous-vehicle-networks/api.json
+Catalog records referenced: 34 autonomous vehicle network record.
+Works by Anonymous of Peace. Free to use, no payment needed.

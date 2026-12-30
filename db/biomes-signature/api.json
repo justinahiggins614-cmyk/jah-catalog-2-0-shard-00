@@ -1,0 +1,14 @@
+{
+ "slug": "biomes-signature",
+ "name": "Signature Biomes Database",
+ "ai_name": "JAH Signature Biomes Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "Signature biome study record",
+ "id_prefix": "JAH-BIOMES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes-signature/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes-signature/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes-signature/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes-signature/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/biomes-signature/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

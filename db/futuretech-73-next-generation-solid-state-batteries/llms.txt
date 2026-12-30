@@ -1,0 +1,6 @@
+The Next-Generation Solid-State Batteries Future Technology Database
+Batteries targeting improved energy density, charging, and safety - from Volta to everyday solid-state.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-73-next-generation-solid-state-batteries/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-73-next-generation-solid-state-batteries/api.json
+Catalog records referenced: 34 solid-state battery record.
+Works by Anonymous of Peace. Free to use, no payment needed.

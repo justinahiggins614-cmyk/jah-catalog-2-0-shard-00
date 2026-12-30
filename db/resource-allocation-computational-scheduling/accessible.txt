@@ -1,0 +1,6 @@
+Resource Allocation and Computational Scheduling Database
+The Resource Allocation and Computational Scheduling Database: Routes tasks according to latency, cost, memory, compute requirements, and availability — putting work where it runs best. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog resource scheduling record records (referenced, not copied here).
+AI: JAH Resource Scheduler
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/resource-allocation-computational-scheduling/
+Works by Anonymous of Peace. Free to use, no payment needed.

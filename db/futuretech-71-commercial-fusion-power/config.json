@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-71-commercial-fusion-power",
+ "name": "The Commercial Fusion Power Future Technology Database",
+ "tagline": "Attempts to produce practical electricity from nuclear fusion - from stellar theory to everyday star power.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

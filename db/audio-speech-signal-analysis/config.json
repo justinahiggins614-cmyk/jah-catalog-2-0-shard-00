@@ -1,0 +1,15 @@
+{
+ "slug": "audio-speech-signal-analysis",
+ "name": "Audio, Speech, and Signal Analysis Database",
+ "tagline": "The Audio, Speech, and Signal Analysis Database: Audio features, transcription workflows, signal-processing methods, and acoustic models \u2014 hearing with math, from waveforms to words. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

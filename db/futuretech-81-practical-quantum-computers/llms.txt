@@ -1,0 +1,6 @@
+The Practical Quantum Computers Future Technology Database
+Quantum computers that solve useful problems - from Feynman to everyday quantum.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-81-practical-quantum-computers/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/futuretech-81-practical-quantum-computers/api.json
+Catalog records referenced: 34 practical quantum computer record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,6 @@
+Multimodal Image and Diagram Understanding Database
+The Multimodal Image and Diagram Understanding Database: Schematics, charts, engineering drawings, visual entities, and spatial relationships — reading technical images like an engineer would. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multimodal-image-diagram-understanding/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/multimodal-image-diagram-understanding/api.json
+Catalog records referenced: 34 diagram understanding record.
+Works by Anonymous of Peace. Free to use, no payment needed.

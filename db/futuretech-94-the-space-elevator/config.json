@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-94-the-space-elevator",
+ "name": "The Space Elevator Future Technology Database",
+ "tagline": "A tethered structure reaching from Earth to orbit for cheap space access - from Tsiolkovsky to everyday beanstalks.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

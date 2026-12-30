@@ -1,0 +1,15 @@
+{
+ "slug": "universal-skill-packages",
+ "name": "Universal Skill Package Repository Database",
+ "tagline": "The Universal Skill Package Repository Database: Callable capability packages containing instructions, tools, schemas, dependencies, and tests \u2014 skills an AI can load and run. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,6 @@
+The Visual Wow Gallery Database
+Curate striking visual concepts that stop viewers in their tracks: the anatomy of awe, spectacle techniques, and gallery craft — what makes an image unforgettable, and how to build wow on purpose. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/visual-wow-gallery/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/visual-wow-gallery/api.json
+Catalog records referenced: 34 visual wow concept record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-ultimate-pizza-lab",
+ "name": "The Ultimate Pizza Lab Database",
+ "tagline": "The ultimate pizza lab: dough science, sauce, cheese, oven heat, shaping, topping balance, regional styles, and 34 complete lab records \u2014 every record carrying the full entry taught progressively along the ladder.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

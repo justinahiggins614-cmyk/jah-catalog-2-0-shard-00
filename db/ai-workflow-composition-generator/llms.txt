@@ -1,0 +1,6 @@
+AI Workflow Composition Generator Database
+The AI Workflow Composition Generator Database: Builds candidate multi-tool workflows from registered capabilities and validates their execution — composing tools into working plans. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/ai-workflow-composition-generator/api.json
+Catalog records referenced: 34 workflow composition record.
+Works by Anonymous of Peace. Free to use, no payment needed.

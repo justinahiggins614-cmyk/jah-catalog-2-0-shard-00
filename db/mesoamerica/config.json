@@ -1,0 +1,15 @@
+{
+ "slug": "mesoamerica",
+ "name": "The Mesoamerica Database",
+ "tagline": "Mesoamerica from the ground up: Olmec, Teotihuacan, Maya city-states, Aztec empire - pyramids, calendars, writing, ballgames, and daily life - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

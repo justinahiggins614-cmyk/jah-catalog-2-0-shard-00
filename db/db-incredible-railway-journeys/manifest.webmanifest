@@ -1,0 +1,8 @@
+{
+ "name": "The Incredible Railway Journeys Database",
+ "short_name": "db-incredible-railway-journeys",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

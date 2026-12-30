@@ -1,0 +1,6 @@
+The Fallacy Detective Database Signature Database
+The Signature flaw-sight: every argument a Signature case, every fallacy a Signature catch. The full ladder from obvious flaws through sneaky ones to Signature-grade detections. Clearly labeled Signature-made, never presented as authentic public record. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fallacy-detective-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-fallacy-detective-signature/api.json
+Catalog records referenced: 34 fallacy case record.
+Works by Anonymous of Peace. Free to use, no payment needed.

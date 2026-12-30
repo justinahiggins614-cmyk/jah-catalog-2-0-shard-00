@@ -1,0 +1,6 @@
+The Famous Museums Database
+The world's great museums from the ground up: the Louvre to the Smithsonian, the Met to the Hermitage - their collections, buildings, and stories, plus visiting well and the future museum - every record carrying the full entry taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/famous-museums/api.json
+Catalog records referenced: 34 famous museum record.
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "db-logic-grid",
+ "name": "The Logic Grid Database",
+ "tagline": "Logic grid puzzles with every solution proven unique by brute force - three friends, three pets, three colors: every record carrying the clues, the one true solution, and the full elimination story, taught progressively along the ladder. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

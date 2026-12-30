@@ -1,0 +1,6 @@
+Cryptography and Protocol Verification Database
+The Cryptography and Protocol Verification Database: Cryptographic standards, protocol models, implementation requirements, and verification vectors — crypto you can test against real vectors. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cryptography-protocol-verification/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/cryptography-protocol-verification/api.json
+Catalog records referenced: 34 cryptography verification record.
+Works by Anonymous of Peace. Free to use, no payment needed.

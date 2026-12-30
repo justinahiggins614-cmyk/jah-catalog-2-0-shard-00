@@ -1,0 +1,6 @@
+The New Friend Adventure Database
+New-friend adventures with every outing friendship-tested - turn acquaintances into friends: every record carrying the adventure, the plan, and a check that it builds real connection, taught progressively along the ladder. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-new-friend-adventure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-new-friend-adventure/api.json
+Catalog records referenced: 34 friend adventure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

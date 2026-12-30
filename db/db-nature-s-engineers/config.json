@@ -1,0 +1,15 @@
+{
+ "slug": "db-nature-s-engineers",
+ "name": "The Nature's Engineers Database",
+ "tagline": "Species that transform ecosystems with real science: beavers, earthworms, corals, elephants, sea otters, wolves, salmon \u2014 how they build habitats and why they matter, 34 complete records.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

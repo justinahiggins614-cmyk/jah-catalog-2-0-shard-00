@@ -1,0 +1,6 @@
+Vitamins and Minerals Signature Database
+Essential micronutrients: roles, food sources, and deficiency signs - an educational reference. (Signature study edition.)  Educational reference only — not medical advice. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vitamins-minerals-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/vitamins-minerals-signature/api.json
+Catalog records referenced: 34 vitamins and minerals record.
+Works by Anonymous of Peace. Free to use, no payment needed.

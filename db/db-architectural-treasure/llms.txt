@@ -1,0 +1,6 @@
+The Architectural Treasure Database
+Architectural treasures with real facts: Sagrada Familia, Fallingwater, Sydney Opera House, Guggenheim Bilbao, Burj Khalifa, Petronas, Lotus Temple, Habitat 67, Marina Bay Sands — the built marvels, 34 complete records.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-architectural-treasure/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-architectural-treasure/api.json
+Catalog records referenced: 34 architectural treasure record.
+Works by Anonymous of Peace. Free to use, no payment needed.

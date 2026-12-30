@@ -1,0 +1,6 @@
+Software Supply-Chain Security Database
+The Software Supply-Chain Security Database: Package provenance, software bills of materials, dependency risk, and build integrity — trusting the software you did not write, verifiably. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+34 catalog supply-chain security record records (referenced, not copied here).
+AI: JAH Supply-Chain Auditor
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/software-supply-chain-security/
+Works by Anonymous of Peace. Free to use, no payment needed.

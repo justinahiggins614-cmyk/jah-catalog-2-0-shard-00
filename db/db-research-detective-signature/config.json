@@ -1,0 +1,15 @@
+{
+ "slug": "db-research-detective-signature",
+ "name": "The Research Detective Signature Database",
+ "tagline": "Learn to locate credible sources, search like a pro, and synthesize findings - become a research detective, with self-check drills. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

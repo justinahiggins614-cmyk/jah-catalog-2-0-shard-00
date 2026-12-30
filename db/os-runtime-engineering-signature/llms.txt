@@ -1,0 +1,6 @@
+Operating System and Runtime Engineering Signature Database
+The Operating System and Runtime Engineering Signature Database: Processes, memory, filesystems, drivers, portable runtimes, and system integration — the machinery software runs on, made inspectable. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/os-runtime-engineering-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/os-runtime-engineering-signature/api.json
+Catalog records referenced: 34 runtime engineering record.
+Works by Anonymous of Peace. Free to use, no payment needed.

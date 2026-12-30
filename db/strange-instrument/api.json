@@ -1,0 +1,14 @@
+{
+ "slug": "strange-instrument",
+ "name": "The Strange Instrument Database",
+ "ai_name": "JAH Strange Instrument Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "musical instrument record",
+ "id_prefix": "JAH-STIN-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/strange-instrument/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

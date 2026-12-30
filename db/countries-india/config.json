@@ -1,0 +1,15 @@
+{
+ "slug": "countries-india",
+ "name": "The India Database",
+ "tagline": "India, record by record: subcontinent geography, 1.4 billion people, the world\u2019s largest democracy and elections, a $3.7T economy, five millennia of history, and living culture \u2014 thirty-four complete, fact-checked reference entries from foundations to advanced. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

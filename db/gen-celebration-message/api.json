@@ -1,0 +1,14 @@
+{
+ "slug": "gen-celebration-message",
+ "name": "The Celebration Message Generator Database",
+ "ai_name": "JAH Celebration Message Archivist",
+ "record_count_catalog_referenced": 34,
+ "record_kind": "celebration message record",
+ "id_prefix": "JAH-CELMES-",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-celebration-message/",
+ "original_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-celebration-message/original.html",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-celebration-message/phone.html",
+ "accessible_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-celebration-message/accessible.html",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/gen-celebration-message/generator.html",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

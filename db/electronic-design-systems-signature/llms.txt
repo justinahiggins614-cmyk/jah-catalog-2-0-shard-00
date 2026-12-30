@@ -1,0 +1,6 @@
+Electrical and Electronic Design Systems Signature Database
+The Electrical and Electronic Design Systems Signature Database: Circuit topologies, components, power budgets, protection, and board-level design references — electronics you can compute and build. Signature edition: original Signature treatments of every record. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronic-design-systems-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/electronic-design-systems-signature/api.json
+Catalog records referenced: 34 electronic design record.
+Works by Anonymous of Peace. Free to use, no payment needed.

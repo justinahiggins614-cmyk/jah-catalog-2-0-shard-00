@@ -1,0 +1,6 @@
+The Petite Style Database
+Style for smaller frames: proportions, fit tricks, and brands that get it - 34 complete guides to petite fashion, every one proportioned. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petite-style/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/petite-style/api.json
+Catalog records referenced: 34 petite style record.
+Works by Anonymous of Peace. Free to use, no payment needed.

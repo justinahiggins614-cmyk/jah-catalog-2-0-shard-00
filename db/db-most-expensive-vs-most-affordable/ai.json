@@ -1,0 +1,6 @@
+{
+ "ai_name": "JAH Value Archivist",
+ "slug": "db-most-expensive-vs-most-affordable",
+ "kind": "on-device local answers from catalog metadata; cloud not connected on static pages",
+ "record_count_catalog_referenced": 34
+}

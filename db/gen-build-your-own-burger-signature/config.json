@@ -1,0 +1,15 @@
+{
+ "slug": "gen-build-your-own-burger-signature",
+ "name": "The Build-Your-Own Burger Database Signature Database",
+ "tagline": "The Signature system's expanded treatment of burger building: the same real builds carried forward, plus Signature remix logic that generates new complete burgers from structured parts.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

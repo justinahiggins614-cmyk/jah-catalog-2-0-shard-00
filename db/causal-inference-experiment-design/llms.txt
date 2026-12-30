@@ -1,0 +1,6 @@
+Causal Inference and Experiment Design Database
+The Causal Inference and Experiment Design Database: Causal graphs, intervention analysis, confounding, and controlled experimental methods — telling cause from correlation, with procedures. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/causal-inference-experiment-design/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/causal-inference-experiment-design/api.json
+Catalog records referenced: 34 causal inference record.
+Works by Anonymous of Peace. Free to use, no payment needed.

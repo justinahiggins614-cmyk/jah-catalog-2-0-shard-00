@@ -1,0 +1,15 @@
+{
+ "slug": "futuretech-97-laser-propelled-space-probes",
+ "name": "The Laser-Propelled Space Probes Future Technology Database",
+ "tagline": "Space probes pushed by laser light on sails - from Kepler to everyday laser sails.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

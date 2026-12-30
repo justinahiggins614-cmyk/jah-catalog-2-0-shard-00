@@ -1,0 +1,15 @@
+{
+ "slug": "knowledge-gaps-mapping",
+ "name": "Knowledge Gaps and Coverage Mapping Database",
+ "tagline": "The Knowledge Gaps and Coverage Mapping Database: Missing topics, weakly supported claims, unrepresented domains, and prioritized expansion tasks \u2014 the honest map of what the network does not yet know. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

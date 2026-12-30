@@ -1,0 +1,6 @@
+The Rhythm Pattern Database
+Catalog rhythmic structures and grooves from every tradition: real 16-step grids, time signatures, tempos, and origins — clave to gqom, waltz-time to footwork, every pattern notated and playable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rhythm-pattern/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/rhythm-pattern/api.json
+Catalog records referenced: 34 rhythm pattern record.
+Works by Anonymous of Peace. Free to use, no payment needed.

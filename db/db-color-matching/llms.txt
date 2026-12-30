@@ -1,0 +1,6 @@
+The Color Matching Database
+Wear colors that work together: 34 complete color-matching guides, from the color wheel to advanced palettes, every one wearable. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-color-matching/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-color-matching/api.json
+Catalog records referenced: 34 color matching record.
+Works by Anonymous of Peace. Free to use, no payment needed.

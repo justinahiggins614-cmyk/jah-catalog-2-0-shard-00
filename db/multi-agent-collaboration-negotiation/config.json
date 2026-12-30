@@ -1,0 +1,15 @@
+{
+ "slug": "multi-agent-collaboration-negotiation",
+ "name": "Multi-Agent Collaboration and Negotiation Database",
+ "tagline": "The Multi-Agent Collaboration and Negotiation Database: Delegation protocols, shared state, disagreement handling, and result merging \u2014 many agents working as one, with the protocols. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "manufacturing-cost-estimation",
+ "name": "Manufacturing Cost and Production Estimation Database",
+ "tagline": "The Manufacturing Cost and Production Estimation Database: Bill-of-materials calculations, labor assumptions, production costs, and uncertainty ranges \u2014 what it costs to make, computed honestly. A permanent archive, a boundless generator, and an archive-aware AI. Property of Justin Addam Higgins.",
+ "forms": [
+  "original",
+  "2.0",
+  "phone",
+  "accessible.html",
+  "accessible.txt",
+  "generator",
+  "api",
+  "ai"
+ ]
+}

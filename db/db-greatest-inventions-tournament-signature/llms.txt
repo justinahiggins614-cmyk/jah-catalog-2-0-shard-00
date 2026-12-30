@@ -1,0 +1,6 @@
+The Greatest Inventions Tournament Signature Database
+Inventions face off bracket-style - wheel vs internet, penicillin vs vaccine - judged on transparent criteria until one champion remains. Property of Justin Addam Higgins.
+Home: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-inventions-tournament-signature/
+API: https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/db/db-greatest-inventions-tournament-signature/api.json
+Catalog records referenced: 34 invention tournament record.
+Works by Anonymous of Peace. Free to use, no payment needed.
